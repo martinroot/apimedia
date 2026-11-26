@@ -1,0 +1,43 @@
+{
+  "id": 846,
+  "title": "Оживи девушку с фото , перенеси движения с видео на фото с девушкой и создай виде…",
+  "model": "bytedance/seedance-2-5",
+  "model_name": "bytedance/seedance-2-5",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "fashion",
+    "portrait"
+  ],
+  "video_url": "https://apimedia.live/media/results/15fb5376b2ac6dbb0f88a49874d0ae25/0.mp4",
+  "download_video": "https://apimedia.live/media/results/15fb5376b2ac6dbb0f88a49874d0ae25/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/15fb5376b2ac6dbb0f88a49874d0ae25/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/846.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/15fb5376b2ac6dbb0f88a49874d0ae25/0_thumb.webp",
+  "script": "Оживи девушку с фото , перенеси движения с видео на фото с девушкой и создай видео с девушкой танец  @image1 @video1 @video1 @image2 @video1 @video2",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/846.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/846.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/846-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/846-img-1.webp",
+    "https://cdn.neuralbox.io/seedance/164021/ad46869dc2e561008d855a9a294debc9.jpg",
+    "https://cdn.neuralbox.io/seedance/164021/56d5f9d53447067b738b4addbc31f1d0.jpg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/846-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/846-1.webp",
+    "https://cdn.neuralbox.io/videos/164021/4ae5f76aaf813d92330807cb5eb19492_fit.mp4",
+    "https://cdn.neuralbox.io/videos/164021/5100b2b110298887991c054fae413ffc.mov"
+  ],
+  "params": {
+    "input": {
+      "duration": "30",
+      "resolution": "480p",
+      "reference_video_urls": [
+        "https://cdn.neuralbox.io/videos/164021/4ae5f76aaf813d92330807cb5eb19492_fit.mp4",
+        "https://cdn.neuralbox.io/videos/164021/5100b2b110298887991c054fae413ffc.mov"
+      ]
+    },
+    "aspect_ratio": "9:16"
+  },
+  "created_at": "2026-09-27 07:49:12.075736Z",
+  "like_count": 101
+}

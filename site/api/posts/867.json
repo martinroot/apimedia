@@ -1,0 +1,23 @@
+{
+  "id": 867,
+  "title": "Хоккеист и вратарь вместе на льду, подъезжают к желтому мячику и берут и у них ср…",
+  "model": "seedance/v1-pro-fast",
+  "model_name": "seedance/v1-pro-fast",
+  "media_type": "video",
+  "topics": [],
+  "video_url": "https://apimedia.live/media/results/751faf653e893fe8abef72e5/0.mp4",
+  "download_video": "https://apimedia.live/media/results/751faf653e893fe8abef72e5/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/751faf653e893fe8abef72e5/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/867.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/751faf653e893fe8abef72e5/0_thumb.webp",
+  "script": "Хоккеист и вратарь вместе на льду, подъезжают к желтому мячику и берут и у них сразу начинает светиться мозг",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/867.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/867.json",
+  "source_files": [],
+  "params": {
+    "duration": 5,
+    "resolution": "480p"
+  },
+  "created_at": "2026-09-29 13:03:51.461126Z",
+  "like_count": 0
+}

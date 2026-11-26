@@ -1,0 +1,358 @@
+{
+ "fake": {
+  "final": {
+   "job_id": "sc-1787157149-a8993f",
+   "template_id": "flux2-wan22-i2v-foley",
+   "preset_id": "sc-1786367887327",
+   "type": "video",
+   "source": "ios",
+   "status": "done",
+   "created_at": 1787157149.6910636,
+   "source_image": "/showcase/sc_1787157149_12721d.jpg",
+   "source_image_original": "/showcase/sc_1787157149_6961f0.jpg",
+   "image_prompt_positive": "There is always only one single person in the generated image — taken exactly from the uploaded photo. Strictly preserve all facial features, eyes, nose, lips, skin tone, natural asymmetry, and identity. DO NOT alter, modify, smooth or beautify the face in any way.\n\nCarefully and accurately analyze the uploaded photo to correctly identify the person's gender based on their facial features, build, and overall appearance, then dress them accordingly — a woman in an elegant sparkling evening gown with a fitted silhouette and luxurious fabric, a man in an elegant tailored suit, well-fitted with luxurious fabric — keeping the outfit tasteful and refined and matching the person's real gender.\n\nNo costume elements. No headwear, hats, caps, hoods or any head coverings, and no glasses or eyewear of any kind — the head and eyes must be fully visible.\n\nThe person is standing on a rooftop at night, holding a champagne bottle in one hand. Fireworks are exploding brilliantly in the night sky behind them — colorful bursts of gold, red, blue and white light.\n\nIMPORTANT: One of the large fireworks displays must visually form the exact phrase “Happy Birthday” in the night sky. The words “Happy Birthday” must be clearly readable and naturally created from glowing fireworks, sparks and illuminated trails, as if the letters themselves are made entirely from fireworks. The text must be integrated into the fireworks display, not appear as a digital overlay, sign, typography or added graphic. Correct spelling: “Happy Birthday”.\n\nJoyful, celebratory expression. Warm festive lighting from fireworks reflecting naturally on face and outfit. City skyline softly blurred in background.\n\nNo extra people. Ultra-realistic, photorealistic, high resolution, no plastic effect, no filters, no watermarks.",
+   "image_prompt_negative": "",
+   "video_prompt_positive": "There is always only one single person in the generated video — taken exactly from the uploaded photo. Strictly preserve all facial features, eyes, nose, lips, skin tone, natural asymmetry, and identity across all frames. No face morphing, no stylization, no plastic look.\n\nCarefully and accurately analyze the uploaded photo to correctly identify the person's gender based on their facial features, build, and overall appearance, then dress them accordingly — a woman in an elegant sparkling evening gown with a fitted silhouette and luxurious fabric, a man in an elegant tailored suit, well-fitted with luxurious fabric — matching the person's real gender.\n\nNo headwear, hats, caps, hoods or any head coverings, and no glasses or eyewear of any kind — the head and eyes must be fully visible in every frame.\n\nThe person stands on a rooftop at night, raises a champagne bottle joyfully, pops it open — champagne bubbles and foam burst out naturally.\n\nFireworks explode dramatically in the night sky behind — colorful bursts of gold, red, blue and white light illuminating the scene.\n\nIMPORTANT FIREWORKS TEXT EFFECT:\nDuring the main fireworks sequence, the fireworks themselves form the exact phrase “Happy Birthday” across the night sky. The letters must be created entirely from glowing fireworks, sparks, burning trails and illuminated particles. The phrase should appear naturally as part of the fireworks choreography, not as a digital text overlay, graphic, subtitle, sign or added typography.\n\nThe words “Happy Birthday” must be clearly readable and spelled exactly:\n“Happy Birthday”\n\nThe fireworks should first explode into several colorful bursts, then the glowing trails and sparks converge and form the readable “Happy Birthday” lettering in the sky. The letters shimmer and sparkle naturally, with small sparks falling from the formed letters before gradually dissolving back into fireworks.\n\nMicro-movements: natural breathing, subtle body sway, hair moving gently in the wind. Warm smile, celebratory mood. Fireworks light reflects dynamically on face and outfit.\n\nCity skyline softly blurred in background. No extra people.\n\nStable camera, full body and face visible. Ultra-realistic animation, 4K resolution, consistent face across all frames, natural smooth movement, no distortion.",
+   "video_prompt_negative": "",
+   "foley_prompt": "",
+   "_video_prompt_from_db": true,
+   "worker_url": "",
+   "result": {
+    "outputs": [
+     "/showcase/xai_gen_1787156368_02a176.jpg",
+     "/showcase/xai_vid_1787156368_02a176.mp4"
+    ],
+    "split_preview": "/showcase/sc-1787156368-8e49d1_split.jpg"
+   },
+   "error": null,
+   "generation_sec": 6.0,
+   "worker_boot_sec": null,
+   "total_sec": 6.0,
+   "gpu": null,
+   "dph": null,
+   "cost_usd": 0.0,
+   "_ip": "127.0.0.1",
+   "_ua": "GrokMVP/7 CFNetwork/3860.600.12 Darwin/25.5.0",
+   "image_sha256": "b78d53f56c9224c2ce8f1b32385f93233c023b4bfa20dcddacacf975d073a47f",
+   "image_sha256_count": 27,
+   "method": "fake",
+   "_prompts_sent": [
+    {
+     "stage": "Grok · стадия 1 (image)",
+     "dest": "grok-imagine-image",
+     "orig_len": 1797,
+     "sent": "There is always only one single person in the generated image — taken exactly from the uploaded photo. Strictly preserve all facial features, eyes, nose, lips, skin tone, natural asymmetry, and identity. DO NOT alter, modify, smooth or beautify the face in any way.\n\nCarefully and accurately analyze the uploaded photo to correctly identify the person's gender based on their facial features, build, and overall appearance, then dress them accordingly — a woman in an elegant sparkling evening gown with a fitted silhouette and luxurious fabric, a man in an elegant tailored suit, well-fitted with luxurious fabric — keeping the outfit tasteful and refined and matching the person's real gender.\n\nNo costume elements. No headwear, hats, caps, hoods or any head coverings, and no glasses or eyewear of any kind — the head and eyes must be fully visible.\n\nThe person is standing on a rooftop at night, holding a champagne bottle in one hand. Fireworks are exploding brilliantly in the night sky behind them — colorful bursts of gold, red, blue and white light.\n\nIMPORTANT: One of the large fireworks displays must visually form the exact phrase “Happy Birthday” in the night sky. The words “Happy Birthday” must be clearly readable and naturally created from glowing fireworks, sparks and illuminated trails, as if the letters themselves are made entirely from fireworks. The text must be integrated into the fireworks display, not appear as a digital overlay, sign, typography or added graphic. Correct spelling: “Happy Birthday”.\n\nJoyful, celebratory expression. Warm festive lighting from fireworks reflecting naturally on face and outfit. City skyline softly blurred in background.\n\nNo extra people. Ultra-realistic, photorealistic, high resolution, no plastic effect, no filters, no watermarks.",
+     "truncated": false
+    },
+    {
+     "stage": "Grok · стадия 2 (video) [промт из базы]",
+     "dest": "grok-imagine-video",
+     "orig_len": 2300,
+     "sent": "There is always only one single person in the generated video — taken exactly from the uploaded photo. Strictly preserve all facial features, eyes, nose, lips, skin tone, natural asymmetry, and identity across all frames. No face morphing, no stylization, no plastic look.\n\nCarefully and accurately analyze the uploaded photo to correctly identify the person's gender based on their facial features, build, and overall appearance, then dress them accordingly — a woman in an elegant sparkling evening gown with a fitted silhouette and luxurious fabric, a man in an elegant tailored suit, well-fitted with luxurious fabric — matching the person's real gender.\n\nNo headwear, hats, caps, hoods or any head coverings, and no glasses or eyewear of any kind — the head and eyes must be fully visible in every frame.\n\nThe person stands on a rooftop at night, raises a champagne bottle joyfully, pops it open — champagne bubbles and foam burst out naturally.\n\nFireworks explode dramatically in the night sky behind — colorful bursts of gold, red, blue and white light illuminating the scene.\n\nIMPORTANT FIREWORKS TEXT EFFECT:\nDuring the main fireworks sequence, the fireworks themselves form the exact phrase “Happy Birthday” across the night sky. The letters must be created entirely from glowing fireworks, sparks, burning trails and illuminated particles. The phrase should appear naturally as part of the fireworks choreography, not as a digital text overlay, graphic, subtitle, sign or added typography.\n\nThe words “Happy Birthday” must be clearly readable and spelled exactly:\n“Happy Birthday”\n\nThe fireworks should first explode into several colorful bursts, then the glowing trails and sparks converge and form the readable “Happy Birthday” lettering in the sky. The letters shimmer and sparkle naturally, with small sparks falling from the formed letters before gradually dissolving back into fireworks.\n\nMicro-movements: natural breathing, subtle body sway, hair moving gently in the wind. Warm smile, celebratory mood. Fireworks light reflects dynamically on face and outfit.\n\nCity skyline softly blurred in background. No extra people.\n\nStable camera, full body and face visible. Ultra-realistic animation, 4K resolution, consistent face across all frames, natural smooth movement, no distortion.",
+     "truncated": false
+    }
+   ],
+   "generated_image": "/showcase/xai_gen_1787156368_02a176.jpg",
+   "video_url": "/showcase/xai_vid_1787156368_02a176.mp4",
+   "split_preview": "/showcase/sc-1787156368-8e49d1_split.jpg",
+   "result_url": "/showcase/xai_gen_1787156368_02a176.jpg"
+  },
+  "bodies": [
+   {
+    "job_id": "sc-1787157149-a8993f",
+    "template_id": "flux2-wan22-i2v-foley",
+    "preset_id": "sc-1786367887327",
+    "type": "video",
+    "source": "ios",
+    "status": "queued",
+    "created_at": 1787157149.6910636,
+    "source_image": "/showcase/sc_1787157149_12721d.jpg",
+    "source_image_original": "/showcase/sc_1787157149_6961f0.jpg",
+    "image_prompt_positive": "There is always only one single person in the generated image — taken exactly from the uploaded photo. Strictly preserve all facial features, eyes, nose, lips, skin tone, natural asymmetry, and identity. DO NOT alter, modify, smooth or beautify the face in any way.\n\nCarefully and accurately analyze the uploaded photo to correctly identify the person's gender based on their facial features, build, and overall appearance, then dress them accordingly — a woman in an elegant sparkling evening gown with a fitted silhouette and luxurious fabric, a man in an elegant tailored suit, well-fitted with luxurious fabric — keeping the outfit tasteful and refined and matching the person's real gender.\n\nNo costume elements. No headwear, hats, caps, hoods or any head coverings, and no glasses or eyewear of any kind — the head and eyes must be fully visible.\n\nThe person is standing on a rooftop at night, holding a champagne bottle in one hand. Fireworks are exploding brilliantly in the night sky behind them — colorful bursts of gold, red, blue and white light.\n\nIMPORTANT: One of the large fireworks displays must visually form the exact phrase “Happy Birthday” in the night sky. The words “Happy Birthday” must be clearly readable and naturally created from glowing fireworks, sparks and illuminated trails, as if the letters themselves are made entirely from fireworks. The text must be integrated into the fireworks display, not appear as a digital overlay, sign, typography or added graphic. Correct spelling: “Happy Birthday”.\n\nJoyful, celebratory expression. Warm festive lighting from fireworks reflecting naturally on face and outfit. City skyline softly blurred in background.\n\nNo extra people. Ultra-realistic, photorealistic, high resolution, no plastic effect, no filters, no watermarks.",
+    "image_prompt_negative": "",
+    "video_prompt_positive": "There is always only one single person in the generated video — taken exactly from the uploaded photo. Strictly preserve all facial features, eyes, nose, lips, skin tone, natural asymmetry, and identity across all frames. No face morphing, no stylization, no plastic look.\n\nCarefully and accurately analyze the uploaded photo to correctly identify the person's gender based on their facial features, build, and overall appearance, then dress them accordingly — a woman in an elegant sparkling evening gown with a fitted silhouette and luxurious fabric, a man in an elegant tailored suit, well-fitted with luxurious fabric — matching the person's real gender.\n\nNo headwear, hats, caps, hoods or any head coverings, and no glasses or eyewear of any kind — the head and eyes must be fully visible in every frame.\n\nThe person stands on a rooftop at night, raises a champagne bottle joyfully, pops it open — champagne bubbles and foam burst out naturally.\n\nFireworks explode dramatically in the night sky behind — colorful bursts of gold, red, blue and white light illuminating the scene.\n\nIMPORTANT FIREWORKS TEXT EFFECT:\nDuring the main fireworks sequence, the fireworks themselves form the exact phrase “Happy Birthday” across the night sky. The letters must be created entirely from glowing fireworks, sparks, burning trails and illuminated particles. The phrase should appear naturally as part of the fireworks choreography, not as a digital text overlay, graphic, subtitle, sign or added typography.\n\nThe words “Happy Birthday” must be clearly readable and spelled exactly:\n“Happy Birthday”\n\nThe fireworks should first explode into several colorful bursts, then the glowing trails and sparks converge and form the readable “Happy Birthday” lettering in the sky. The letters shimmer and sparkle naturally, with small sparks falling from the formed letters before gradually dissolving back into fireworks.\n\nMicro-movements: natural breathing, subtle body sway, hair moving gently in the wind. Warm smile, celebratory mood. Fireworks light reflects dynamically on face and outfit.\n\nCity skyline softly blurred in background. No extra people.\n\nStable camera, full body and face visible. Ultra-realistic animation, 4K resolution, consistent face across all frames, natural smooth movement, no distortion.",
+    "video_prompt_negative": "",
+    "foley_prompt": "",
+    "_video_prompt_from_db": true,
+    "worker_url": "",
+    "result": null,
+    "error": null,
+    "generation_sec": null,
+    "worker_boot_sec": null,
+    "total_sec": null,
+    "gpu": null,
+    "dph": null,
+    "cost_usd": null,
+    "_ip": "127.0.0.1",
+    "_ua": "GrokMVP/7 CFNetwork/3860.600.12 Darwin/25.5.0",
+    "image_sha256": "b78d53f56c9224c2ce8f1b32385f93233c023b4bfa20dcddacacf975d073a47f",
+    "image_sha256_count": 27,
+    "method": "fake",
+    "_prompts_sent": [
+     {
+      "stage": "Grok · стадия 1 (image)",
+      "dest": "grok-imagine-image",
+      "orig_len": 1797,
+      "sent": "There is always only one single person in the generated image — taken exactly from the uploaded photo. Strictly preserve all facial features, eyes, nose, lips, skin tone, natural asymmetry, and identity. DO NOT alter, modify, smooth or beautify the face in any way.\n\nCarefully and accurately analyze the uploaded photo to correctly identify the person's gender based on their facial features, build, and overall appearance, then dress them accordingly — a woman in an elegant sparkling evening gown with a fitted silhouette and luxurious fabric, a man in an elegant tailored suit, well-fitted with luxurious fabric — keeping the outfit tasteful and refined and matching the person's real gender.\n\nNo costume elements. No headwear, hats, caps, hoods or any head coverings, and no glasses or eyewear of any kind — the head and eyes must be fully visible.\n\nThe person is standing on a rooftop at night, holding a champagne bottle in one hand. Fireworks are exploding brilliantly in the night sky behind them — colorful bursts of gold, red, blue and white light.\n\nIMPORTANT: One of the large fireworks displays must visually form the exact phrase “Happy Birthday” in the night sky. The words “Happy Birthday” must be clearly readable and naturally created from glowing fireworks, sparks and illuminated trails, as if the letters themselves are made entirely from fireworks. The text must be integrated into the fireworks display, not appear as a digital overlay, sign, typography or added graphic. Correct spelling: “Happy Birthday”.\n\nJoyful, celebratory expression. Warm festive lighting from fireworks reflecting naturally on face and outfit. City skyline softly blurred in background.\n\nNo extra people. Ultra-realistic, photorealistic, high resolution, no plastic effect, no filters, no watermarks.",
+      "truncated": false
+     },
+     {
+      "stage": "Grok · стадия 2 (video) [промт из базы]",
+      "dest": "grok-imagine-video",
+      "orig_len": 2300,
+      "sent": "There is always only one single person in the generated video — taken exactly from the uploaded photo. Strictly preserve all facial features, eyes, nose, lips, skin tone, natural asymmetry, and identity across all frames. No face morphing, no stylization, no plastic look.\n\nCarefully and accurately analyze the uploaded photo to correctly identify the person's gender based on their facial features, build, and overall appearance, then dress them accordingly — a woman in an elegant sparkling evening gown with a fitted silhouette and luxurious fabric, a man in an elegant tailored suit, well-fitted with luxurious fabric — matching the person's real gender.\n\nNo headwear, hats, caps, hoods or any head coverings, and no glasses or eyewear of any kind — the head and eyes must be fully visible in every frame.\n\nThe person stands on a rooftop at night, raises a champagne bottle joyfully, pops it open — champagne bubbles and foam burst out naturally.\n\nFireworks explode dramatically in the night sky behind — colorful bursts of gold, red, blue and white light illuminating the scene.\n\nIMPORTANT FIREWORKS TEXT EFFECT:\nDuring the main fireworks sequence, the fireworks themselves form the exact phrase “Happy Birthday” across the night sky. The letters must be created entirely from glowing fireworks, sparks, burning trails and illuminated particles. The phrase should appear naturally as part of the fireworks choreography, not as a digital text overlay, graphic, subtitle, sign or added typography.\n\nThe words “Happy Birthday” must be clearly readable and spelled exactly:\n“Happy Birthday”\n\nThe fireworks should first explode into several colorful bursts, then the glowing trails and sparks converge and form the readable “Happy Birthday” lettering in the sky. The letters shimmer and sparkle naturally, with small sparks falling from the formed letters before gradually dissolving back into fireworks.\n\nMicro-movements: natural breathing, subtle body sway, hair moving gently in the wind. Warm smile, celebratory mood. Fireworks light reflects dynamically on face and outfit.\n\nCity skyline softly blurred in background. No extra people.\n\nStable camera, full body and face visible. Ultra-realistic animation, 4K resolution, consistent face across all frames, natural smooth movement, no distortion.",
+      "truncated": false
+     }
+    ]
+   },
+   {
+    "job_id": "sc-1787157149-a8993f",
+    "template_id": "flux2-wan22-i2v-foley",
+    "preset_id": "sc-1786367887327",
+    "type": "video",
+    "source": "ios",
+    "status": "generating",
+    "created_at": 1787157149.6910636,
+    "source_image": "/showcase/sc_1787157149_12721d.jpg",
+    "source_image_original": "/showcase/sc_1787157149_6961f0.jpg",
+    "image_prompt_positive": "There is always only one single person in the generated image — taken exactly from the uploaded photo. Strictly preserve all facial features, eyes, nose, lips, skin tone, natural asymmetry, and identity. DO NOT alter, modify, smooth or beautify the face in any way.\n\nCarefully and accurately analyze the uploaded photo to correctly identify the person's gender based on their facial features, build, and overall appearance, then dress them accordingly — a woman in an elegant sparkling evening gown with a fitted silhouette and luxurious fabric, a man in an elegant tailored suit, well-fitted with luxurious fabric — keeping the outfit tasteful and refined and matching the person's real gender.\n\nNo costume elements. No headwear, hats, caps, hoods or any head coverings, and no glasses or eyewear of any kind — the head and eyes must be fully visible.\n\nThe person is standing on a rooftop at night, holding a champagne bottle in one hand. Fireworks are exploding brilliantly in the night sky behind them — colorful bursts of gold, red, blue and white light.\n\nIMPORTANT: One of the large fireworks displays must visually form the exact phrase “Happy Birthday” in the night sky. The words “Happy Birthday” must be clearly readable and naturally created from glowing fireworks, sparks and illuminated trails, as if the letters themselves are made entirely from fireworks. The text must be integrated into the fireworks display, not appear as a digital overlay, sign, typography or added graphic. Correct spelling: “Happy Birthday”.\n\nJoyful, celebratory expression. Warm festive lighting from fireworks reflecting naturally on face and outfit. City skyline softly blurred in background.\n\nNo extra people. Ultra-realistic, photorealistic, high resolution, no plastic effect, no filters, no watermarks.",
+    "image_prompt_negative": "",
+    "video_prompt_positive": "There is always only one single person in the generated video — taken exactly from the uploaded photo. Strictly preserve all facial features, eyes, nose, lips, skin tone, natural asymmetry, and identity across all frames. No face morphing, no stylization, no plastic look.\n\nCarefully and accurately analyze the uploaded photo to correctly identify the person's gender based on their facial features, build, and overall appearance, then dress them accordingly — a woman in an elegant sparkling evening gown with a fitted silhouette and luxurious fabric, a man in an elegant tailored suit, well-fitted with luxurious fabric — matching the person's real gender.\n\nNo headwear, hats, caps, hoods or any head coverings, and no glasses or eyewear of any kind — the head and eyes must be fully visible in every frame.\n\nThe person stands on a rooftop at night, raises a champagne bottle joyfully, pops it open — champagne bubbles and foam burst out naturally.\n\nFireworks explode dramatically in the night sky behind — colorful bursts of gold, red, blue and white light illuminating the scene.\n\nIMPORTANT FIREWORKS TEXT EFFECT:\nDuring the main fireworks sequence, the fireworks themselves form the exact phrase “Happy Birthday” across the night sky. The letters must be created entirely from glowing fireworks, sparks, burning trails and illuminated particles. The phrase should appear naturally as part of the fireworks choreography, not as a digital text overlay, graphic, subtitle, sign or added typography.\n\nThe words “Happy Birthday” must be clearly readable and spelled exactly:\n“Happy Birthday”\n\nThe fireworks should first explode into several colorful bursts, then the glowing trails and sparks converge and form the readable “Happy Birthday” lettering in the sky. The letters shimmer and sparkle naturally, with small sparks falling from the formed letters before gradually dissolving back into fireworks.\n\nMicro-movements: natural breathing, subtle body sway, hair moving gently in the wind. Warm smile, celebratory mood. Fireworks light reflects dynamically on face and outfit.\n\nCity skyline softly blurred in background. No extra people.\n\nStable camera, full body and face visible. Ultra-realistic animation, 4K resolution, consistent face across all frames, natural smooth movement, no distortion.",
+    "video_prompt_negative": "",
+    "foley_prompt": "",
+    "_video_prompt_from_db": true,
+    "worker_url": "",
+    "result": null,
+    "error": null,
+    "generation_sec": null,
+    "worker_boot_sec": null,
+    "total_sec": null,
+    "gpu": null,
+    "dph": null,
+    "cost_usd": null,
+    "_ip": "127.0.0.1",
+    "_ua": "GrokMVP/7 CFNetwork/3860.600.12 Darwin/25.5.0",
+    "image_sha256": "b78d53f56c9224c2ce8f1b32385f93233c023b4bfa20dcddacacf975d073a47f",
+    "image_sha256_count": 27,
+    "method": "fake",
+    "_prompts_sent": [
+     {
+      "stage": "Grok · стадия 1 (image)",
+      "dest": "grok-imagine-image",
+      "orig_len": 1797,
+      "sent": "There is always only one single person in the generated image — taken exactly from the uploaded photo. Strictly preserve all facial features, eyes, nose, lips, skin tone, natural asymmetry, and identity. DO NOT alter, modify, smooth or beautify the face in any way.\n\nCarefully and accurately analyze the uploaded photo to correctly identify the person's gender based on their facial features, build, and overall appearance, then dress them accordingly — a woman in an elegant sparkling evening gown with a fitted silhouette and luxurious fabric, a man in an elegant tailored suit, well-fitted with luxurious fabric — keeping the outfit tasteful and refined and matching the person's real gender.\n\nNo costume elements. No headwear, hats, caps, hoods or any head coverings, and no glasses or eyewear of any kind — the head and eyes must be fully visible.\n\nThe person is standing on a rooftop at night, holding a champagne bottle in one hand. Fireworks are exploding brilliantly in the night sky behind them — colorful bursts of gold, red, blue and white light.\n\nIMPORTANT: One of the large fireworks displays must visually form the exact phrase “Happy Birthday” in the night sky. The words “Happy Birthday” must be clearly readable and naturally created from glowing fireworks, sparks and illuminated trails, as if the letters themselves are made entirely from fireworks. The text must be integrated into the fireworks display, not appear as a digital overlay, sign, typography or added graphic. Correct spelling: “Happy Birthday”.\n\nJoyful, celebratory expression. Warm festive lighting from fireworks reflecting naturally on face and outfit. City skyline softly blurred in background.\n\nNo extra people. Ultra-realistic, photorealistic, high resolution, no plastic effect, no filters, no watermarks.",
+      "truncated": false
+     },
+     {
+      "stage": "Grok · стадия 2 (video) [промт из базы]",
+      "dest": "grok-imagine-video",
+      "orig_len": 2300,
+      "sent": "There is always only one single person in the generated video — taken exactly from the uploaded photo. Strictly preserve all facial features, eyes, nose, lips, skin tone, natural asymmetry, and identity across all frames. No face morphing, no stylization, no plastic look.\n\nCarefully and accurately analyze the uploaded photo to correctly identify the person's gender based on their facial features, build, and overall appearance, then dress them accordingly — a woman in an elegant sparkling evening gown with a fitted silhouette and luxurious fabric, a man in an elegant tailored suit, well-fitted with luxurious fabric — matching the person's real gender.\n\nNo headwear, hats, caps, hoods or any head coverings, and no glasses or eyewear of any kind — the head and eyes must be fully visible in every frame.\n\nThe person stands on a rooftop at night, raises a champagne bottle joyfully, pops it open — champagne bubbles and foam burst out naturally.\n\nFireworks explode dramatically in the night sky behind — colorful bursts of gold, red, blue and white light illuminating the scene.\n\nIMPORTANT FIREWORKS TEXT EFFECT:\nDuring the main fireworks sequence, the fireworks themselves form the exact phrase “Happy Birthday” across the night sky. The letters must be created entirely from glowing fireworks, sparks, burning trails and illuminated particles. The phrase should appear naturally as part of the fireworks choreography, not as a digital text overlay, graphic, subtitle, sign or added typography.\n\nThe words “Happy Birthday” must be clearly readable and spelled exactly:\n“Happy Birthday”\n\nThe fireworks should first explode into several colorful bursts, then the glowing trails and sparks converge and form the readable “Happy Birthday” lettering in the sky. The letters shimmer and sparkle naturally, with small sparks falling from the formed letters before gradually dissolving back into fireworks.\n\nMicro-movements: natural breathing, subtle body sway, hair moving gently in the wind. Warm smile, celebratory mood. Fireworks light reflects dynamically on face and outfit.\n\nCity skyline softly blurred in background. No extra people.\n\nStable camera, full body and face visible. Ultra-realistic animation, 4K resolution, consistent face across all frames, natural smooth movement, no distortion.",
+      "truncated": false
+     }
+    ]
+   },
+   {
+    "job_id": "sc-1787157149-a8993f",
+    "template_id": "flux2-wan22-i2v-foley",
+    "preset_id": "sc-1786367887327",
+    "type": "video",
+    "source": "ios",
+    "status": "done",
+    "created_at": 1787157149.6910636,
+    "source_image": "/showcase/sc_1787157149_12721d.jpg",
+    "source_image_original": "/showcase/sc_1787157149_6961f0.jpg",
+    "image_prompt_positive": "There is always only one single person in the generated image — taken exactly from the uploaded photo. Strictly preserve all facial features, eyes, nose, lips, skin tone, natural asymmetry, and identity. DO NOT alter, modify, smooth or beautify the face in any way.\n\nCarefully and accurately analyze the uploaded photo to correctly identify the person's gender based on their facial features, build, and overall appearance, then dress them accordingly — a woman in an elegant sparkling evening gown with a fitted silhouette and luxurious fabric, a man in an elegant tailored suit, well-fitted with luxurious fabric — keeping the outfit tasteful and refined and matching the person's real gender.\n\nNo costume elements. No headwear, hats, caps, hoods or any head coverings, and no glasses or eyewear of any kind — the head and eyes must be fully visible.\n\nThe person is standing on a rooftop at night, holding a champagne bottle in one hand. Fireworks are exploding brilliantly in the night sky behind them — colorful bursts of gold, red, blue and white light.\n\nIMPORTANT: One of the large fireworks displays must visually form the exact phrase “Happy Birthday” in the night sky. The words “Happy Birthday” must be clearly readable and naturally created from glowing fireworks, sparks and illuminated trails, as if the letters themselves are made entirely from fireworks. The text must be integrated into the fireworks display, not appear as a digital overlay, sign, typography or added graphic. Correct spelling: “Happy Birthday”.\n\nJoyful, celebratory expression. Warm festive lighting from fireworks reflecting naturally on face and outfit. City skyline softly blurred in background.\n\nNo extra people. Ultra-realistic, photorealistic, high resolution, no plastic effect, no filters, no watermarks.",
+    "image_prompt_negative": "",
+    "video_prompt_positive": "There is always only one single person in the generated video — taken exactly from the uploaded photo. Strictly preserve all facial features, eyes, nose, lips, skin tone, natural asymmetry, and identity across all frames. No face morphing, no stylization, no plastic look.\n\nCarefully and accurately analyze the uploaded photo to correctly identify the person's gender based on their facial features, build, and overall appearance, then dress them accordingly — a woman in an elegant sparkling evening gown with a fitted silhouette and luxurious fabric, a man in an elegant tailored suit, well-fitted with luxurious fabric — matching the person's real gender.\n\nNo headwear, hats, caps, hoods or any head coverings, and no glasses or eyewear of any kind — the head and eyes must be fully visible in every frame.\n\nThe person stands on a rooftop at night, raises a champagne bottle joyfully, pops it open — champagne bubbles and foam burst out naturally.\n\nFireworks explode dramatically in the night sky behind — colorful bursts of gold, red, blue and white light illuminating the scene.\n\nIMPORTANT FIREWORKS TEXT EFFECT:\nDuring the main fireworks sequence, the fireworks themselves form the exact phrase “Happy Birthday” across the night sky. The letters must be created entirely from glowing fireworks, sparks, burning trails and illuminated particles. The phrase should appear naturally as part of the fireworks choreography, not as a digital text overlay, graphic, subtitle, sign or added typography.\n\nThe words “Happy Birthday” must be clearly readable and spelled exactly:\n“Happy Birthday”\n\nThe fireworks should first explode into several colorful bursts, then the glowing trails and sparks converge and form the readable “Happy Birthday” lettering in the sky. The letters shimmer and sparkle naturally, with small sparks falling from the formed letters before gradually dissolving back into fireworks.\n\nMicro-movements: natural breathing, subtle body sway, hair moving gently in the wind. Warm smile, celebratory mood. Fireworks light reflects dynamically on face and outfit.\n\nCity skyline softly blurred in background. No extra people.\n\nStable camera, full body and face visible. Ultra-realistic animation, 4K resolution, consistent face across all frames, natural smooth movement, no distortion.",
+    "video_prompt_negative": "",
+    "foley_prompt": "",
+    "_video_prompt_from_db": true,
+    "worker_url": "",
+    "result": {
+     "outputs": [
+      "/showcase/xai_gen_1787156368_02a176.jpg",
+      "/showcase/xai_vid_1787156368_02a176.mp4"
+     ],
+     "split_preview": "/showcase/sc-1787156368-8e49d1_split.jpg"
+    },
+    "error": null,
+    "generation_sec": 6.0,
+    "worker_boot_sec": null,
+    "total_sec": 6.0,
+    "gpu": null,
+    "dph": null,
+    "cost_usd": 0.0,
+    "_ip": "127.0.0.1",
+    "_ua": "GrokMVP/7 CFNetwork/3860.600.12 Darwin/25.5.0",
+    "image_sha256": "b78d53f56c9224c2ce8f1b32385f93233c023b4bfa20dcddacacf975d073a47f",
+    "image_sha256_count": 27,
+    "method": "fake",
+    "_prompts_sent": [
+     {
+      "stage": "Grok · стадия 1 (image)",
+      "dest": "grok-imagine-image",
+      "orig_len": 1797,
+      "sent": "There is always only one single person in the generated image — taken exactly from the uploaded photo. Strictly preserve all facial features, eyes, nose, lips, skin tone, natural asymmetry, and identity. DO NOT alter, modify, smooth or beautify the face in any way.\n\nCarefully and accurately analyze the uploaded photo to correctly identify the person's gender based on their facial features, build, and overall appearance, then dress them accordingly — a woman in an elegant sparkling evening gown with a fitted silhouette and luxurious fabric, a man in an elegant tailored suit, well-fitted with luxurious fabric — keeping the outfit tasteful and refined and matching the person's real gender.\n\nNo costume elements. No headwear, hats, caps, hoods or any head coverings, and no glasses or eyewear of any kind — the head and eyes must be fully visible.\n\nThe person is standing on a rooftop at night, holding a champagne bottle in one hand. Fireworks are exploding brilliantly in the night sky behind them — colorful bursts of gold, red, blue and white light.\n\nIMPORTANT: One of the large fireworks displays must visually form the exact phrase “Happy Birthday” in the night sky. The words “Happy Birthday” must be clearly readable and naturally created from glowing fireworks, sparks and illuminated trails, as if the letters themselves are made entirely from fireworks. The text must be integrated into the fireworks display, not appear as a digital overlay, sign, typography or added graphic. Correct spelling: “Happy Birthday”.\n\nJoyful, celebratory expression. Warm festive lighting from fireworks reflecting naturally on face and outfit. City skyline softly blurred in background.\n\nNo extra people. Ultra-realistic, photorealistic, high resolution, no plastic effect, no filters, no watermarks.",
+      "truncated": false
+     },
+     {
+      "stage": "Grok · стадия 2 (video) [промт из базы]",
+      "dest": "grok-imagine-video",
+      "orig_len": 2300,
+      "sent": "There is always only one single person in the generated video — taken exactly from the uploaded photo. Strictly preserve all facial features, eyes, nose, lips, skin tone, natural asymmetry, and identity across all frames. No face morphing, no stylization, no plastic look.\n\nCarefully and accurately analyze the uploaded photo to correctly identify the person's gender based on their facial features, build, and overall appearance, then dress them accordingly — a woman in an elegant sparkling evening gown with a fitted silhouette and luxurious fabric, a man in an elegant tailored suit, well-fitted with luxurious fabric — matching the person's real gender.\n\nNo headwear, hats, caps, hoods or any head coverings, and no glasses or eyewear of any kind — the head and eyes must be fully visible in every frame.\n\nThe person stands on a rooftop at night, raises a champagne bottle joyfully, pops it open — champagne bubbles and foam burst out naturally.\n\nFireworks explode dramatically in the night sky behind — colorful bursts of gold, red, blue and white light illuminating the scene.\n\nIMPORTANT FIREWORKS TEXT EFFECT:\nDuring the main fireworks sequence, the fireworks themselves form the exact phrase “Happy Birthday” across the night sky. The letters must be created entirely from glowing fireworks, sparks, burning trails and illuminated particles. The phrase should appear naturally as part of the fireworks choreography, not as a digital text overlay, graphic, subtitle, sign or added typography.\n\nThe words “Happy Birthday” must be clearly readable and spelled exactly:\n“Happy Birthday”\n\nThe fireworks should first explode into several colorful bursts, then the glowing trails and sparks converge and form the readable “Happy Birthday” lettering in the sky. The letters shimmer and sparkle naturally, with small sparks falling from the formed letters before gradually dissolving back into fireworks.\n\nMicro-movements: natural breathing, subtle body sway, hair moving gently in the wind. Warm smile, celebratory mood. Fireworks light reflects dynamically on face and outfit.\n\nCity skyline softly blurred in background. No extra people.\n\nStable camera, full body and face visible. Ultra-realistic animation, 4K resolution, consistent face across all frames, natural smooth movement, no distortion.",
+      "truncated": false
+     }
+    ],
+    "generated_image": "/showcase/xai_gen_1787156368_02a176.jpg",
+    "video_url": "/showcase/xai_vid_1787156368_02a176.mp4",
+    "split_preview": "/showcase/sc-1787156368-8e49d1_split.jpg",
+    "result_url": "/showcase/xai_gen_1787156368_02a176.jpg"
+   }
+  ],
+  "statuses": [
+   "queued",
+   "generating",
+   "done"
+  ],
+  "sec": 6.2,
+  "media": {
+   "http": "HTTP/1.1 200 OK",
+   "content_type": "image/jpeg",
+   "bytes": 181351,
+   "jpeg": true,
+   "mp4": false
+  }
+ },
+ "real": {
+  "final": {
+   "job_id": "sc-1787156667-3f8624",
+   "template_id": "flux2-wan22-i2v-foley",
+   "preset_id": "sc-1786367887327",
+   "type": "video",
+   "source": "ios",
+   "status": "done",
+   "created_at": 1787156667.9118404,
+   "source_image": "/showcase/sc_1787156667_04012a.jpg",
+   "source_image_original": "/showcase/sc_1787156667_278963.jpg",
+   "image_prompt_positive": "There is always only one single person in the generated image — taken exactly from the uploaded photo. Strictly preserve all facial features, eyes, nose, lips, skin tone, natural asymmetry, and identity. DO NOT alter, modify, smooth or beautify the face in any way.\n\nCarefully and accurately analyze the uploaded photo to correctly identify the person's gender based on their facial features, build, and overall appearance, then dress them accordingly — a woman in an elegant sparkling evening gown with a fitted silhouette and luxurious fabric, a man in an elegant tailored suit, well-fitted with luxurious fabric — keeping the outfit tasteful and refined and matching the person's real gender.\n\nNo costume elements. No headwear, hats, caps, hoods or any head coverings, and no glasses or eyewear of any kind — the head and eyes must be fully visible.\n\nThe person is standing on a rooftop at night, holding a champagne bottle in one hand. Fireworks are exploding brilliantly in the night sky behind them — colorful bursts of gold, red, blue and white light.\n\nIMPORTANT: One of the large fireworks displays must visually form the exact phrase “Happy Birthday” in the night sky. The words “Happy Birthday” must be clearly readable and naturally created from glowing fireworks, sparks and illuminated trails, as if the letters themselves are made entirely from fireworks. The text must be integrated into the fireworks display, not appear as a digital overlay, sign, typography or added graphic. Correct spelling: “Happy Birthday”.\n\nJoyful, celebratory expression. Warm festive lighting from fireworks reflecting naturally on face and outfit. City skyline softly blurred in background.\n\nNo extra people. Ultra-realistic, photorealistic, high resolution, no plastic effect, no filters, no watermarks.",
+   "image_prompt_negative": "",
+   "video_prompt_positive": "There is always only one single person in the generated video — taken exactly from the uploaded photo. Strictly preserve all facial features, eyes, nose, lips, skin tone, natural asymmetry, and identity across all frames. No face morphing, no stylization, no plastic look.\n\nCarefully and accurately analyze the uploaded photo to correctly identify the person's gender based on their facial features, build, and overall appearance, then dress them accordingly — a woman in an elegant sparkling evening gown with a fitted silhouette and luxurious fabric, a man in an elegant tailored suit, well-fitted with luxurious fabric — matching the person's real gender.\n\nNo headwear, hats, caps, hoods or any head coverings, and no glasses or eyewear of any kind — the head and eyes must be fully visible in every frame.\n\nThe person stands on a rooftop at night, raises a champagne bottle joyfully, pops it open — champagne bubbles and foam burst out naturally.\n\nFireworks explode dramatically in the night sky behind — colorful bursts of gold, red, blue and white light illuminating the scene.\n\nIMPORTANT FIREWORKS TEXT EFFECT:\nDuring the main fireworks sequence, the fireworks themselves form the exact phrase “Happy Birthday” across the night sky. The letters must be created entirely from glowing fireworks, sparks, burning trails and illuminated particles. The phrase should appear naturally as part of the fireworks choreography, not as a digital text overlay, graphic, subtitle, sign or added typography.\n\nThe words “Happy Birthday” must be clearly readable and spelled exactly:\n“Happy Birthday”\n\nThe fireworks should first explode into several colorful bursts, then the glowing trails and sparks converge and form the readable “Happy Birthday” lettering in the sky. The letters shimmer and sparkle naturally, with small sparks falling from the formed letters before gradually dissolving back into fireworks.\n\nMicro-movements: natural breathing, subtle body sway, hair moving gently in the wind. Warm smile, celebratory mood. Fireworks light reflects dynamically on face and outfit.\n\nCity skyline softly blurred in background. No extra people.\n\nStable camera, full body and face visible. Ultra-realistic animation, 4K resolution, consistent face across all frames, natural smooth movement, no distortion.",
+   "video_prompt_negative": "",
+   "foley_prompt": "",
+   "_video_prompt_from_db": true,
+   "worker_url": "",
+   "result": {
+    "outputs": [
+     "/showcase/xai_gen_1787156668_84fb56.jpg",
+     "/showcase/xai_vid_1787156668_84fb56.mp4"
+    ],
+    "split_preview": "/showcase/sc-1787156667-3f8624_split.jpg"
+   },
+   "error": null,
+   "generation_sec": 71.8,
+   "worker_boot_sec": null,
+   "total_sec": 72.1,
+   "gpu": null,
+   "dph": null,
+   "cost_usd": 0.3221,
+   "_ip": "127.0.0.1",
+   "_ua": "GrokMVP/7 CFNetwork/3860.700.1 Darwin/25.6.0",
+   "image_sha256": "b78d53f56c9224c2ce8f1b32385f93233c023b4bfa20dcddacacf975d073a47f",
+   "image_sha256_count": 25,
+   "method": "xai",
+   "_prompts_sent": [
+    {
+     "stage": "Grok · стадия 1 (image)",
+     "dest": "grok-imagine-image",
+     "orig_len": 1797,
+     "sent": "There is always only one single person in the generated image — taken exactly from the uploaded photo. Strictly preserve all facial features, eyes, nose, lips, skin tone, natural asymmetry, and identity. DO NOT alter, modify, smooth or beautify the face in any way.\n\nCarefully and accurately analyze the uploaded photo to correctly identify the person's gender based on their facial features, build, and overall appearance, then dress them accordingly — a woman in an elegant sparkling evening gown with a fitted silhouette and luxurious fabric, a man in an elegant tailored suit, well-fitted with luxurious fabric — keeping the outfit tasteful and refined and matching the person's real gender.\n\nNo costume elements. No headwear, hats, caps, hoods or any head coverings, and no glasses or eyewear of any kind — the head and eyes must be fully visible.\n\nThe person is standing on a rooftop at night, holding a champagne bottle in one hand. Fireworks are exploding brilliantly in the night sky behind them — colorful bursts of gold, red, blue and white light.\n\nIMPORTANT: One of the large fireworks displays must visually form the exact phrase “Happy Birthday” in the night sky. The words “Happy Birthday” must be clearly readable and naturally created from glowing fireworks, sparks and illuminated trails, as if the letters themselves are made entirely from fireworks. The text must be integrated into the fireworks display, not appear as a digital overlay, sign, typography or added graphic. Correct spelling: “Happy Birthday”.\n\nJoyful, celebratory expression. Warm festive lighting from fireworks reflecting naturally on face and outfit. City skyline softly blurred in background.\n\nNo extra people. Ultra-realistic, photorealistic, high resolution, no plastic effect, no filters, no watermarks.",
+     "truncated": false
+    },
+    {
+     "stage": "Grok · стадия 2 (video) [промт из базы]",
+     "dest": "grok-imagine-video",
+     "orig_len": 2300,
+     "sent": "There is always only one single person in the generated video — taken exactly from the uploaded photo. Strictly preserve all facial features, eyes, nose, lips, skin tone, natural asymmetry, and identity across all frames. No face morphing, no stylization, no plastic look.\n\nCarefully and accurately analyze the uploaded photo to correctly identify the person's gender based on their facial features, build, and overall appearance, then dress them accordingly — a woman in an elegant sparkling evening gown with a fitted silhouette and luxurious fabric, a man in an elegant tailored suit, well-fitted with luxurious fabric — matching the person's real gender.\n\nNo headwear, hats, caps, hoods or any head coverings, and no glasses or eyewear of any kind — the head and eyes must be fully visible in every frame.\n\nThe person stands on a rooftop at night, raises a champagne bottle joyfully, pops it open — champagne bubbles and foam burst out naturally.\n\nFireworks explode dramatically in the night sky behind — colorful bursts of gold, red, blue and white light illuminating the scene.\n\nIMPORTANT FIREWORKS TEXT EFFECT:\nDuring the main fireworks sequence, the fireworks themselves form the exact phrase “Happy Birthday” across the night sky. The letters must be created entirely from glowing fireworks, sparks, burning trails and illuminated particles. The phrase should appear naturally as part of the fireworks choreography, not as a digital text overlay, graphic, subtitle, sign or added typography.\n\nThe words “Happy Birthday” must be clearly readable and spelled exactly:\n“Happy Birthday”\n\nThe fireworks should first explode into several colorful bursts, then the glowing trails and sparks converge and form the readable “Happy Birthday” lettering in the sky. The letters shimmer and sparkle naturally, with small sparks falling from the formed letters before gradually dissolving back into fireworks.\n\nMicro-movements: natural breathing, subtle body sway, hair moving gently in the wind. Warm smile, celebratory mood. Fireworks light reflects dynamically on face and outfit.\n\nCity skyline softly blurred in background. No extra people.\n\nStable camera, full body and face visible. Ultra-realistic animation, 4K resolution, consistent face across all frames, natural smooth movement, no distortion.",
+     "truncated": false
+    }
+   ],
+   "generated_image": "/showcase/xai_gen_1787156668_84fb56.jpg",
+   "video_url": "/showcase/xai_vid_1787156668_84fb56.mp4",
+   "split_preview": "/showcase/sc-1787156667-3f8624_split.jpg",
+   "result_url": "/showcase/xai_gen_1787156668_84fb56.jpg"
+  },
+  "bodies": [
+   {
+    "job_id": "sc-1787156667-3f8624",
+    "template_id": "flux2-wan22-i2v-foley",
+    "preset_id": "sc-1786367887327",
+    "type": "video",
+    "source": "ios",
+    "status": "done",
+    "created_at": 1787156667.9118404,
+    "source_image": "/showcase/sc_1787156667_04012a.jpg",
+    "source_image_original": "/showcase/sc_1787156667_278963.jpg",
+    "image_prompt_positive": "There is always only one single person in the generated image — taken exactly from the uploaded photo. Strictly preserve all facial features, eyes, nose, lips, skin tone, natural asymmetry, and identity. DO NOT alter, modify, smooth or beautify the face in any way.\n\nCarefully and accurately analyze the uploaded photo to correctly identify the person's gender based on their facial features, build, and overall appearance, then dress them accordingly — a woman in an elegant sparkling evening gown with a fitted silhouette and luxurious fabric, a man in an elegant tailored suit, well-fitted with luxurious fabric — keeping the outfit tasteful and refined and matching the person's real gender.\n\nNo costume elements. No headwear, hats, caps, hoods or any head coverings, and no glasses or eyewear of any kind — the head and eyes must be fully visible.\n\nThe person is standing on a rooftop at night, holding a champagne bottle in one hand. Fireworks are exploding brilliantly in the night sky behind them — colorful bursts of gold, red, blue and white light.\n\nIMPORTANT: One of the large fireworks displays must visually form the exact phrase “Happy Birthday” in the night sky. The words “Happy Birthday” must be clearly readable and naturally created from glowing fireworks, sparks and illuminated trails, as if the letters themselves are made entirely from fireworks. The text must be integrated into the fireworks display, not appear as a digital overlay, sign, typography or added graphic. Correct spelling: “Happy Birthday”.\n\nJoyful, celebratory expression. Warm festive lighting from fireworks reflecting naturally on face and outfit. City skyline softly blurred in background.\n\nNo extra people. Ultra-realistic, photorealistic, high resolution, no plastic effect, no filters, no watermarks.",
+    "image_prompt_negative": "",
+    "video_prompt_positive": "There is always only one single person in the generated video — taken exactly from the uploaded photo. Strictly preserve all facial features, eyes, nose, lips, skin tone, natural asymmetry, and identity across all frames. No face morphing, no stylization, no plastic look.\n\nCarefully and accurately analyze the uploaded photo to correctly identify the person's gender based on their facial features, build, and overall appearance, then dress them accordingly — a woman in an elegant sparkling evening gown with a fitted silhouette and luxurious fabric, a man in an elegant tailored suit, well-fitted with luxurious fabric — matching the person's real gender.\n\nNo headwear, hats, caps, hoods or any head coverings, and no glasses or eyewear of any kind — the head and eyes must be fully visible in every frame.\n\nThe person stands on a rooftop at night, raises a champagne bottle joyfully, pops it open — champagne bubbles and foam burst out naturally.\n\nFireworks explode dramatically in the night sky behind — colorful bursts of gold, red, blue and white light illuminating the scene.\n\nIMPORTANT FIREWORKS TEXT EFFECT:\nDuring the main fireworks sequence, the fireworks themselves form the exact phrase “Happy Birthday” across the night sky. The letters must be created entirely from glowing fireworks, sparks, burning trails and illuminated particles. The phrase should appear naturally as part of the fireworks choreography, not as a digital text overlay, graphic, subtitle, sign or added typography.\n\nThe words “Happy Birthday” must be clearly readable and spelled exactly:\n“Happy Birthday”\n\nThe fireworks should first explode into several colorful bursts, then the glowing trails and sparks converge and form the readable “Happy Birthday” lettering in the sky. The letters shimmer and sparkle naturally, with small sparks falling from the formed letters before gradually dissolving back into fireworks.\n\nMicro-movements: natural breathing, subtle body sway, hair moving gently in the wind. Warm smile, celebratory mood. Fireworks light reflects dynamically on face and outfit.\n\nCity skyline softly blurred in background. No extra people.\n\nStable camera, full body and face visible. Ultra-realistic animation, 4K resolution, consistent face across all frames, natural smooth movement, no distortion.",
+    "video_prompt_negative": "",
+    "foley_prompt": "",
+    "_video_prompt_from_db": true,
+    "worker_url": "",
+    "result": {
+     "outputs": [
+      "/showcase/xai_gen_1787156668_84fb56.jpg",
+      "/showcase/xai_vid_1787156668_84fb56.mp4"
+     ],
+     "split_preview": "/showcase/sc-1787156667-3f8624_split.jpg"
+    },
+    "error": null,
+    "generation_sec": 71.8,
+    "worker_boot_sec": null,
+    "total_sec": 72.1,
+    "gpu": null,
+    "dph": null,
+    "cost_usd": 0.3221,
+    "_ip": "127.0.0.1",
+    "_ua": "GrokMVP/7 CFNetwork/3860.700.1 Darwin/25.6.0",
+    "image_sha256": "b78d53f56c9224c2ce8f1b32385f93233c023b4bfa20dcddacacf975d073a47f",
+    "image_sha256_count": 25,
+    "method": "xai",
+    "_prompts_sent": [
+     {
+      "stage": "Grok · стадия 1 (image)",
+      "dest": "grok-imagine-image",
+      "orig_len": 1797,
+      "sent": "There is always only one single person in the generated image — taken exactly from the uploaded photo. Strictly preserve all facial features, eyes, nose, lips, skin tone, natural asymmetry, and identity. DO NOT alter, modify, smooth or beautify the face in any way.\n\nCarefully and accurately analyze the uploaded photo to correctly identify the person's gender based on their facial features, build, and overall appearance, then dress them accordingly — a woman in an elegant sparkling evening gown with a fitted silhouette and luxurious fabric, a man in an elegant tailored suit, well-fitted with luxurious fabric — keeping the outfit tasteful and refined and matching the person's real gender.\n\nNo costume elements. No headwear, hats, caps, hoods or any head coverings, and no glasses or eyewear of any kind — the head and eyes must be fully visible.\n\nThe person is standing on a rooftop at night, holding a champagne bottle in one hand. Fireworks are exploding brilliantly in the night sky behind them — colorful bursts of gold, red, blue and white light.\n\nIMPORTANT: One of the large fireworks displays must visually form the exact phrase “Happy Birthday” in the night sky. The words “Happy Birthday” must be clearly readable and naturally created from glowing fireworks, sparks and illuminated trails, as if the letters themselves are made entirely from fireworks. The text must be integrated into the fireworks display, not appear as a digital overlay, sign, typography or added graphic. Correct spelling: “Happy Birthday”.\n\nJoyful, celebratory expression. Warm festive lighting from fireworks reflecting naturally on face and outfit. City skyline softly blurred in background.\n\nNo extra people. Ultra-realistic, photorealistic, high resolution, no plastic effect, no filters, no watermarks.",
+      "truncated": false
+     },
+     {
+      "stage": "Grok · стадия 2 (video) [промт из базы]",
+      "dest": "grok-imagine-video",
+      "orig_len": 2300,
+      "sent": "There is always only one single person in the generated video — taken exactly from the uploaded photo. Strictly preserve all facial features, eyes, nose, lips, skin tone, natural asymmetry, and identity across all frames. No face morphing, no stylization, no plastic look.\n\nCarefully and accurately analyze the uploaded photo to correctly identify the person's gender based on their facial features, build, and overall appearance, then dress them accordingly — a woman in an elegant sparkling evening gown with a fitted silhouette and luxurious fabric, a man in an elegant tailored suit, well-fitted with luxurious fabric — matching the person's real gender.\n\nNo headwear, hats, caps, hoods or any head coverings, and no glasses or eyewear of any kind — the head and eyes must be fully visible in every frame.\n\nThe person stands on a rooftop at night, raises a champagne bottle joyfully, pops it open — champagne bubbles and foam burst out naturally.\n\nFireworks explode dramatically in the night sky behind — colorful bursts of gold, red, blue and white light illuminating the scene.\n\nIMPORTANT FIREWORKS TEXT EFFECT:\nDuring the main fireworks sequence, the fireworks themselves form the exact phrase “Happy Birthday” across the night sky. The letters must be created entirely from glowing fireworks, sparks, burning trails and illuminated particles. The phrase should appear naturally as part of the fireworks choreography, not as a digital text overlay, graphic, subtitle, sign or added typography.\n\nThe words “Happy Birthday” must be clearly readable and spelled exactly:\n“Happy Birthday”\n\nThe fireworks should first explode into several colorful bursts, then the glowing trails and sparks converge and form the readable “Happy Birthday” lettering in the sky. The letters shimmer and sparkle naturally, with small sparks falling from the formed letters before gradually dissolving back into fireworks.\n\nMicro-movements: natural breathing, subtle body sway, hair moving gently in the wind. Warm smile, celebratory mood. Fireworks light reflects dynamically on face and outfit.\n\nCity skyline softly blurred in background. No extra people.\n\nStable camera, full body and face visible. Ultra-realistic animation, 4K resolution, consistent face across all frames, natural smooth movement, no distortion.",
+      "truncated": false
+     }
+    ],
+    "generated_image": "/showcase/xai_gen_1787156668_84fb56.jpg",
+    "video_url": "/showcase/xai_vid_1787156668_84fb56.mp4",
+    "split_preview": "/showcase/sc-1787156667-3f8624_split.jpg",
+    "result_url": "/showcase/xai_gen_1787156668_84fb56.jpg"
+   }
+  ],
+  "statuses": [
+   "queued",
+   "generating",
+   "done"
+  ],
+  "sec": 72.1,
+  "media": {
+   "http": "HTTP/1.1 200 OK",
+   "content_type": "image/jpeg",
+   "bytes": 171213,
+   "jpeg": true,
+   "mp4": false
+  }
+ }
+}

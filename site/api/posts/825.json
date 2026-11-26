@@ -1,0 +1,40 @@
+{
+  "id": 825,
+  "title": "Заправка — девушка в главной роли",
+  "model": "hailuo-3",
+  "model_name": "hailuo-3",
+  "media_type": "video",
+  "topics": [
+    "face"
+  ],
+  "video_url": "https://apimedia.live/media/results/b7931c612a5b5913c7f9e82d59165572/0.mp4",
+  "download_video": "https://apimedia.live/media/results/b7931c612a5b5913c7f9e82d59165572/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/b7931c612a5b5913c7f9e82d59165572/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/825.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/b7931c612a5b5913c7f9e82d59165572/0_thumb.webp",
+  "script": "Замени людей на видео на людей с референсных изображений, в таком же порядке, как я их прикрепила. Лицо девушки с третьего фото держи до самого конца видео, включая дальний план. Эмоции всех людей бери из оригинального видео: у девушки сначала серьёзное лицо, потом улыбка, смех и танцы.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/825.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/825.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/825-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/825-img-1.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/825-img-2.webp",
+    "https://cdn.neuralbox.io/images/1512/688a29e857fc6e8766fde3131a45f782.jpeg",
+    "https://cdn.neuralbox.io/images/1512/67560b44bf92d82dd753a3f27ef89957.jpeg",
+    "https://cdn.neuralbox.io/images/1512/3ffc2c8768bbb790fe665111857ede2c.jpg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/825-0.webp",
+    "https://cdn.neuralbox.io/videos/1512/a7bcd060fc55c29317d292be165bafa5.mov"
+  ],
+  "params": {
+    "input": {
+      "reference_video_urls": [
+        "https://cdn.neuralbox.io/videos/1512/a7bcd060fc55c29317d292be165bafa5.mov"
+      ]
+    },
+    "duration": 12,
+    "resolution": "768",
+    "aspect_ratio": "9:16"
+  },
+  "created_at": "2026-09-25 12:57:25.05311Z",
+  "like_count": 521
+}

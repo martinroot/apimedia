@@ -1,0 +1,35 @@
+{
+  "id": 1049,
+  "title": "Fully replace both young men in with the people from the references: the man on t…",
+  "model": "higgsfield-genjutsu",
+  "model_name": "higgsfield-genjutsu",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "humor"
+  ],
+  "video_url": "https://apimedia.live/media/results/6066ac7a-deb0-4b34-9142-522be5ce2d0e/0.mp4",
+  "download_video": "https://apimedia.live/media/results/6066ac7a-deb0-4b34-9142-522be5ce2d0e/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/6066ac7a-deb0-4b34-9142-522be5ce2d0e/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1049.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/6066ac7a-deb0-4b34-9142-522be5ce2d0e/0_thumb.webp",
+  "script": "Fully replace both young men in @video1 with the people from the references: the man on the left is replaced with the person from @image1, the man on the right is replaced with the person from @image2. Each person must look exactly like their reference: same facial features, face shape and proportions, skin tone, eye color, hairstyle, hair color, clothing and body proportions. Nothing from the original people's appearance should remain, only their movements and positions.\n\nPerson from @image1 replaces the blond man in the black t-shirt on the left, who drinks from the cup, laughs, then jumps up and dances behind the table.\n\nPerson from @image2 replaces the dark curly-haired man in the dark t-shirt on the right, who drinks from the cup and then leans back in his chair laughing.\n\nKeep all their movements exactly as in @video1: drinking through the straws, putting the cups on the table, gestures, head turns, facial expressions, laughter, the dance and the moment of leaning back.\n\nDo not change the iced drink cups with pink straws, the white marble table, the night outdoor terrace with palm trees, closed umbrellas and lights in the background. Keep the lighting, colors, camera angle, framing and editing exactly as in @video1. Both people must stay consistent from frame to frame, with no flickering, warping, face mixing between people or visible seams.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1049.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1049.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1049-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1049-img-1.webp",
+    "https://cdn.neuralbox.io/images/1512/3661a75d63c51630149500a34d2140f6.jpg",
+    "https://cdn.neuralbox.io/images/1512/f3d32e64b6713cbd55d628b488a38a42.jpg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1049-0.webp",
+    "https://cdn.neuralbox.io/videos/1512/556bfc6bf8e4a275ce41ff6b19ece61c.mp4"
+  ],
+  "params": {
+    "input": {
+      "video_url": "https://cdn.neuralbox.io/videos/1512/556bfc6bf8e4a275ce41ff6b19ece61c.mp4",
+      "resolution": "720p"
+    }
+  },
+  "created_at": "2026-10-15 21:02:04.236288Z",
+  "like_count": 378
+}

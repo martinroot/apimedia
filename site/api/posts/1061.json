@@ -1,0 +1,43 @@
+{
+  "id": 1061,
+  "title": "TOP PRIORITY: replace the girl in every frame of with the person from The origina…",
+  "model": "kling-omni",
+  "model_name": "kling-omni",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "cinema"
+  ],
+  "video_url": "https://apimedia.live/media/results/ua_732f97df1e7d73e7332b4ad6/0.mp4",
+  "download_video": "https://apimedia.live/media/results/ua_732f97df1e7d73e7332b4ad6/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/ua_732f97df1e7d73e7332b4ad6/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1061.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/ua_732f97df1e7d73e7332b4ad6/0_thumb.webp",
+  "script": "TOP PRIORITY: replace the girl in every frame of @video1 with the person from @image1. The original girl must be fully removed, with no blending, ghosting, mixed facial features or leftover details. Keep the face, hairstyle, body type and outfit of the person from @image1 consistent in every frame.\n\nReplace the car in every frame of @video1 with the vehicle from @image2. Keep the exact model, color, body shape, wheels and details of the vehicle from @image2. No trace of the original car may remain.\n\nThe vehicle must stay completely off-screen during the opening part of the video. It appears in the frame only at the same moment the original car appears in @video1, not earlier.\n\nKeep the original camera movement, angles, framing, pacing, speed, rhythm and beat-synced cuts exactly unchanged. The new person repeats the original girl's movements, poses, gestures and timing precisely.\n\nKeep the scene, background, composition, transitions and timing unchanged. Match lighting, color grading, shadows, reflections and perspective so the new person and the new vehicle look naturally integrated into the scene. Realistic natural motion, stable frames, no flicker, no morphing, high quality, cinematic smooth video.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1061.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1061.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1061-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1061-img-1.webp",
+    "https://cdn.neuralbox.io/images/1512/628de692be5397fb89d443dbda42fd60.jpg",
+    "https://cdn.neuralbox.io/images/1512/7c63915e992c274a5930282db45adbcf.jpg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1061-0.webp",
+    "https://cdn.neuralbox.io/videos/1512/410b9e6390c28f4852912ef2937baac3.mp4"
+  ],
+  "params": {
+    "input": {
+      "duration": 14,
+      "resolution": "1080p",
+      "video_urls": [
+        "https://cdn.neuralbox.io/videos/1512/410b9e6390c28f4852912ef2937baac3.mp4"
+      ]
+    },
+    "duration": 14,
+    "klingMode": "pro",
+    "aspect_ratio": "16:9",
+    "kling_version": "4.0",
+    "generate_audio": true
+  },
+  "created_at": "2026-10-17 14:09:18.211796Z",
+  "like_count": 342
+}

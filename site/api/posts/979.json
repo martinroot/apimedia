@@ -1,0 +1,31 @@
+{
+  "id": 979,
+  "title": "Ultra-realistic cinematic continuation of the uploaded Egyptian goddess Bastet vi…",
+  "model": "bytedance/seedance-2-5",
+  "model_name": "bytedance/seedance-2-5",
+  "media_type": "video",
+  "topics": [],
+  "video_url": "https://apimedia.live/media/results/765d358498ff8244c6e8b966b9542f3b/0.mp4",
+  "download_video": "https://apimedia.live/media/results/765d358498ff8244c6e8b966b9542f3b/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/765d358498ff8244c6e8b966b9542f3b/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/979.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/765d358498ff8244c6e8b966b9542f3b/0_thumb.webp",
+  "script": "Ultra-realistic cinematic continuation of the uploaded Egyptian goddess Bastet video. Use the provided two images as visual references for the same continuous scene.\n\nPreserve the exact facial identity of the woman, her hairstyle, golden feline crown, black and gold Egyptian gown, jewelry, body proportions and natural skin texture.\n\nThe scene takes place inside the same luxurious ancient Egyptian magical library, with dark wooden bookshelves, leather-bound books, papyrus scrolls, golden astrological instruments, candles, black cat sculptures and an ornate gold-framed mirror.\n\nThe goddess stands beside an exquisite dark marble vanity table decorated with gold carvings and filled with ancient perfume bottles, magical oils and beautiful glass vessels.\n\nShe slowly approaches the table. The camera moves gently closer, following her in a smooth continuous shot.\n\nShe looks thoughtfully at the perfume collection and carefully selects one small elegant golden perfume bottle containing luminous amber oil.\n\nWith natural, anatomically correct finger movements, she removes the stopper.\n\nShe gently touches a drop of perfume oil to the side of her neck, just below her ear. She closes her eyes for a brief moment, enjoying the fragrance.\n\nShe then delicately applies another drop to the inside of her wrist.\n\nA very subtle trail of golden sparkling mist rises from her skin, suggesting a sacred perfume with magical properties.\n\nHer expression becomes serene, sensual and quietly confident.\n\nThe camera finishes on an elegant medium close-up showing her face, neck, wrist and the golden perfume bottle in her hand, with the ornate mirror and candlelit library behind her.\n\nOne uninterrupted shot, no cuts, no sudden movements, no teleportation, no face morphing, no additional fingers, no costume changes.\n\nPhotorealistic ancient Egyptian luxury, sensual divine femininity, warm amber candlelight, realistic reflections, detailed skin and jewelry, cinematic natural movement, 9:16 vertical, no nudity, no text.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/979.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/979.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/979-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/979-img-1.webp",
+    "https://cdn.neuralbox.io/seedance/3153/5e7894bcbc928fd3dd1e41ab6d844b5e.jpg",
+    "https://cdn.neuralbox.io/seedance/3153/e0bc638525deffc0e58cac34a47c8902.jpg"
+  ],
+  "params": {
+    "input": {
+      "duration": "5",
+      "resolution": "480p"
+    },
+    "aspect_ratio": "9:16"
+  },
+  "created_at": "2026-10-09 16:30:24.625205Z",
+  "like_count": 51
+}

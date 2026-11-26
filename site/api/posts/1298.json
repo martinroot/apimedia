@@ -1,0 +1,40 @@
+{
+  "id": 1298,
+  "title": "Replace the woman in the original video entirely with the woman from the referenc…",
+  "model": "kling-omni",
+  "model_name": "kling-omni",
+  "media_type": "video",
+  "topics": [
+    "face"
+  ],
+  "video_url": "https://apimedia.live/media/results/ua_e0315825a770684b7fa5c8a3/0.mp4",
+  "download_video": "https://apimedia.live/media/results/ua_e0315825a770684b7fa5c8a3/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/ua_e0315825a770684b7fa5c8a3/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1298.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/ua_e0315825a770684b7fa5c8a3/0_thumb.webp",
+  "script": "Replace the woman in the original video entirely with the woman from the reference photo.\n\nUse the reference photo as the exact source for:\n\n* Facial features and identity\n* Skin tone and complexion\n* Hair color, length, texture, and hairstyle\n* Body appearance and proportions\n* Clothing and outfit\n\nUse the original video as the exact source for:\n\n* All body movements, gestures, poses, and facial expressions\n* Head turns, posture, and timing\n* Camera angle, framing, and perspective\n\nPreserve all original objects and environment: Keep the phone exactly as it appears in the video, including its model, color, and case. Keep the flowers completely unchanged, including their appearance, colors, and position. Preserve the background, mirror, furniture, lighting, and room.\n\nMaintain perfect visual consistency throughout the entire video. The woman’s face, skin tone, hair, body, and outfit must remain identical to the reference photo in every frame.\n\nStrict requirements: Photorealistic result, natural skin texture, realistic hair movement, accurate anatomy, seamless frame-to-frame consistency. No flickering, face distortion, morphing, or changes in identity.\n\nFinal result: The original video recreated with the woman from the reference photo, including her exact appearance and outfit. Everything else remains unchanged. Do not add or remove anything.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1298.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1298.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1298-img-0.webp",
+    "https://cdn.neuralbox.io/images/1512/d56f77d97d70bdb4bd149b407d97b6f5.jpg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1298-0.webp",
+    "https://cdn.neuralbox.io/videos/1512/0851302a189f28dc4db84c9f34243f2a.mp4"
+  ],
+  "params": {
+    "input": {
+      "duration": 15,
+      "resolution": "1080p",
+      "video_urls": [
+        "https://cdn.neuralbox.io/videos/1512/0851302a189f28dc4db84c9f34243f2a.mp4"
+      ]
+    },
+    "duration": 15,
+    "klingMode": "pro",
+    "aspect_ratio": "9:16",
+    "kling_version": "4.0",
+    "generate_audio": true
+  },
+  "created_at": "2026-11-09 10:11:14.303676Z",
+  "like_count": 199
+}

@@ -1,0 +1,9 @@
+TOP PRIORITY: replace the girl in every frame of @video1 with the person from @image1. The original girl must be fully removed, with no blending, ghosting, mixed facial features or leftover details. Keep the face, hairstyle, body type and outfit of the person from @image1 consistent in every frame.
+
+Replace the car in every frame of @video1 with the vehicle from @image2. Keep the exact model, color, body shape, wheels and details of the vehicle from @image2. No trace of the original car may remain.
+
+The vehicle must stay completely off-screen during the opening part of the video. It appears in the frame only at the same moment the original car appears in @video1, not earlier.
+
+Keep the original camera movement, angles, framing, pacing, speed, rhythm and beat-synced cuts exactly unchanged. The new person repeats the original girl's movements, poses, gestures and timing precisely.
+
+Keep the scene, background, composition, transitions and timing unchanged. Match lighting, color grading, shadows, reflections and perspective so the new person and the new vehicle look naturally integrated into the scene. Realistic natural motion, stable frames, no flicker, no morphing, high quality, cinematic smooth video.

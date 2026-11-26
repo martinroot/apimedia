@@ -1,0 +1,34 @@
+{
+  "id": 1216,
+  "title": "Пачки денег в кадре",
+  "model": "higgsfield-genjutsu",
+  "model_name": "higgsfield-genjutsu",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "portrait",
+    "ads"
+  ],
+  "video_url": "https://apimedia.live/media/results/d4b4dcad-f212-4b6a-9463-2c9e2b1329d1/0.mp4",
+  "download_video": "https://apimedia.live/media/results/d4b4dcad-f212-4b6a-9463-2c9e2b1329d1/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/d4b4dcad-f212-4b6a-9463-2c9e2b1329d1/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1216.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/d4b4dcad-f212-4b6a-9463-2c9e2b1329d1/0_thumb.webp",
+  "script": "Replace the man in @video1 completely with the person from @image1. Take everything from @image1: face, hairstyle, hair color, skin tone, body type, clothes, shoes and accessories. Nothing from the original man's appearance stays. Keep only the original room, ceiling fan, bed, lamps, lighting, camera angle, the cash and all hand and body movements from @video1 exactly. Calm, confident expression with lips slightly pushed forward, looking into the camera. No dialogue.\n\n0-1 s: the person stands behind a dark table, chin up, hugging a huge curved stack of banded cash bricks to the chest with both arms, one small cash stack lies on the table.\n1-2 s: leans toward the camera and pushes the long stack forward, open palm close to the lens.\n2-3 s: brings the stacks right up to the camera, bills fill the lower part of the frame, face still visible above.\n3-4 s: lifts the long wavy column of cash over the shoulder, it partly covers the face, arms crossed over the chest.\n4-5 s: holds the tall column of cash vertically in front of the body, it wobbles and bends.\n5-6 s: swings the column of cash to the side, eyes on the camera.\n6-7 s: arm sweeps across the frame toward the camera and dumps the cash onto the table, the table edge is now covered with bills.\n7-8 s: straightens up and looks down at the table, both hands spread over the money.\n8-9 s: picks up one banded stack and shows it to the camera with both hands.\n9-10 s: flips and riffles the stack toward the camera, bills fan out with motion blur.\n10-11 s: keeps riffling the stack in front of the chest, looking into the camera.\n11-13 s: spreads the bills into a wide fan and raises it to the face, only the eyes and forehead are visible above the fan.\n13-15 s: moves the fan of bills closer to the camera and tilts it, eyes looking over the fan, ends with the fan filling most of the frame.\n\nRealistic, natural skin, consistent identity and outfit in every frame, stable face, no distortion of hands or fingers, smooth motion, original phone-video quality.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1216.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1216.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1216-img-0.webp",
+    "https://cdn.neuralbox.io/images/1512/f2290eb376d6f9995b8cc46a15132071.jpg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1216-0.webp",
+    "https://cdn.neuralbox.io/videos/1512/996a00a6e630f1849dc556b82f786107.mov"
+  ],
+  "params": {
+    "input": {
+      "video_url": "https://cdn.neuralbox.io/videos/1512/996a00a6e630f1849dc556b82f786107.mov",
+      "resolution": "720p"
+    }
+  },
+  "created_at": "2026-11-02 15:05:41.671607Z",
+  "like_count": 233
+}

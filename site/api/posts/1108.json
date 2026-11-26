@@ -1,0 +1,46 @@
+{
+  "id": 1108,
+  "title": "Точная замена лиц и внешности по референсам.",
+  "model": "kling-omni",
+  "model_name": "kling-omni",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "fashion",
+    "portrait"
+  ],
+  "video_url": "https://apimedia.live/media/results/ua_fe356a77f063688acce1882f/0.mp4",
+  "download_video": "https://apimedia.live/media/results/ua_fe356a77f063688acce1882f/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/ua_fe356a77f063688acce1882f/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1108.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/ua_fe356a77f063688acce1882f/0_thumb.webp",
+  "script": "Точная замена лиц и внешности по референсам. Главная задача - стопроцентное сходство с фото: каждая девушка в видео должна быть точной копией человека с референса, узнаваемой с первого взгляда, как будто это видео снято с ней самой.\n\nЛицо переносится с фото без изменений и без усреднения: та же форма лица и челюсти, тот же разрез и цвет глаз, та же форма и толщина бровей, та же форма носа, губ и подбородка, те же скулы, тон кожи, родинки и особенности. Не делать лица красивее, моложе или похожими друг на друга, не добавлять черты исходных девушек. Волосы, их цвет, длина и укладка, телосложение и одежда - строго как на фото.\n\nСходство сохраняется в каждом кадре: в профиль, в полуоборот, при смехе, прищуре, движении, в смазе и при плохом освещении. Лицо не плывёт и не меняется от кадра к кадру.\n\nКто есть кто:\n@image1 - девушка посередине в начале видео.\n@image2 - девушка слева в начале видео.\n@image3 - девушка справа в начале видео.\n\nТаймлайн:\n0.0-2.0 сек - селфи втроём: слева @image2, посередине @image1, справа @image3.\n2.0-5.0 сек - @image1 одна, крупный план.\n5.0-8.5 сек - @image3 одна, взмахивает волосами и позирует.\n8.5-12.0 сек - @image2 одна, руки в волосах, показывает пальцем в камеру.\n12.0-15.5 сек - @image1 одна.\n16.0-21.5 сек - снова втроём: слева @image2, посередине @image1, справа @image3.\n\nДвижения, мимика, ракурсы, свет, фон и прохожие остаются как в исходном видео. Черты девушек не смешиваются между собой.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1108.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1108.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1108-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1108-img-1.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1108-img-2.webp",
+    "https://cdn.neuralbox.io/images/1512/db6e960be69fb21389487bb397d0a33a.jpeg",
+    "https://cdn.neuralbox.io/images/1512/14b222d328b177f288fddaaf54493b71.jpeg",
+    "https://cdn.neuralbox.io/images/1512/c9c07b1f95df98ff69486c48020fd382.jpg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1108-0.webp",
+    "https://cdn.neuralbox.io/videos/1512/be32a4c91a240c04eb31a5af6079c056.mp4"
+  ],
+  "params": {
+    "input": {
+      "duration": 22,
+      "resolution": "1080p",
+      "video_urls": [
+        "https://cdn.neuralbox.io/videos/1512/be32a4c91a240c04eb31a5af6079c056.mp4"
+      ]
+    },
+    "duration": 22,
+    "klingMode": "pro",
+    "aspect_ratio": "16:9",
+    "kling_version": "4.0",
+    "generate_audio": true
+  },
+  "created_at": "2026-10-22 17:02:08.871255Z",
+  "like_count": 20
+}

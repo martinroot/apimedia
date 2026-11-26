@@ -1,0 +1,33 @@
+{
+  "id": 702,
+  "title": "🎬 PROMPT — СОБИРАЮСЬ НА РАБОТУ | 10 СЕК | 9:16 Ультрареалистичное вертикальное li…",
+  "model": "bytedance/seedance-2",
+  "model_name": "bytedance/seedance-2",
+  "media_type": "video",
+  "topics": [
+    "fashion",
+    "portrait",
+    "nature"
+  ],
+  "video_url": "https://apimedia.live/media/results/0f9ecf64df7e5f8a4416e6b5589a3e89/0.mp4",
+  "download_video": "https://apimedia.live/media/results/0f9ecf64df7e5f8a4416e6b5589a3e89/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/0f9ecf64df7e5f8a4416e6b5589a3e89/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/702.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/0f9ecf64df7e5f8a4416e6b5589a3e89/0_thumb.webp",
+  "script": "🎬 PROMPT — СОБИРАЮСЬ НА РАБОТУ | 10 СЕК | 9:16\n\nУльтрареалистичное вертикальное lifestyle-видео 9:16, ровно 10 секунд, в стиле viral Instagram Reels / GRWM / get ready with me.\nОдна и та же взрослая блондинка на протяжении всего видео. Современная красивая квартира, мягкий утренний свет, стильный интерьер.\nВидео должно быть динамичным, эстетичным, с быстрыми clean transitions.\nДевушка выглядит как реальный блогер: натуральные движения, красивая мимика, дорогой внешний вид, современный стиль.\n\n0:00–0:01 — ХУК\n\nДевушка в домашней одежде быстро входит в кадр, слегка растрёпанная, как будто уже опаздывает.\nСмотрит в камеру с выражением “я опять собираюсь в последний момент”.\nВ руках у неё вешалка или часть одежды.\n\n0:01–0:03 — БЫСТРОЕ ПЕРЕОДЕВАНИЕ\n\nДевушка подносит одежду к камере или резко встряхивает её перед собой.\nНа этом движении происходит быстрый match cut transition.\nОна уже появляется в красивом рабочем образе: стильные брюки или юбка, модный верх, современный жакет / пиджак.\nОна быстро поправляет на себе одежду.\n\n0:03–0:05 — МАКИЯЖ\n\nБыстрые короткие склейки:\nдевушка наносит румяна кистью → тушь / консилер → блеск для губ.\nКаждое действие короткое и чёткое.\nВ кадре всё выглядит реалистично, аккуратно и быстро, как утренние сборы.\n\n0:05–0:06.5 — ВОЛОСЫ / ФИНАЛ ОБРАЗА\n\nДевушка быстро поправляет волосы, делает красивую укладку руками или снимает крабик / распускает волосы.\nФинальный образ выглядит полностью собранным: макияж, укладка, стильная одежда.\n\n0:06.5–0:08 — СУМКА\n\nОна хватает со стула или с консоли стильную сумку, быстро надевает её на плечо.\nОдновременно может взять телефон или ключи.\nВсё движение энергичное, будто она торопится на работу.\n\n0:08–0:10 — ВЫХОД\n\nДевушка быстро идёт к двери, открывает её, выбегает из квартиры.\nВ последний момент оборачивается на долю секунды или уверенно проходит в дверной проём.\nЗатем резко захлопывает дверь.\nХлопок дверью — мощный финальный акцент ролика.\n\n⸻\n\n✨ ВАЖНО ДЛЯ ГЕНЕРАЦИИ\n\n* одна и та же девушка во всех кадрах\n* домашний образ в начале, полностью собранный рабочий образ после переодевания\n* стиль: современный, дорогой, эстетичный, как Pinterest / Instagram Reels\n* все переходы должны быть быстрыми и чистыми\n* никаких кривых рук, лишних пальцев, деформаций лица\n* одежда должна меняться только в момент перехода, а не плавно морфиться\n* макияж и волосы должны выглядеть реалистично\n* финал обязательно: схватила сумку → выбежала → хлопнула дверью\n\n⸻\n\n💥 Короткая версия для вставки в генератор\n\nUltra-realistic 10-second vertical 9:16 Instagram Reels video. A blonde woman is getting ready for work in a modern apartment. She starts in casual home clothes looking slightly rushed, then quickly changes into a stylish work outfit through fast seamless transitions, applies quick makeup, fixes her hair, grabs her handbag, rushes to the door, runs out and slams the door shut. Dynamic GRWM style, premium lifestyle aesthetic, realistic movements, clean match cuts, natural morning light, fashionable working woman vibe. @image1",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/702.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/702.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/702-img-0.webp",
+    "https://cdn.neuralbox.io/seedance/104646/d9e9b852a49340cb89482633b3c1d2c5.jpg"
+  ],
+  "params": {
+    "input": {
+      "duration": "10",
+      "resolution": "480p"
+    },
+    "aspect_ratio": "9:16"
+  },
+  "created_at": "2026-09-06 14:53:23.043968Z",
+  "like_count": 172
+}

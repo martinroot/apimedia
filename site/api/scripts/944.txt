@@ -1,0 +1,14 @@
+The character from image 1 performs all movements of the man from the reference video, the character from image 2 performs all movements of the woman. Each character fully keeps their appearance from their image: face, hairstyle, body proportions, outfit and accessories. The character from image 2 wears white wired earphones in both ears, exactly as the woman in the original video. Follow the original motion, poses, gestures, camera movement and editing.
+
+Shot by shot:
+0:00-0:01 - the character from image 2 stands by the red car in a rainy parking lot, looking down. The character from image 1 is not in the frame.
+0:01-0:02 - a blue van drives past. No characters in the frame.
+0:02-0:02.5 - wide shot: the character from image 2 pulls a dark cover over the red car.
+0:02.5-0:03 - close-up of the character from image 2 turning her head back over her shoulder.
+0:03-0:04 - the character from image 1 is pressed against the side of the blue van, his hand on the van. The character from image 2 is partly visible at the left edge.
+0:04-0:05.5 - close-up of the character from image 2 talking. The character from image 1 is out of focus in the right foreground.
+0:05.5-0:06.5 - close-up of the character from image 1 talking. The character from image 2 is out of focus at the left edge.
+0:06.5-0:08.5 - close-up of the character from image 2 talking. The character from image 1 is partly visible at the right edge.
+0:08.5-end - close-up of the character from image 1 talking. The character from image 2 is out of focus at the left edge.
+
+Same background, rainy weather and lighting as in the video, realistic and smooth.

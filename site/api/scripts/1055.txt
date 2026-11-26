@@ -1,0 +1,29 @@
+Fully replace both people in @video1 with the people from the references: the person on the left is replaced with the person from @image1, the person on the right is replaced with the person from @image2. The replacement people can be of any gender, appearance and age, take them exactly as they are in the reference photos.
+
+From each reference take the head, clothing and body: face, facial features, face shape and proportions, eyes and eye color, eyebrows, nose, lips, skin tone, hairstyle, hair color, facial hair, clothing, shoes and body build exactly as in the reference photo, so each person is clearly recognizable. Nothing from the original people's appearance should remain, only their movements, gestures and emotions. Do not take the background from the reference photos.
+
+Keep every gesture, movement and object in the hands exactly as in @video1.
+
+0-1 sec: color shot, both stand close to the camera and make playful finger gestures near their heads with funny faces. The person from @image1 on the left, the person from @image2 on the right.
+
+1-2 sec: color shot, both turn their backs to the camera, the person from @image2 flips their hair.
+
+2-2.5 sec: transition, the hair of the person from @image2 sweeps across the camera and the video turns black and white.
+
+2.5-4 sec: black and white from here to the end. Both stand side by side, the person from @image1 holds a small dark object near their mouth, the person from @image2 looks at the camera.
+
+4-6 sec: the person from @image1 claps and gestures, the person from @image2 laughs and gestures with one hand.
+
+6-8 sec: closer shot, the person from @image2 applies lipstick, the person from @image1 holds an object near their mouth and makes faces.
+
+8-10 sec: the person from @image1 leans down and comes back up, holds the object near their lips, the person from @image2 flips their hair.
+
+10-11.5 sec: wide shot, both dance, the person from @image2 raises both arms.
+
+11.5-12 sec: close-up of both, the person from @image2 applies lipstick again.
+
+12-13.5 sec: wide shot, they dance together, the person from @image1 spins the person from @image2 by the hand.
+
+13.5 sec to the end: both stand side by side and pose for the camera.
+
+Keep the black and white look from 2.5 sec to the end, the clothing from the references must appear in black and white there too. Do not change the room with the marble wall, door and lights, the objects in their hands, lighting, colors, camera angles, framing, cuts and timing from @video1. Both people must stay consistent from frame to frame and in every shot, with no flickering, warping, face mixing between the two people or visible seams.

@@ -1,0 +1,40 @@
+{
+  "id": 1299,
+  "title": "STRICT IDENTITY LOCK + MAGIC OUTFIT TRANSITION Создай максимально реалистичное ви…",
+  "model": "wan/3-0-video",
+  "model_name": "wan/3-0-video",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "fashion"
+  ],
+  "video_url": "https://apimedia.live/media/results/01a1bfc4-0fa0-7d23-8f1a-7172d5831c0a/0.mp4",
+  "download_video": "https://apimedia.live/media/results/01a1bfc4-0fa0-7d23-8f1a-7172d5831c0a/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/01a1bfc4-0fa0-7d23-8f1a-7172d5831c0a/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1299.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/01a1bfc4-0fa0-7d23-8f1a-7172d5831c0a/0_thumb.webp",
+  "script": "STRICT IDENTITY LOCK + MAGIC OUTFIT TRANSITION\n\nСоздай максимально реалистичное видео, точно повторяющее движения и последовательность действий из @video1.\n\n1. IDENTITY — @image1 (ABSOLUTE PRIORITY)\n\n@image1 — единственный и неизменный источник личности девушки.\n\nНа протяжении всего видео необходимо сохранить:\n\n* Точное лицо девушки с @image1.\n* Форму лица, скулы, подбородок и челюсть.\n* Точный цвет глаз, форму глаз, носа и губ.\n* Натуральную текстуру кожи.\n* Светлый блонд волос.\n* Стрижку каре с объёмными концами, уложенными внутрь и наружу, как на фотографии.\n* Точный пробор и длину волос.\n* Пропорции тела и фигуры.\n\nКРИТИЧЕСКИ ВАЖНО: девушка ни на секунду не должна превращаться в другую женщину. Запрещено менять лицо, цвет волос, причёску, длину волос, черты лица и возраст. Никаких морфинг-переходов лица.\n\n2. OUTFIT — @image2\n\n@image2 — единственный источник нового образа.\n\nПосле жеста выстрела девушка должна появиться именно в следующем комплекте:\n\n* Чёрный облегающий топ-бандо без бретелей.\n* Длинная чёрная полупрозрачная юбка из мелкой сетки.\n* Чёрное непрозрачное бельё под сетчатой юбкой.\n* Чёрные изящные босоножки на высоком каблуке с тонкими ремешками.\n* Маленький чёрный вечерний клатч с серебристыми стразами.\n* Изящное серебристое украшение на шею.\n\nТочно повторить фасон, материал, прозрачность, посадку и детали одежды с @image2.\n\n3. MOTION — @video1\n\n@video1 — единственный источник движений и хореографии.\n\nПовторить максимально точно:\n\n* Положение тела.\n* Положение головы.\n* Движение рук и пальцев.\n* Использование телефона.\n* Взгляды и мимику.\n* Жест рукой вверх.\n* Момент щелчка или выстрела пальцами.\n* Повороты корпуса.\n* Последующие модельные позы.\n\nНе придумывать новые движения и не менять последовательность действий.\n\n4. SCENE SEQUENCE\n\n0–3 секунды:\nДевушка находится в исходном образе, держит телефон возле уха. Смотрит на пальцы свободной руки, естественно двигает губами, как будто разговаривает по телефону.\n\n3–6 секунд:\nПродолжает разговор, слегка меняет выражение лица, жестикулирует свободной рукой. Движения естественные, без резких скачков.\n\n6–8 секунд:\nДевушка опускает взгляд на руку, формирует жест пальцами и поднимает руку вверх, как в оригинальном видео.\n\n8 секунд — MAGIC TRANSFORMATION:\nВ точный момент жеста происходит мгновенная смена одежды. Исходный наряд полностью заменяется комплектом с @image2. Эффект стильной fashion-трансформации без изменения личности девушки.\n\n9–12 секунд:\nДевушка уже полностью в новом чёрном образе. Продолжает движения из @video1, уверенно позирует, слегка поворачивается к камере, демонстрирует наряд.\n\n5. VISUAL QUALITY\n\nФотореалистичное видео, эстетика дорогой fashion-рекламы.\nВертикальный формат 9:16.\nНатуральная физика волос, ткани и движений тела.\nРеалистичные кисти рук и пальцы.\nСтабильное лицо на каждом кадре.\nЕстественная мимика.\nРеалистичное освещение и тени.\n\n6. STRICT NEGATIVE PROMPT\n\nNO FACE CHANGE.\nNO IDENTITY CHANGE.\nNO HAIR COLOR CHANGE.\nNO HAIRSTYLE CHANGE.\nNO LONG HAIR.\nNO DARK HAIR.\nNO FACE MORPHING.\nNO BODY DISTORTION.\nNO EXTRA FINGERS.\nNO DEFORMED HANDS.\nNO CLOTHING FLICKERING.\nNO RANDOM OUTFIT.\nNO CGI LOOK.\nNO BEAUTY FILTER.\nNO PLASTIC SKIN.\nNO CAMERA JUMPS.\n\nFINAL REQUIREMENT:\nThe woman must remain exactly the same blonde woman with the same shoulder-length bob haircut from @image1 throughout the entire video. Only her outfit changes at the precise finger gesture, becoming the exact black outfit from @image2.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1299.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1299.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1299-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1299-img-1.webp",
+    "https://cdn.neuralbox.io/images/104646/179ca1ec16e5590e7d60f55667af7f82.jpg",
+    "https://cdn.neuralbox.io/images/104646/aa18d0e6186fb0053eb2cc2a9297a745.jpeg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1299-0.webp",
+    "https://cdn.neuralbox.io/videos/104646/46089a681340eace5ff17202fb2a38ea.mov"
+  ],
+  "params": {
+    "input": {
+      "duration": 12,
+      "resolution": "720P",
+      "reference_video_urls": [
+        "https://cdn.neuralbox.io/videos/104646/46089a681340eace5ff17202fb2a38ea.mov"
+      ]
+    },
+    "aspect_ratio": "9:16",
+    "generate_audio": true
+  },
+  "created_at": "2026-11-09 10:17:23.258476Z",
+  "like_count": 134
+}

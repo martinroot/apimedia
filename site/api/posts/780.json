@@ -1,0 +1,32 @@
+{
+  "id": 780,
+  "title": "Телефон на вагоне метро",
+  "model": "bytedance/seedance-2-5",
+  "model_name": "bytedance/seedance-2-5",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "cinema"
+  ],
+  "video_url": "https://apimedia.live/media/results/69c813e35ab9bf13ba50a57dd6b391d5/0.mp4",
+  "download_video": "https://apimedia.live/media/results/69c813e35ab9bf13ba50a57dd6b391d5/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/69c813e35ab9bf13ba50a57dd6b391d5/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/780.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/69c813e35ab9bf13ba50a57dd6b391d5/0_thumb.webp",
+  "script": "[Character]: @image1 Use as the sole reference for face and identity. Strictly preserve the face, proportions, and likeness at 100%. DO NOT transfer clothing or background from the photo.\nCharacter: <brief description of appearance and clothing>\nHe is the only sharp subject in the frame; background passengers are blurred silhouettes without faces.\n\n[Environment]:\nA modern underground metro station in classic Moscow style. Long platform, polished marble floor with reflections, white vaulted ceiling, load-bearing columns. Signs and signage only as abstract lines and shapes — NO text, NO letters, NO inscriptions.\nTrain: a modern car, white body with a red stripe and dark accents.\n\n[Style]:\nPhotorealistic smartphone footage. No color grading, no stabilization, natural sensor noise, auto-exposure flicker, slight motion blur, faint rolling-shutter distortion of verticals during acceleration. Real, spontaneous.\n\n[TIMING AND ANGLES — STRICT STRUCTURE]:\n0–5 seconds (Angle 1):\nMedium shot, handheld camera, 3/4 side view from the platform. The character stands on the platform and presses a smartphone vertically, flat against the side BODY OF THE TRAIN CAR (not against the doors), at chest level, with the camera lens facing outward. He smooths down clear tape with short finger movements. While he is smoothing the tape, the car doors close smoothly. He removes his hands; the phone stays in place. His expression is focused and slightly comical: brows furrowed, jaw tense.\n\n5 seconds: HARD CUT.\nAn instant, abrupt change of angle with no transitions or dissolves.\n\n5–15 seconds (Angle 2 — CRITICALLY IMPORTANT):\nThe view is strictly from the camera of this attached smartphone. The camera is rigidly fixed on the outside of the car's side wall. The optical axis is directed STRICTLY ACROSS the platform, at an angle of exactly 90 degrees to the longitudinal axis of the train.\n\nCRITICAL VISUAL ANCHORS for Angle 2:\n1. The character is seen strictly in profile (from the side), not frontally.\n2. The background (marble floor, columns, opposite wall) slides across the screen strictly horizontally, FROM RIGHT TO LEFT.\n3. There is no longitudinal perspective in the frame — no vanishing point forward or backward. The camera does not look forward along the train's direction of travel and does not look backward.\n4. The camera does not tilt, does not rotate, does not follow the character. Only fine vibration from the rails.\n\n[Action in Angle 2]:\n5–6 sec: The character stands facing the lens (waist-up shot, strictly in profile), looks pleased, poses a little. The train begins a smooth acceleration; the background starts sliding from right to left.\n\n6–9 sec: The character drifts to the left in the frame (due to the train's movement), notices this, and is surprised. He turns and runs to the right along the train, trying to stay opposite the phone, periodically turning his face toward the lens in panic (the camera sees his profile).\n\n9–14 sec: The train accelerates. The character runs harder but falls behind. He looks in horror at the camera, then ahead, reaches out his hand trying to grab the phone, and falls onto the platform (the fall is not shown in full), completely exiting the frame to the left. The background rushes past with increasing horizontal motion blur.\n\n14–14.5 sec: The lit platform outside the window is replaced by the solid dark wall of the tunnel, which continues sliding from right to left at the same speed and in the same direction. The direction of camera movement and background sliding DOES NOT CHANGE.\n\n14.5–15 sec: The tunnel wall fades into absolute blackness. Solid black screen. The direction of sliding is preserved until the last frame.\n\n[Sound]:\nA powerful electronic track with heavy bass and a driving rhythm. The music tempo accelerates along with the train. The rumble of the train and the noise of wind are audible.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/780.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/780.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/780-img-0.webp",
+    "https://cdn.neuralbox.io/seedance/1512/3de655b1069a156dd840a70d5f46e2fc.jpg"
+  ],
+  "params": {
+    "input": {
+      "duration": "15",
+      "resolution": "720p"
+    },
+    "aspect_ratio": "9:16"
+  },
+  "created_at": "2026-09-19 15:40:10.986297Z",
+  "like_count": 146
+}

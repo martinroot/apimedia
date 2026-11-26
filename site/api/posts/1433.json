@@ -1,0 +1,36 @@
+{
+  "id": 1433,
+  "title": "TASK.",
+  "model": "higgsfield-genjutsu",
+  "model_name": "higgsfield-genjutsu",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "fashion",
+    "portrait"
+  ],
+  "video_url": "https://apimedia.live/media/results/eb86d3a5-ec47-4f4c-a285-ef9e0f007e78/0.mp4",
+  "download_video": "https://apimedia.live/media/results/eb86d3a5-ec47-4f4c-a285-ef9e0f007e78/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/eb86d3a5-ec47-4f4c-a285-ef9e0f007e78/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1433.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/eb86d3a5-ec47-4f4c-a285-ef9e0f007e78/0_thumb.webp",
+  "script": "TASK. Vertical 9:16 music video, 80s synth-pop mood, two people.\nPart 1 of 2: HERO A sings to the camera, HERO B dances behind.\n\nHEROES. HERO A = the person from @image1.\nHERO B = the person from @image2.\nKeep each face, hair, skin tone and outfit exactly as in the photos.\n\nSCENE. HERO A stands in the foreground, close-up from chest up,\nlooks straight into the lens, mouth moves as if singing.\nHERO B is in the background, full height, slightly out of focus,\ndances with loose 80s moves: shoulders, arms, small steps.\n\nLIGHT. Cold blue backlight, soft neon pink rim light, light haze.\nCAMERA. Static camera, slow push-in on HERO A, 7 seconds.\n\nNEVER SWAP THE HEROES. NEVER BLEND TWO FACES INTO ONE.\nNO REAL MUSICIANS, NO CELEBRITIES, NO TEXT ON SCREEN.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1433.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1433.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1433-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1433-img-1.webp",
+    "https://cdn.neuralbox.io/images/154800/facf87fdfc8eb9062c435fa3fb90db1f.jpg",
+    "https://cdn.neuralbox.io/images/154800/8a288337bc4f4f5bd69948e35d059ea2.jpg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1433-0.webp",
+    "https://cdn.neuralbox.io/videos/1/1b0338177e3f0947a920e02c7b514798.mp4"
+  ],
+  "params": {
+    "input": {
+      "video_url": "https://cdn.neuralbox.io/videos/1/1b0338177e3f0947a920e02c7b514798.mp4",
+      "resolution": "480p"
+    }
+  },
+  "created_at": "2026-11-19 18:27:54.333845Z",
+  "like_count": 0
+}

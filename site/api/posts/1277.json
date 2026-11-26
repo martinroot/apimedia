@@ -1,0 +1,32 @@
+{
+  "id": 1277,
+  "title": "Изобрази меня вместо парня на видео.",
+  "model": "higgsfield-genjutsu",
+  "model_name": "higgsfield-genjutsu",
+  "media_type": "video",
+  "topics": [
+    "face"
+  ],
+  "video_url": "https://apimedia.live/media/results/9e025782-d892-47f9-9d31-9c283a52e0d7/0.mp4",
+  "download_video": "https://apimedia.live/media/results/9e025782-d892-47f9-9d31-9c283a52e0d7/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/9e025782-d892-47f9-9d31-9c283a52e0d7/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1277.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/9e025782-d892-47f9-9d31-9c283a52e0d7/0_thumb.webp",
+  "script": "Изобрази меня вместо парня на видео. Не искажай черты моего лица. Не добавляй головной убор и не добавляй очки .",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1277.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1277.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1277-img-0.webp",
+    "https://cdn.neuralbox.io/images/177779/5f7c51a627a65d277cffe8fc9bbbbc19.jpeg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1277-0.webp",
+    "https://cdn.neuralbox.io/videos/177779/c4cdbd5b0a3216f85a67324415aa5315.mp4"
+  ],
+  "params": {
+    "input": {
+      "video_url": "https://cdn.neuralbox.io/videos/177779/c4cdbd5b0a3216f85a67324415aa5315.mp4",
+      "resolution": "480p"
+    }
+  },
+  "created_at": "2026-11-07 11:19:31.07458Z",
+  "like_count": 1
+}

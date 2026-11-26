@@ -1,0 +1,35 @@
+{
+  "id": 1398,
+  "title": "Replace both animals in the reference video with the pets from the uploaded photos.",
+  "model": "higgsfield-genjutsu",
+  "model_name": "higgsfield-genjutsu",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "animals"
+  ],
+  "video_url": "https://apimedia.live/media/results/4569ad30-b983-4173-8b52-f3844aaf03a7/0.mp4",
+  "download_video": "https://apimedia.live/media/results/4569ad30-b983-4173-8b52-f3844aaf03a7/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/4569ad30-b983-4173-8b52-f3844aaf03a7/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1398.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/4569ad30-b983-4173-8b52-f3844aaf03a7/0_thumb.webp",
+  "script": "Replace both animals in the reference video with the pets from the uploaded photos.\n\n@Image1 — Replace the brown dachshund on the LEFT with the pet from @Image1.\n\n@Image2 — Replace the fluffy white cat on the RIGHT with the pet from @Image2.\n\nIdentity preservation:\nTransfer the exact appearance of each pet from its reference photo, including breed, body proportions, fur color, fur length, markings, facial features, eyes, ears, paws and tail. Preserve their unique identities consistently throughout the entire video.\n\nMotion and timing (0–15 seconds):\n\n* 0–3s: Both pets stand upright on their hind legs, facing the camera. They begin dancing, lifting and waving their front paws.\n* 3–6s: The pet on the left raises one paw high while the pet on the right follows with similar playful movements.\n* 6–10s: Both continue their synchronized dance, alternating front paw movements and gently swaying their bodies.\n* 10–15s: Both pets keep dancing upright, moving their paws rhythmically while maintaining their original positions.\n\nStrict video preservation:\nKeep the exact original choreography, timing, camera angle, framing, lighting, background and movements. Preserve the original vertical 9:16 format.\n\nAdapt the movements naturally to each replacement pet’s anatomy without changing the choreography.\n\nNo morphing, no identity swapping, no extra limbs, no distorted paws, no flickering, no changes to the background.\n\nOnly replace the two animals. Everything else must remain identical to the original video.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1398.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1398.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1398-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1398-img-1.webp",
+    "https://cdn.neuralbox.io/images/250679/f48dbe39768405a4ee67162185ac85d5.jpg",
+    "https://cdn.neuralbox.io/images/250679/5f9985246627c9ca0aefa325804d3713.jpg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1398-0.webp",
+    "https://cdn.neuralbox.io/videos/1512/6a5e80d366ce02530c769282e5ca17ab.mp4"
+  ],
+  "params": {
+    "input": {
+      "video_url": "https://cdn.neuralbox.io/videos/1512/6a5e80d366ce02530c769282e5ca17ab.mp4",
+      "resolution": "480p"
+    }
+  },
+  "created_at": "2026-11-17 16:03:00.447584Z",
+  "like_count": 0
+}

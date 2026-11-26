@@ -1,0 +1,76 @@
+TASK: ANIMAL CHARACTER REPLACEMENT — 17-SECOND VIDEO
+
+Replace the original cat in the reference video with the exact animal from @image1.
+
+Transfer the animal’s complete appearance from @image1: facial structure, eye shape and color, nose, ears, fur color, fur patterns, markings, fur length, head shape, and distinctive physical features.
+
+The replacement animal must remain perfectly recognizable and visually consistent throughout the entire video.
+
+Preserve the original anthropomorphic behavior: the animal stands upright behind a table, wears a black sleeveless shirt, holds a smartphone, and performs expressive gestures with its free paw.
+
+SECOND-BY-SECOND INSTRUCTIONS
+
+00:00–00:02
+The animal from @image1 stands upright behind a wooden table in a kitchen, wearing the original black sleeveless shirt. It holds a dark smartphone in its right paw and an orange mug in its left paw. The animal raises the mug toward its mouth as if drinking while looking slightly downward. Preserve the exact drinking motion, head angle, paw positions, and body posture.
+
+00:02–00:03
+The animal lowers the orange mug and moves its left paw forward toward the camera. Its face becomes fully visible. Preserve the exact forward-reaching motion, head position, and focused facial expression. Keep the smartphone steady in the right paw.
+
+00:03–00:04
+The animal leans slightly forward, extending its left paw toward the viewer. Its eyes open wider, creating a surprised, attentive expression. Maintain the original timing and realistic paw anatomy.
+
+00:04–00:05
+The animal looks directly into the camera with wide, expressive eyes. Its left paw remains extended while the right paw continues holding the smartphone. Preserve the exact facial expression, subtle blinking, and head movement.
+
+00:05–00:06
+The animal slightly lowers its head and looks upward again. Its mouth opens briefly as if reacting or speaking. Match the original mouth movements, eye direction, and subtle head tilt.
+
+00:06–00:07
+The animal maintains an upright posture while looking slightly upward and to the side. Its mouth opens and closes subtly. Preserve the original expressive reaction and natural body movements.
+
+00:07–00:08
+The animal raises its left paw closer to its chest and makes a small conversational gesture. The smartphone remains in its right paw. Reproduce the original gesture precisely, including paw rotation and timing.
+
+00:08–00:09
+The animal looks forward with a surprised expression, briefly opening its mouth. Its left paw moves slightly outward. Preserve the exact head angle, eye movements, and gesture.
+
+00:09–00:10
+The animal turns its head slightly to the side, glancing downward and then forward. Its left paw moves near its face in a thoughtful gesture. Preserve the original timing and paw positioning.
+
+00:10–00:11
+The animal looks directly at the camera again, holding the smartphone in its right paw. Its left paw extends forward. Maintain the original facial expression and subtle mouth movement.
+
+00:11–00:12
+The animal leans slightly toward the camera. Its eyes widen and its mouth opens as if expressing disbelief. Preserve the exact exaggerated comedic reaction.
+
+00:12–00:13
+The animal briefly closes its mouth and maintains direct eye contact with the camera. Its left paw remains raised. Match the original posture and natural facial movements.
+
+00:13–00:14
+The animal raises its left paw toward its forehead, briefly covering part of its face in a dramatic facepalm gesture. Preserve the exact paw trajectory, head movement, and comedic timing. Ensure realistic contact between the paw and forehead.
+
+00:14–00:15
+The animal lowers its paw from its forehead and returns to its original upright posture. It looks forward with a slightly stunned expression while still holding the smartphone.
+
+00:15–00:16
+The animal makes another subtle expressive reaction, slightly opening its mouth and looking toward the camera. Its left paw moves forward naturally. Preserve the exact original movement.
+
+00:16–00:17
+The animal maintains its upright position behind the table, holding the smartphone and looking forward with a surprised expression. Preserve the final gesture, facial expression, framing, and original ending.
+
+STRICT VISUAL CONSISTENCY RULES
+
+1. Replace only the original cat’s identity and physical appearance with the animal from @image1.
+2. Preserve the exact facial characteristics, fur patterns, eye color, ears, nose, and distinctive features from @image1.
+3. Maintain the same animal identity across every frame, including head rotations and facial expressions.
+4. Preserve the original black sleeveless shirt, smartphone, orange mug, wooden table, and kitchen background.
+5. Reproduce all original gestures, paw movements, blinking, mouth movements, head rotations, and comedic expressions.
+6. Preserve the anthropomorphic upright posture and original body choreography.
+7. Maintain realistic fur texture, anatomy, lighting, shadows, and natural interactions with objects.
+8. Keep the original camera position, vertical 9:16 framing, perspective, and video duration.
+9. Preserve the original Russian text overlay: “Когда позвонила подруге и договорилась без сплетен”. Maintain its original placement, size, and appearance.
+10. Do not introduce additional animals, objects, gestures, camera movements, or scene changes.
+
+IMPORTANT: The original cat’s facial features, fur patterns, and identity must not remain visible. The replacement animal must look exactly like @image1 while performing the original character’s movements frame by frame.
+
+FINAL OUTPUT: A photorealistic 17-second anthropomorphic animal video, identical to the original reference footage in choreography, timing, composition, and environment, with the original cat completely replaced by the animal from @image1. No identity drift, fur color changes, face morphing, paw deformation, flickering, or unnatural transitions.

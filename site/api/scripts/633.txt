@@ -1,0 +1,63 @@
+References:
+@Image1 defines the main character's appearance, face, hairstyle, build and clothing. Do not use the image background, lighting or color grade — take only the character. The appearance from @Image1 stays identical in every frame: same facial features, same hair color and length, same outfit from start to finish.
+
+Core scene
+Midday on the open African savanna, the character from @Image1 sits on the edge seat of an open-roof safari jeep, dressed in light safari clothing, sunglasses pushed up on her head. The jeep has stopped on a dirt track beside a herd of wild elephants grazing close to the road. She leans slightly out over the side rail, phone forgotten in her lap for a moment as she watches them, then lifts it to film.
+The entire video is filmed from the first-person POV of a friend sitting beside her in the same jeep, holding a phone and filming her reactions intercut with the elephants a few meters away. Natural amateur travel-vlog energy — the phone drifts between her face and the animals as things happen.
+A large elephant slowly approaches the jeep, curious rather than threatening, eventually reaching its trunk close to the vehicle. Initial excited tension gradually settles into calm wonder.
+Everything happens in one continuous handheld phone recording, filmed by a passenger, not a professional crew.
+
+Global setup
+Realistic amateur smartphone footage, vertical 9:16, travel-vlog authenticity. Natural handheld shake from someone sitting in a moving/idling vehicle, occasional light camera drift, natural grain, harsh direct midday sun, visible dust in the air, slight lens flare when facing the sun. Nothing glossy, cinematic or staged — this should look like real safari footage people post from their phones.
+The filming camera is held by a passenger sitting next to the character from @Image1, at roughly shoulder height, angled between her and the animals outside.
+Parts of the jeep's roll bar, seat rail or another passenger's shoulder may be barely visible at the frame edges, reinforcing that this is filmed from inside a real vehicle.
+The jeep engine is off or idling; the vehicle itself does not move once stopped.
+The elephants are 5–15 meters away at the start, in dry golden grassland dotted with acacia trees, dust haze softening the distant horizon.
+Lighting is bright, hard, overhead midday sun — strong highlights, short shadows, warm golden-brown tones on the dry grass, no artificial or cinematic lighting of any kind.
+One continuous take, though the framing naturally drifts between the character's face and the elephants as a real person filming would do — no hard cuts, no scene changes.
+Exclude: subtitles, on-screen text, background music, cinematic artificial lighting, third-person camera angles, exterior drone shots, hard cuts, body deformation, face deformation, duplicated limbs, malformed animal anatomy, tripod-smooth stabilization.
+
+Location map and spatial lock
+An open dirt track through dry savanna grassland, scattered acacia trees, dusty golden light.
+Filming position: inside the stopped safari jeep, camera held by the passenger beside the character from @Image1.
+Character from @Image1: seated on the outer edge of the jeep, safety rail visible near her, leaning slightly outward toward the elephants.
+Elephant herd: grazing in the grassland to the side of the track, one large elephant gradually separating from the herd and closing the distance toward the jeep.
+The jeep never moves once stopped. The character never leaves her seat. The elephant approaches from open ground, never appearing suddenly out of nowhere.
+
+Timeline
+0:00–0:01 — close-up establishing shot
+Tight close-up on the face of the character from @Image1, phone camera angled toward her from the passenger seat. Face fills most of the frame, lit by hard midday sun, sunglasses pushed into her hair, identity matches @Image1 exactly — same eyes, same facial structure, no drift. She grins, pointing excitedly off-frame toward the elephants, mouthing something inaudible over the wind.
+
+0:01–0:03 — wide establishing shot
+Camera drifts to a wider framing, catching both her profile and the herd of elephants grazing in the golden grass beyond the jeep's side rail. Dust drifts lazily in the heat. One elephant lifts its head, ears spreading slightly, and begins a slow, deliberate walk toward the jeep.
+
+0:03–0:06 — approach
+The camera stays handheld, drifting slightly as the passenger leans to keep both the elephant and the character in frame. The character from @Image1 goes quiet, phone lowering slightly in her own hand as she watches, both hands gripping the rail. The elephant closes the distance with slow, heavy, unhurried steps, dust puffing softly under its feet.
+
+0:06–0:08 — close-up reaction
+Brief close-up insert on the character's face, sunlit, eyes wide with a mix of nerves and delight, breath caught, a small disbelieving laugh escaping her. Identity matching @Image1 precisely. The elephant's shadow is visible sliding across the dirt just behind her in frame.
+
+0:08–0:11 — first contact
+The elephant reaches the side of the jeep and extends its trunk slowly toward her, sniffing the air near her outstretched hand. The character from @Image1 holds very still at first, then gently reaches out. The trunk grazes her fingers and forearm briefly, textured skin clearly visible, dust clinging to it. She lets out a soft, startled exhale, then smiles.
+
+0:11–0:12 — close-up finale
+Final close-up on her face as the trunk lightly brushes her hand, eyes bright, genuine unguarded smile, midday sun bright on her skin. Identity matches @Image1 exactly through this final frame.
+
+Sound
+Natural location audio only:
+<soft rustle of dry grass and dust underfoot>
+<low rumbling elephant vocalization>
+<idling jeep engine, faint>
+<wind brushing the phone microphone>
+<fabric and seat rail movement>
+The character from @Image1 whispers excitedly, half to herself, half to the friend filming:
+{Oh my god, oh my god, look at it…}
+The off-screen friend filming softly reacts:
+{Don't move, don't move… it's okay, just stay still…}
+No music.
+
+Physics and continuity lock
+The camera remains physically inside the stopped jeep for the entire video, held by a passenger. Never transition to an exterior or third-person shot. The character from @Image1 remains seated at the jeep's edge throughout and never leaves the vehicle. The elephant approaches continuously from open ground, never teleporting or appearing suddenly at close range. The elephant is anatomically correct in every frame: correct trunk, tusks, ears, legs and proportions, with realistic slow, heavy animal movement — no unnatural speed. The character's appearance from @Image1 remains unchanged throughout: identical face, hairstyle, hair length, hair color, body proportions and clothing. Light direction remains consistent with the single overhead midday sun. No duplicated character, no duplicated elephant, no other tourists or vehicles suddenly appearing, no impossible perspective changes.
+
+Style lock
+Raw daytime amateur smartphone travel-vlog footage filmed by a friend sitting in the same safari jeep. Natural handheld drift, occasional imperfect framing, harsh authentic midday sun, visible dust and heat haze, realistic skin and elephant-hide texture. Documentary authenticity, not cinematic. The moment should feel like a real, slightly nerve-wracking, slightly magical safari encounter someone actually caught on their phone — not a staged or produced shot.

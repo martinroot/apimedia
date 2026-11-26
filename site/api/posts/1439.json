@@ -1,0 +1,41 @@
+{
+  "id": 1439,
+  "title": "Completely replace the character in the video one byone in the original appearing…",
+  "model": "kling-omni",
+  "model_name": "kling-omni",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "cinema"
+  ],
+  "video_url": "https://apimedia.live/media/results/ua_5930f52aa4039d8840fbdf2b/0.mp4",
+  "download_video": "https://apimedia.live/media/results/ua_5930f52aa4039d8840fbdf2b/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/ua_5930f52aa4039d8840fbdf2b/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1439.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/ua_5930f52aa4039d8840fbdf2b/0_thumb.webp",
+  "script": "Completely replace the character in the video one byone in the original appearing order, keep the original camera movement, background, lighting, scene composition,body posture, movements and standing positions 100% unchanged. Every replaced character perfectly matches the original motion track, consistent rhythm, no bodydistortion, no face glitches, stable facial details, natural skin texture, ultra smooth motion, high definition, unified video style, no extra objects, no position offset. @video1 @image1",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1439.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1439.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1439-img-0.webp",
+    "https://cdn.neuralbox.io/images/1512/bcdc560b3eab3b4283f997924f4ee5c3.jpeg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1439-0.webp",
+    "https://cdn.neuralbox.io/videos/1512/ce32269407d337be196e6148e65742ca.mp4"
+  ],
+  "params": {
+    "input": {
+      "duration": 5,
+      "resolution": "720p",
+      "video_urls": [
+        "https://cdn.neuralbox.io/videos/1512/ce32269407d337be196e6148e65742ca.mp4"
+      ]
+    },
+    "duration": 5,
+    "klingMode": "std",
+    "aspect_ratio": "16:9",
+    "kling_version": "4.0",
+    "generate_audio": true
+  },
+  "created_at": "2026-11-20 10:50:56.901254Z",
+  "like_count": 304
+}

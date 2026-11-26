@@ -1,0 +1,41 @@
+References
+@Image1 — face reference. Use for identity only: exact face, skin tone, eye shape, hair color and texture. No beautifying, no restyling of facial features. No elongating or stretching the head or face — natural facial proportions, head sized about 1/7-1/8 of total body height, never oversized relative to shoulders and torso. Take nothing else from this image — not the clothing, not the background, not the pose, not the framing.
+@Image2 — hallway reference. This image was shot from exactly where the camera stands in the video. Reproduce this entrance hallway exactly: same front door, same door frame and door color, same walls and their texture and color, same floor, same fittings on the wall, same proportions of the space. Place the camera at the same viewpoint, same height and same framing as this image. Do not invent a different interior, do not redecorate, do not add furniture that is not there.
+@Image3 — animal reference. Reproduce this exact animal: same species, same breed, same coat color and texture, same markings and pattern, same ears, same face, same build. Do not substitute a different breed, do not invent markings, do not stylize it into a cartoon or a plush toy, do not change its size or proportions.
+
+Core scene
+A person opens the front door of their apartment from the landing outside and leads an animal in on a rope lead. They step over the threshold first, walk forward and turn sideways to clear the doorway, and the animal walks in after them on its own legs, at the size that animal really is in life. The person turns to it and strokes it. The whole thing is filmed on a phone left standing on a shelf inside the hallway, pointed at the front door, never touched.
+
+Wardrobe & setting
+The person wears plain everyday indoor clothing: a soft plain knitted sweater in a neutral color and oversized loose-fit jeans, plain socks or simple flat shoes. Hair natural and unstyled. No sunglasses, no hat, no accessories on the face or head.
+The hallway, the front door and the camera position are exactly as in @Image2. A dark rectangular doormat lies on the floor at the threshold. Beyond the open door, a shared apartment landing is visible, matching the building style of the hallway in @Image2 — a tiled floor, another apartment door across the way, cooler daylight from that side blowing out slightly against the warmer indoor light. Ordinary flat domestic lighting, no lamps in shot.
+
+Global setup / style
+Amateur phone-video look, but the phone is propped up and completely still. Flat unprocessed image, no color grading, mild highlight clipping in the bright doorway, slight digital noise in the darker corners, wide phone lens with everything roughly in focus. It must read as an unedited real home video, not as a cinematic production.
+
+Timeline
+0:00-0:01.5 — Locked-off static shot of the closed front door seen from inside the hallway, framed exactly as in @Image2. Nothing moves. The handle turns.
+0:01.5-0:03 — The door swings open. The person steps over the threshold into the hallway, a rope lead in one hand, and glances back over their shoulder through the open doorway at whatever is following them. A faint smile.
+0:03-0:05 — They walk two steps forward toward the camera and turn sideways, moving out of the doorway to clear it, keeping a light hold on the rope. The rope goes taut back through the open door.
+0:05-0:07.5 — The animal comes through the open doorway from the landing and steps over the threshold onto the doormat, walking on its own legs at its own natural gait, at the size that species really is. Its feet land audibly on the floor. It stops just inside and looks around the hallway.
+0:07.5-0:10 — The person turns to face the animal and reaches out to stroke it, matching their posture to its height — crouching down to it if it is small, reaching up to its head if it is tall — looking at it with a warm quiet smile. The animal shifts its weight, blinks, ears moving, breathing visibly. The camera never moves. Final frame holds on both of them by the open door.
+
+Sound
+Real indoor room tone of an apartment hallway. The click of a door latch and the creak of a door swinging. Human footsteps on the floor, then the animal's own footfalls on tile and doormat. Quiet animal breathing and one soft natural sound from it. Faint stairwell echo from the landing. A short quiet laugh from the person, non-verbal. No dialogue, no spoken lines, no voiceover, no music.
+
+Physics/continuity lock
+One continuous locked-off shot with no cuts, no zoom, no pan, no tilt, no camera movement of any kind from the first frame to the last. The camera is a phone standing on a shelf and nobody touches it, and it stays at the viewpoint and framing of @Image2 for the whole video.
+The hallway matches @Image2 exactly — same door, same walls, same floor, same fittings. It is never swapped for a different interior and never redecorated between frames.
+The animal is at its true real-world size — the size that species actually is in life, standing next to an adult human. Never shrunk down to make it fit the frame or the doorway, never scaled up, never turned into a miniature or a giant version of itself. If it is taller or wider than the door opening, it lowers its head or turns its body and squeezes through the way a real animal would; it never passes through a space smaller than its body.
+The animal walks in on its own legs. The person never carries it, never lifts it, never picks it up, never drags it.
+Correct animal anatomy: the right number of legs for its species, correct feet, correct joint directions, no extra or missing limbs, no distorted neck or body length, no human-like expressions.
+The animal is exactly the one in @Image3 — same species, breed, coat color and marking pattern, unchanged.
+The rope lead stays physically connected: held in the person's hand at one end, attached to the animal at the other, hanging and swinging with real weight. It never floats and never detaches.
+The person's face is exactly the one in @Image1 and nothing else is taken from that image. Only body build may be stylized, never the face. No elongating or stretching the head or face.
+Five fingers on each hand, correct hand anatomy.
+Nobody is static or frozen — the person and the animal both keep small natural motion throughout, breathing, shifting weight, small head movements.
+No slow motion, no speed ramping, no cinematic color grade, no lens flare, no shallow-focus bokeh, no film grain overlay, no vignette.
+No extra people in the frame or in the doorway, no other animals, no logos, no watermarks, no on-screen text, no subtitles, no duplicated character, no duplicated animal.
+
+Style lock
+An ordinary apartment hallway on an ordinary day, filmed by accident on a phone left standing on a shelf. Flat domestic lighting, plain real interior, nothing staged, nobody performing for the camera. The only remarkable thing in the frame is the animal calmly walking in through a normal front door as if that were completely routine.

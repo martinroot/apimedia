@@ -1,0 +1,9 @@
+The person from @image1 is the main character. Take only the face and hair from @image1 and keep them exactly the same. Ignore the clothing from @image1: the person is always dressed in a black equestrian riding outfit.
+
+Black and white cinematic footage. The person rides alone on a light palomino horse at a gallop straight toward the camera along a dusty dirt path through a field, with dense trees and bushes in the background. Outfit: a fitted black zip-up riding jacket with a high collar, black riding gloves, black riding breeches and tall black leather riding boots. The horse has a dark leather bridle and saddle.
+
+Slight slow motion: the horse's mane and the person's hair move naturally with each stride, dust rises from the hooves, the rider sits confidently with a calm, focused expression looking into the camera. No other riders, horses or people in the frame.
+
+The camera slowly tracks backward in front of the rider, keeping them centered from the waist up to full body, shallow depth of field, background softly blurred.
+
+Style: monochrome, high contrast, film grain, editorial fashion look, realistic motion, photorealistic, high detail. No text, no logos, no captions on screen.

@@ -1,0 +1,32 @@
+{
+  "id": 610,
+  "title": "References — exact face, hairstyle, body proportions and outfit throughout.",
+  "model": "bytedance/seedance-2-5",
+  "model_name": "bytedance/seedance-2-5",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "fantasy"
+  ],
+  "video_url": "https://apimedia.live/media/results/5783d7fd0bc2320be7cb8d534bfefb0d/0.mp4",
+  "download_video": "https://apimedia.live/media/results/5783d7fd0bc2320be7cb8d534bfefb0d/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/5783d7fd0bc2320be7cb8d534bfefb0d/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/610.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/5783d7fd0bc2320be7cb8d534bfefb0d/0_thumb.webp",
+  "script": "References\n@Image1 — exact face, hairstyle, body proportions and outfit throughout. Preserve her likeness completely, every facial feature as photographed. Her eyes stay natural and matte, like real human eyes.\n\nCore scene\nDusk. The video opens in her own first-person POV — only her hands gripping the strap and the ray's head and back visible ahead, as if seen through her own eyes mid-flight. The camera then smoothly rotates and pulls back and outward, revealing her and the giant ray from an outside third-person view, gliding calmly above a quiet low-rise city. The ray swims through open air with slow, steady wingbeats. Its head is sized in proportion to its wingspan exactly as on a real manta ray, and its body ripples with each beat, always in motion. Breath and wind carry the moment. One continuous shot from first frame to last.\n\nGlobal setup / style\nPhotorealistic, natural film grain, grounded cinematography with muted color and restrained light. Soft dusk sky: blue-grey fading into pale lavender near the horizon. The ray's skin carries a faint, subtle bioluminescent shimmer along the wing edges alone. The city below stays dim — dark rooftops with a few scattered warm window lights. Wind moves her hair and clothing in gentle drifts. Her lean angle and grip carry through continuously across the whole shot, staying physically coherent with the ray's motion, including through the POV-to-third-person transition. 12 seconds, native synced audio.\n\nTimeline\n0:00–0:02 — POV from her own eyes: her hands gripping the strap, the ray's head and back ahead, wind moving past, city lights blurred in the periphery below.\n0:02–0:04 — The camera begins a smooth rotating pull-back, arcing outward and away from her POV into a third-person view — she and the ray come into frame together, gliding steadily between two low buildings, wingbeats slow and powerful, her posture relaxed but alert.\n0:04–0:07 — The camera holds low alongside as they pass a rooftop, her hair moving softly in the wind, a smooth continuous follow.\n0:07–0:10 — Close-up on her face, calm and quietly focused, eyes tracking the skyline ahead. The camera pulls back to wide as the ray rises gently over a taller rooftop.\n0:10–0:12 — A final slow wide shot as they level out above the rooftops, the dim city spreading below, the ray's shimmer steady, the camera holding still as she looks down quietly.\n\nSound\nThe soundtrack holds soft wind, a low steady hum from the ray's movement, and faint distant city ambience below.\n\nContinuity\nOne woman and one ray, alone in the sky, continuous in space and time from first frame to last. Her appearance stays identical to @Image1 throughout.\n\nStyle\nCalm, grounded night-flight footage — muted color, subtle shimmer, understated throughout. It opens intimate and close in her own POV, then opens up into the full scale of the flight. The mood stays quiet and steady.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/610.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/610.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/610-img-0.webp",
+    "https://cdn.neuralbox.io/seedance/1512/080f470085d03059e65f7e404a13aece.jpg"
+  ],
+  "params": {
+    "input": {
+      "duration": "9",
+      "resolution": "480p"
+    },
+    "aspect_ratio": "9:16"
+  },
+  "created_at": "2026-08-30 21:29:42.874684Z",
+  "like_count": 98
+}

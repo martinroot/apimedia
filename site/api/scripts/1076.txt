@@ -1,0 +1,17 @@
+CHARACTER REPLACEMENT — STRICT IDENTITY TRANSFER
+
+Use the uploaded image as the ONLY source of the female character’s identity. Use the uploaded reference video as the source of the original video scene.
+
+Replace the original woman in the video with the exact woman from the uploaded image. The woman from the image must become the main character in the video. Do not recreate the original woman’s face. Do not generate a different woman.
+
+IDENTITY LOCK: Preserve the exact facial identity of the woman in the uploaded image, including her face shape, eyes, eyebrows, nose, lips, skin tone, and facial proportions. Preserve her blonde shoulder-length layered bob haircut, center part, hair color, and hairstyle. Her identity must remain consistent in every frame, including head turns and changes in camera angle.
+
+VIDEO TRANSFER: Reproduce the original reference video’s actions, body movements, gestures, poses, facial expressions, gaze direction, timing, camera movement, framing, and perspective as closely as possible.
+
+PRESERVE FROM THE VIDEO: Original location, background, architecture, plants, lighting, clothing, accessories, and scene composition. Change ONLY the woman’s identity and appearance to match the uploaded image. Do not transfer the outfit from the uploaded image unless it matches the original video.
+
+REALISTIC RESULT: Photorealistic live-action footage, natural skin texture, realistic hair movement, anatomically correct hands and body, consistent lighting, stable facial identity throughout the entire clip.
+
+STRICT NEGATIVE CONSTRAINTS: No original woman’s face, no face blending, no identity drift, no face morphing, no hairstyle changes, no scene changes, no new actions, no CGI appearance, no flickering facial features, no distorted anatomy.
+
+FINAL GOAL: The exact woman from the uploaded photograph appears in the original reference video, performing the same actions in the same location, wearing the original video’s outfit, with her identity preserved from the first frame to the last.

@@ -1,0 +1,539 @@
+{
+  "sets": [
+    {
+      "id": "default",
+      "name": "Default Onboarding",
+      "screens": [
+        {
+          "image": "onb_welcome",
+          "title": "Revive Your Memories",
+          "subtitle": "Bring faded photos back to life",
+          "image_url": "/showcase/custom_1785833520_5faad97e.png",
+          "source_image_url": "",
+          "gif_url": "",
+          "before_after": false,
+          "image_url_orig": "/showcase/custom_1785833520_5faad97e.png"
+        },
+        {
+          "image": "onb_effects",
+          "title": "Cartoonify Yourself",
+          "subtitle": "Turn any selfie into a playful toon",
+          "image_url": "/showcase/custom_1785833584_9ac83d2b.png",
+          "before_after": true,
+          "source_image_url": "",
+          "gif_url": "",
+          "image_url_orig": "/showcase/custom_1785833584_9ac83d2b.png"
+        },
+        {
+          "image": "onb_share",
+          "title": "Become an Animal",
+          "subtitle": "Turn into a puppy, kitten, or something cute",
+          "image_url": "/showcase/custom_1785833633_0ed9b532.png",
+          "source_image_url": "",
+          "before_after": true,
+          "gif_url": "",
+          "image_url_orig": "/showcase/custom_1785833633_0ed9b532.png"
+        },
+        {
+          "image": "",
+          "title": "Squish Your Face",
+          "subtitle": "Stretch, squeeze and reshape for fun",
+          "image_url": "/showcase/custom_1791546083_7bd9fd78.png",
+          "source_image_url": "",
+          "before_after": false,
+          "image_url_orig": "/showcase/custom_1791546083_7bd9fd78.png",
+          "gif_url": ""
+        }
+      ],
+      "funnel": {
+        "trial_generation": {
+          "enabled": true,
+          "preset_id": "sc-1774355340304",
+          "flow": "video",
+          "position": "after_screen_3",
+          "template_photo_url": "/showcase/custom_1791549352_2e9e5b38.png"
+        }
+      },
+      "paywall_source": "onboarding_default",
+      "created_at": 1750000000,
+      "updated_at": 1791549375,
+      "visible": true
+    },
+    {
+      "id": "hairstyle",
+      "name": "Hairstyle",
+      "screens": [
+        {
+          "image": "onb_hairstyle",
+          "title": "Hairstyles with AI",
+          "subtitle": "See yourself with different hairstyles instantly",
+          "image_url": "/showcase/custom_1789557377_06cbac4b.png",
+          "source_image_url": "",
+          "gif_url": "",
+          "before_after": false,
+          "image_url_orig": "/showcase/custom_1789557377_06cbac4b.png"
+        },
+        {
+          "image": "onb_effects",
+          "title": "Upload Your Photo",
+          "subtitle": "Our AI will detect your face and hair",
+          "image_url": "/showcase/custom_1789557399_30d5c3da.png",
+          "before_after": true,
+          "source_image_url": "",
+          "gif_url": "",
+          "image_url_orig": "/showcase/custom_1789557399_30d5c3da.png"
+        },
+        {
+          "image": "onb_share",
+          "title": "Explore Styles",
+          "subtitle": "Choose and find the style that suits you",
+          "image_url": "/showcase/custom_1789557413_4fdde9ab.png",
+          "source_image_url": "",
+          "before_after": true,
+          "gif_url": "",
+          "image_url_orig": "/showcase/custom_1789557413_4fdde9ab.png"
+        },
+        {
+          "image": "",
+          "title": "Find Your Look",
+          "subtitle": "Discover a hairstyle that matches your style",
+          "image_url": "/showcase/custom_1789557429_6520610c.png",
+          "source_image_url": "",
+          "before_after": false,
+          "gif_url": "",
+          "image_url_orig": "/showcase/custom_1789557429_6520610c.png"
+        }
+      ],
+      "funnel": {
+        "trial_generation": {
+          "enabled": true,
+          "preset_id": "i2i-1776858996897",
+          "flow": "img2img",
+          "position": "after_screen_3",
+          "template_photo_url": "/showcase/custom_1789557632_8a1a1861.png"
+        }
+      },
+      "paywall_source": "onboarding_default",
+      "created_at": 1789557716,
+      "updated_at": 1789558042,
+      "visible": true
+    },
+    {
+      "id": "funcam",
+      "name": "Funcam",
+      "screens": [
+        {
+          "image": "",
+          "title": "Be the Star",
+          "subtitle": "Turn your photo into a real fan moment",
+          "image_url": "/showcase/custom_1791543872_80de349c.png",
+          "source_image_url": "",
+          "gif_url": "",
+          "before_after": false,
+          "image_url_orig": "/showcase/custom_1791543872_80de349c.png"
+        },
+        {
+          "image": "",
+          "title": "Upload Your Photo",
+          "subtitle": "Our AI will detect your face",
+          "image_url": "/showcase/custom_1791543883_68cfb701.png",
+          "source_image_url": "",
+          "gif_url": "",
+          "before_after": false,
+          "image_url_orig": "/showcase/custom_1791543883_68cfb701.png"
+        },
+        {
+          "image": "",
+          "title": "Bring it to Life",
+          "subtitle": "Watch your photo come to life with AI",
+          "image_url": "/showcase/custom_1791543895_e546a07d.png",
+          "source_image_url": "",
+          "gif_url": "",
+          "before_after": false,
+          "image_url_orig": "/showcase/custom_1791543895_e546a07d.png"
+        },
+        {
+          "image": "",
+          "title": "You're in!",
+          "subtitle": "Share your AI fan memories with friends",
+          "image_url": "/showcase/custom_1791543910_1620ba15.png",
+          "source_image_url": "",
+          "gif_url": "",
+          "before_after": false,
+          "image_url_orig": "/showcase/custom_1791543910_1620ba15.png"
+        }
+      ],
+      "funnel": {
+        "trial_generation": {
+          "enabled": true,
+          "preset_id": "sc-1786565176504",
+          "flow": "video",
+          "position": "after_last",
+          "template_photo_url": "/showcase/custom_1791543966_f4a8155d.jpg"
+        }
+      },
+      "paywall_source": "onboarding_funcam",
+      "draft_only": true,
+      "image_url": "/showcase/funcam_04.jpg",
+      "image_url_orig": "/showcase/funcam_04.jpg",
+      "updated_at": 1791544020,
+      "visible": true
+    },
+    {
+      "id": "cartoon",
+      "name": "Cartoon",
+      "screens": [
+        {
+          "image": "",
+          "title": "Cartoonify Yourself",
+          "subtitle": "Let AI create a unique cartoon version of you",
+          "image_url": "/showcase/custom_1791548094_a38771df.png",
+          "source_image_url": "",
+          "gif_url": "",
+          "before_after": false,
+          "image_url_orig": "/showcase/custom_1791548094_a38771df.png"
+        },
+        {
+          "image": "",
+          "title": "Choose Your Style",
+          "subtitle": "Pick from a variety of artistic styles",
+          "image_url": "/showcase/cartoon_02.jpg",
+          "source_image_url": "",
+          "gif_url": "",
+          "before_after": true,
+          "image_url_orig": "/showcase/cartoon_02.jpg"
+        },
+        {
+          "image": "",
+          "title": "Let AI Work its Magic",
+          "subtitle": "Our AI will turn your photo into a cartoon",
+          "image_url": "/showcase/cartoon_03.jpg",
+          "source_image_url": "",
+          "gif_url": "",
+          "before_after": true,
+          "image_url_orig": "/showcase/cartoon_03.jpg"
+        },
+        {
+          "image": "",
+          "title": "Your Cartoon is Ready!",
+          "subtitle": "Share and use your cartoon anywhere you like",
+          "image_url": "/showcase/cartoon_04.jpg",
+          "source_image_url": "",
+          "gif_url": "",
+          "before_after": false,
+          "image_url_orig": "/showcase/cartoon_04.jpg"
+        }
+      ],
+      "funnel": {
+        "trial_generation": {
+          "enabled": true,
+          "preset_id": "i2i-1774716426590",
+          "flow": "img2img",
+          "position": "after_screen_2",
+          "template_photo_url": "/showcase/custom_1791548113_d8a4e1db.jpg"
+        }
+      },
+      "paywall_source": "onboarding_cartoon",
+      "draft_only": true,
+      "image_url": "/showcase/cartoon_04.jpg",
+      "image_url_orig": "/showcase/cartoon_04.jpg",
+      "updated_at": 1791548143,
+      "visible": true
+    },
+    {
+      "id": "birthday",
+      "name": "Birthday",
+      "screens": [
+        {
+          "image": "onb_welcome",
+          "title": "Make Birthdays Magical",
+          "subtitle": "Turn your child’s special day  into a joyful memory",
+          "image_url": "/showcase/custom_1791548364_6d3c1d11.png",
+          "source_image_url": "",
+          "gif_url": "",
+          "before_after": false,
+          "image_url_orig": "/showcase/custom_1791548364_6d3c1d11.png"
+        },
+        {
+          "image": "onb_effects",
+          "title": "Cartoonize Your Photos",
+          "subtitle": "Give your favorite moments a fun cartoon makeover",
+          "image_url": "/showcase/custom_1791548379_7bb7b97b.png",
+          "before_after": false,
+          "source_image_url": "",
+          "gif_url": "",
+          "image_url_orig": "/showcase/custom_1791548379_7bb7b97b.png"
+        },
+        {
+          "image": "onb_share",
+          "title": "Your Pet is the Birthday Star",
+          "subtitle": "Give your pet friend a fun and festive birthday makeover",
+          "image_url": "/showcase/custom_1791548385_d8864354.png",
+          "source_image_url": "",
+          "before_after": false,
+          "gif_url": "",
+          "image_url_orig": "/showcase/custom_1791548385_d8864354.png"
+        },
+        {
+          "image": "",
+          "title": "Celebrate in Style",
+          "subtitle": "Light up your special day with  a spectacular fireworks celebration",
+          "image_url": "/showcase/custom_1791548440_0042755b.png",
+          "source_image_url": "",
+          "before_after": false,
+          "image_url_orig": "/showcase/custom_1791548440_0042755b.png",
+          "gif_url": ""
+        }
+      ],
+      "funnel": {
+        "trial_generation": {
+          "enabled": true,
+          "preset_id": "sc-1786373804508",
+          "flow": "video",
+          "position": "after_last",
+          "template_photo_url": "/showcase/custom_1791548522_40c7b4a6.jpg"
+        }
+      },
+      "paywall_source": "onboarding_default",
+      "visible": true,
+      "created_at": 1790184537,
+      "updated_at": 1791550133
+    },
+    {
+      "id": "most_heartfelt_wish",
+      "name": "BIRTHDAY_Anna_made",
+      "screens": [
+        {
+          "image": "most_heartfelt_wish_01",
+          "title": "Trending Wish",
+          "subtitle": "Recreate the most popular trends",
+          "image_url": "/showcase/most_heartfelt_wish_01.png",
+          "source_image_url": "",
+          "gif_url": "",
+          "before_after": false,
+          "image_url_orig": "/showcase/most_heartfelt_wish_01.png"
+        },
+        {
+          "image": "most_heartfelt_wish_02",
+          "title": "Unforgettable Birthday",
+          "subtitle": "Let AI capture the moment",
+          "image_url": "/showcase/most_heartfelt_wish_02.png",
+          "source_image_url": "",
+          "gif_url": "",
+          "before_after": false,
+          "image_url_orig": "/showcase/most_heartfelt_wish_02.png"
+        },
+        {
+          "image": "most_heartfelt_wish_03",
+          "title": "Dream Birthday",
+          "subtitle": "Dreams come true. Just upload a photo",
+          "image_url": "/showcase/most_heartfelt_wish_03.png",
+          "source_image_url": "",
+          "gif_url": "",
+          "before_after": false,
+          "image_url_orig": "/showcase/most_heartfelt_wish_03.png"
+        },
+        {
+          "image": "most_heartfelt_wish_04",
+          "title": "Most Heartfelt Wish",
+          "subtitle": "Meet your childhood self in one frame",
+          "image_url": "/showcase/most_heartfelt_wish_04.png",
+          "source_image_url": "",
+          "gif_url": "",
+          "before_after": false,
+          "image_url_orig": "/showcase/most_heartfelt_wish_04.png"
+        }
+      ],
+      "funnel": {
+        "trial_generation": {
+          "enabled": true,
+          "preset_id": "sc-1786373804508",
+          "flow": "video",
+          "position": "after_screen_2",
+          "template_photo_url": "/showcase/custom_1791546634_e3fa4a46.jpg"
+        }
+      },
+      "paywall_source": "onboarding_default",
+      "visible": true,
+      "created_at": 1791210287,
+      "updated_at": 1791548253
+    },
+    {
+      "id": "halloween",
+      "name": "halloween figma",
+      "screens": [
+        {
+          "image": "onb_welcome",
+          "title": "Make Your Photos Spooky",
+          "subtitle": "Transform your favorite moments  into magical Halloween memories",
+          "image_url": "/showcase/custom_1791546299_7fbb2923.png",
+          "source_image_url": "",
+          "gif_url": "",
+          "before_after": false,
+          "image_url_orig": "/showcase/custom_1791546299_7fbb2923.png"
+        },
+        {
+          "image": "onb_effects",
+          "title": "Your Halloween Look",
+          "subtitle": "Choose a costume and set  the perfect scene",
+          "image_url": "/showcase/custom_1791546306_91396462.png",
+          "before_after": false,
+          "source_image_url": "",
+          "gif_url": "",
+          "image_url_orig": "/showcase/custom_1791546306_91396462.png"
+        },
+        {
+          "image": "onb_share",
+          "title": "Add Spooky Magic",
+          "subtitle": "Create a haunting Halloween transformation",
+          "image_url": "/showcase/custom_1791546329_a58cf2f5.png",
+          "source_image_url": "",
+          "before_after": false,
+          "gif_url": "",
+          "image_url_orig": "/showcase/custom_1791546329_a58cf2f5.png"
+        },
+        {
+          "image": "",
+          "title": "Spooky Creature Makeover",
+          "subtitle": "Transform yourself into a spooky Halloween character",
+          "image_url": "/showcase/custom_1791546336_4cb04a06.png",
+          "source_image_url": "",
+          "before_after": false,
+          "image_url_orig": "/showcase/custom_1791546336_4cb04a06.png",
+          "gif_url": ""
+        }
+      ],
+      "funnel": {
+        "trial_generation": {
+          "enabled": true,
+          "preset_id": "sc-1790857949563",
+          "flow": "video",
+          "position": "after_screen_3",
+          "template_photo_url": "/showcase/custom_1791547075_32dddff3.jpg"
+        }
+      },
+      "paywall_source": "onboarding_default",
+      "visible": true,
+      "created_at": 1791546410,
+      "updated_at": 1791549871
+    },
+    {
+      "id": "restoration",
+      "name": "Restoration_figma",
+      "screens": [
+        {
+          "image": "onb_welcome",
+          "title": "Restore Your Old Photos",
+          "subtitle": "Bring your favorite memories back to life",
+          "image_url": "/showcase/custom_1791548679_ee373f36.png",
+          "source_image_url": "",
+          "gif_url": "",
+          "before_after": false,
+          "image_url_orig": "/showcase/custom_1791548679_ee373f36.png"
+        },
+        {
+          "image": "onb_effects",
+          "title": "Fix Scratches and Blur",
+          "subtitle": "Remove damage and sharpen  every photo in one tap",
+          "image_url": "/showcase/custom_1791548688_bdd72289.png",
+          "before_after": false,
+          "source_image_url": "",
+          "gif_url": "",
+          "image_url_orig": "/showcase/custom_1791548688_bdd72289.png"
+        },
+        {
+          "image": "onb_share",
+          "title": "Add Color to the Past",
+          "subtitle": "Turn black and white photos into vivid memories",
+          "image_url": "/showcase/custom_1791548699_50e36dac.png",
+          "source_image_url": "",
+          "before_after": false,
+          "gif_url": "",
+          "image_url_orig": "/showcase/custom_1791548699_50e36dac.png"
+        },
+        {
+          "image": "",
+          "title": "Bring Them to Life",
+          "subtitle": "Animate your photo and see them smile again",
+          "image_url": "/showcase/custom_1791548708_769707fe.png",
+          "source_image_url": "",
+          "before_after": false,
+          "image_url_orig": "/showcase/custom_1791548708_769707fe.png",
+          "gif_url": ""
+        }
+      ],
+      "funnel": {
+        "trial_generation": {
+          "enabled": true,
+          "preset_id": "sc-1774355340304",
+          "flow": "video",
+          "position": "after_screen_3",
+          "template_photo_url": "/showcase/custom_1791549268_fed50de7.jpg"
+        }
+      },
+      "paywall_source": "onboarding_default",
+      "visible": true,
+      "created_at": 1791548795,
+      "updated_at": 1791550260
+    },
+    {
+      "id": "christmas",
+      "name": "CHristmas",
+      "screens": [
+        {
+          "image": "onb_welcome",
+          "title": "Bring Christmas to Life",
+          "subtitle": "Turn any photo into a magical holiday moment",
+          "image_url": "/showcase/custom_1791549485_8419711f.png",
+          "source_image_url": "",
+          "gif_url": "",
+          "before_after": false,
+          "image_url_orig": "/showcase/custom_1791549485_8419711f.png"
+        },
+        {
+          "image": "onb_effects",
+          "title": "Christmas Family Photo",
+          "subtitle": "Transform your favorite moments  into festive holiday memories",
+          "image_url": "/showcase/custom_1791549495_02422ab7.png",
+          "before_after": false,
+          "source_image_url": "",
+          "gif_url": "",
+          "image_url_orig": "/showcase/custom_1791549495_02422ab7.png"
+        },
+        {
+          "image": "onb_share",
+          "title": "Cartoon Christmas Art",
+          "subtitle": "Give your favorite moments a fun cartoon makeover",
+          "image_url": "/showcase/custom_1791549518_0d32fd50.png",
+          "source_image_url": "",
+          "before_after": false,
+          "gif_url": "",
+          "image_url_orig": "/showcase/custom_1791549518_0d32fd50.png"
+        },
+        {
+          "image": "",
+          "title": "Welcome 2027 in Style",
+          "subtitle": "Turn your favorite photos into festive New Year portraits",
+          "image_url": "/showcase/custom_1791549529_3f8682c9.png",
+          "source_image_url": "",
+          "before_after": false,
+          "image_url_orig": "/showcase/custom_1791549529_3f8682c9.png",
+          "gif_url": ""
+        }
+      ],
+      "funnel": {
+        "trial_generation": {
+          "enabled": true,
+          "preset_id": "i2i-1774623087910",
+          "flow": "img2img",
+          "position": "after_last",
+          "template_photo_url": "/showcase/custom_1791550465_d14fe68c.png"
+        }
+      },
+      "paywall_source": "onboarding_default",
+      "visible": true,
+      "created_at": 1791549592,
+      "updated_at": 1791550497
+    }
+  ]
+}

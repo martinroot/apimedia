@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>API Песочница — GPU Portal</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+<style>
+  body { background: #0f1117; color: #e0e0e0; font-family: 'Segoe UI', monospace; }
+  .sidebar { width: 260px; min-height: 100vh; background: #161b22; border-right: 1px solid #30363d; position: fixed; overflow-y: auto; top: 0; }
+  .main { margin-left: 260px; padding: 24px; }
+  .group-header { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; color: #8b949e; padding: 16px 16px 4px; }
+  .nav-link { color: #cdd9e5; padding: 6px 16px; font-size: 13px; border-left: 3px solid transparent; cursor: pointer; display: block; }
+  .nav-link:hover, .nav-link.active { background: #1f2937; border-left-color: #58a6ff; color: #58a6ff; }
+  .method-badge { font-size: 10px; font-weight: 700; padding: 2px 6px; border-radius: 3px; margin-right: 6px; }
+  .get { background: #1a7f37; color:#fff; } .post { background: #9a3412; color:#fff; } .delete { background: #6e40c9; color:#fff; } .put { background: #b08800; color:#fff; }
+  .endpoint-card { background: #161b22; border: 1px solid #30363d; border-radius: 8px; margin-bottom: 12px; }
+  .endpoint-header { padding: 12px 16px; cursor: pointer; display: flex; align-items: center; gap: 8px; }
+  .endpoint-header:hover { background: #1f2937; border-radius: 8px; }
+  .endpoint-body { padding: 16px; border-top: 1px solid #30363d; display: none; }
+  .endpoint-body.show { display: block; }
+  .hint { background: #0d1520; border: 1px solid #30363d; border-left: 3px solid #58a6ff; border-radius: 4px; padding: 8px 12px; font-size: 12px; color: #8b949e; margin-bottom: 12px; }
+  .response-box { background: #0d1117; border: 1px solid #30363d; border-radius: 6px; padding: 12px; font-size: 12px; font-family: monospace; max-height: 380px; overflow-y: auto; white-space: pre-wrap; word-break: break-all; color: #7dd3fc; }
+  .response-status { font-size: 12px; font-weight: 600; margin-bottom: 6px; }
+  .status-ok { color: #3fb950; } .status-err { color: #f85149; }
+  .form-control, .form-select { background: #0d1117; border-color: #30363d; color: #e0e0e0; font-size: 13px; }
+  .form-control:focus, .form-select:focus { background: #0d1117; border-color: #58a6ff; color: #e0e0e0; box-shadow: 0 0 0 2px rgba(88,166,255,.2); }
+  .form-label { font-size: 12px; color: #8b949e; margin-bottom: 4px; }
+  .btn-run { background: #238636; border: none; color: #fff; font-size: 13px; }
+  .btn-run:hover { background: #2ea043; color:#fff; }
+  .token-bar { background: #1c2128; border-bottom: 1px solid #30363d; padding: 10px 24px; display: flex; align-items: center; gap: 12px; font-size: 13px; }
+  .token-status { font-size: 12px; padding: 3px 10px; border-radius: 12px; white-space:nowrap; }
+  .token-ok { background: #1a3b1e; color: #3fb950; } .token-no { background: #3b1a1a; color: #f85149; }
+  h2 { font-size: 17px; font-weight: 700; margin: 28px 0 4px; color: #e0e0e0; }
+  .section-desc { font-size: 13px; color: #8b949e; margin-bottom: 16px; }
+  .copy-btn { font-size: 11px; padding: 1px 8px; }
+  ::-webkit-scrollbar { width: 6px; } ::-webkit-scrollbar-track { background: #0d1117; } ::-webkit-scrollbar-thumb { background: #30363d; border-radius: 3px; }
+  .logo { padding: 14px 16px; font-size: 15px; font-weight: 700; color: #58a6ff; border-bottom: 1px solid #30363d; }
+  .tag-public { font-size: 10px; padding: 1px 6px; background: #1a3b4a; color: #56d4ff; border-radius: 3px; }
+  .tag-auth { font-size: 10px; padding: 1px 6px; background: #3b2a1a; color: #f0a830; border-radius: 3px; }
+</style>
+</head>
+<body>
+
+<div class="sidebar">
+  <div class="logo">⚡ API Песочница</div>
+  <div class="group-header">Публичные</div>
+  <a class="nav-link" onclick="go('health')"><span class="method-badge get">GET</span>/api/health</a>
+  <a class="nav-link" onclick="go('pub_catalog')"><span class="method-badge get">GET</span>/ios/public/catalog</a>
+  <a class="nav-link" onclick="go('pub_template')"><span class="method-badge get">GET</span>/ios/public/template</a>
+  <div class="group-header">Авторизация</div>
+  <a class="nav-link" onclick="go('login')"><span class="method-badge post">POST</span>/api/login</a>
+  <a class="nav-link" onclick="go('logout')"><span class="method-badge post">POST</span>/api/logout</a>
+  <div class="group-header">Showcase</div>
+  <a class="nav-link" onclick="go('sc_list')"><span class="method-badge get">GET</span>/api/showcase</a>
+  <a class="nav-link" onclick="go('sc_get')"><span class="method-badge get">GET</span>/api/showcase/{id}</a>
+  <a class="nav-link" onclick="go('sc_like')"><span class="method-badge post">POST</span>/showcase/like</a>
+  <a class="nav-link" onclick="go('sc_del')"><span class="method-badge delete">DEL</span>/api/showcase/{id}</a>
+  <div class="group-header">iOS Каталог</div>
+  <a class="nav-link" onclick="go('ios_cat')"><span class="method-badge get">GET</span>/api/ios/catalog</a>
+  <a class="nav-link" onclick="go('ios_auto')"><span class="method-badge post">POST</span>/catalog/auto-populate</a>
+  <a class="nav-link" onclick="go('ios_json')"><span class="method-badge get">GET</span>/export/json</a>
+  <a class="nav-link" onclick="go('ios_zip')"><span class="method-badge get">GET</span>/export/zip ★</a>
+  <div class="group-header">Категории</div>
+  <a class="nav-link" onclick="go('cats')"><span class="method-badge get">GET</span>/api/categories</a>
+  <div class="group-header">Авто-генерация</div>
+  <a class="nav-link" onclick="go('auto_st')"><span class="method-badge get">GET</span>/api/auto/status</a>
+  <a class="nav-link" onclick="go('auto_go')"><span class="method-badge post">POST</span>/api/auto/start</a>
+  <a class="nav-link" onclick="go('auto_stop')"><span class="method-badge post">POST</span>/api/auto/stop</a>
+  <div class="group-header">Воркер</div>
+  <a class="nav-link" onclick="go('worker')"><span class="method-badge get">GET</span>/api/worker</a>
+  <a class="nav-link" onclick="go('worker_kill')"><span class="method-badge post">POST</span>/worker/destroy</a>
+  <div class="group-header">Инфо</div>
+  <a class="nav-link" onclick="go('dash')"><span class="method-badge get">GET</span>/api/dashboard</a>
+  <a class="nav-link" onclick="go('ver')"><span class="method-badge get">GET</span>/api/version</a>
+  <a class="nav-link" onclick="go('cfg')"><span class="method-badge get">GET</span>/debug/config</a>
+  <a class="nav-link" onclick="go('logs')"><span class="method-badge get">GET</span>/debug/logs</a>
+  <a class="nav-link" onclick="go('instances')"><span class="method-badge get">GET</span>/debug/instances</a>
+  <a class="nav-link" onclick="go('offers')"><span class="method-badge get">GET</span>/debug/offers</a>
+</div>
+
+<div class="main">
+
+<div class="token-bar" style="margin:-24px -24px 24px; position:sticky; top:0; z-index:100;">
+  <span style="color:#8b949e; white-space:nowrap;">Токен:</span>
+  <span id="tokSt" class="token-status token-no">Не авторизован</span>
+  <input type="text" id="tokInp" class="form-control" style="max-width:340px;font-size:12px;" placeholder="Вставьте токен вручную или войдите ниже">
+  <button class="btn btn-sm btn-outline-secondary" onclick="setTok()">Применить</button>
+  <button class="btn btn-sm btn-outline-danger" onclick="clrTok()">Очистить</button>
+</div>
+
+<!-- ПУБЛИЧНЫЕ -->
+<h2>Публичные эндпоинты</h2>
+<p class="section-desc">Не требуют авторизации. Основа для iOS-приложения.</p>
+
+<div id="health" class="endpoint-card">
+  <div class="endpoint-header" onclick="tog('health')"><span class="method-badge get">GET</span>/api/health <span class="tag-public">публичный</span></div>
+  <div class="endpoint-body" id="health-b">
+    <div class="hint">Ping-эндпоинт. Сервер жив — возвращает <code>{"status":"ok"}</code>. Используется для проверки доступности перед загрузкой каталога.</div>
+    <button class="btn btn-run btn-sm" onclick="req('health','GET','/api/health')">▶ Запустить</button>
+    <div id="health-r" class="mt-2"></div>
+  </div>
+</div>
+
+<div id="pub_catalog" class="endpoint-card">
+  <div class="endpoint-header" onclick="tog('pub_catalog')"><span class="method-badge get">GET</span>/api/ios/public/catalog <span class="tag-public">публичный</span></div>
+  <div class="endpoint-body" id="pub_catalog-b">
+    <div class="hint">🔑 <strong>Главный эндпоинт iOS.</strong> Один запрос — весь каталог. Структура: табы → секции → айтемы с полными URL на фото и видео. iOS кеширует этот JSON локально.</div>
+    <button class="btn btn-run btn-sm" onclick="req('pub_catalog','GET','/api/ios/public/catalog')">▶ Запустить</button>
+    <div id="pub_catalog-r" class="mt-2"></div>
+  </div>
+</div>
+
+<div id="pub_template" class="endpoint-card">
+  <div class="endpoint-header" onclick="tog('pub_template')"><span class="method-badge get">GET</span>/api/ios/public/template/{id} <span class="tag-public">публичный</span></div>
+  <div class="endpoint-body" id="pub_template-b">
+    <div class="hint">Получить один айтем по ID. Используется если нужно дозагрузить детали конкретного элемента без перезагрузки всего каталога.</div>
+    <div class="mb-2"><label class="form-label">ID айтема</label><input type="text" class="form-control" id="ptid" placeholder="например: abc123def"></div>
+    <button class="btn btn-run btn-sm" onclick="req('pub_template','GET','/api/ios/public/template/'+v('ptid'))">▶ Запустить</button>
+    <div id="pub_template-r" class="mt-2"></div>
+  </div>
+</div>
+
+<!-- АВТОРИЗАЦИЯ -->
+<h2>Авторизация</h2>
+<p class="section-desc">Получите токен — он автоматически применится ко всем запросам ниже.</p>
+
+<div id="login" class="endpoint-card">
+  <div class="endpoint-header" onclick="tog('login')"><span class="method-badge post">POST</span>/api/login <span class="tag-auth">нет токена</span></div>
+  <div class="endpoint-body" id="login-b">
+    <div class="hint">Отправьте логин/пароль → получите токен. Токен автоматически сохранится в этой вкладке. По умолчанию: admin / gpu2026</div>
+    <div class="row g-2 mb-2">
+      <div class="col-md-4"><label class="form-label">Логин</label><input class="form-control" id="lu" value="admin"></div>
+      <div class="col-md-4"><label class="form-label">Пароль</label><input type="password" class="form-control" id="lp" value="gpu2026"></div>
+    </div>
+    <button class="btn btn-run btn-sm" onclick="doLogin()">▶ Войти и сохранить токен</button>
+    <div id="login-r" class="mt-2"></div>
+  </div>
+</div>
+
+<div id="logout" class="endpoint-card">
+  <div class="endpoint-header" onclick="tog('logout')"><span class="method-badge post">POST</span>/api/logout</div>
+  <div class="endpoint-body" id="logout-b">
+    <div class="hint">Инвалидирует текущую сессию. После этого токен перестаёт работать.</div>
+    <button class="btn btn-run btn-sm" onclick="req('logout','POST','/api/logout',{})">▶ Разлогиниться</button>
+    <div id="logout-r" class="mt-2"></div>
+  </div>
+</div>
+
+<!-- SHOWCASE -->
+<h2>Showcase — каталог контента</h2>
+<p class="section-desc">Все сгенерированные айтемы: видео (Flux2→Wan2.2), img2img, dual. Хранится в showcase.json.</p>
+
+<div id="sc_list" class="endpoint-card">
+  <div class="endpoint-header" onclick="tog('sc_list')"><span class="method-badge get">GET</span>/api/showcase</div>
+  <div class="endpoint-body" id="sc_list-b">
+    <div class="hint">Список айтемов с пагинацией. Фильтры: type (video/img2img/dual), sort (likes/created_at), search. Возвращает массив items + total.</div>
+    <div class="row g-2 mb-2">
+      <div class="col"><label class="form-label">page</label><input type="number" class="form-control" id="scp" value="1"></div>
+      <div class="col"><label class="form-label">per_page</label><input type="number" class="form-control" id="scpp" value="10"></div>
+      <div class="col"><label class="form-label">type</label><select class="form-select" id="sct"><option value="">все</option><option>video</option><option>img2img</option><option>dual</option></select></div>
+      <div class="col"><label class="form-label">sort</label><select class="form-select" id="scs"><option value="">default</option><option>likes</option><option>created_at</option></select></div>
+    </div>
+    <button class="btn btn-run btn-sm" onclick="scList()">▶ Запустить</button>
+    <div id="sc_list-r" class="mt-2"></div>
+  </div>
+</div>
+
+<div id="sc_get" class="endpoint-card">
+  <div class="endpoint-header" onclick="tog('sc_get')"><span class="method-badge get">GET</span>/api/showcase/{id}</div>
+  <div class="endpoint-body" id="sc_get-b">
+    <div class="hint">Один айтем по ID. Все поля: промпты, source_image, generated_image, video_url, split_preview, cost_usd, generation_sec, created_at.</div>
+    <div class="mb-2"><label class="form-label">ID айтема</label><input class="form-control" id="sgid" placeholder="ID из списка showcase"></div>
+    <button class="btn btn-run btn-sm" onclick="req('sc_get','GET','/api/showcase/'+v('sgid'))">▶ Запустить</button>
+    <div id="sc_get-r" class="mt-2"></div>
+  </div>
+</div>
+
+<div id="sc_like" class="endpoint-card">
+  <div class="endpoint-header" onclick="tog('sc_like')"><span class="method-badge post">POST</span>/api/showcase/like</div>
+  <div class="endpoint-body" id="sc_like-b">
+    <div class="hint">Поставить / снять лайк. Передайте id в JSON-теле. Возвращает новое количество лайков и флаг liked.</div>
+    <div class="mb-2"><label class="form-label">ID айтема</label><input class="form-control" id="slid" placeholder="ID"></div>
+    <button class="btn btn-run btn-sm" onclick="req('sc_like','POST','/api/showcase/like',{id:v('slid')})">▶ Запустить</button>
+    <div id="sc_like-r" class="mt-2"></div>
+  </div>
+</div>
+
+<div id="sc_del" class="endpoint-card">
+  <div class="endpoint-header" onclick="tog('sc_del')"><span class="method-badge delete">DELETE</span>/api/showcase/{id}</div>
+  <div class="endpoint-body" id="sc_del-b">
+    <div class="hint">⚠️ Удаляет айтем и все связанные медиафайлы с диска. Необратимо!</div>
+    <div class="mb-2"><label class="form-label">ID айтема</label><input class="form-control" id="sdid" placeholder="ID"></div>
+    <button class="btn btn-danger btn-sm" onclick="req('sc_del','DELETE','/api/showcase/'+v('sdid'))">⚠ Удалить</button>
+    <div id="sc_del-r" class="mt-2"></div>
+  </div>
+</div>
+
+<!-- iOS КАТАЛОГ -->
+<h2>iOS Каталог</h2>
+<p class="section-desc">Структура: табы (main/photo/video) → секции → айтемы. Хранится в ios_catalog.json.</p>
+
+<div id="ios_cat" class="endpoint-card">
+  <div class="endpoint-header" onclick="tog('ios_cat')"><span class="method-badge get">GET</span>/api/ios/catalog</div>
+  <div class="endpoint-body" id="ios_cat-b">
+    <div class="hint">Admin-версия каталога (с локальными путями). Используется в портале для редактирования структуры.</div>
+    <button class="btn btn-run btn-sm" onclick="req('ios_cat','GET','/api/ios/catalog')">▶ Запустить</button>
+    <div id="ios_cat-r" class="mt-2"></div>
+  </div>
+</div>
+
+<div id="ios_auto" class="endpoint-card">
+  <div class="endpoint-header" onclick="tog('ios_auto')"><span class="method-badge post">POST</span>/api/ios/catalog/auto-populate</div>
+  <div class="endpoint-body" id="ios_auto-b">
+    <div class="hint">🔄 Пересобирает каталог автоматически из showcase.json по категориям айтемов. Запускайте после добавления нового контента.</div>
+    <button class="btn btn-run btn-sm" onclick="req('ios_auto','POST','/api/ios/catalog/auto-populate',{})">▶ Запустить авто-populate</button>
+    <div id="ios_auto-r" class="mt-2"></div>
+  </div>
+</div>
+
+<div id="ios_json" class="endpoint-card">
+  <div class="endpoint-header" onclick="tog('ios_json')"><span class="method-badge get">GET</span>/api/ios/catalog/export/json</div>
+  <div class="endpoint-body" id="ios_json-b">
+    <div class="hint">Скачивает catalog.json с локальными путями: <code>media/filename.jpg</code>. Используется вместе с ZIP: пути относительные, медиа рядом.</div>
+    <button class="btn btn-run btn-sm" onclick="dlAuth('/api/ios/catalog/export/json')">▶ Скачать JSON</button>
+    <div id="ios_json-r" class="mt-2"></div>
+  </div>
+</div>
+
+<div id="ios_zip" class="endpoint-card">
+  <div class="endpoint-header" onclick="tog('ios_zip')">
+    <span class="method-badge get">GET</span>/api/ios/catalog/export/zip
+    <span style="font-size:11px; background:#1a3b1e; color:#3fb950; padding:2px 6px; border-radius:3px;">★ для iOS бандла</span>
+  </div>
+  <div class="endpoint-body" id="ios_zip-b">
+    <div class="hint">
+      📦 <strong>ZIP-бандл для iOS.</strong> Содержимое:<br>
+      &nbsp;• <code>catalog.json</code> — структура с относительными путями<br>
+      &nbsp;• <code>media/</code> — все фото и видео<br><br>
+      iOS бандлит этот ZIP внутрь приложения (bundle resource) → работает без интернета.<br>
+      При обновлении: скачать новый ZIP → заменить → перезапустить.<br>
+      <strong>Медиа не скачиваются по одному — всё сразу в одном архиве.</strong>
+    </div>
+    <button class="btn btn-run btn-sm" onclick="dlAuth('/api/ios/catalog/export/zip')">▶ Скачать ZIP-бандл</button>
+    <div id="ios_zip-r" class="mt-2"></div>
+  </div>
+</div>
+
+<!-- КАТЕГОРИИ -->
+<h2>Категории</h2>
+<p class="section-desc">Теги для showcase айтемов, используются для группировки и auto-populate каталога.</p>
+
+<div id="cats" class="endpoint-card">
+  <div class="endpoint-header" onclick="tog('cats')"><span class="method-badge get">GET</span>/api/categories</div>
+  <div class="endpoint-body" id="cats-b">
+    <div class="hint">Список всех категорий. Тип: video, img2img или dual (разные JSON-файлы). Без параметра — все.</div>
+    <div class="mb-2"><label class="form-label">type</label>
+      <select class="form-select" id="ctype"><option value="">все</option><option>video</option><option>img2img</option><option>dual</option></select>
+    </div>
+    <button class="btn btn-run btn-sm" onclick="req('cats','GET','/api/categories'+(v('ctype')?'?type='+v('ctype'):''))">▶ Запустить</button>
+    <div id="cats-r" class="mt-2"></div>
+  </div>
+</div>
+
+<!-- АВТО-ГЕНЕРАЦИЯ -->
+<h2>Авто-генерация (Grok AI)</h2>
+<p class="section-desc">Grok генерирует промпты → рандомное фото из dataset/ (485 фото) → ComfyUI → showcase. 16M уникальных сценариев.</p>
+
+<div id="auto_st" class="endpoint-card">
+  <div class="endpoint-header" onclick="tog('auto_st')"><span class="method-badge get">GET</span>/api/auto/status</div>
+  <div class="endpoint-body" id="auto_st-b">
+    <div class="hint">Текущий статус пайплайна: running/stopped, кол-во созданных айтемов, текущий шаг, воркер URL.</div>
+    <button class="btn btn-run btn-sm" onclick="req('auto_st','GET','/api/auto/status')">▶ Запустить</button>
+    <div id="auto_st-r" class="mt-2"></div>
+  </div>
+</div>
+
+<div id="auto_go" class="endpoint-card">
+  <div class="endpoint-header" onclick="tog('auto_go')"><span class="method-badge post">POST</span>/api/auto/start</div>
+  <div class="endpoint-body" id="auto_go-b">
+    <div class="hint">Запускает авто-генерацию. Нужен запущенный воркер. Если оставить worker_url пустым — система найдёт воркер сама.</div>
+    <div class="mb-2"><label class="form-label">Worker URL (необязательно)</label><input class="form-control" id="aw" placeholder="http://ip:8188"></div>
+    <button class="btn btn-run btn-sm" onclick="req('auto_go','POST','/api/auto/start',v('aw')?{worker_url:v('aw')}:{})">▶ Запустить</button>
+    <div id="auto_go-r" class="mt-2"></div>
+  </div>
+</div>
+
+<div id="auto_stop" class="endpoint-card">
+  <div class="endpoint-header" onclick="tog('auto_stop')"><span class="method-badge post">POST</span>/api/auto/stop</div>
+  <div class="endpoint-body" id="auto_stop-b">
+    <div class="hint">Останавливает авто-генерацию после завершения текущего айтема.</div>
+    <button class="btn btn-run btn-sm" onclick="req('auto_stop','POST','/api/auto/stop',{})">▶ Остановить</button>
+    <div id="auto_stop-r" class="mt-2"></div>
+  </div>
+</div>
+
+<!-- ВОРКЕР -->
+<h2>Воркер (vast.ai GPU)</h2>
+<p class="section-desc">H200, ComfyUI + Flux 2 Dev FP8 + Wan 2.2 I2V 14B. Авто-выключение через 5 мин простоя.</p>
+
+<div id="worker" class="endpoint-card">
+  <div class="endpoint-header" onclick="tog('worker')"><span class="method-badge get">GET</span>/api/worker</div>
+  <div class="endpoint-body" id="worker-b">
+    <div class="hint">Статус воркера: running/stopped, IP, GPU, uptime, стоимость $/ч, idle таймер. Если воркер не запущен — статус "not running".</div>
+    <button class="btn btn-run btn-sm" onclick="req('worker','GET','/api/worker')">▶ Запустить</button>
+    <div id="worker-r" class="mt-2"></div>
+  </div>
+</div>
+
+<div id="worker_kill" class="endpoint-card">
+  <div class="endpoint-header" onclick="tog('worker_kill')"><span class="method-badge post">POST</span>/api/worker/destroy</div>
+  <div class="endpoint-body" id="worker_kill-b">
+    <div class="hint">⚠️ Мгновенно уничтожает инстанс на vast.ai. Биллинг прекращается. Несохранённые данные теряются.</div>
+    <button class="btn btn-danger btn-sm" onclick="req('worker_kill','POST','/api/worker/destroy',{})">⚠ Уничтожить воркер</button>
+    <div id="worker_kill-r" class="mt-2"></div>
+  </div>
+</div>
+
+<!-- ИНФО -->
+<h2>Инфо и дашборд</h2>
+<p class="section-desc">Метрики, версия, конфигурация.</p>
+
+<div id="dash" class="endpoint-card">
+  <div class="endpoint-header" onclick="tog('dash')"><span class="method-badge get">GET</span>/api/dashboard</div>
+  <div class="endpoint-body" id="dash-b">
+    <div class="hint">Метрики: среднее время генерации, средняя стоимость, количество айтемов по типам, данные для Chart.js графиков.</div>
+    <button class="btn btn-run btn-sm" onclick="req('dash','GET','/api/dashboard')">▶ Запустить</button>
+    <div id="dash-r" class="mt-2"></div>
+  </div>
+</div>
+
+<div id="ver" class="endpoint-card">
+  <div class="endpoint-header" onclick="tog('ver')"><span class="method-badge get">GET</span>/api/version</div>
+  <div class="endpoint-body" id="ver-b">
+    <div class="hint">Версия из файла VERSION + последние git-коммиты + список тегов релизов.</div>
+    <button class="btn btn-run btn-sm" onclick="req('ver','GET','/api/version')">▶ Запустить</button>
+    <div id="ver-r" class="mt-2"></div>
+  </div>
+</div>
+
+<div id="cfg" class="endpoint-card">
+  <div class="endpoint-header" onclick="tog('cfg')"><span class="method-badge get">GET</span>/api/debug/config</div>
+  <div class="endpoint-body" id="cfg-b">
+    <div class="hint">Конфигурация сервера: vast.ai параметры (GPU, лимиты, шаблон), пути, таймауты. API ключи скрыты.</div>
+    <button class="btn btn-run btn-sm" onclick="req('cfg','GET','/api/debug/config')">▶ Запустить</button>
+    <div id="cfg-r" class="mt-2"></div>
+  </div>
+</div>
+
+<div id="logs" class="endpoint-card">
+  <div class="endpoint-header" onclick="tog('logs')"><span class="method-badge get">GET</span>/api/debug/logs</div>
+  <div class="endpoint-body" id="logs-b">
+    <div class="hint">Последние логи сервера. Полезно для отладки генерации и ошибок воркера.</div>
+    <button class="btn btn-run btn-sm" onclick="req('logs','GET','/api/debug/logs')">▶ Запустить</button>
+    <div id="logs-r" class="mt-2"></div>
+  </div>
+</div>
+
+<div id="instances" class="endpoint-card">
+  <div class="endpoint-header" onclick="tog('instances')"><span class="method-badge get">GET</span>/api/debug/instances</div>
+  <div class="endpoint-body" id="instances-b">
+    <div class="hint">Все запущенные инстансы на vast.ai аккаунте: ID, IP, GPU, статус, стоимость в час, uptime.</div>
+    <button class="btn btn-run btn-sm" onclick="req('instances','GET','/api/debug/instances')">▶ Запустить</button>
+    <div id="instances-r" class="mt-2"></div>
+  </div>
+</div>
+
+<div id="offers" class="endpoint-card">
+  <div class="endpoint-header" onclick="tog('offers')"><span class="method-badge get">GET</span>/api/debug/offers</div>
+  <div class="endpoint-body" id="offers-b">
+    <div class="hint">Доступные GPU на рынке vast.ai (топ-50 по цене, фильтр по H200 и надёжности ≥97%). Показывает актуальные цены.</div>
+    <button class="btn btn-run btn-sm" onclick="req('offers','GET','/api/debug/offers')">▶ Запустить</button>
+    <div id="offers-r" class="mt-2"></div>
+  </div>
+</div>
+
+</div><!-- /main -->
+
+<script>
+let tok = localStorage.getItem('sb_tok') || '';
+updTok();
+
+function updTok() {
+  const el = document.getElementById('tokSt');
+  document.getElementById('tokInp').value = tok;
+  if (tok) { el.textContent='Авторизован ✓'; el.className='token-status token-ok'; }
+  else { el.textContent='Не авторизован'; el.className='token-status token-no'; }
+}
+function setTok() { tok=document.getElementById('tokInp').value.trim(); if(tok) localStorage.setItem('sb_tok',tok); updTok(); }
+function clrTok() { tok=''; localStorage.removeItem('sb_tok'); document.getElementById('tokInp').value=''; updTok(); }
+function v(id) { return document.getElementById(id).value; }
+function tog(id) { document.getElementById(id+'-b').classList.toggle('show'); }
+function go(id) { document.getElementById(id).scrollIntoView({behavior:'smooth',block:'start'}); document.getElementById(id+'-b').classList.add('show'); }
+
+function hdrs(body) {
+  const h = {};
+  if (body!==undefined) h['Content-Type']='application/json';
+  if (tok) h['Authorization']='Bearer '+tok;
+  return h;
+}
+
+function showR(key, status, data) {
+  const ok = status>=200 && status<300;
+  const txt = typeof data==='string' ? data : JSON.stringify(data,null,2);
+  document.getElementById(key+'-r').innerHTML=`
+    <div class="response-status ${ok?'status-ok':'status-err'}">
+      HTTP ${status||'ERR'} ${ok?'✓ OK':'✗ Ошибка'}
+      <button class="btn btn-outline-secondary copy-btn float-end" onclick="navigator.clipboard.writeText(document.getElementById('${key}-txt').textContent)">Копировать</button>
+    </div>
+    <div class="response-box" id="${key}-txt">${esc(txt)}</div>`;
+}
+
+function esc(s) { return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+
+async function req(key, method, url, body) {
+  const opts={method, headers:hdrs(body)};
+  if(body!==undefined) opts.body=JSON.stringify(body);
+  try {
+    const r=await fetch(url,opts);
+    let data; try{data=await r.json();}catch{data=await r.text();}
+    showR(key,r.status,data);
+  } catch(e) { showR(key,0,'Ошибка сети: '+e.message); }
+}
+
+async function doLogin() {
+  const r=await fetch('/api/login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({username:v('lu'),password:v('lp')})});
+  const data=await r.json();
+  showR('login',r.status,data);
+  if(data.token){tok=data.token;localStorage.setItem('sb_tok',tok);updTok();}
+}
+
+function scList() {
+  let url=`/api/showcase?page=${v('scp')}&per_page=${v('scpp')}`;
+  if(v('sct')) url+='&type='+v('sct');
+  if(v('scs')) url+='&sort='+v('scs');
+  req('sc_list','GET',url);
+}
+
+function dlAuth(url) {
+  const a=document.createElement('a');
+  a.href=tok ? url+(url.includes('?')?'&':'?')+'token='+tok : url;
+  a.target='_blank'; a.click();
+}
+</script>
+</body>
+</html>

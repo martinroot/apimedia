@@ -1,0 +1,33 @@
+{
+  "id": 881,
+  "title": "Cinematic fashion film.",
+  "model": "bytedance/seedance-2-5",
+  "model_name": "bytedance/seedance-2-5",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "cinema",
+    "fashion"
+  ],
+  "video_url": "https://apimedia.live/media/results/6bb2f5e13bf31156fe891cdee7470cdc/0.mp4",
+  "download_video": "https://apimedia.live/media/results/6bb2f5e13bf31156fe891cdee7470cdc/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/6bb2f5e13bf31156fe891cdee7470cdc/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/881.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/6bb2f5e13bf31156fe891cdee7470cdc/0_thumb.webp",
+  "script": "Cinematic fashion film. Use the woman from @image1 as the main character, keep her face, hairstyle and appearance exactly the same.\n\nScene: a dark abandoned industrial warehouse filled with thick orange smoke. Wet reflective concrete floor. Two large piles of burning wooden pallets on the left and right side of the frame, bright flames reflecting on the wet floor.\n\nAction: the frame starts empty, only fire and smoke. Then the woman slowly emerges from the smoke in the center and walks confidently straight toward the camera like on a runway. She wears a fitted black leather belted blazer mini dress and black leather thigh-high boots, long wavy dark hair moving slightly. Midway, a big bouquet of red roses wrapped in black paper is thrown into the frame from the right side, she catches it with one hand without stopping, holds it against her side and keeps walking. As she comes closer, the fire behind her erupts into a huge wall of flames with flying sparks and embers. She stops in a medium shot, looks into the camera and gives a slight confident smile.\n\nCamera: static frontal shot at first, then a slow smooth dolly in, ending in a medium close shot at waist level.\n\nStyle: photorealistic, cinematic, warm orange and amber lighting from the fire, strong rim light on her silhouette, glossy leather highlights, shallow depth of field, film grain, high detail, smooth natural motion.\n\nSound: crackling fire, heavy footsteps of heels on wet concrete, deep cinematic bass.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/881.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/881.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/881-img-0.webp",
+    "https://cdn.neuralbox.io/seedance/1512/969aa36124e71af869215b2415c33a30.jpg"
+  ],
+  "params": {
+    "input": {
+      "duration": "10",
+      "resolution": "720p"
+    },
+    "aspect_ratio": "9:16"
+  },
+  "created_at": "2026-09-30 14:48:15.525301Z",
+  "like_count": 189
+}

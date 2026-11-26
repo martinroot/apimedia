@@ -1,0 +1,22 @@
+{
+  "id": 369,
+  "title": "Lighthouse near rocks among waves are inside the suitcase.",
+  "model": "kling-2.6/text-to-video",
+  "model_name": "kling-2.6/text-to-video",
+  "media_type": "video",
+  "topics": [
+    "fantasy"
+  ],
+  "video_url": "https://apimedia.live/media/results/showcase_733c48c7a8f465b0/0.mp4",
+  "download_video": "https://apimedia.live/media/results/showcase_733c48c7a8f465b0/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/showcase_733c48c7a8f465b0/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/369.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/showcase_733c48c7a8f465b0/0_thumb.webp",
+  "script": "Lighthouse near rocks among waves are inside the suitcase. Lighthouse near the rock among waves and clouds, camera smoothly approaches the lighthouse. Miniature seagulls fly above the water, camera approaches the lighthouse, waves crash against miniature reefs",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/369.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/369.json",
+  "source_files": [],
+  "params": {},
+  "created_at": "2026-07-18 08:55:08.862082Z",
+  "like_count": 10
+}

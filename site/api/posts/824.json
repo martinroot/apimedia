@@ -1,0 +1,31 @@
+{
+  "id": 824,
+  "title": "Реалистичное плавное движение.",
+  "model": "hailuo/02-image-to-video-pro",
+  "model_name": "hailuo/02-image-to-video-pro",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "portrait"
+  ],
+  "video_url": "https://apimedia.live/media/results/af387be8ceaaf4071544fbba69870d1f/0.mp4",
+  "download_video": "https://apimedia.live/media/results/af387be8ceaaf4071544fbba69870d1f/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/af387be8ceaaf4071544fbba69870d1f/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/824.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/af387be8ceaaf4071544fbba69870d1f/0_thumb.webp",
+  "script": "Реалистичное плавное движение. Девушка слегка и естественно двигает головой и корпусом, её распущенные тёмные волосы мягко двигаются вместе с ней. Сначала она смотрит немного вниз, затем медленно поднимает взгляд и прямо смотрит в камеру. Естественное моргание и едва заметное дыхание. Спокойное, загадочное выражение лица. Камера неподвижна, движения медленные и кинематографичные. Сохранить лицо, черты лица и внешность абсолютно без изменений, без искажения лица и изменения личности. Тёмное атмосферное освещение, максимальная реалистичность.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/824.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/824.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/824-img-0.webp",
+    "https://cdn.neuralbox.io/images/150663/4c19c34ef30902b9bc83fefa54a2c0cf.jpeg"
+  ],
+  "params": {
+    "input": {
+      "duration": "6"
+    },
+    "aspect_ratio": "1:1"
+  },
+  "created_at": "2026-09-25 10:53:55.421181Z",
+  "like_count": 103
+}

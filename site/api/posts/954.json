@@ -1,0 +1,35 @@
+{
+  "id": 954,
+  "title": "Твой питомец — рыцарь",
+  "model": "bytedance/seedance-2-5",
+  "model_name": "bytedance/seedance-2-5",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "cinema",
+    "fantasy"
+  ],
+  "video_url": "https://apimedia.live/media/results/3e7ba12db6abbcdc864e993e05f10a0a/0.mp4",
+  "download_video": "https://apimedia.live/media/results/3e7ba12db6abbcdc864e993e05f10a0a/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/3e7ba12db6abbcdc864e993e05f10a0a/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/954.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/3e7ba12db6abbcdc864e993e05f10a0a/0_thumb.webp",
+  "script": "Cinematic medieval fantasy scene on a misty, windswept moorland with overcast grey sky and tall wet grass. Photorealistic, natural muted colors, shallow depth of field, soft diffused light, handheld documentary camera feel.\n\nMain character: the small subject from @image1 (a toddler or a pet), keeping their exact face, features, fur or hair color. They wear a tiny, perfectly fitted suit of polished silver plate armor with a cream cloth scarf around the neck, adapted to their body shape. They hold or lean against a huge long knight's sword, far too big for them, standing upright in front of them. A cream cape hangs behind them.\n\nShot 1: close-up on the small subject standing still. They are crying without tears: face scrunched up, lips pouting and trembling, eyes squeezed shut, cheeks completely dry, quiet sobbing with small shaking shoulders (if a pet - ears pinned back, sad whimpering expression, no tears). \n\nShot 2: a sudden strong gust of wind hits the small subject head-on. The cape whips violently behind them, hair or fur is blown back, grass bends low, they squint and sway slightly, struggling to stay on their feet while gripping the heavy sword, which tilts in the wind.\n\nShot 3: a tall adult knight, the person from @image2 with their exact face and appearance, walks into frame from the left against the wind. They wear dark battle-worn steel plate armor with a black fur-lined cloak flowing in the wind, hair blowing. They kneel down next to the small subject, shielding them from the wind with their body, and look at them with a warm, gentle smile.\n\nShot 4: the adult knight carefully takes the heavy sword from the small subject and in return hands them a soft cream plush bunny toy. The small subject stops crying, hugs the toy and leans against the knight.\n\nShot 5: wide shot, the camera slowly pulls back. The adult knight stands tall holding the sword planted in the ground, one hand resting protectively on the small subject, who stands pressed against their leg, hugging the plush bunny. Both look into the distance across the foggy field. Epic, heartwarming, protective mood.\n\nConsistent characters throughout, smooth natural motion, realistic armor reflections, no text, no subtitles.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/954.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/954.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/954-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/954-img-1.webp",
+    "https://cdn.neuralbox.io/seedance/1512/c362b62dbd10a644008fb6206110a7d7.jpg",
+    "https://cdn.neuralbox.io/seedance/1512/b0af0b1d079a51b60b8b66b4cc2c15fb.jpg"
+  ],
+  "params": {
+    "input": {
+      "duration": "15",
+      "resolution": "480p"
+    },
+    "aspect_ratio": "9:16"
+  },
+  "created_at": "2026-10-07 13:59:43.596075Z",
+  "like_count": 202
+}

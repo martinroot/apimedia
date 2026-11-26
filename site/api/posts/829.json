@@ -1,0 +1,38 @@
+{
+  "id": 829,
+  "title": "Beauty night routine",
+  "model": "bytedance/seedance-2-5",
+  "model_name": "bytedance/seedance-2-5",
+  "media_type": "video",
+  "topics": [
+    "fashion",
+    "ads"
+  ],
+  "video_url": "https://apimedia.live/media/results/bfa82e537fd5bf2f98356f39f977ae9d/0.mp4",
+  "download_video": "https://apimedia.live/media/results/bfa82e537fd5bf2f98356f39f977ae9d/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/bfa82e537fd5bf2f98356f39f977ae9d/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/829.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/bfa82e537fd5bf2f98356f39f977ae9d/0_thumb.webp",
+  "script": "ПРОМТ — BEAUTY NIGHT ROUTINE | 15 СЕКУНД\n\nФОРМАТ: 15 секунд, вертикальное видео 9:16.\n\nСТИЛЬ: реалистичный вечерний Beauty Lifestyle / skincare vlog в гостиничном номере. Уютный тёплый свет, эстетичная атмосфера, натуральная кожа, лёгкая аналоговая плёночная текстура. Видео должно ощущаться как настоящий личный beauty-влог, а не рекламная съёмка.\n\nКАМЕРА: динамичная ручная съёмка, преимущественно крупные и макро-планы. Быстрые естественные переходы, лёгкое движение камеры, реалистичный автофокус. Камера никогда не видна.\n\n0–3 СЕКУНДЫ — МАСЛО\n\nКрупный план открытой косметички на столике в гостиничном номере. В кадре видны только руки девушки.\n\nОна достаёт точно гидрофильное масло с первой фотографии — MIXIT Your Skin Mango Cleansing Oil, оранжевый флакон с белой помпой.\n\nДважды нажимает на помпу, выдавливая масло в ладонь.\n\nСлышен приятный ASMR-звук помпы.\n\nБыстрый переход на лицо — девушка наносит масло и мягко массирует кожу.\n\n3–7 СЕКУНД — СЫВОРОТКА\n\nОна быстро вытирает лицо салфеткой.\n\nДостаёт из косметички точно сыворотку со второй фотографии — MIXIT STOP ACNE Face Serum с зелёной пипеткой.\n\nОткрывает флакон, набирает сыворотку пипеткой и наносит несколько капель на лицо.\n\nМакро-план капель на коже.\n\nСлышны реалистичные ASMR-звуки открытия флакона, пипетки и нанесения сыворотки.\n\nОна быстро распределяет сыворотку пальцами.\n\n7–11 СЕКУНД — КРЕМ\n\nОна достаёт точно крем с третьей фотографии — MIXIT Vitamin C Face Cream, бежевый тюбик с зелёной крышкой.\n\nОткрывает крышку, выдавливает крем на руку и наносит его на лицо.\n\nКрупный план пальцев, мягко растирающих крем по коже.\n\nНатуральные ASMR-звуки.\n\n11–15 СЕКУНД — ФИНАЛ\n\nКамера плавно приближается к лицу.\n\nОчень крупный beauty close-up.\n\nКожа выглядит свежей, увлажнённой, гладкой и естественно сияющей. Реалистичная текстура кожи, без эффекта пластика или чрезмерной ретуши.\n\nДевушка смотрит в объектив, слегка улыбается и чётко говорит на русском:\n\n«Пошла я спать. Всем пока.»\n\nОна улыбается, и запись заканчивается.\n\nВАЖНО: все три продукта должны быть визуально идентичны загруженным фотографиям: форма, цвет упаковки, крышка, этикетка и название. Не менять дизайн упаковки и не добавлять другие косметические средства. @image1 @image2 @image3 @image4",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/829.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/829.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/829-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/829-img-1.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/829-img-2.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/829-img-3.webp",
+    "https://cdn.neuralbox.io/seedance/104646/706c9aa37125a4b924b2b0cf144e0a58.jpg",
+    "https://cdn.neuralbox.io/seedance/104646/495205b0c028cf958335b6cdb3f616b4.jpg",
+    "https://cdn.neuralbox.io/seedance/104646/4c2a5c7b131aaedee131e30e8bd02482.jpg",
+    "https://cdn.neuralbox.io/seedance/104646/0e4aa71dfc47daa65309d11aedae6615.jpg"
+  ],
+  "params": {
+    "input": {
+      "duration": "15",
+      "resolution": "480p"
+    },
+    "aspect_ratio": "9:16"
+  },
+  "created_at": "2026-09-26 10:39:04.178086Z",
+  "like_count": 21
+}

@@ -1,0 +1,17 @@
+Create a 60-second vertical 3D animated cartoon in a high-quality Disney-Pixar-inspired family animation style. Two adorable twin girls, Mia and Lia, live in a colorful magical bedroom.
+
+Mia has pink hair, big blue eyes, a pink bow, a beautiful pink dress, and white shoes. Lia has blue hair, big blue eyes, a blue bow, a beautiful blue dress, and white shoes. Keep their faces, hairstyles, clothes, and body proportions consistent throughout the entire video.
+
+**Scene 1:** The twins stand in front of a large magical mirror. Mia smiles and says in Russian: «Сегодня я буду самой послушной девочкой!» Lia laughs and replies: «А я буду самой озорной!» Suddenly, the mirror glows with pink and blue magical sparkles.
+
+**Scene 2:** Mia jumps and magically floats toward the ceiling. Lia looks surprised. When Lia laughs, Mia suddenly grows adorable bunny ears. The girls look at each other and burst into laughter. Colorful magical particles float around them.
+
+**Scene 3:** The twins hold hands and say a magical spell together. Two tiny miniature copies of the girls emerge from the mirror. The miniature twins stick out their tongues, jump on the bed, and dance hilariously. The original girls stare in amazement.
+
+**Scene 4:** Mia says in Russian: «Всё, больше никакой магии!» Lia smiles mischievously and snaps her fingers. A flash of blue light appears, and both girls magically transform into two fluffy kittens, one pink and one blue. The kittens look directly into the camera and meow together. End with a magical sparkle effect.
+
+**Visual style:** Beautiful cinematic 3D animation, adorable characters, expressive facial animations, soft lighting, vibrant pastel colors, smooth camera movements, magical atmosphere, detailed textures, funny reactions, polished professional cartoon quality.
+
+**Technical requirements:** Vertical 9:16 aspect ratio, 1080x1920 resolution, Russian children's voice acting, synchronized lip movements, cheerful magical background music, cute sound effects, consistent character design, smooth transitions, engaging first 2 seconds, surprising ending, suitable for TikTok, YouTube Shorts, and Instagram Reels.
+
+**Negative prompt:** blurry image, distorted faces, extra fingers, deformed bodies, inconsistent character appearance, changing clothes, flickering, poor animation, scary elements, low quality, unreadable text, unnatural movements.

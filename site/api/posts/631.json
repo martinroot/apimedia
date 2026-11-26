@@ -1,0 +1,33 @@
+{
+  "id": 631,
+  "title": "Кофе на набережной Парижа",
+  "model": "bytedance/seedance-2-5",
+  "model_name": "bytedance/seedance-2-5",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "fashion",
+    "portrait"
+  ],
+  "video_url": "https://apimedia.live/media/results/e7d83977a1f9a74578a7b72e56d8e9dd/0.mp4",
+  "download_video": "https://apimedia.live/media/results/e7d83977a1f9a74578a7b72e56d8e9dd/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/e7d83977a1f9a74578a7b72e56d8e9dd/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/631.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/e7d83977a1f9a74578a7b72e56d8e9dd/0_thumb.webp",
+  "script": "References:\n@Image1 — exact face, skin tone and body proportions throughout. Identity locked, no beautifying, no restyling of facial features. Realistic adult head-to-body ratio in every frame. Hair is blonde, loose and wind-tousled throughout. Outfit: an oversized brown structured blouse/jacket with puffed sleeves, worn loose, a beige mini skirt, beige suede cowboy-style boots (cossack boots) with a pointed toe and stacked heel, thin gold jewelry (small hoop earrings, delicate necklace, thin bracelet). A tan leather Hermès Birkin bag with a small charm sits beside her on the ledge — recognizable Birkin silhouette and hardware, no visible brand lettering or logo text rendered on it.\n\nCore scene\nOn a bright, breezy afternoon, the character from @Image1 sits perched on a stone ledge along a European river, elegant Haussmann-style buildings and the water visible behind her. She sits with one leg bent and tucked up on the ledge and the other leg hanging down relaxed over the edge, the beige suede cowboy boot clearly visible on the hanging leg — this exact leg position stays fixed throughout the entire clip. She holds a to-go coffee cup, hair blowing across her face in the wind. She's warm and playful, with a soft, easy happiness — she sips the coffee, a small quiet smile forming, then leans slightly toward the camera and blows a gentle air-kiss, lips lightly puckered, eyes soft with affection. No dialogue anywhere — the entire scene plays through her expression and body language only.\n\nGlobal setup / style\nPhotorealistic, warm natural sunlight, soft golden daylight with gentle highlights on skin and hair, candid editorial/street-style photography feel rather than cinematic drama. Slight natural film warmth in the color grade, true-to-life skin tones, background softly out of focus (shallow depth of field) so the stone buildings and glittering river read as a soft backdrop. Camera positioned at a slight low angle looking up at her, mostly static with only the faintest natural handheld drift, as if a friend is casually filming her on a phone from a few steps away. 9:16, no music, ambient outdoor sound only.\n\nTimeline\n0:00–0:02 — Medium shot from a slight low angle, she sits perched on the ledge with one leg bent and tucked up, the other hanging down relaxed with the beige suede cowboy boot in clear view, wind moving her hair across her face, holding the coffee cup near her chin, relaxed and sunlit, the Birkin bag resting beside her on the ledge.\n\n0:02–0:04 — She lifts the coffee cup and takes a small sip, a soft contented look in her eyes over the rim of the cup, leg position unchanged, one arm resting loosely near her tucked knee.\n\n0:04–0:06 — She lowers the cup slightly, a small quiet smile spreading, gaze warm and unhurried, hair catching the wind and light, legs still in the same fixed position.\n\n0:06–0:08 — She leans in toward the camera, upper body shifting slightly forward while her leg position stays the same, lips lightly pursed into a gentle air-kiss, one hand still holding the coffee, the other hand's fingers lightly grazing her jaw, eyes soft and affectionate.\n\n0:08–0:09 — She settles back into her original pose, legs still fixed in the same tucked/hanging position, still softly smiling, hair continuing to move gently in the breeze, gaze drifting warmly toward the camera.\n\nSound\nNatural location audio only:\n<gentle river breeze>\n<distant ambient city sound — faint traffic, faint voices>\n<a soft quiet breath/smile, no vocalized laughter>\n<soft exhaled kiss sound>\nNo music, no dialogue, no voiceover.\n\nPhysics/continuity lock\nHer leg position remains fixed for the entire clip — one leg bent and tucked up on the ledge, the other hanging down relaxed over the edge — no shifting, uncrossing or repositioning of the legs between shots. Her hands are anatomically correct throughout — five fingers per hand, natural grip on the coffee cup, no distortion. Head-to-body proportions stay realistic and human in every frame. Her appearance from @Image1 remains identical throughout: same face, hair color and texture, and the same outfit — including the beige suede cowboy boots — Birkin bag and accessories from start to finish, bag position unchanged beside her on the ledge. Wind-blown hair moves naturally and continuously, never resetting to a static position between shots. No duplicated character, no other people in frame, no visible logos or legible brand text, no teleportation or impossible perspective changes.\n\nStyle lock\nWarm, candid, sunlit European street-style aesthetic — soft genuine warmth and movement (wind, a quiet smile, the air-kiss) carried through natural light and soft editorial color grading, feeling like an effortless real moment caught on camera rather than a posed campaign shot.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/631.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/631.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/631-img-0.webp",
+    "https://cdn.neuralbox.io/seedance/1512/a2f5461808c493158cb0fb898302745f.jpg"
+  ],
+  "params": {
+    "input": {
+      "duration": "10",
+      "resolution": "480p"
+    },
+    "aspect_ratio": "9:16"
+  },
+  "created_at": "2026-08-30 21:34:42.656285Z",
+  "like_count": 118
+}

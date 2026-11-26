@@ -1,0 +1,74 @@
+Create a cinematic video with a seamless transformation from real life into a 3D video game world.
+
+REFERENCE IMAGES:
+@Image1 — Identity reference ONLY. Use the person’s exact face, hairstyle, skin tone, body proportions and clothing. NEVER display the original reference photo anywhere in the video.
+
+@Image2 — 3D video game environment reference. Recreate its graphics, streets, buildings, lighting and atmosphere.
+
+@Image3 — Game character reference. Preserve the exact appearance and clothing of the characters inside the car.
+
+0:00–0:03 — PLAYING AT HOME
+
+A realistic living room at night. The person from @Image1 sits on a couch, holding a game controller and actively playing a video game.
+
+IMPORTANT CAMERA POSITION: Film from behind the person’s shoulder, showing their back, hands holding the controller and the large television DIRECTLY IN FRONT OF THEM.
+
+The person faces the television throughout the entire scene. The TV is positioned against the wall opposite the couch, NEVER behind the person.
+
+The television displays the 3D game environment from @Image2.
+
+Suddenly, the TV begins glowing intensely.
+
+0:03–0:06 — SUCKED INTO THE GAME
+
+A powerful invisible force pulls the person forward off the couch, directly toward the television in front of them.
+
+The controller falls from their hands.
+
+Their body flies horizontally toward the glowing screen. The camera follows continuously from behind as they pass THROUGH the television.
+
+During the transition, their realistic appearance gradually transforms into a 3D video game character, preserving their exact recognizable face, hair and outfit.
+
+0:06–0:09 — INSIDE THE GAME
+
+The character falls onto an asphalt road in the game environment from @Image2.
+
+Everything now uses authentic 3D video game graphics: characters, buildings, vehicles, textures and lighting.
+
+The character stands up, confused, and looks around.
+
+A car suddenly approaches and brakes beside them.
+
+0:09–0:11 — FIRST DIALOGUE
+
+The car window rolls down. The driver from @Image3 looks at the main character and asks in Russian:
+
+“Ты кто такая?”
+
+The main character looks surprised.
+
+0:11–0:15 — FINAL PUNCHLINE
+
+Another passenger from @Image3 immediately recognizes the character and says in Russian:
+
+“Она 13 лет за нас играла! Садись, подвезём!”
+
+The passengers smile. The car door opens. The main character looks shocked, then smiles.
+
+End immediately after the door opens.
+
+STRICT REQUIREMENTS:
+
+* @Image1 is ONLY a character identity reference, never a visible photograph.
+* Never insert reference images as static frames, posters, backgrounds or objects.
+* The television must ALWAYS be directly IN FRONT of the seated character.
+* Camera starts behind the character, facing the television.
+* Maintain correct room geometry and spatial continuity.
+* The character physically flies FORWARD into the television.
+* One seamless transformation from photorealistic live action to stylized 3D game graphics.
+* All scenes after 0:06 must match @Image2 and @Image3.
+* Preserve the main character’s identity and clothing throughout.
+* Natural Russian dialogue with accurate lip synchronization.
+* Only the speaking character moves their lips.
+* Fast comedic pacing, dynamic camera movement.
+* No subtitles, no captions, no watermarks.

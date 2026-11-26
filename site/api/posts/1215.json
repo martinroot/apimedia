@@ -1,0 +1,35 @@
+{
+  "id": 1215,
+  "title": "Replace both women in completely with the people from the photos.",
+  "model": "higgsfield-genjutsu",
+  "model_name": "higgsfield-genjutsu",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "portrait"
+  ],
+  "video_url": "https://apimedia.live/media/results/5437fac0-db1b-4728-87d4-463d570a17e9/0.mp4",
+  "download_video": "https://apimedia.live/media/results/5437fac0-db1b-4728-87d4-463d570a17e9/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/5437fac0-db1b-4728-87d4-463d570a17e9/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1215.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/5437fac0-db1b-4728-87d4-463d570a17e9/0_thumb.webp",
+  "script": "Replace both women in @video1 completely with the people from the photos. Take everything from the photos: face, hairstyle, hair color, skin tone, body type, clothes, shoes and accessories. Nothing from the original women's appearance stays.\nPerson 1 = the person from @image1, she appears first, riding a small folding bicycle and holding a big plastic bottle of orange drink.\nPerson 2 = the person from @image2, she rides up later on a mountain bike with a front basket.\nKeep only the original village road, fences, houses, trees, sunset sky, both bicycles, the bottle, lighting, camera movement and all body movements from @video1 exactly. Each person keeps her own identity and outfit in every frame, never mix their faces.\n\n0-1 s: Person 1 rides a small burgundy folding bicycle along a village road at sunset, holding a big plastic bottle of orange drink in one hand, a fabric tote bag on her shoulder.\n1-2 s: she slows down near the camera, puts one foot on the ground and stops, bottle in hand.\n2-3 s: sits on the bicycle facing the camera, lifts the bottle to chest level and grabs the cap with the other hand.\n3-5 s: talks cheerfully to the camera while slowly twisting the cap, smiling.\n5-7 s: keeps twisting the cap, looks at the bottle, the drink starts to foam up inside.\n7-9 s: pulls the cap up, foam rises to the neck of the bottle, she holds it at arm's length and smiles.\n9-12 s: turns into profile on the bicycle, holds the foaming bottle in front of her, looks down the road and shouts excitedly with her mouth wide open.\n12-13 s: the camera pans to the right past a pine tree toward a green house with a red roof.\n13-15 s: the camera shows the empty village road with power poles, far away Person 2 rides a bicycle toward the camera.\n15-16 s: Person 2 comes closer, pedaling fast, mouth wide open, pointing one arm forward.\n16-17 s: Person 2 rides right up to the camera, screaming with excitement, reaching her arm forward toward Person 1.\n17-18 s: quick pan, Person 1 is seen from behind for a moment as Person 2 rides past.\n18-19 s: fast blurry motion, Person 2 grabs the bottle on the way, drink splashes onto the grass.\n19-20 s: Person 2 rides away holding the bottle, turns her head back with a surprised happy face.\n20-21 s: Person 2 rides away down the road and drinks from the bottle while pedaling.\n21-23 s: Person 2 rides further away from the camera, raises the bottle up in one hand like a trophy.\n\nRealistic, natural skin, consistent identity and outfit for each person in every frame, stable faces, no distortion of hands, fingers or bicycles, smooth motion, original phone-video quality.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1215.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1215.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1215-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1215-img-1.webp",
+    "https://cdn.neuralbox.io/images/1512/da1f550126966903088d3ce0ffee42f4.jpg",
+    "https://cdn.neuralbox.io/images/1512/597831e34273c004604c17a48cccb4b5.jpeg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1215-0.webp",
+    "https://cdn.neuralbox.io/videos/1512/8e67f5f60626d510c00a752995296b06.mp4"
+  ],
+  "params": {
+    "input": {
+      "video_url": "https://cdn.neuralbox.io/videos/1512/8e67f5f60626d510c00a752995296b06.mp4",
+      "resolution": "720p"
+    }
+  },
+  "created_at": "2026-11-02 15:05:10.33784Z",
+  "like_count": 309
+}

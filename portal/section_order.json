@@ -1,0 +1,22 @@
+{
+ "test_creo": {
+  "pin_to_top": {
+   "main": [
+    "trending",
+    "nba_fan_cam",
+    "hairstyle"
+   ],
+   "video": [
+    "try_on",
+    "nba_fan_cam"
+   ],
+   "img2img": [
+    "restoration"
+   ],
+   "dual": [
+    "hairstyle",
+    "try_on"
+   ]
+  }
+ }
+}

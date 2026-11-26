@@ -1,0 +1,120 @@
+References:
+@Image1 defines the main character's appearance, face, hairstyle, build and clothing. Do not use the image background, lighting or color grade — take only the character. The appearance from @Image1 stays identical in every frame: same facial features, same hair color and length, same outfit from start to finish.
+Core scene
+At night on an empty rural road, the character from @Image1 has stopped her car on the opposite side of the road and is standing beside its open driver's door. She is turned sideways relative to the filming camera, in clear profile, looking toward the dark roadside forest and drainage ditch.
+The entire event is filmed from the first-person POV of a man sitting in the driver's seat of another car, through his front windshield. He never leaves his vehicle. He holds a smartphone or films naturally from driver eye level through the windshield as he watches the scene ahead.
+A wild lion suddenly bursts out of the dark roadside ditch and forest toward the woman. Its initial aggression gradually turns into trust and tenderness.
+Everything happens in one continuous shaky amateur phone recording.
+Global setup
+Realistic amateur smartphone footage, vertical 9:16, found-footage authenticity. Slight natural handheld shake from a seated driver, subtle breathing movement, natural grain, mild motion blur, slight windshield reflections and imperfections. Nothing glossy, cinematic or staged.
+The filming camera is located inside the driver's cabin of the filming car, approximately at the driver's eye level, looking forward through the windshield.
+The dashboard may be barely visible along the very bottom edge of frame, reinforcing that the footage is filmed from inside a real car.
+The filming car is stopped or slowly creeping forward at walking speed.
+Approximately 15–25 meters ahead, slightly left of the filming car's forward axis, is the woman's car facing the opposite direction, as if it had stopped while travelling toward the filming vehicle.
+Its driver's door is open toward the road.
+The character from @Image1 stands immediately beside that open driver's door.
+She is not facing the camera and not showing her back directly to the camera. She stands in a natural side profile relative to the filming vehicle, her face and torso turned toward the roadside forest and ditch.
+Her attention is focused entirely on something in the darkness beside the road.
+Lighting comes only from the headlights of the two vehicles. The woman's car headlights illuminate part of the road ahead of her, while the filming car headlights illuminate her, the open door and the surrounding asphalt from the front-right.
+The woman and lion are strongly carved out by the overlapping headlight beams while the distant environment remains almost completely black.
+The road shoulder, ditch, bushes and first trees of the forest are only faintly visible near the edges of the illuminated area.
+One continuous take. No cuts.
+Exclude: subtitles, on-screen text, background music, cinematic artificial lighting, third-person camera angles, exterior camera shots, drone footage, hard cuts, body deformation, face deformation, duplicated limbs, malformed animal anatomy.
+Location map and spatial lock
+A dark two-lane rural asphalt road bordered by a shallow drainage ditch and dense forest.
+The spatial arrangement must remain consistent for the entire clip:
+Filming car: closest to camera because the camera is physically inside it. The POV comes from its driver's seat through the windshield.
+Woman's car: approximately 15–25 meters ahead, slightly left of center, stopped in the opposite lane and facing roughly toward the filming car.
+Woman: standing beside the open driver's door of her car.
+Woman's orientation: side profile to the filming camera, facing toward the forest/ditch on the roadside.
+Forest and drainage ditch: located on the side of the road she is looking toward.
+Lion entry point: the lion must emerge physically from this ditch and dark vegetation, never appearing spontaneously in the middle of the road.
+Interaction zone: the illuminated asphalt immediately beside the woman's open car door.
+The woman's car, filming car, road lanes, forest edge and open driver's door never change position during the scene.
+Timeline
+0:00–0:02 — observation and sudden emergence
+Driver POV through the windshield.
+Wide natural shot from inside the filming car.
+The lower edge of the windshield/dashboard may be faintly visible.
+Ahead, the woman's stopped car is visible with its driver's door open.
+The character from @Image1 stands directly beside the open door at full height, approximately 15–25 meters away.
+She is seen mostly in profile, quietly staring toward the dark forest and drainage ditch beside the road.
+For a brief moment nothing happens.
+Then a large adult wild lion suddenly scrambles upward out of the roadside ditch and bursts from the bushes, entering the headlight beam.
+It accelerates toward the woman with several heavy running strides and gives a low guttural growl.
+The camera jerks slightly downward and sideways from the driver's instinctive surprise, then immediately tries to hold the lion and woman in frame.
+0:02–0:05 — approach
+The filming car slowly creeps forward, creating a natural subtle push-in while the POV remains completely inside the cabin.
+The woman does not run.
+Still beside the open driver's door, she turns slightly more toward the lion and calmly lowers herself onto both knees on the asphalt.
+Her knees visibly make contact with the road.
+She slowly reaches both hands toward the approaching lion.
+The lion brakes its heavy body naturally as it reaches her.
+Its front paws shorten their steps, shoulders drop slightly, momentum visibly transfers through its torso.
+Its growl softens into a low rumbling sound.
+It stops immediately in front of her.
+0:05–0:08 — first contact
+The filming car has moved slightly closer, producing a naturally tighter composition through the windshield without any zoom or cut.
+The woman's profile, face and hands become easier to see.
+The character from @Image1 slowly places both hands against the lion's muzzle and cheeks.
+Real physical contact is clearly visible.
+Her fingers sink slightly into the fur.
+The lion remains cautious for a moment, breathing heavily.
+She gently leans forward and kisses the lion once on the nose.
+She then strokes its forehead and mane.
+The lion relaxes completely and pushes its muzzle into her palm.
+Its ears and facial muscles soften.
+0:08–0:12 — trust and embrace
+Without changing location, the lion slowly lowers its heavy body onto the asphalt beside her.
+Its front legs fold naturally first, followed by the rest of its body.
+It settles against the kneeling woman and rests its large head across her lap and upper torso.
+The character from @Image1 wraps both arms around the lion's neck and mane and holds it firmly but calmly.
+She leans her face against the animal.
+The mane and fur visibly compress beneath her arms.
+The lion remains fully relaxed.
+The camera stays inside the filming car and holds the moment through the windshield with faint natural handheld movement from the shocked driver.
+No dramatic camera move. No cut. No change of perspective.
+Sound
+Natural location audio only:
+<low guttural lion growl turning into a deep calm rumble>
+<quiet steady hum of the filming car engine>
+<quiet engine sound from the woman's car>
+<rustling bushes as the lion exits the ditch>
+<heavy paws hitting asphalt>
+<clothing movement>
+<knees and shoes against asphalt>
+The off-screen male driver quietly reacts in Russian, almost whispering:
+{Oh my God… easy, easy…}
+His voice comes naturally from immediately behind the camera, from inside the filming car.
+No music.
+Physics and continuity lock
+The camera remains physically inside the driver's cabin of the filming car for the entire video.
+Every frame is viewed through the same front windshield.
+Never transition to an exterior camera or third-person shot.
+The woman's car remains approximately ahead and slightly left throughout the shot.
+Its driver's door remains open.
+The character begins beside this open driver's door and never teleports away from it.
+Before the lion appears, the woman is clearly standing in profile and looking toward the forest and roadside ditch.
+The lion must originate from the physical darkness of the ditch/forest and run continuously into the illuminated road area.
+The lion is anatomically correct in every frame: four legs, one head, one tail, correct paws, jaw, muzzle, shoulders and body proportions.
+Lion movement has realistic animal weight and inertia: heavy acceleration from the ditch, visible momentum while running and believable braking as it approaches.
+The lion never jumps unnaturally or slides across the asphalt.
+The woman's appearance from @Image1 remains unchanged throughout the clip: identical face, hairstyle, hair length, hair color, body proportions and clothing.
+Light direction remains consistent with the headlights of the two cars.
+The surrounding forest remains deep black except for weak spill light on nearby bushes and the ditch.
+Contact must remain physically coherent: knees pressed against asphalt, hands touching real fur, fingers partially disappearing into the mane, fur compressing naturally during petting and hugging.
+No duplicated character.
+No duplicated lion.
+No extra people visible outside.
+No sudden changes in vehicle positions.
+No teleportation.
+No impossible perspective changes.
+Style lock
+Raw nighttime amateur smartphone video filmed by a driver from inside his own car through the windshield.
+One continuous real-time take.
+Cold car headlights as the only meaningful illumination.
+Subtle windshield reflections.
+Realistic skin, fabric, asphalt and lion fur.
+Natural handheld instability from a seated human operator.
+Documentary authenticity.
+The moment should feel like an unbelievable real incident accidentally captured by a frightened driver, not a staged film scene.

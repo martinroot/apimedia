@@ -1,0 +1,35 @@
+{
+  "id": 927,
+  "title": "Двое у ноутбука",
+  "model": "higgsfield-genjutsu",
+  "model_name": "higgsfield-genjutsu",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "fashion"
+  ],
+  "video_url": "https://apimedia.live/media/results/83238e7b-131d-453a-87b7-9dff84840c62/0.mp4",
+  "download_video": "https://apimedia.live/media/results/83238e7b-131d-453a-87b7-9dff84840c62/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/83238e7b-131d-453a-87b7-9dff84840c62/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/927.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/83238e7b-131d-453a-87b7-9dff84840c62/0_thumb.webp",
+  "script": "Поменяй людей на видео с фото. Человек у ноутбука - @image1, второй человек @image2. Телосложение, лицо, цвет волосы, одежду бери с референсов 1в1",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/927.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/927.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/927-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/927-img-1.webp",
+    "https://cdn.neuralbox.io/images/1512/0c045ef9d7b3518bebf0990cd8770e3a.jpg",
+    "https://cdn.neuralbox.io/images/1512/f3781c00b3f59b794a3872255091f0ab.jpg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/927-0.webp",
+    "https://cdn.neuralbox.io/videos/1512/ae92d5541f19256d1dfc59e85e350490.mp4"
+  ],
+  "params": {
+    "input": {
+      "video_url": "https://cdn.neuralbox.io/videos/1512/ae92d5541f19256d1dfc59e85e350490.mp4",
+      "resolution": "720p"
+    }
+  },
+  "created_at": "2026-10-05 12:51:53.96151Z",
+  "like_count": 201
+}

@@ -1,0 +1,33 @@
+{
+  "id": 1053,
+  "title": "Твоя машина взлетает, как Tesla",
+  "model": "higgsfield-genjutsu",
+  "model_name": "higgsfield-genjutsu",
+  "media_type": "video",
+  "topics": [
+    "cinema",
+    "fantasy"
+  ],
+  "video_url": "https://apimedia.live/media/results/4540ecd0-5021-4d7b-8c5c-067fabe455d3/0.mp4",
+  "download_video": "https://apimedia.live/media/results/4540ecd0-5021-4d7b-8c5c-067fabe455d3/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/4540ecd0-5021-4d7b-8c5c-067fabe455d3/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1053.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/4540ecd0-5021-4d7b-8c5c-067fabe455d3/0_thumb.webp",
+  "script": "Replace the flying tractor in @video1 with the car from @image1. The car must look exactly like @image1: same model, body shape, color, wheels, headlights and all details. Replace the tractor in every frame where it appears, so no part of the original tractor remains anywhere in the video. Keep the trajectory, speed, height, rotation and size in the frame exactly as the tractor had in @video1.\n\n0-1 sec: wide night shot of the street with parked cars and a lamppost on the right. The car from @image1 appears from the smoke on the right and lifts off the ground.\n\n1-2 sec: view from inside a car looking up over its roof. The car from @image1 flies right overhead through the night sky with smoke trailing behind it.\n\n2-4.5 sec: low angle with a dark vehicle silhouette in the foreground. The car from @image1 flies high in the sky above it with its headlights on, then moves away into the darkness.\n\n5-11.5 sec: the same wide night shot of the street as at the start. The car from @image1 flies out of the smoke on the right with its headlights on, crosses the sky in an arc from right to left and drops down out of the frame on the left.\n\n11.5 sec to the end: only smoke over the street, no car in the air.\n\nKeep the street, parked cars, lamppost, smoke, night lighting, colors, camera angles, camera movement and editing exactly as in @video1. The car must match the lighting of each shot, with realistic headlight glow, shadows and motion blur, and stay consistent from frame to frame with no flickering, warping or visible seams.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1053.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1053.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1053-img-0.webp",
+    "https://cdn.neuralbox.io/images/1512/351050de1fcd115488a74f0d6b01026e.jpg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1053-0.webp",
+    "https://cdn.neuralbox.io/videos/1512/bc27be18836cc586c9ed4dedd4146abd.mp4"
+  ],
+  "params": {
+    "input": {
+      "video_url": "https://cdn.neuralbox.io/videos/1512/bc27be18836cc586c9ed4dedd4146abd.mp4",
+      "resolution": "720p"
+    }
+  },
+  "created_at": "2026-10-16 15:15:19.857996Z",
+  "like_count": 306
+}

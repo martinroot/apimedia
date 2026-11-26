@@ -1,0 +1,35 @@
+{
+  "id": 1040,
+  "title": "Cinematic short drama in a luxurious old-style restaurant at night: dark wood, he…",
+  "model": "bytedance/seedance-2-5",
+  "model_name": "bytedance/seedance-2-5",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "cinema"
+  ],
+  "video_url": "https://apimedia.live/media/results/9de616352b1ff4966c83b92fe891f8bd/0.mp4",
+  "download_video": "https://apimedia.live/media/results/9de616352b1ff4966c83b92fe891f8bd/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/9de616352b1ff4966c83b92fe891f8bd/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1040.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/9de616352b1ff4966c83b92fe891f8bd/0_thumb.webp",
+  "script": "Cinematic short drama in a luxurious old-style restaurant at night: dark wood, heavy curtains, crystal chandeliers, warm candlelight on white tablecloths, shallow depth of field, soft golden bokeh, film look, realistic skin texture, subtle film grain.\n\nCharacters: the young woman is @image1 - keep her face, hair and appearance exactly as in the reference, she wears an elegant black double-breasted blazer with gold buttons, small earrings, a gold watch. The young man is @image2 - short dark hair with a fade, dark clothes. At the neighboring table sits an elderly couple: a gray-haired man in a dark suit and a white-haired woman in a cream blouse.\n\nShot 1 - wide shot across the restaurant through candles on the foreground table. The woman and the man sit at their table, he is turned away from her. Behind them the elderly couple: the old man gently pours wine for his wife and takes her hand, she smiles at him with love.\n\nShot 2 - slow push-in close-up on the woman's face. She silently watches the elderly couple, her eyes fill with tears, one tear rolls down her cheek, she blinks it away, her lips tremble slightly, a quiet bitter realization on her face.\n\nShot 3 - repeat of the wide shot: the elderly couple laughing softly together, warm and tender, while the young man at the front table stares down at his phone.\n\nShot 4 - over-the-shoulder shot from behind the young man: in the foreground his hands scrolling a bright phone screen, in soft focus the woman sits across from him, looks at him calmly and with disappointment, waits a moment.\n\nShot 5 - she quietly stands up, smooths her blazer and walks away from the table out of frame. The camera stays on the man, who keeps scrolling his phone and doesn't notice she is gone.\n\nMood: quiet, melancholic, emotional. No dialogue, no text on screen. Slow, smooth camera movement, natural acting, consistent faces of all characters across every shot.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1040.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1040.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1040-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1040-img-1.webp",
+    "https://cdn.neuralbox.io/seedance/1512/8c26b375b7802857332def94ad3c1dbc.jpg",
+    "https://cdn.neuralbox.io/seedance/1512/26687c3da533cc6c67ee189a64ac24c2.jpg"
+  ],
+  "params": {
+    "input": {
+      "duration": "10",
+      "resolution": "720p"
+    },
+    "aspect_ratio": "9:16",
+    "generate_audio": true
+  },
+  "created_at": "2026-10-14 13:38:47.65507Z",
+  "like_count": 179
+}

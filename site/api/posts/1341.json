@@ -1,0 +1,34 @@
+{
+  "id": 1341,
+  "title": "TASK: COMPLETE RAT REPLACEMENT — VIDEO-TO-VIDEO Replace BOTH rats in the original…",
+  "model": "higgsfield-genjutsu",
+  "model_name": "higgsfield-genjutsu",
+  "media_type": "video",
+  "topics": [
+    "animals"
+  ],
+  "video_url": "https://apimedia.live/media/results/cfe9e8a1-8679-4117-b58a-13c528e8d847/0.mp4",
+  "download_video": "https://apimedia.live/media/results/cfe9e8a1-8679-4117-b58a-13c528e8d847/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/cfe9e8a1-8679-4117-b58a-13c528e8d847/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1341.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/cfe9e8a1-8679-4117-b58a-13c528e8d847/0_thumb.webp",
+  "script": "TASK: COMPLETE RAT REPLACEMENT — VIDEO-TO-VIDEO\n\nReplace BOTH rats in the original 4-second video with the rat from @image1.\n\nUse @image1 as the ONLY visual identity reference for both rats. Transfer the exact fur color, fur patterns, body shape, proportions, head shape, ears, eyes, nose, whiskers, paws, tail and all distinctive physical features.\n\nBoth rats must look exactly like the animal in @image1, while remaining two separate animals.\n\nSECOND-BY-SECOND TIMELINE:\n\n00:00–00:01\nTwo rats stand upright on their hind legs in a narrow, dirty alley. The left rat makes small dancing movements, while the right rat moves more energetically, swinging its front paws and shifting sideways. Replace both rats completely with the appearance from @image1.\n\n00:01–00:02\nBoth rats continue dancing upright. The right rat bounces and moves its paws outward, while the left rat maintains smaller rhythmic movements. Preserve their original positions, body movements and timing.\n\n00:02–00:03\nThe left rat moves closer toward the camera and suddenly jumps upward, extending one front paw high into the air. The right rat continues dancing in the background. Reproduce the exact jump trajectory, paw extension and natural body movement.\n\n00:03–00:04\nBoth rats return to their upright dancing positions. The left rat moves its paws rhythmically, while the right rat shifts toward the wall and continues dancing. Preserve the original choreography until the final frame.\n\nSTRICT REPLACEMENT RULES:\n\n* Replace BOTH original rats completely, not just their faces.\n* Exact animal identity from @image1.\n* Preserve original dancing choreography frame by frame.\n* Keep the original body movements, jumping, paw gestures and tail movements.\n* Maintain realistic fur texture, anatomy and consistent appearance.\n* Do not retain the original rats’ fur colors or facial features.\n* Do not add clothing, accessories or human facial features.\n* Preserve the original alley, concrete floor, dirty walls, debris, lighting and camera movement.\n* No extra animals, no morphing, no flickering, no anatomy distortions.\n* Maintain the original vertical video format and 4-second duration.\n\nFINAL RESULT: A photorealistic, funny dancing-rat video with both original rats fully replaced by the animal from @image1. Identical choreography, camera movement, background and timing. Maximum visual fidelity to the reference photo.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1341.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1341.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1341-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1341-img-1.webp",
+    "https://cdn.neuralbox.io/images/1512/bd2216975d033e222e7a5a6f31046f31.jpeg",
+    "https://cdn.neuralbox.io/images/1512/c7594cfc3f820478cfed61efa99a8423.jpeg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1341-0.webp",
+    "https://cdn.neuralbox.io/videos/1512/d3a7cd5df2d722885821ff86074ffc57.mov"
+  ],
+  "params": {
+    "input": {
+      "video_url": "https://cdn.neuralbox.io/videos/1512/d3a7cd5df2d722885821ff86074ffc57.mov",
+      "resolution": "720p"
+    }
+  },
+  "created_at": "2026-11-12 17:27:10.24749Z",
+  "like_count": 130
+}

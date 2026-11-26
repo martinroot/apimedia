@@ -1,0 +1,34 @@
+{
+  "id": 852,
+  "title": "Сцена у барной стойки",
+  "model": "higgsfield-genjutsu",
+  "model_name": "higgsfield-genjutsu",
+  "media_type": "video",
+  "topics": [
+    "face"
+  ],
+  "video_url": "https://apimedia.live/media/results/ab71921f-7e07-42a4-9ed9-62d758222bba/0.mp4",
+  "download_video": "https://apimedia.live/media/results/ab71921f-7e07-42a4-9ed9-62d758222bba/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/ab71921f-7e07-42a4-9ed9-62d758222bba/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/852.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/ab71921f-7e07-42a4-9ed9-62d758222bba/0_thumb.webp",
+  "script": "Оставь видео как есть, поменяй только людей с приложенных фото. Прическу, одежду и лица, черты лица, телосложение бери точь в точь с каждого фото. Первое фото - первый человек на видео, второе - второй. Повтори все эмоции и движения людей с видео.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/852.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/852.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/852-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/852-img-1.webp",
+    "https://cdn.neuralbox.io/images/1512/af90431f838bb3db473ce9c8616edb9c.jpeg",
+    "https://cdn.neuralbox.io/images/1512/10d1c445685371658f94b76dc20454fa.jpg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/852-0.webp",
+    "https://cdn.neuralbox.io/videos/1512/fd75ba12d5001eefeed1712bd5e977a1.mp4"
+  ],
+  "params": {
+    "input": {
+      "video_url": "https://cdn.neuralbox.io/videos/1512/fd75ba12d5001eefeed1712bd5e977a1.mp4",
+      "resolution": "720p"
+    }
+  },
+  "created_at": "2026-09-27 19:51:00.733754Z",
+  "like_count": 440
+}

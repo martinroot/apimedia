@@ -1,0 +1,34 @@
+{
+  "id": 844,
+  "title": "Империя в Туле",
+  "model": "bytedance/seedance-2-5",
+  "model_name": "bytedance/seedance-2-5",
+  "media_type": "video",
+  "topics": [
+    "ads",
+    "fantasy"
+  ],
+  "video_url": "https://apimedia.live/media/results/8f558c5915944f6f603f3534db59fdd5/0.mp4",
+  "download_video": "https://apimedia.live/media/results/8f558c5915944f6f603f3534db59fdd5/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/8f558c5915944f6f603f3534db59fdd5/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/844.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/8f558c5915944f6f603f3534db59fdd5/0_thumb.webp",
+  "script": "Сделай ролик где @image1они едут в Тулу и начинают свою империю и приглашают всех игроков присоединиться к их фаме SOXERO SUPREME золотой и серый цвет",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/844.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/844.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/844-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/844-img-1.webp",
+    "https://cdn.neuralbox.io/seedance/163444/7377155dba1886888012573c87ade525.jpg",
+    "https://cdn.neuralbox.io/seedance/163444/95c1017910ce6af2310d8a31d960a3b7.jpg"
+  ],
+  "params": {
+    "input": {
+      "duration": "15",
+      "resolution": "480p"
+    },
+    "aspect_ratio": "16:9"
+  },
+  "created_at": "2026-09-27 03:39:07.765179Z",
+  "like_count": 32
+}

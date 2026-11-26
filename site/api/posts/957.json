@@ -1,0 +1,33 @@
+{
+  "id": 957,
+  "title": "Use the person from the reference image as the main character.",
+  "model": "bytedance/seedance-2-5",
+  "model_name": "bytedance/seedance-2-5",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "cinema",
+    "holiday"
+  ],
+  "video_url": "https://apimedia.live/media/results/9284d09fbad5c474ff0f6308eec2da49/0.mp4",
+  "download_video": "https://apimedia.live/media/results/9284d09fbad5c474ff0f6308eec2da49/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/9284d09fbad5c474ff0f6308eec2da49/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/957.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/9284d09fbad5c474ff0f6308eec2da49/0_thumb.webp",
+  "script": "Use the person from the reference image as the main character. The reference shows only the face and upper body - keep the face, facial features, hair color, hairstyle and the visible clothing exactly as in the reference. Do not change identity.\n\nWhen the camera reveals the full body, complete the outfit naturally in the same style and color palette as the visible clothing from the reference: matching loose trousers and clean white sneakers. The full look must feel like one coherent outfit.\n\nScene: night, open rooftop parking lot of a high-rise, light rain, wet glossy asphalt reflecting lights, blurred city skyline with glowing skyscrapers in the background. Cinematic, moody, dark tones, realistic iPhone-style footage.\n\nAction sequence:\n1. Close-up of the character's face, looking straight into the camera with a calm confident expression. Raindrops in the air, city lights softly blurred behind. The character gives a slow playful wink to the camera.\n2. The camera smoothly pulls back, continuous dolly-out movement. As the frame widens, the character turns their head and looks to the side, as if noticing something, then slowly turns back and looks straight into the camera again.\n3. The camera keeps pulling back until the character is visible in full body, standing in the center of the frame, feet shoulder-width apart. In one hand they hold a pistol pointed down, in the other a champagne bottle. Behind them, several luxury SUVs (white and black) drift with bright headlights and red taillights, tires smoking, water spraying from the wet asphalt.\n4. The camera stops. The character tosses the champagne bottle high into the air, raises the pistol and shoots it. The bottle bursts above them into a shower of golden sparkles and glitter that slowly falls down like confetti through the rain.\n5. The character lowers the arm and stands still, looking into the camera, glitter falling around them, cars glowing behind.\n\nCamera: starts as an eye-level close-up, smooth continuous pull-back to a wide full-body shot, then static. Slight handheld feel. Lighting: car headlights and city lights, strong reflections on wet ground, red and white light accents. No text on screen.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/957.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/957.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/957-img-0.webp",
+    "https://cdn.neuralbox.io/seedance/1512/58fabe77c0ae46e5ddb19318ca007581.jpg"
+  ],
+  "params": {
+    "input": {
+      "duration": "10",
+      "resolution": "720p"
+    },
+    "aspect_ratio": "9:16"
+  },
+  "created_at": "2026-10-07 14:58:01.926044Z",
+  "like_count": 192
+}

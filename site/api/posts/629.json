@@ -1,0 +1,33 @@
+{
+  "id": 629,
+  "title": "References: — exact face, hairstyle, skin tone and body proportions throughout.",
+  "model": "bytedance/seedance-2-5",
+  "model_name": "bytedance/seedance-2-5",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "animals",
+    "portrait"
+  ],
+  "video_url": "https://apimedia.live/media/results/c1aa897d265b047146083072807d8be8/0.mp4",
+  "download_video": "https://apimedia.live/media/results/c1aa897d265b047146083072807d8be8/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/c1aa897d265b047146083072807d8be8/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/629.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/c1aa897d265b047146083072807d8be8/0_thumb.webp",
+  "script": "References:\n@Image1 — exact face, hairstyle, skin tone and body proportions throughout. Identity locked, no beautifying, no restyling of facial features. Realistic adult head-to-body ratio, natural human proportions in every shot, especially when standing at full height. Outfit: a softly elvish-inspired dress — flowing light fabric in a muted pastel tone, subtle natural detailing (delicate embroidery, leaf-like or vine motifs at the neckline or sleeves), loose flowing sleeves, no armor or heavy ornamentation, barefoot or in simple soft sandals.\n\nCore scene\nAt gentle dawn in an open flower-dotted meadow, the character from @Image1 kneels among a small flock of sheep and goats grazing calmly around her. She looks down at wildflowers near her hands, then slowly lifts her gaze directly into the camera, calm and serene. She rises gracefully to her feet and walks away into the distance, the sheep and goats moving with her, until she becomes a small figure fading into the soft dawn haze. No dialogue anywhere — the entire scene plays through her expression, breath and quiet movement only.\n\nGlobal setup / style\nPhotorealistic, soft cinematic quality, gentle dawn light — pale pink, lavender and warm cream tones low on the horizon, soft diffused sunlight with no harsh shadows. Muted pastel color grade throughout — soft grass green, pale wildflower colors (white, pale yellow, dusty pink), nothing oversaturated or vivid. Shallow depth of field, fine natural film grain, calm and unhurried camera movement — mostly static or very slow drifting shots, no fast cuts, no dynamic camera moves. Light morning mist may soften the far background. 9:16, no music, ambient near-silence with only natural sound.\n\nTimeline\n0:00–0:03 — Wide-to-medium static shot, she kneels in the grass among the sheep and goats, looking down at wildflowers near her hands, gently touching a petal, calm and unhurried, animals grazing naturally around her.\n\n0:03–0:05 — She slowly lifts her head and gaze, turning to look directly into the camera — a calm, quiet, direct look, no sudden movement.\n\n0:05–0:08 — She rises to her feet in one slow, graceful motion, the dress settling naturally around her, sheep and goats shifting position slightly as she stands, unbothered by her movement.\n\n0:08–0:12 — Wide receding shot: she turns and begins walking away across the meadow, the flock moving loosely alongside and behind her, the camera holding still or drifting very slightly as she grows smaller, dawn haze softening her silhouette in the distance.\n\nSound\nNatural location audio only:\n<soft morning breeze through grass and flowers>\n<distant, occasional sheep and goat bleats>\n<faint birdsong>\n<quiet fabric movement as she stands and walks>\n<soft footsteps in grass>\nNo music, no dialogue, no voiceover.\n\nPhysics/continuity lock\nSheep and goats are anatomically correct throughout — correct number of legs, natural grazing and walking movement, no unnatural stillness or sliding. Her hands are anatomically correct when visible — five fingers per hand, no distortion. Head-to-body proportions stay realistic and human in every frame, particularly once she stands at full height — head never oversized relative to her body. Her appearance from @Image1 remains identical throughout: same face, hairstyle, skin tone, and the same elvish dress from start to finish. No duplicated character, no other people, no teleportation, no impossible perspective changes.\n\nStyle lock\nSoft, pastel, unhurried dawn fantasy realism — nothing dramatic, no sudden camera moves, no vivid saturation. The mood is quiet stillness moving gently into quiet departure, carried by natural light, soft color and calm animal movement rather than any spectacle.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/629.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/629.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/629-img-0.webp",
+    "https://cdn.neuralbox.io/seedance/1512/0ca1f366e8522e0e2141a494141beba5.jpg"
+  ],
+  "params": {
+    "input": {
+      "duration": "10",
+      "resolution": "480p"
+    },
+    "aspect_ratio": "9:16"
+  },
+  "created_at": "2026-08-30 21:34:28.518988Z",
+  "like_count": 67
+}

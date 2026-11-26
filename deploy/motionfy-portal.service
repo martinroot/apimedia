@@ -1,0 +1,14 @@
+[Unit]
+Description=Motionfy Portal (aiohttp :8899)
+After=network.target mysql.service
+
+[Service]
+User=claudeg
+WorkingDirectory=/home/claudeg/portal
+EnvironmentFile=/home/claudeg/portal/portal.env
+ExecStart=/home/claudeg/portal/.venv/bin/python /home/claudeg/portal/api.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

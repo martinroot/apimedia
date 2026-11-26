@@ -1,0 +1,23 @@
+{
+  "id": 341,
+  "title": "jellycat_oversea",
+  "model": "kling-2.6/text-to-video",
+  "model_name": "kling-2.6/text-to-video",
+  "media_type": "video",
+  "topics": [
+    "animals",
+    "humor"
+  ],
+  "video_url": "https://apimedia.live/media/results/showcase_583b3fb6cdd1b1fa/0.mp4",
+  "download_video": "https://apimedia.live/media/results/showcase_583b3fb6cdd1b1fa/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/showcase_583b3fb6cdd1b1fa/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/341.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/showcase_583b3fb6cdd1b1fa/0_thumb.webp",
+  "script": "jellycat_oversea",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/341.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/341.json",
+  "source_files": [],
+  "params": {},
+  "created_at": "2026-07-17 13:55:02.447818Z",
+  "like_count": 10
+}

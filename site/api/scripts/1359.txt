@@ -1,0 +1,51 @@
+Photorealistic architectural interior film: one continuous, cinematic drone flythrough of a compact modern apartment. Use the attached renders as strict references for layout, materials, furniture and colors. Do not redesign or add anything.
+
+TECHNICAL
+- 4K UHD 3840×2160, 16:9 (alt: 1080×1920, 9:16 for Reels)
+- 24 fps, 180° shutter, natural motion blur
+- Duration ~60 s: 5 scenes × ~12 s
+- Camera: indoor cinewhoop FPV drone on a gimbal, perfectly stabilized, zero shake
+- Height 1.2–1.5 m, gentle rises up to 1.8 m
+- Lens: 18 mm full-frame equivalent, rectilinear, no fisheye; verticals strictly vertical (two-point perspective)
+- f/5.6 deep focus, with brief rack focus on hero details
+- Speed slow and fluid, ~0.5 m/s, ease-in/ease-out on every turn
+- Look: path-traced global illumination, soft contact shadows, physically accurate reflections in glass, chrome and mirrors
+- Grade: warm cinematic, soft highlight roll-off, subtle film grain, Kodak 2383-style print look, natural saturation
+
+LIGHT: GOLDEN HOUR
+- Low sun ~10° above the horizon, 3000–3500 K, entering through the living room, kitchen and bedroom windows
+- Long raking sunbeams across the oak floor and walls; dappled leaf shadows from trees outside, gently moving
+- Visible volumetric light shafts with fine floating dust particles
+- Windowless hallway and bathroom lit by warm 2700 K fixtures; golden sunlight spills into the hallway from open rooms
+- Contrast of cool dusty-blue accents against warm amber light
+
+SHOT LIST
+1. HALLWAY (0–12 s)
+Slow push-in toward the front door: concrete-look door panel in a black frame, dusty-blue accent wall with pegboard key holder and wall intercom, clear acrylic console with blue storage boxes and a reed diffuser, blue velvet pouf, mirror wall doubling the space. Round flush ceiling lights softly fade on as the shot begins. The camera turns 180° and glides along the floor-to-ceiling off-white handleless wardrobe with long black vertical bar handles, past a flush hidden door, over warm oak plank flooring, toward the golden light at the end of the corridor.
+
+2. LIVING ROOM (12–24 s)
+The camera enters the living room as sunlight bursts into frame (gentle exposure adaptation). Slow arc left to right: chocolate-brown accent wall with a floating brown media console, wall-mounted TV with a dark abstract image, sunburst acoustic guitar and white ceramic table lamp. Then a long walnut desk under wall cabinets with frosted-glass fronts in thin white frames, a white egg-shaped swivel chair, a black mesh ergonomic chair, black and white task lamps and a studio microphone. Window with a linen Roman blind; navy window-seat cushion with terracotta and blue pillows; beige sofa; mint-green electric guitar on the wall. Brass cylinder spotlights on white ceiling tracks. Reflections slide across the bronze-tinted glass partition with thin dark bronze frames.
+
+3. BATHROOM (24–36 s)
+Seamless transition: the camera slips past the edge of the TV wall back into the hallway and glides through the flush hidden door into the bathroom. Warm beige micro-cement walls, white bathtub with a frameless glass screen and black bar handle, chrome thermostatic rain shower, black floating shelves with amber and dark bottles, white wall-hung two-drawer vanity, tall chrome faucet, rounded mirror with a warm LED halo backlight, matte black ladder towel radiator, wall-hung toilet with a matte black flush plate. Slow vertical crane up from the faucet to the rain shower head; a single water droplet falls in slow motion, catching the light.
+
+4. KITCHEN (36–48 s)
+Transition through the hallway into the kitchen via the door beside the fridge. Off-white handleless upper cabinets to the ceiling, taupe lower cabinets, open niches with a coffee machine, cups, spice jars and wooden cutting boards. Black induction hob, black built-in oven, stainless sink with a gooseneck tap, stainless fridge with a blue geometric Bauhaus-style poster. White dining table with dark legs, two navy upholstered chairs, a cappuccino with macarons. Window with a linen Roman blind and a slatted radiator cover, blossom branches in a vase, a retro coffee poster on the sill. Low tracking shot across the tabletop: steam rises from the cup, backlit by the sun. The camera drifts toward the window and flies into the sunbeam; the frame blooms into warm golden light.
+
+5. BEDROOM (48–60 s)
+Emerging from the light bloom into the bedroom: deep burgundy accent wall with classic wall moldings and an abstract painting; dusty-blue paneled wall with moldings, orange-and-blue abstract art and brass sconces with linen shades. Blue upholstered bed with white quilted bedding, a red velvet bed runner, blue and burgundy cushions, mahogany nightstands. Floor-to-ceiling white handleless wardrobe with bronze bar handles, bouclé stool, Persian-style rug, brass track spotlights. The window has a sheer curtain breathing in a light breeze and dusty-blue drapes; on the sill, a round vanity mirror and pampas grass in a pink glass vase. Slow dolly toward the window; the camera rises slightly and the frame dissolves into backlit golden-hour treetops with a soft sun flare. Fade out.
+
+CINEMATIC ENHANCEMENTS
+- Foreground parallax: the camera passes close to the pouf, chair backs and glass edges for depth
+- Micro-motion: dust in sunbeams, moving leaf shadows, coffee steam, a breathing sheer curtain, the water droplet
+- Reveal shots through mirrors and the tinted glass partition
+- Subtle warm lens flares when facing the sun, no heavy streaks
+- Light-bloom transitions between rooms with a slight speed ramp
+- Atmosphere: calm, cozy, premium, "home at sunset"
+
+AUDIO (if supported)
+Soft ambient piano, distant birdsong, quiet room tone, gentle whoosh on transitions.
+
+AVOID
+People, pets, text overlays, logos or readable brand names, warping or morphing furniture, materials or colors changing between frames, flickering light, fisheye distortion, tilted verticals, camera jitter, abrupt cuts, oversaturated orange, blown-out windows, plastic CGI look.
+@image1 @image2 @image3 @image4 @image5 @image6 @image7 @image8 @image9 @image10 @image11 @image12 @image13 @image14 @image15 @image16 @image17 @image18 @image19

@@ -1,0 +1,941 @@
+{
+  "topic": "ads",
+  "name": "ads",
+  "count": 26,
+  "url": "https://apimedia.live/portfolio/api/sections/ads.json",
+  "items": [
+    {
+      "id": 958,
+      "title": "Товар вместо купюры",
+      "model": "higgsfield-genjutsu",
+      "model_name": "higgsfield-genjutsu",
+      "media_type": "video",
+      "topics": [
+        "face",
+        "portrait",
+        "ads"
+      ],
+      "video_url": "https://apimedia.live/media/results/6396ef53-a10e-459f-8883-ca69b3f1de42/0.mp4",
+      "download_video": "https://apimedia.live/media/results/6396ef53-a10e-459f-8883-ca69b3f1de42/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/6396ef53-a10e-459f-8883-ca69b3f1de42/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/958.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/6396ef53-a10e-459f-8883-ca69b3f1de42/0_thumb.webp",
+      "script": "IMPORTANT: The green 100 euro banknote must be completely removed from every frame. There is no money, no banknote, no paper, no green bill anywhere in the video. In its place, the first-person hand holds the object from the second image, reproduced exactly as it appears there: same shape, colors, materials, details, logos and proportions, scaled realistically so it fits naturally in a hand.\n\nThe hand in a grey sleeve holds the object from the second image out toward the person with the same grip and the same movement as the original, waving it slightly like bait. The object is clearly visible in the lower part of the frame in every shot and never turns back into a banknote.\n\nReplace the man with the person from the first image. Take everything from the first image: the full face, facial features, skin tone, hairstyle and hair color, and the complete outfit with its colors and shoes. Stable identity in every frame, no drift. The person performs exactly the same motion as the original: playful dance, finger guns, beckoning \"come here\" gestures, swaying, small steps toward the camera, wide happy grin.\n\nKeep the rest unchanged: night, empty asphalt parking lot, dark grass and bushes behind, distant streetlights, harsh phone flash lighting, long shadow on the asphalt, handheld POV smartphone footage with natural shake. Realistic, consistent lighting on the face, clothes and the object from the second image.",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/958.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/958.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/958-img-0.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/958-img-1.webp",
+        "https://cdn.neuralbox.io/images/1512/c863e779ac5cb51584ee7a1ee48cd774.jpg",
+        "https://cdn.neuralbox.io/images/1512/564cf45aa03df88a8db66aea576fe42c.jpg",
+        "https://cdn.neuralbox.io/gallery/refthumbs/958-0.webp",
+        "https://cdn.neuralbox.io/videos/1512/16c60229955898660e42ad77370f6a9e.mp4"
+      ],
+      "params": {
+        "input": {
+          "video_url": "https://cdn.neuralbox.io/videos/1512/16c60229955898660e42ad77370f6a9e.mp4",
+          "resolution": "720p"
+        }
+      },
+      "created_at": "2026-10-07 15:00:18.922048Z",
+      "like_count": 377
+    },
+    {
+      "id": 1038,
+      "title": "Окно напротив",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "face",
+        "ads",
+        "humor"
+      ],
+      "video_url": "https://apimedia.live/media/results/8254951ce5f8937039a8a090fcbcd4af/0.mp4",
+      "download_video": "https://apimedia.live/media/results/8254951ce5f8937039a8a090fcbcd4af/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/8254951ce5f8937039a8a090fcbcd4af/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/1038.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/8254951ce5f8937039a8a090fcbcd4af/0_thumb.webp",
+      "script": "Handheld telephoto shot filmed from an apartment window in the building across the street, voyeur style, like a neighbor secretly filming. The camera is positioned slightly higher and off to the side, so the window is seen at an oblique diagonal angle, about three-quarter view, not straight-on. The window frame lines converge in perspective, the side wall of the window opening is visible on one side, the room inside is seen at an angle. Evening, blue hour, a typical panel apartment building facade with white plastic window frames, cool blue tones outside, a few windows glowing warm.\n\nThe camera slowly zooms in on one warmly lit window on a middle floor until the window fills most of the frame, keeping the same diagonal angle throughout. Slight handshake, small focus breathing, faint reflections on the glass, the window frame visible around the edges.\n\nInside a small cozy room with warm light: the person from @image1 sits at a small table by the window, turned toward the window, holding the item from @image2 and enjoying it with closed eyes and pure blissful pleasure, interacting with it in the natural way this item is meant to be used, slowly savoring the moment. The table is clean, only the item from @image2 is in focus.\n\nBehind them in the background, comedic detail: a man sits tied to a chair with a rope, a strip of grey duct tape over his mouth, staring at the item from @image2 with sad envious eyes, motionless. Funny, absurd, not scary.\n\nSuddenly the person from @image1 opens their eyes and notices they are being filmed. They turn their head and stare directly into the camera with a cold, suspicious expression. A short pause, then they put the item down on the table, stand up, walk to the window and sharply pull a grey curtain closed right in front of the camera. Final shot: the closed curtain filling the window at the same diagonal angle, still swaying slightly.\n\nSound: throughout the entire video, the off-screen people filming are laughing close to the microphone, muffled giggles and snickering they try to hold back, getting louder and bursting into loud laughter when the person stares into the camera and closes the curtain. Quiet evening city ambience in the background. No music, no dialogue from the people in the room.\n\nRealistic, cinematic, natural iPhone telephoto look, soft film grain, comedic tone. Preserve the face, gender and appearance of the person from @image1 and the exact look and design of the item from @image2. No text, no captions, no subtitles, no logos, no watermarks, no lettering anywhere in the frame.",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/1038.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/1038.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/1038-img-0.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/1038-img-1.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/1038-img-2.webp",
+        "https://cdn.neuralbox.io/seedance/1512/b934feac12b8bf8876b57e19555bef0d.jpg",
+        "https://cdn.neuralbox.io/seedance/1512/1e3010e1d2fb00b8863fcb8e98ff2d80.jpg",
+        "https://cdn.neuralbox.io/seedance/1512/f607b2db3acae16098fccfa63790808f.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": "10",
+          "resolution": "720p"
+        },
+        "aspect_ratio": "9:16",
+        "generate_audio": true
+      },
+      "created_at": "2026-10-14 11:26:18.745649Z",
+      "like_count": 337
+    },
+    {
+      "id": 1048,
+      "title": "Купидон промахнулся",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "face",
+        "cinema",
+        "fashion",
+        "ads",
+        "fantasy"
+      ],
+      "video_url": "https://apimedia.live/media/results/rwb_4d5cd4dd66b379c4086ae999/0.mp4",
+      "download_video": "https://apimedia.live/media/results/rwb_4d5cd4dd66b379c4086ae999/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/rwb_4d5cd4dd66b379c4086ae999/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/1048.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/rwb_4d5cd4dd66b379c4086ae999/0_thumb.webp",
+      "script": "Кинематографичный рекламный ролик в стиле fashion-фильма, осенний Париж, тёплая плёночная цветокоррекция, мягкий пасмурный свет, малая глубина резкости, плавные склейки между планами. Без диалогов и текста на экране.\n\nПерсонажи:\nКупидон (без референса, генерируется): молодой привлекательный парень с растрёпанными серебристо-седыми волосами и заострёнными эльфийскими ушами, за спиной небольшие белые пернатые крылья. Обнажённый торс, белый драпированный хитон через одно плечо, короткий, до середины бедра, на поясе золотой ремень с пряжкой. На плечах и запястьях золотые браслеты и кожаные наручи, на ногах высокие коричневые сандалии-гладиаторы со шнуровкой до колена. В руках большой деревянный лук с золотыми деталями. Выражение лица дерзкое, самоуверенное.\nДевушка - строго внешность и образ с @image1.\nНаряд на манекене - строго с @image2.\n\nПлан 1: Купидон сидит на каменном парапете балкона у колонны старинного парижского здания, внизу видны крыши и осенние деревья. Он натягивает тетиву и целится вниз, на улицу.\nПлан 2: Вид из-за плеча Купидона: седые волосы и лук в расфокусе на переднем плане, внизу на тротуаре парижской улицы с жёлтыми деревьями идёт девушка с @image1.\nПлан 3: Девушка с @image1 идёт по осеннему парижскому тротуару мимо витрин бутиков, на асфальте опавшие листья. Она замедляет шаг и задумчиво касается рукой груди.\nПлан 4: Купидон крупнее, прищуривается и отпускает тетиву, стрела срывается с лука.\nПлан 5: Высокий мужчина с длинными тёмными волосами в чёрном пальто стоит спиной к витрине бутика. Стрела с белым оперением летит прямо ему в грудь. В последний момент он лениво, не глядя, отмахивается от неё тыльной стороной ладони, как от надоедливой мухи. От удара о ладонь вспыхивают золотые искры, стрела резко разворачивается и отлетает в сторону витрины за его спиной.\nПлан 6: Мужчина делает шаг в сторону и уходит из кадра, за ним открывается витрина бутика с деревянными панелями, в ней манекен в наряде с @image2. Отбитая стрела влетает прямо в платье на манекене, вокруг вспыхивают и медленно оседают золотые блёстки.\nПлан 7: Крупный план лица девушки с @image1: широко распахнутые глаза, приоткрытый рот, рука прижата к сердцу - любовь с первого взгляда к платью в витрине.\nПлан 8: Девушка с @image1 выходит из латунной вращающейся двери бутика уже в наряде с @image2, в руке светлый пакет с покупкой. Она счастливо улыбается и легко кружится, юбка развевается.\nПлан 9: Купидон снова на парапете, опускает лук и довольно, слегка самодовольно пожимает плечами.",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/1048.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/1048.json",
+      "source_files": [],
+      "params": {
+        "input": {
+          "duration": "15",
+          "resolution": "720p"
+        },
+        "resolution": "720p",
+        "aspect_ratio": "9:16",
+        "generate_audio": true
+      },
+      "created_at": "2026-10-15 20:17:12.815003Z",
+      "like_count": 300
+    },
+    {
+      "id": 1056,
+      "title": "Трюк на трассе-петле",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "ads"
+      ],
+      "video_url": "https://apimedia.live/media/results/be789a20b167578dd4e5281e1569ee71/0.mp4",
+      "download_video": "https://apimedia.live/media/results/be789a20b167578dd4e5281e1569ee71/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/be789a20b167578dd4e5281e1569ee71/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/1056.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/be789a20b167578dd4e5281e1569ee71/0_thumb.webp",
+      "script": "TRACK POSITION AND GEOMETRY: A gigantic C-shaped stunt track is positioned entirely on the RIGHT SIDE of the frame. The track must clearly look like a huge open letter C from the side. The curved structure occupies the right side of the composition, while the LEFT SIDE is mostly empty open space reserved for the airborne stunt and landing. The lower end of the C begins near ground level on the right side. The track curves upward into a massive vertical arc and bends LEFTWARD at the top. The upper launch edge points toward the LEFT SIDE of the frame.\n\nThe product from @image1 starts at the LOWER RIGHT section of the track. It accelerates extremely fast along the inner surface of the C-shaped track: LOWER RIGHT → UPWARD → VERTICAL SECTION → UPPER RIGHT. At the top, the product from @image1 launches OFF THE TRACK TOWARD THE LEFT.\n\nImmediately after leaving the ramp, the product performs EXACTLY ONE complete 360-degree BACKFLIP in mid-air. The rotation is end-over-end around the horizontal axis: 0° → 90° → upside down at 180° → 270° → exactly 360°. During the airborne 360-degree backflip, powerful white-blue smoke and dense vapor trails blast from underneath the product, creating a dramatic thick plume beneath it. The smoke follows the product naturally throughout the rotation, with realistic turbulence and volume, while keeping the product clearly visible. The product continues traveling LEFTWARD through the air while completing the backflip.\n\nAfter exactly one rotation, the product stops rotating, becomes upright and descends naturally under gravity. It lands cleanly on the FLAT GROUND TO THE LEFT OF THE C-SHAPED TRACK. The product keeps the exact design, shape, color and details from @image1 throughout the entire shot.\n\nCAMERA: Wide side-profile view. The gigantic C-shaped track always remains on the RIGHT SIDE of the composition. The left side remains open so the viewer can clearly see the entire launch, 360° backflip trajectory and landing. The camera follows the product slightly upward and leftward during the jump, then downward toward the landing.\n\nDo NOT mirror the composition. Do NOT place the ramp on the left. Do NOT launch the product toward the right. Do NOT make the product return onto the ramp.\n\nOne continuous shot. Photorealistic live-action nighttime engineering test. Pitch-black background, industrial steel structure, grey track, illuminated red/pink track edges, dramatic test lighting and realistic smoke.",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/1056.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/1056.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/1056-img-0.webp",
+        "https://cdn.neuralbox.io/seedance/1512/38076bdf3b9f473041658fad5829ccb8.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": "9",
+          "resolution": "720p"
+        },
+        "aspect_ratio": "9:16",
+        "generate_audio": true
+      },
+      "created_at": "2026-10-17 12:15:36.583061Z",
+      "like_count": 259
+    },
+    {
+      "id": 1037,
+      "title": "Окно напротив · 2",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "face",
+        "ads",
+        "humor"
+      ],
+      "video_url": "https://apimedia.live/media/results/c6c6e4fbb6c9e54e49a4277cb3f5b7f1/0.mp4",
+      "download_video": "https://apimedia.live/media/results/c6c6e4fbb6c9e54e49a4277cb3f5b7f1/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/c6c6e4fbb6c9e54e49a4277cb3f5b7f1/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/1037.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/c6c6e4fbb6c9e54e49a4277cb3f5b7f1/0_thumb.webp",
+      "script": "Handheld telephoto shot filmed from an apartment window in the building across the street, voyeur style, like a neighbor secretly filming. Evening, blue hour, a typical panel apartment building facade with white plastic window frames, cool blue tones outside, a few windows glowing warm.\n\nThe camera slowly zooms in on one warmly lit window on a middle floor until the window fills the frame. Slight handshake, small focus breathing, faint reflections on the glass, the window frame visible around the edges.\n\nInside a small cozy room with warm light: the person from @image1 sits at a small table by the window, facing the camera, holding the item from @image3 and enjoying it with closed eyes and pure blissful pleasure, interacting with it in the natural way this item is meant to be used, slowly savoring the moment. The table is clean, only the item from @image3 is in focus.\n\nBehind them in the background, comedic detail: a man sits tied to a chair with a rope, a strip of grey duct tape over his mouth, staring at the item from @image3 with sad envious eyes, motionless. Funny, absurd, not scary.\n\nSuddenly the person from @image1 opens their eyes and notices they are being filmed. They freeze and stare directly into the camera with a cold, suspicious expression. A short pause, then they put the item down on the table, stand up, walk to the window and sharply pull a grey curtain closed right in front of the camera. Final shot: the closed curtain filling the window, still swaying slightly.\n\nRealistic, cinematic, natural iPhone telephoto look, soft film grain, comedic tone. Preserve the face, gender and appearance of the person from @image1 and the exact look and design of the item from @image3. No text, no captions, no subtitles, no logos, no watermarks, no lettering anywhere in the frame.\n@image2",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/1037.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/1037.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/1037-img-0.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/1037-img-1.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/1037-img-2.webp",
+        "https://cdn.neuralbox.io/seedance/1512/dc2258d23ab19ab8aaba150c00bda287.jpg",
+        "https://cdn.neuralbox.io/seedance/1512/0a688aba2a3cd7ac2cf51cfa702fbca1.jpg",
+        "https://cdn.neuralbox.io/seedance/1512/ff811d127e8fc06729d20d77641fed72.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": "10",
+          "resolution": "720p"
+        },
+        "aspect_ratio": "9:16",
+        "generate_audio": true
+      },
+      "created_at": "2026-10-14 11:11:30.958763Z",
+      "like_count": 248
+    },
+    {
+      "id": 1003,
+      "title": "Арест в пригороде",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "face",
+        "cinema",
+        "fashion",
+        "ads"
+      ],
+      "video_url": "https://apimedia.live/media/results/d3247daf4149bc71f15f8c4fdcb78dcc/0.mp4",
+      "download_video": "https://apimedia.live/media/results/d3247daf4149bc71f15f8c4fdcb78dcc/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/d3247daf4149bc71f15f8c4fdcb78dcc/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/1003.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/d3247daf4149bc71f15f8c4fdcb78dcc/0_thumb.webp",
+      "script": "The main character's face and hair are taken from @image1, keep the facial features and hairstyle exactly the same. The outfit is taken from @image2, keep the clothing identical.\n\nNight scene in a quiet American suburb. The character walks out of a house with a lit porch, down a concrete path toward the camera. Two uniformed police officers in dark navy uniforms walk on both sides, holding the character by the arms like an arrested suspect. The character's hands are behind the back, as if handcuffed. The officers look serious and focused.\n\nHandheld smartphone footage, slight natural shake. At first the camera moves backward in front of them, filming from the front at chest height as they walk toward it. Then the camera smoothly arcs to the left and ends up in a close side-angle shot, showing the character's face and shoulders from a three-quarter side view, with one officer visible behind the shoulder.\n\nIn the side shot, the character turns the head toward the camera, looks straight into the lens with a calm confident smirk and slowly winks, acting like a cool, unbothered criminal.\n\nBackground: police cars parked on the street with flashing red and blue lights reflecting on faces and clothes, dark sky, street lamps, neighboring houses. Realistic cinematic look, natural night lighting, warm porch light at the start, red and blue police light at the end. Photorealistic, no text, no subtitles.",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/1003.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/1003.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/1003-img-0.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/1003-img-1.webp",
+        "https://cdn.neuralbox.io/seedance/1512/005881524ed102698977817e633ce68c.jpg",
+        "https://cdn.neuralbox.io/seedance/1512/dfcf55f11191c6ed836300ab5c8e9105.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": "10",
+          "resolution": "720p"
+        },
+        "aspect_ratio": "9:16"
+      },
+      "created_at": "2026-10-12 15:54:09.263617Z",
+      "like_count": 242
+    },
+    {
+      "id": 1036,
+      "title": "Окно напротив · 3",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "face",
+        "cinema",
+        "ads",
+        "humor"
+      ],
+      "video_url": "https://apimedia.live/media/results/1fad2d560fe16c3df54e9518135f739c/0.mp4",
+      "download_video": "https://apimedia.live/media/results/1fad2d560fe16c3df54e9518135f739c/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/1fad2d560fe16c3df54e9518135f739c/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/1036.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/1fad2d560fe16c3df54e9518135f739c/0_thumb.webp",
+      "script": "Handheld telephoto shot filmed from an apartment window in the building across the street, voyeur style, like a neighbor secretly filming. Blue hour, early evening, cool blue sky, modern residential building facade with rows of windows, a few of them glowing warm.\n\nThe camera slowly zooms in on one warmly lit window on a middle floor until the window fills the frame. Slight handshake, small focus breathing, faint reflections on the glass, dark window frame visible around the edges.\n\nInside the room: the person from @image1 sits at a small table by the window, a desk lamp glowing warmly on the left, a sheer white curtain on the right. Warm cozy tungsten light inside, deep blue tones outside. On the table are plain white product boxes. The person carefully opens a box and takes out the device from @image2, turns it in their hands, examining it from different sides with genuine interest.\n\nSuddenly the person notices they are being filmed. They slowly raise their eyes and look directly into the camera with a suspicious, slightly annoyed expression, frowning. A short pause, then they reach out and sharply pull the curtain closed. Final shot: the closed sheer curtain glowing warm from the lamp behind it, the curtain still swaying slightly, a soft silhouette barely visible through the fabric.\n\nRealistic, cinematic, natural iPhone telephoto look, soft film grain. Preserve the face, gender and appearance of the person from @image1 and the exact design of the device from @image2. No text, no captions, no subtitles, no logos, no watermarks, no lettering anywhere in the frame, plain boxes without any print.",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/1036.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/1036.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/1036-img-0.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/1036-img-1.webp",
+        "https://cdn.neuralbox.io/seedance/1512/ee9e2cb5e23e9b381e1d2c435efe0e6f.jpg",
+        "https://cdn.neuralbox.io/seedance/1512/e3514f674fc1215015b2dcb184f142a2.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": "10",
+          "resolution": "480p"
+        },
+        "aspect_ratio": "9:16",
+        "generate_audio": true
+      },
+      "created_at": "2026-10-14 10:57:46.970134Z",
+      "like_count": 240
+    },
+    {
+      "id": 1216,
+      "title": "Пачки денег в кадре",
+      "model": "higgsfield-genjutsu",
+      "model_name": "higgsfield-genjutsu",
+      "media_type": "video",
+      "topics": [
+        "face",
+        "portrait",
+        "ads"
+      ],
+      "video_url": "https://apimedia.live/media/results/d4b4dcad-f212-4b6a-9463-2c9e2b1329d1/0.mp4",
+      "download_video": "https://apimedia.live/media/results/d4b4dcad-f212-4b6a-9463-2c9e2b1329d1/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/d4b4dcad-f212-4b6a-9463-2c9e2b1329d1/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/1216.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/d4b4dcad-f212-4b6a-9463-2c9e2b1329d1/0_thumb.webp",
+      "script": "Replace the man in @video1 completely with the person from @image1. Take everything from @image1: face, hairstyle, hair color, skin tone, body type, clothes, shoes and accessories. Nothing from the original man's appearance stays. Keep only the original room, ceiling fan, bed, lamps, lighting, camera angle, the cash and all hand and body movements from @video1 exactly. Calm, confident expression with lips slightly pushed forward, looking into the camera. No dialogue.\n\n0-1 s: the person stands behind a dark table, chin up, hugging a huge curved stack of banded cash bricks to the chest with both arms, one small cash stack lies on the table.\n1-2 s: leans toward the camera and pushes the long stack forward, open palm close to the lens.\n2-3 s: brings the stacks right up to the camera, bills fill the lower part of the frame, face still visible above.\n3-4 s: lifts the long wavy column of cash over the shoulder, it partly covers the face, arms crossed over the chest.\n4-5 s: holds the tall column of cash vertically in front of the body, it wobbles and bends.\n5-6 s: swings the column of cash to the side, eyes on the camera.\n6-7 s: arm sweeps across the frame toward the camera and dumps the cash onto the table, the table edge is now covered with bills.\n7-8 s: straightens up and looks down at the table, both hands spread over the money.\n8-9 s: picks up one banded stack and shows it to the camera with both hands.\n9-10 s: flips and riffles the stack toward the camera, bills fan out with motion blur.\n10-11 s: keeps riffling the stack in front of the chest, looking into the camera.\n11-13 s: spreads the bills into a wide fan and raises it to the face, only the eyes and forehead are visible above the fan.\n13-15 s: moves the fan of bills closer to the camera and tilts it, eyes looking over the fan, ends with the fan filling most of the frame.\n\nRealistic, natural skin, consistent identity and outfit in every frame, stable face, no distortion of hands or fingers, smooth motion, original phone-video quality.",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/1216.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/1216.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/1216-img-0.webp",
+        "https://cdn.neuralbox.io/images/1512/f2290eb376d6f9995b8cc46a15132071.jpg",
+        "https://cdn.neuralbox.io/gallery/refthumbs/1216-0.webp",
+        "https://cdn.neuralbox.io/videos/1512/996a00a6e630f1849dc556b82f786107.mov"
+      ],
+      "params": {
+        "input": {
+          "video_url": "https://cdn.neuralbox.io/videos/1512/996a00a6e630f1849dc556b82f786107.mov",
+          "resolution": "720p"
+        }
+      },
+      "created_at": "2026-11-02 15:05:41.671607Z",
+      "like_count": 233
+    },
+    {
+      "id": 626,
+      "title": "Разбить стекло",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "face",
+        "cinema",
+        "ads"
+      ],
+      "video_url": "https://apimedia.live/media/results/e2a13d7f047fc85e9b7b4be80618efd2/0.mp4",
+      "download_video": "https://apimedia.live/media/results/e2a13d7f047fc85e9b7b4be80618efd2/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/e2a13d7f047fc85e9b7b4be80618efd2/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/626.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/e2a13d7f047fc85e9b7b4be80618efd2/0_thumb.webp",
+      "script": "References\n@Image1 — user-uploaded face photo. Use for identity only: exact face, skin tone, hair color and texture. No beautifying, no restyling of facial features, natural undistorted proportions. @Image2 — user-uploaded product photo. Reproduce the product exactly as shown: same packaging shape, colors, logo, labels and text, unaltered — do not redesign, rename or invent branding.\n\nCore scene\nThe video is one long continuous locked-off shot followed by exactly one hard cut at the very end — no other cuts anywhere. Main shot: the camera is mounted low inside a vintage American sedan (dark wood door trim, black leather bench seat), looking outward through the closed rear side window, completely static. The product from @Image2 sits on the black leather seat in the lower-center of frame, hero-lit and in focus. Outside the window, the woman from @Image1 walks up, notices the product through the glass, presses her palm flat against the window and lowers her sunglasses to stare at it, visibly tempted. She steps out of frame, returns holding a rock, raises it and smashes the window — glass shatters and rains down across the seat and around the product. She reaches her arm in through the broken window, grabs the product, and pulls it out of frame. The frame sits empty for a beat — broken glass scattered on the leather — and two uniformed police officers appear on the sidewalk across the street, noticing the scene. Then one hard cut to the final shot: outside on the street, she runs away from the camera down the sidewalk clutching the product to her chest, glancing back over her shoulder, with the two officers running after her.\n\nWardrobe & setting\nShe wears a white sleeveless cropped shirt with a pointed collar, worn unbuttoned and open at the front with a structured corset-style waist and an exposed midriff; fitted black knee-length cycling shorts; black heeled thong sandals (flip-flop style with a heel); large dark oversized sunglasses; a thin delicate bracelet on one wrist. Hair loose and long, color and texture exactly as in @Image1. No bag, no purse, no handbag of any kind — her hands stay free. Street outside: warm golden-hour sunlight, brick and brownstone city buildings across the road, parked cars. Car interior stays dark and shadowed, with the product catching the warm light from the window.\n\nGlobal setup / style\nPhotorealistic 90s film-commercial aesthetic — warm golden color grade, rich contrast, visible film grain, slightly blown highlights in the sunlight, deep shadow in the car interior. In the main shot the camera is completely static on a tripod inside the car — no pan, no zoom, no push-in, no handheld shake, the framing never changes. Only the final running shot is a separate camera setup: a wider street-level shot with slight handheld energy to sell the chase. Vertical 9:16.\n\nTimeline\n0:00–0:02 — Static frame: product on the black leather seat in the foreground, she walks up outside the window and notices it through the glass.\n0:02–0:04 — She leans in close to the window, presses her palm against the glass, lowers her sunglasses and stares at the product.\n0:04–0:06 — She steps out of frame, then returns holding a rock, raising it above her head.\n0:06–0:07 — She smashes the window; glass shatters and showers down onto the seat and around the product.\n0:07–0:10 — She reaches her bare arm in through the broken window, grabs the product and lifts it out of frame.\n0:10–0:12 — Empty frame, broken glass scattered on the leather seat; two uniformed police officers appear on the sidewalk across the street and spot the scene.\n0:12–0:15 — Hard cut to a wider street-level shot: she runs away down the sidewalk holding the product tightly, looking back over her shoulder, the two officers chasing after her, warm golden light and long shadows on the pavement.\n\nSound\nDiegetic only — <warm street ambience>, <distant traffic>, <the sharp crash of shattering glass>, <glass fragments falling on leather>, <running footsteps on pavement>, <shouting police officers>. No music, no dialogue, no voiceover.\n\nPhysics/continuity lock\nFace matches @Image1 exactly throughout; the product matches @Image2 exactly — same packaging, logo, colors and text, never altered or re-branded, and still intact and held in her hands during the chase. Her outfit stays identical in every shot, and she never carries a bag. The camera never moves during the main in-car shot, and there is exactly one cut in the whole video — at 0:12, into the running shot. Glass must shatter realistically inward, with fragments landing on the seat and staying there for the rest of the in-car shot. The product stays in the exact same spot until she physically pulls it out. No extra people other than her and the two officers, no logos beyond the product's own, no watermarks, no on-screen text.\n\nStyle lock\nCinematic 90s advertising look — warm sun, film grain, one unbroken static frame with the product as the constant anchor, comedic escalation carried by her action outside the window, resolving in a single chase cut at the end.",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/626.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/626.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/626-img-0.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/626-img-1.webp",
+        "https://cdn.neuralbox.io/seedance/1512/6558e998b457a8f99928ace1dd4467a5.jpg",
+        "https://cdn.neuralbox.io/seedance/1512/828e3f8d1bfb608843d4bc968bfb08a4.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": "10",
+          "resolution": "480p"
+        },
+        "aspect_ratio": "9:16"
+      },
+      "created_at": "2026-08-30 21:33:18.056441Z",
+      "like_count": 180
+    },
+    {
+      "id": 1171,
+      "title": "Коробки iPhone и медведь",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "face",
+        "animals",
+        "ads"
+      ],
+      "video_url": "https://apimedia.live/media/results/e73524482ee01cdbfe0faaa14a2041c7/0.mp4",
+      "download_video": "https://apimedia.live/media/results/e73524482ee01cdbfe0faaa14a2041c7/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/e73524482ee01cdbfe0faaa14a2041c7/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/1171.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/e73524482ee01cdbfe0faaa14a2041c7/0_thumb.webp",
+      "script": "Реалистичная кинематографичная съёмка, камера на уровне глаз, лёгкий эффект длиннофокусного объектива со сжатой перспективой. Камера всё время плавно движется: то смещается влево, то вправо, немного приближается к человеку и снова отъезжает назад. Движения мягкие и непрерывные, но создают ощущение динамики. Человек с @image1 - сохранить лицо, внешность, причёску и одежду полностью без изменений. Коробки от iPhone с @image2 - сохранить их внешний вид, цвет и надписи полностью без изменений, человек держит их в руках на протяжении всего видео. Фиолетовая футболка с @image3 - надета на медведя, сохранить её цвет, крой, принт и надписи полностью без изменений.\n\nМедведь: большой бурый медведь с густой реалистичной шерстью, одет в фиолетовую футболку с @image3, на глазах тёмные солнечные очки. Движется естественно и мощно, как настоящий медведь, но с уверенной, немного комичной харизмой.\n\nНачало: золотой час перед закатом, мягкий тёплый свет. Степь или холмистое поле с сухой жёлтой травой, на заднем плане пологий холм и рыжие осенние кусты. Человек с @image1 сидит на складном походном стуле по центру кадра, закинув ногу на ногу, и держит на коленях коробки от iPhone с @image2. Он спокойно и расслабленно смотрит по сторонам, медленно поворачивая голову то влево, то вправо, будто наслаждается видом.\n\nКульминация: человек, не оборачиваясь, с невозмутимым видом поднимает свободную руку вверх и щёлкает пальцами. Ровно в момент щелчка из-за холма прямо за его спиной резко и эффектно выпрыгивает медведь в футболке с @image3 и солнечных очках, развёрнутый к камере в три четверти. Прыжок показан в лёгком слоумо: медведь плавно взмывает в воздух над холмом, шерсть и футболка развеваются, поднимается огромное облако пыли и сухой травы, частицы медленно разлетаются в лучах закатного солнца. Камера в этот момент слегка отъезжает назад, чтобы медведь и человек полностью поместились в кадр.\n\nФинал: скорость возвращается к нормальной, медведь мощно приземляется на все четыре лапы за спиной человека, поднимая ещё больше пыли. Затем он в несколько тяжёлых шагов подходит вплотную к стулу, поднимается на задние лапы, встаёт за спиной человека и по-дружески кладёт свою большую лапу ему на плечо. Футболка с @image3 хорошо видна в кадре. Человек опускает руку, не вздрагивает, продолжает спокойно сидеть с коробками от iPhone в руках и уверенно смотрит в камеру. Медведь в солнечных очках тоже смотрит в камеру, слегка наклонив голову. Камера плавно приближается к ним двоим. Пыль медленно оседает в тёплых лучах солнца.\n\nОдним непрерывным кадром без склеек. Высокая детализация, реалистичная физика движения, шерсти, ткани и пыли, без искажений лица, рук, лап, коробок и футболки.",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/1171.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/1171.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/1171-img-0.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/1171-img-1.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/1171-img-2.webp",
+        "https://cdn.neuralbox.io/seedance/1512/732d564c2300ed6f6181205a779060f9.jpg",
+        "https://cdn.neuralbox.io/seedance/1512/62062686adf7e80e80b3339d655e383b.jpg",
+        "https://cdn.neuralbox.io/seedance/1512/37c31933d98a1399faaf43bd95b5ce86.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": "11",
+          "resolution": "720p"
+        },
+        "aspect_ratio": "9:16",
+        "generate_audio": true
+      },
+      "created_at": "2026-10-27 19:38:36.027701Z",
+      "like_count": 166
+    },
+    {
+      "id": 806,
+      "title": "Пять образов одной героини",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "face",
+        "fashion",
+        "ads"
+      ],
+      "video_url": "https://apimedia.live/media/results/91ec13a3d593e148cf7472022f2466b4/0.mp4",
+      "download_video": "https://apimedia.live/media/results/91ec13a3d593e148cf7472022f2466b4/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/91ec13a3d593e148cf7472022f2466b4/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/806.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/91ec13a3d593e148cf7472022f2466b4/0_thumb.webp",
+      "script": "INPUT ROLES — TEN IMAGE REFERENCES + ONE VIDEO REFERENCE, EACH WITH A STRICT SCOPE:\n\n@image1 — LOOK 1 CHARACTER SHEET + IDENTITY MASTER.\nUse the exact same woman from this reference for the entire film. Lock her face, facial structure, skin tone, hair color, hair length, hairstyle, age and body identity across all five looks.\n\nLOOK 1 WARDROBE also comes from this reference: preserve the exact ivory/white outfit, fabrics, silhouette, proportions, shoes and accessories shown here.\n\nTake the person and outfit only. Ignore sheet layout, panel divisions, white background and reference lighting.\n\n@image1 — LOOK 1 PERFUME BOTTLE.\nUse this exact ivory/champagne perfume bottle design only: sculpted transparent glass body, pale ivory/champagne liquid, gold hardware, pearlescent ivory cap, exact proportions and finish.\n\n@image2 — LOOK 2 CHARACTER SHEET.\nUse the exact black outfit from this reference only. Same woman as the identity master.\n\n@image3 — LOOK 2 PERFUME BOTTLE.\nUse this exact black perfume bottle design only: silhouette, proportions, glossy black faceted glass, geometric black cap, gold collar, gold detailing, thickness and finish.\n\n@image4 — LOOK 3 CHARACTER SHEET.\nUse the exact light steel-blue denim outfit from this reference only. Same woman as the identity master.\n\n@image5 — LOOK 3 PERFUME BOTTLE.\nUse this exact icy light-blue perfume bottle design only: faceted transparent blue glass, cool blue liquid, crystal-like cap, silver collar, proportions and reflections.\n\n@image6 — LOOK 4 CHARACTER SHEET.\nUse the exact silver-grey outfit from this reference only: grey leopard faux fur, white collared shirt, metallic/tweed details, belt, asymmetric grey skirt and metallic grey footwear. Same woman as the identity master.\n\n@image7 — LOOK 4 PERFUME BOTTLE.\nUse this exact smoky silver-grey perfume bottle design only: glass body, pewter/chrome details, exact cap, proportions, thickness and reflections.\n\n@image8 — LOOK 5 CHARACTER SHEET.\nUse the exact raspberry-magenta/burgundy plaid outfit from this reference only: deep raspberry-wine plaid blouse, matching corset waistband, black bubble skirt, white lace petticoat, white ribbed knee socks and black patent Mary Jane shoes. Same woman as the identity master.\n\n@image9 — LOOK 5 PERFUME BOTTLE.\nUse this exact raspberry-magenta jewel perfume bottle design only: saturated faceted glass, oversized faceted cap, gold collar, proportions and transparent-glass reflections.\n\n@video — MASTER VISUAL MOTION AND TIMING REFERENCE ONLY.\nTake ONLY the visual language from this reference:\nthe locked-off full-length framing on a white cyclorama;\nthe subject's constant position and scale;\nthe swatch fan along the bottom edge;\nthe full-revolution spin transition;\nthe entire image switching to pure black and white during every spin;\nthe instant return to full colour when the spin ends;\nthe exact visual pacing and transition timing;\nthe opening beat where the figure stands with her back to camera before revealing;\nand the heavy glambot slow-motion performance energy.\n\nTake nothing else from this reference:\nnot the woman,\nnot her face,\nnot her body,\nnot her hair,\nnot her clothes,\nnot any object design,\nnot its colour palette,\nnot its background details.\n\nFROM EVERY IMAGE REFERENCE TAKE ONLY ITS ASSIGNED SUBJECT.\nCharacter sheets = identity and/or wardrobe only.\nPerfume references = bottle only.\n\nNever copy character-sheet layouts, panel divisions, reference backgrounds, crops or reference lighting.\n\nTHE SAME WOMAN APPEARS IN ALL FIVE LOOKS.\nIdentity is locked to the master character reference with zero drift, zero ageing, zero facial change and zero hairstyle change.\n\nFORMAT:\nONE SINGLE CONTINUOUS TAKE.\n11 seconds.\n9:16 vertical.\nNO CUTS.\n\nTHE SHOT — LOCKED OFF:\nFull-length wide shot on a seamless pure-white studio cyclorama.\nLens at chest height.\nLevel horizon.\nDead-centre symmetrical composition.\n\nTHE CAMERA NEVER MOVES.\n\nShe remains on exactly the same floor mark and at exactly the same scale in every look.\n\nAlways fully visible from the top of her head to her shoes.\nFeet remain on the white floor with a soft contact shadow.\n\nHER PERFORMANCE — HEAVY GLAMBOT SLOW MOTION:\n\nEverything plays with high-speed-camera weight.\n\nOut of each spin she DECELERATES SMOOTHLY into one pose and then becomes almost completely still.\n\nNo second pose.\nNo gesture.\nNo repositioning.\n\nOnly subtle residual movement remains during each hold:\nslow hair settling;\nslow fabric settling;\na slow blink;\nthe faintest natural drift of body weight.\n\nONE POSE PER LOOK.\nLAND IT SLOWLY AND HOLD IT.\n\nThe spin is the only fast action, but even the spin carries cinematic slow-motion inertia and physical weight.\n\nTHE FIVE POSES ARE FIXED:\n\nLOOK 1 — THE SLEEVES:\nboth arms opened wide to the sides at chest height so the sleeves spread and catch the light, chin lifted, weight on one leg, gaze directly into lens.\n\nLOOK 2 — THE COLLAR:\nchin lifted clear of the leather collar, one hand raised toward the collar edge at her jaw, the other arm behind her back, feet close together, shoulders squared, cool level stare into lens.\n\nLOOK 3 — THE SILHOUETTE:\nthree-quarter turn away from camera, both hands at the corseted waist, one hip pushed back so the mermaid hem flares wide, shoulders squared, looking back over her shoulder into lens.\n\nLOOK 4 — TEXTURE:\none hand gripping the fur lapel across her chest, the other on the belt at her hip, one metallic boot pushed forward, head slightly lowered, eyes looking up into lens.\n\nLOOK 5 — PLAYFUL:\nknees together, toes slightly inward, both hands clasped in front over the waistband, one shoulder shrugged, head tilted toward it, small closed-mouth smile, eyes into lens.\n\nNo pose repeats.\nNo two looks share the same arm, hip and head arrangement.\nShe never stands with both arms hanging limp.\n\nTHE TRANSITIONS — TRUE BLACK AND WHITE IS A PRIORITY:\n\nAt each transition she performs ONE FULL REVOLUTION on the spot.\n\nAT THE EXACT FRAME THE SPIN BEGINS:\nTHE ENTIRE IMAGE SWITCHES INSTANTLY TO PURE MONOCHROME.\n\n100% DESATURATED.\nTRUE BLACK AND WHITE.\nZERO COLOUR ANYWHERE.\n\nHer skin, hair, clothes, perfume bottle, swatch fan, floor and every visible element become greyscale simultaneously.\n\nThis is an INSTANT HARD FLIP.\n\nNot a fade.\nNot a ramp.\nNot partial desaturation.\nNot a tint.\nNot a cool grade.\n\nTHE ENTIRE SPIN REMAINS PURE BLACK AND WHITE.\n\nDuring the spin:\nthe current giant perfume bottle slides vertically upward and exits through the top;\nthe next giant perfume bottle rises vertically from below;\nthe swatch cards reshuffle;\nthe outfit changes completely.\n\nAT THE EXACT FRAME THE FULL REVOLUTION ENDS:\nFULL COLOUR SNAPS BACK INSTANTLY.\n\nShe is already wearing the complete next outfit and is decelerating into the next pose.\n\nAll four transitions work identically.\n\nNever dissolve between outfits.\nNever morph between outfits.\nNever show a half-changed outfit.\n\nTHE BACKGROUND — EXACTLY ONE GIANT PERFUME BOTTLE AT A TIME:\n\nBehind her stands ONE enormous luxury perfume bottle and ONLY ONE.\n\nEach look uses its assigned perfume-bottle reference.\n\nThe bottle is enlarged to MONUMENTAL HUMAN SCALE.\n\nIt stands directly behind her, DEAD CENTRE, perfectly upright, with its front face square to camera.\n\nIt is tall enough to extend from above her head to approximately below her knees.\n\nThe giant object must clearly read as a REAL PHYSICAL PERFUME BOTTLE.\n\nTHE ENTIRE BOTTLE DESIGN MUST REMAIN RECOGNIZABLE:\ncap;\nneck;\ncollar;\nshoulders;\nglass body;\nbase;\nfacets;\nliquid;\nmaterial;\nreflections;\nsilhouette.\n\nPreserve the exact proportions and design of the assigned reference.\n\nDO NOT REDESIGN THE BOTTLE.\nDO NOT MERGE BOTTLE DESIGNS.\nDO NOT CREATE A GENERIC PERFUME BOTTLE.\n\nThe bottle is made from real thick luxury glass with convincing optical refraction, realistic internal reflections, visible liquid depth and polished highlights.\n\nIt stands clearly BEHIND the woman.\nNever in front.\nNever touching her.\n\nTHE BOTTLE FACES CAMERA SQUARE:\n\nZERO tilt into depth.\nZERO rotation.\nZERO leaning.\nZERO foreshortening.\n\nIts vertical axis remains perfectly straight and parallel with the frame.\n\nTHE VERTICAL SLIDE:\n\nEach new perfume bottle RISES INTO FRAME FROM BELOW THE BOTTOM EDGE.\n\nIt travels smoothly STRAIGHT UPWARD until fully positioned and centred behind her.\n\nIt decelerates smoothly into place.\n\nOnce landed, the bottle HOLDS COMPLETELY STILL for the entire pose.\n\nDuring the next monochrome spin, the current bottle continues moving UPWARD and exits through the top edge while the next assigned bottle rises from below.\n\nThe frame is never without a perfume bottle.\n\nAlways straight vertical motion.\nAlways upward.\n\nNever downward.\nNever sideways.\nNever diagonal.\nNever rotating.\nNever tumbling.\n\nTHE SWATCH FAN:\n\nA wide overlapping fan of square fashion swatch cards lies flat along the bottom strip of frame.\n\nEach card has:\na blank white label band along the top;\na square fabric colour field beneath;\na fine pinked zigzag fabric edge.\n\nThe cards overlap like a wide dealt hand of playing cards and stretch across the full width of frame.\n\nThey occupy ONLY the bottom strip.\n\nEVERY CARD HAS A DIFFERENT SHADE.\n\nWithin each look, the cards create a graded sequence from palest to deepest inside that look's colour family.\n\nThe fan is present in EVERY FRAME.\nNever empty.\n\nDuring every monochrome transition, the cards reshuffle physically and settle flat again in the next colour family.\n\nNever a rosette.\nNever a pleated paper fan.\nNever standing upright.\nNever curled.\n\nCOLOUR LOGIC:\n\nLOOK 1 = IVORY / PEARL / CHAMPAGNE\n\nLOOK 2 = BLACK / CHARCOAL\n\nLOOK 3 = LIGHT STEEL BLUE / ICY BLUE\n\nLOOK 4 = SILVER GREY / PEWTER\n\nLOOK 5 = RASPBERRY MAGENTA / BURGUNDY\n\nThe woman's outfit, giant perfume bottle and swatch fan always belong to the same visual colour family.\n\nThe pure-white cyclorama and her natural skin are the only neutral elements.\n\nOPENING BEAT — 0.0–0.6s:\n\nShe stands with HER BACK TO CAMERA.\n\nHead slightly lowered.\n\nOnly the ivory outfit and her hair are readable.\n\nThe first giant ivory perfume bottle is already rising vertically into position behind her.\n\nAt 0.6s she turns slowly to face front and decelerates into the first pose.\n\nLOOK 1 — 0.6–2.2s | IVORY / PEARL:\n\nExact ivory outfit from the master character reference.\n\nShe holds the sleeve pose almost motionlessly.\n\nBehind her stands the assigned ivory/champagne perfume bottle.\n\nThe bottle remains EXACTLY the same physical design.\n\nOnly subtle internal pearlescent reflections may shift through:\nchampagne;\nwarm ivory;\npale blush;\nsoft gold.\n\nDO NOT change its physical shape, glass material, cap, proportions or silhouette.\n\nThe swatch fan runs through pearl, ivory, champagne, cream and pale warm-neutral shades.\n\nEvery card is a different shade.\n\n2.2s — TRANSITION ONE:\none full-revolution spin in PURE BLACK AND WHITE.\nCurrent bottle exits upward.\nNext assigned bottle rises from below.\n\nLOOK 2 — 2.2–4.4s | BLACK:\n\nExact black outfit from its assigned character sheet.\n\nCollar pose.\nHeld almost motionlessly.\n\nBehind her stands the assigned BLACK perfume bottle.\n\nSwatch fan:\nblack;\ncharcoal;\ngraphite;\nsmoke;\nnear-black.\n\nEvery card is different.\n\n4.4s — TRANSITION TWO:\none full-revolution spin in PURE BLACK AND WHITE.\nCurrent bottle exits upward.\nNext assigned bottle rises from below.\n\nLOOK 3 — 4.4–6.6s | STEEL BLUE:\n\nExact steel-blue denim outfit from its assigned character sheet.\n\nSilhouette pose.\nHeld almost motionlessly.\n\nBehind her stands the assigned ICY STEEL-BLUE perfume bottle.\n\nSwatch fan:\npowder blue;\nice blue;\nsteel blue;\ncool blue-grey;\ndeep denim blue.\n\nEvery card is different.\n\n6.6s — TRANSITION THREE:\none full-revolution spin in PURE BLACK AND WHITE.\nCurrent bottle exits upward.\nNext assigned bottle rises from below.\n\nLOOK 4 — 6.6–8.8s | SILVER GREY:\n\nExact grey fur/suede outfit from its assigned character sheet.\n\nTexture pose.\nHeld almost motionlessly.\n\nBehind her stands the assigned SMOKY SILVER-GREY perfume bottle.\n\nSwatch fan:\npale silver;\nstone;\nwarm grey;\nsmoke;\npewter;\ngraphite-grey.\n\nEvery card is different.\n\n8.8s — TRANSITION FOUR:\none full-revolution spin in PURE BLACK AND WHITE.\nCurrent bottle exits upward.\nNext assigned bottle rises from below.\n\nLOOK 5 — 8.8–11.0s | RASPBERRY MAGENTA:\n\nExact raspberry plaid outfit from its assigned character sheet.\n\nPlayful pose.\nHeld almost motionlessly.\n\nBehind her stands the assigned RASPBERRY-MAGENTA jewel perfume bottle.\n\nSwatch fan:\ncream;\ndusty raspberry;\nberry;\nwine;\nburgundy;\ndeep raspberry-magenta.\n\nEvery card is different.\n\nThe shot ends on this held pose with the final giant perfume bottle standing centred behind her.\n\nPHYSICS — SLOW AND HEAVY:\n\nHAIR:\nOn every spin her long hair lifts and swings outward with centrifugal force.\n\nIt moves naturally across her shoulders and then falls and settles SLOWLY after she stops.\n\nHair never stays glued to the head.\nHair never moves as one solid block.\n\nCLOTHING:\n\nEvery material behaves according to its actual physical weight and structure.\n\nLOOK 1:\nsheer sleeves float and lag behind her arms;\nsatin ripples with soft heavy movement.\n\nLOOK 2:\nleather stays structured and heavy;\nthe black skirt opens during rotation and settles naturally.\n\nLOOK 3:\nstiff denim peplum flicks outward;\nthe mermaid hem fans wide and settles back.\n\nLOOK 4:\nfaux-fur pile ruffles independently;\nthe suede skirt swings heavily;\nbelt details lag behind the body.\n\nLOOK 5:\nballoon sleeves inflate during rotation;\nbubble skirt bounces while retaining its volume;\nwhite lace petticoat flutters underneath.\n\nGIANT PERFUME BOTTLES:\n\nEvery bottle is a massive rigid glass object.\n\nIt moves with REAL PHYSICAL MASS.\n\nSmooth acceleration.\nSmooth vertical travel.\nSmooth deceleration.\nStable stop.\n\nNO bending.\nNO flexing.\nNO wobbling.\nNO rotation.\nNO deformation.\n\nGlass maintains believable transparency, thickness, refraction and reflections throughout the movement.\n\nSWATCH CARDS:\n\nLight card stock with fabric faces.\n\nThey slide over one another naturally and settle flat.\n\nANATOMY — CRITICAL:\n\nExactly two arms.\nTwo legs.\nTwo feet.\nFive correct fingers per hand.\n\nNatural knuckles and nails.\n\nCorrect anatomy throughout every spin and every pose.\n\nCorrect shoulders.\nCorrect elbows.\nCorrect wrists.\nCorrect knees.\nCorrect ankles.\n\nFeet sit correctly inside shoes and boots.\n\nNo melting.\nNo fusing.\nNo extra digits.\nNo extra limbs.\nNo backwards joints.\nNo floating feet.\nNo arms passing through the body.\n\nLOOK 1 SEPARATION:\n\nThe ivory outfit must NEVER disappear into the white cyclorama.\n\nMaintain:\ncrisp silhouette;\nclear tonal separation;\nvisible satin folds;\nvisible translucent sleeve structure;\nsoft grey contact shadow.\n\nCONTINUITY:\n\nExactly ONE woman in frame at all times.\n\nSame face.\nSame facial proportions.\nSame hair.\nSame height.\nSame body.\nSame floor mark.\nSame scale.\nSame lighting.\n\nExactly ONE giant perfume bottle visible at any moment.\n\nFive outfits.\nFive poses.\nFive perfume bottles.\nFour transitions.\n\nCorrect order only.\n\nLIGHTING:\n\nClean, even, high-key luxury studio lighting on a pure-white cyclorama.\n\nBroad soft frontal illumination.\nGentle top fill.\n\nOne soft contact shadow beneath her feet.\n\nSubtle physically correct grounding/reflection beneath the giant glass bottle.\n\nIdentical lighting across all five looks.\n\nNatural matte skin.\nNo coloured spill contaminating her skin.\n\nSTYLE AND FINISH:\n\nHigh-end luxury fashion × fragrance campaign.\n\nEditorial perfume advertising.\n\nCrisp.\nBright.\nSophisticated.\nExpensive.\nPhotorealistic.\n\nTrue-to-life skin tones.\n\nAccurate saturated garment colours.\n\nReal luxury product-photography quality on every giant perfume bottle.\n\nNo grain.\nNo filter.\nNo bloom.\nNo cheap CGI aesthetic.\n\nNEGATIVE:\n\nno smartphone;\nno iPhone;\nno mobile phone;\nno tablet;\nno electronic device;\nno camera plateau;\nno phone lenses;\nno Apple emblem;\n\nno generic perfume bottle;\nno wrong bottle/look pairing;\nno merged bottle designs;\nno bottle changing shape;\nno bottle cap changing;\nno duplicate bottles;\nno extra bottles;\nno small scattered bottles;\nno bottle in her hands;\nno bottle touching her body;\nno transition remaining in colour;\nno partial desaturation;\nno tint instead of true black and white;\nno gradual fade to greyscale;\nno colour surviving anywhere during spin;\nno colour returning before the spin ends;\n\nno second pose inside a look;\nno gesture during the hold;\nno repositioning;\nno walking;\nno dancing;\nno fidgeting;\nno fast movement outside the spin;\nno normal-speed movement;\nno repeated pose;\nno neutral standing between looks;\n\nno swatch card without pinked zigzag fabric edge;\nno readable writing on swatch cards;\nno codes;\nno numbers;\nno gibberish;\nno rosette fan;\nno pleated paper fan;\nno cards standing vertically;\nno empty bottom edge;\nno wrong colour family;\n\nno bottle entering from the top;\nno bottle entering sideways;\nno bottle moving downward;\nno diagonal bottle travel;\nno bottle tumbling;\nno bottle moving during the held pose;\n\nno leaning bottle;\nno rotated bottle;\nno tilted bottle;\nno extreme perspective;\nno foreshortening;\nno bending glass;\nno squashed bottle;\nno stretched bottle;\n\nno camera movement;\nno pan;\nno tilt;\nno zoom;\nno dolly;\nno handheld drift;\n\nno cuts;\nno fades;\nno dissolves;\nno wipes;\nno flash transitions;\n\nno outfit morph;\nno outfit dissolve;\nno clothes changing outside the monochrome spin;\nno half-changed outfit;\nno wrong outfit order;\n\nno stiff frozen hair;\nno hair moving as one solid block;\nno weightless fabric;\n\nno face changing;\nno different woman;\nno identity drift;\nno ageing;\nno hairstyle change;\nno woman, face, hair or outfit taken from the motion reference;\n\nno second person;\nno duplicate woman;\nno reflections of people;\n\nno coloured background;\nno gradient background;\nno location;\nno set dressing;\n\nno ivory outfit merging into the white background;\n\nno added captions;\nno subtitles;\nno watermarks;\nno floating typography;\n\nno melted hands;\nno extra fingers;\nno extra limbs;\nno deformed feet;\n\nno plastic skin;\nno waxy skin;\nno beauty filter;\nno AI-smooth face;\n\nno grain;\nno HDR;\nno artificial CG-render look;\nno style drift\n@image10 @image11 @video1",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/806.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/806.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/806-img-0.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/806-img-1.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/806-img-2.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/806-img-3.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/806-img-4.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/806-img-5.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/806-img-6.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/806-img-7.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/806-img-8.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/806-img-9.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/806-img-10.webp",
+        "https://cdn.neuralbox.io/seedance/104646/6538792997c31b5bf6fb0ed8900f9221.jpg",
+        "https://cdn.neuralbox.io/seedance/104646/43140a11cf3c048ffd1b8ac110d678c2.jpg",
+        "https://cdn.neuralbox.io/seedance/104646/ef09aa1be7e7f94117f63c9010c0af5f.jpg",
+        "https://cdn.neuralbox.io/seedance/104646/c08957869dfa55c95a1543ac6f45f5a0.jpg",
+        "https://cdn.neuralbox.io/seedance/104646/c680cab0c6c6082e7d6eb2dcaed50083.jpg",
+        "https://cdn.neuralbox.io/seedance/104646/fe1a64dd8e474354c129e2e6013d7fc0.jpg",
+        "https://cdn.neuralbox.io/seedance/104646/b0daf1291d11d7d2ad98c4ac3a0c9a5e.jpg",
+        "https://cdn.neuralbox.io/seedance/104646/c3108c2c3b76586c3be61b606d79bac4.jpg",
+        "https://cdn.neuralbox.io/seedance/104646/d3f2b01f1babc91dd5ca861a928bed71.jpg",
+        "https://cdn.neuralbox.io/seedance/104646/2eb50fc6005bfc7444dad75ebc168794.jpg",
+        "https://cdn.neuralbox.io/seedance/104646/f2f3b2934b4a0f9c7e70c1815631e6e7.jpg",
+        "https://cdn.neuralbox.io/gallery/refthumbs/806-0.webp",
+        "https://cdn.neuralbox.io/videos/104646/19115a663cb29f6b9ec1b9ec02e46290.mp4"
+      ],
+      "params": {
+        "input": {
+          "duration": "11",
+          "resolution": "480p",
+          "reference_video_urls": [
+            "https://cdn.neuralbox.io/videos/104646/19115a663cb29f6b9ec1b9ec02e46290.mp4"
+          ]
+        },
+        "aspect_ratio": "9:16"
+      },
+      "created_at": "2026-09-23 14:06:12.704337Z",
+      "like_count": 152
+    },
+    {
+      "id": 805,
+      "title": "Пробежка и растяжка",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "fashion",
+        "portrait",
+        "ads"
+      ],
+      "video_url": "https://apimedia.live/media/results/af0eccb81a2d4fcdcb70b15b9d69092a/0.mp4",
+      "download_video": "https://apimedia.live/media/results/af0eccb81a2d4fcdcb70b15b9d69092a/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/af0eccb81a2d4fcdcb70b15b9d69092a/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/805.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/af0eccb81a2d4fcdcb70b15b9d69092a/0_thumb.webp",
+      "script": "КАМЕРА:\nРучная съёмка в стиле DV / 16\\-мм видеоблога\\. CHASE снимает себя с вытянутой руки и иногда ставит камеру на скамью, спортивную сумку или рядом с ковриком для растяжки\\. Сохранять лёгкие движения руки, немного плавающую композицию, работу автофокуса с периодическими поисками резкости, быстрые перестроения кадра, неровные приближения и короткие случайные моменты, когда часть лица выходит за границы кадра\\. Сама камера никогда не видна\\.\n\nВИЗУАЛ:\nТёплая аналоговая плёночная текстура с мягким зерном, слегка сниженной резкостью, нежными ореолами вокруг потолочных ламп, небольшими изменениями экспозиции, низким контрастом и реалистичными оттенками кожи\\.\n\nСТИЛЬ:\nЛичный дневник после тренировки, снятый в почти пустом спортзале\\. Настроение непринуждённое и немного неидеальное: уставшее дыхание, небольшие паузы, лёгкий юмор, расслабленные движения и естественные улыбки\\.\n\nПЕРСОНАЖ:\nCHASE — красивая белая бразильская фитнес\\-модель Instagram и lifestyle\\-креатор в возрасте 27\\+\\. Длинные волнистые каштановые волосы собраны в свободный хвост, выразительные карие глаза, сияющая кожа и стройная спортивная фигура\\. На ней облегающий спортивный лонгслив, леггинсы с высокой посадкой, белые носки, кроссовки, а на плечах свободно лежит полотенце\\.\n\nЛОКАЦИЯ:\nТихий небольшой фитнес\\-зал поздним вечером\\. Коврики для растяжки, зеркальная стена, стойки с гантелями, спортивная сумка и протеиновый коктейль рядом\\. Тёплый верхний свет, а в глубине зала несколько более тёмных уголков\\.\n\nСЦЕНЫ:\nCHASE опускается на коврик и переводит дыхание\\.\n\n«Ну все  Эта тренировка официально закончена \\. говорит четко на русском языке \n\nОна наклоняется вперёд к одной вытянутой ноге и улыбается в камеру\\.\n\n«Я определённо слишком сильно выложилась в последнем подходе\\.»говорит четко на русском языке \n\nОна прокручивает одно плечо и медленно меняет сторону\\.\n\n«Завтра будет интересно\\.»говорит четко на русском языке\n\nКрупный план: она тянется в спортивную сумку и достаёт протеиновый коктейль\\.\n\nОна делает глоток, ненадолго замирает и выглядит приятно удивлённой\\.\n\n«Подождите… а он реально вкусный\\.» говорит четко на русском языке \n\nОна поднимает обе руки над головой и мягко наклоняется в сторону\\.\n\n«Я бы поставила сегодняшней тренировке уверенные восемь с половиной из десяти\\.» говорит четко и правильно на русском языке\n\nОна кладёт руки на одно колено, всё ещё немного тяжело дыша\\.\n\n«Вымоталась, но в самом хорошем смысле\\.» говорит правильно и четко на русском языке\n\nОна встаёт, перекидывает сумку через плечо и слегка машет в камеру\\.\n\n«На сегодня всё\\. Увидимся на следующей тренировке\\.» говорит правильно на русском языке четко понятно @image1",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/805.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/805.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/805-img-0.webp",
+        "https://cdn.neuralbox.io/seedance/104646/17e0d9132d66c817dad3ba590187d5bb.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": "15",
+          "resolution": "480p"
+        },
+        "aspect_ratio": "9:16"
+      },
+      "created_at": "2026-09-23 08:17:50.808741Z",
+      "like_count": 145
+    },
+    {
+      "id": 733,
+      "title": "Герой по референсу",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "face",
+        "ads"
+      ],
+      "video_url": "https://apimedia.live/media/results/666e01559d0fc10d747e6857e2cbcb79/0.mp4",
+      "download_video": "https://apimedia.live/media/results/666e01559d0fc10d747e6857e2cbcb79/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/666e01559d0fc10d747e6857e2cbcb79/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/733.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/666e01559d0fc10d747e6857e2cbcb79/0_thumb.webp",
+      "script": "References @image1 — face and hair reference for the hero. The hero's face is the face in @image1 — the same person. @image1 is the complete and only source of the hero's facial identity and hair: copy the face exactly as that image shows it, and copy the hair exactly as it is worn there — the same style, the same length, the same cut, the same parting, the same colour, the same texture, and the same way it is worn, loose or tied or braided or pinned, staying that way for the whole video. Keep natural human proportions: head about 1/7-1/8 of full body height, normal shoulders and waist. Take only the face and the hair from this image; the clothing, the background, the pose and the framing come from this prompt. @image2 — the store. This is the shop the hero walks out of, and the complete source of the location: the same storefront and glass front, the same doors, the same signage and lettering, the same entrance, the same surroundings, the same materials and colours, the same floor surface in front of it. Whatever kind of place @image2 shows — a street-facing shop or a unit inside a shopping centre — that is the place, and the whole video happens in the open space directly in front of that entrance. Read the architecture, the surface underfoot and the surroundings off the image itself and keep them identical in every shot. @image3, @image4, @image5 — the phone, shown from different angles and in both of its states. These images together are the absolute source of truth for the device: the same shape, the same proportions, the same thickness, the same body colour and finish, the same hinge, the same camera module in the same place, the same buttons, the same bezels, the same screen shape and the same interface on the screen, both when the phone is folded shut and when it is open flat. Copy it one to one from whichever angle the shot shows, and keep it recognisably this exact device in every frame. It is a folding smartphone: one slim rectangle when shut, which opens on a hinge along its long edge into a single wide flat screen roughly twice the width.\n\nCore scene The open space in front of the store from @image2. The hero steps out of the doors with the brand-new folding phone from @image3-@image5 in one hand, shut, and a small shopping bag in the other — happy, glowing, just bought it. Two steps out, the leading foot slips out from under the hero on the smooth flat floor. The legs shoot forward, the hero goes down and the phone is flung up out of the hand — and time drops into slow motion. The phone spins up through the air and the hinge swings open almost at once, the wide screen lit and working, seen from several angles as it turns. Then it comes down and hits the hard floor face first, and the screen cracks across in a spreading web. Normal speed returns. The hero, sitting on the floor, pulls the phone in and sees the cracks. Final shot: a wide frame — the hero sitting over the broken phone, and a crowd of passers-by stopped all around, everyone looking at it.\n\nWardrobe & setting The hero: ordinary everyday clothes — a plain casual jacket over a plain t-shirt, plain dark trousers, plain trainers. A small shopping bag in the other hand, carried by its handles. The head, the face and the hands stay bare and clear. The hair is exactly the hair from @image1, worn exactly as it is worn there. The location: exactly the store from @image2 and the open space in front of it, in the bright even light that place has. The floor is completely flat and level — hard smooth tiles or polished stone, the same surface all the way across, with no step, no slope and nothing lying on it. It is a clean polished surface with a faint sheen, the kind that is slippery underfoot. Around the hero, the ordinary everyday life of the place: other people walking past, other shopfronts, movement in the background, all of it matching @image2. Everything plain and real, nothing staged.\n\nCamera language The video is a cut sequence of seven different angles, exactly like a real edited clip: a wide shot of the entrance, a low shot at the feet for the slip, three slow-motion shots of the phone in the air from different sides and heights, a low shot at floor level for the impact, a close shot of the hero on the floor, and a final wide shot of the whole space. Straight cuts only. Every shot is handheld-steady and photoreal, lit only by the light of the place itself, shallow-ish depth of field on the close shots, natural colour. The slow-motion block runs from the moment the phone leaves the hand to the moment after it lands. Inside that block the phone is the subject and stays large and sharp in frame, the camera moving smoothly with it, the background falling away soft. Normal speed before it and normal speed after it, cut cleanly at both ends.\n\nTimeline (total 8 seconds, seven shots)\n\n0:00-0:01.5 — Wide shot facing the entrance of the store from @image2, the storefront filling the frame behind. The hero pushes through the door and steps out onto the smooth floor, shopping bag in one hand, the folded phone held up in the other, glancing down at it. The face is lit up — a wide open smile, eyebrows up, the walk quick and light.\n\n0:01.5-0:02.5 — Cut to a low shot at floor level on the feet, the polished floor sharp in the foreground. The leading trainer lands and skids straight out forward across the smooth surface. The leg shoots away, the hips drop, the other foot leaves the floor, and the hero goes down backwards. The arms fly up, the hand snaps open and the phone is flung upward out of the fingers. The shopping bag drops.\n\n0:02.5-0:04 — Cut to slow motion, and it stays slow motion to 0:06.5. Low shot looking steeply up at the phone against the bright space overhead, the hero's opened hand falling away below it. The phone spins upward end over end, and the hinge swings open right away as it turns — the two halves parting and opening out into one wide flat screen, the screen already on and bright, its light thrown across the phone's own body.\n\n0:04-0:05.2 — Cut to a side shot travelling with the phone at the top of its arc, the phone fully open, large and sharp in the middle of the frame, the storefront soft behind. The open face comes round to the camera: the working interface from @image3-@image5, icons and colour, running normally. It turns on past and the back of it comes round — the camera module, the hinge, the body colour, all exactly as in @image3-@image5.\n\n0:05.2-0:06 — Cut to a close overhead shot looking down at the open phone as it falls, the floor soft far below it. The whole lit screen faces straight up into the camera, filling the frame, still working, still bright, dropping away from the lens.\n\n0:06-0:06.5 — Cut to a low shot at floor level, the camera almost on the ground, the phone coming down fast into frame. Still in slow motion, the open phone hits the hard floor screen first with a flat slap, bounces once and settles face up. Cracks shoot out from the point of impact across the whole open screen in a spreading web, the picture on it breaking into torn bands of colour and going dark in patches. A chip of glass skips away across the floor.\n\n0:06.5-0:07.2 — Back to normal speed. Cut to a close shot at floor level, over the phone towards the hero. The hero is sitting on the floor where the fall ended, one hand still flat on the tiles, and reaches out and lifts the phone in both hands. The smile is gone; the mouth opens slightly, the eyes drop, the eyebrows go up and in. The hero holds the broken screen up towards the light and just looks at it, still.\n\n0:07.2-0:08 — Cut to a wide shot of the whole space from a distance, the store from @image2 behind. The hero sits on the floor in the middle of the frame with the broken phone in both hands, small in the wide open space, the dropped shopping bag lying nearby. All around, a crowd of passers-by has stopped and turned — people standing in a loose ring, some a few steps away, some further back, a few with hands to their mouths, every one of them looking at the hero and the phone. Nobody moves. The final frame holds on the hero sitting ringed by the watching crowd.\n\nSound The ordinary ambient sound of the place from @image2: footsteps on hard flooring, distant voices, a shop door swinging, the low hum of a busy public space. The hero's quick light steps, then the long rubber squeak of a shoe skidding on polished floor and a sharp involuntary intake of breath. As the slow motion starts, the ambient sound drops away into a low muffled hush, thick and distant, with a faint high ring over it; inside the hush, the soft rush of the phone turning in the air and the smooth mechanical click of the hinge swinging open. Then the impact, back at full volume: a hard flat crack of glass on stone, a short bounce, a chip skittering away. Then the room sound again, and closer: the hero's breathing, the shopping bag settling, footsteps stopping around, a low murmur running through the crowd. Ambient sound only, carried by the place itself.\n\nPhysics & continuity lock One phone rule: there is exactly one phone in the video and it is the device from @image3-@image5 in every frame. It is shut from 0:00 to 0:02.5, opening in the first moment of flight, fully open from 0:03 to the end. It is never in the hero's hand between 0:02.5 and 0:06.5. Screen rule: the screen is on, lit and working for the whole flight — from the moment the hinge opens until the instant it hits the floor at 0:06. It shows the working interface from @image3-@image5, bright and readable, with the picture on it continuing normally through the fall. It breaks only on impact. The phone flies on a plain ballistic arc under gravity: up out of the hand, over the top, down to the floor, turning steadily the whole way. It stays a solid, rigid object with real weight — no floating, no hovering, no change of direction in mid-air. The hinge opens once, smoothly, early in the flight, and does not close again. Damage rule: the screen is perfectly clean and undamaged in every frame before 0:06, with no cracks and no marks anywhere on the device. The cracks appear only at the moment of impact and spread outward from the point of contact. From 0:06 to the end the same crack pattern stays exactly as it formed, identical in every later shot. The body of the phone keeps its shape; it stays in one piece, open, with the screen broken. Slow motion runs only from 0:02.5 to 0:06.5 and applies to everything in frame at once — the phone, the falling hero, the background. Before and after, everything is at normal speed. The two changes of speed happen exactly on the cuts. Slip rule: the hero slips, does not trip. The floor is flat and level and there is nothing on it and nothing to catch a foot on: the foot simply loses grip on the smooth surface and slides forward. The leading leg shoots out ahead, the hero drops backwards and lands sitting on the floor, catching the fall with the hands behind. The hero stays sitting on the floor from 0:02.5 to the end and never gets up. The fall is ordinary and unhurt — no injury, no blood, no torn clothes. The hero's face is exactly the face in @image1 in every shot, and the hair is exactly the hairstyle in @image1 — same style, length, cut, parting, colour and texture — in every shot. The hair moves only with the body and the head. The clothing stays the same in every shot. The hero is referred to and rendered as one single person and appears exactly once in every frame. Five fingers on each hand, correct hand anatomy, correct joint directions. The crowd appears only at 0:07.2. Before that the place holds ordinary passers-by walking normally past, not watching. At 0:07.2 the people around have stopped and turned towards the hero and stay still and silent to the end of the video. They stand back and none of them approaches, touches the hero or enters the middle of the frame. Everything is solid and physically present in the space, casting real shadows and soft reflections on the polished floor in the light of the place. The hero, the phone and the bag stay on the floor in front of the store from @image2 for the whole video. The store, the surroundings, the light and the floor stay identical in every shot. Cuts change the camera angle only. The hero stays silent for the whole video, lips closed or softly parted and the mouth still throughout. Photoreal in natural colour, straight cuts only: plain natural light, an ordinary lens, one clean continuous look from the first frame to the last. The frame stays clean live-action photography edge to edge, carrying picture only — no text, no captions, no interface overlay, no logos added anywhere beyond what the reference images themselves show.\n\nStyle lock A second and a half of pure joy, one slip on a polished floor, and a beautiful expensive thing turning open in the air with its screen still lit. Filmed plainly, cut like real footage, ending on a crowd standing still and watching.",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/733.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/733.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/733-img-0.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/733-img-1.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/733-img-2.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/733-img-3.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/733-img-4.webp",
+        "https://cdn.neuralbox.io/seedance/1512/419da44c332efde4a34fc7ffcbaa6159.jpg",
+        "https://cdn.neuralbox.io/seedance/1512/7d8c574fc80d7d9771801cdcfd3af15d.jpg",
+        "https://cdn.neuralbox.io/seedance/1512/c904b9352fa9feb28b573b6733c57c9c.jpg",
+        "https://cdn.neuralbox.io/seedance/1512/2faa853d9eb37e4b94d23499df31896a.jpg",
+        "https://cdn.neuralbox.io/seedance/1512/97563a0b71ac205bf6327f30706bbd92.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": "8",
+          "resolution": "1080p"
+        },
+        "aspect_ratio": "9:16"
+      },
+      "created_at": "2026-09-11 18:08:00.835724Z",
+      "like_count": 136
+    },
+    {
+      "id": 613,
+      "title": "Теннисистка с мячом",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "face",
+        "fashion",
+        "ads"
+      ],
+      "video_url": "https://apimedia.live/media/results/b4a1d97ff59578dee090bc4b9c5abaf4/0.mp4",
+      "download_video": "https://apimedia.live/media/results/b4a1d97ff59578dee090bc4b9c5abaf4/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/b4a1d97ff59578dee090bc4b9c5abaf4/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/613.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/b4a1d97ff59578dee090bc4b9c5abaf4/0_thumb.webp",
+      "script": "Links\n@Image1 — Identity only: face, skin tone, and hair are exactly as shown (same color, length, texture, and style). Appearance as pictured, head proportions are human. The body itself is that of a tennis player.\n\n@Image2 — Tennis ball. Reproduce exactly: same color, felt texture, seams, and any printed logo.\n\nWardrobe and furnishings\nA white, sleeveless tennis dress with a polo collar, two green stripes along the collar and armholes, a fitted bodice with vertical seams, a pleated, dropped-waist skirt, and a wide green stripe at the hem. White leather tennis shoes, a thin wristwatch. Hair is the same as in @Image1.\n\nThe setting: a large, windowless indoor tennis dome—a high, arched ceiling of white fabric with stiffeners and a central silver ventilation duct, rows of bright industrial overhead lights along both slopes, a blue hard court surface with crisp white lines, bright green trim, and a dark green net separating it from the adjacent courts. Blurred neighboring courts and players in the distance are visible behind the partitions. There are no spectators on her court.\n\nKey Scene:\nShe serves once. The camera opens to the waist, pulls back as the ball is tossed, and at the precise moment the racket hits the ball, the footage slows down. From that moment, the camera moves away from her and flies close-up alongside the ball as it spins over the net and falls to the far side of the court. Only the playback speed slows down—the ball's trajectory, gravity, and spin remain physically realistic throughout the video.\n\nGeneral Setup/Style:\nPhotorealistic. Bright, uniform artificial overhead lighting typical of an indoor dome—neutral, cool white, no daylight, no window light. Natural film grain, close-up macro shots of the ball's felt and seams. Vertical distance 9:16, total duration 6 seconds. No on-screen text, logos, or watermarks.\n\nTimeline\n0:00–0:01 — Normal speed. Waist-up shot at eye level, face and hair closely match @Image1, calm and focused, breathing, already in her service stance. Dividing curtains and blurred courts behind her.\n\n0:01–0:02 — Normal speed. She tosses the ball up; As she rises, the camera smoothly pulls back, revealing her body preparing to serve, her racket drawn back, her hair flowing in time with the movement, and the arched ceiling appearing above her head.\n\n0:02 — Racket contact with the ball. This is the point of ascent.\n\n0:02–0:04 — Slow motion. The camera zooms in on the ball, keeping it in the center of the frame. The felt fibers and seams are clearly visible. The ball spins, rises, and flies clearly over the net with a visible gap, while the background is heavily blurred.\n\n0:04–0:06 — Slow motion continues with a close-up as the ball descends and lands on the blue court on the opposite side of the net, in the far service area—the felt visibly deforms upon impact, a sharp, clean bounce.\n\nSound\n<sharp crack of racket strings at 0:02>\n<low, drawn-out, reduced whistle during slow motion>\n<faint, muted dome reverb, distant, muffled sounds from other courts>\n<sharp bounce on the hard court at the far side of the net>\nNo music, no dialogue, no voiceover.\n\nPhysics/Continuity Lock\nThe face and hair match @Image1 perfectly—the facial proportions are natural. The framing is never tight, just up to her waist, and never an extreme close-up of her face; this applies only to her—the camera zooms in on the ball when the true slow motion begins.\nThe ball must successfully complete the serve within the video: fly over the net with daylight visible below, cross the far half of the court, and bounce there before the end of the video. It never hits the net, never lands on the net's side, never flies out of bounds or into the dividing walls.\nThe only camera movement before the shot is the backswing of her arm as she tosses it—no panning behind her body, no circling, no shaking. After the bounce, the camera follows the ball exclusively and never returns to it.\nHer hand and grip are anatomically correct—five fingers, a natural grip. She never freezes in the frame—continuous, small, natural movement throughout the entire video. The dome's composition remains unchanged, without windows or natural light. No extra people on the court, no logos, no watermarks, no on-screen text, no duplicate symbols.\n\nStyle lock\nClean modern indoor sports-dome aesthetic — arched white ceiling, even bright lighting, blue-and-green court, crisp white-and-green dress, quiet focus. Cut like a high-end sports commercial: a composed waist-up opening widening into a controlled real-time serve, then an intimate slow-motion close-up flying alongside the spinning ball as it crosses the net and lands.",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/613.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/613.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/613-img-0.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/613-img-1.webp",
+        "https://cdn.neuralbox.io/seedance/1512/82a43bee58621ebcab325d56029a8020.jpg",
+        "https://cdn.neuralbox.io/seedance/1512/1bff7d12df129d79ca2823562a5a9a61.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": "6",
+          "resolution": "480p"
+        },
+        "aspect_ratio": "9:16"
+      },
+      "created_at": "2026-08-30 21:30:06.955274Z",
+      "like_count": 107
+    },
+    {
+      "id": 614,
+      "title": "Теннисный образ",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "face",
+        "fashion",
+        "ads"
+      ],
+      "video_url": "https://apimedia.live/media/results/e378be83a5141f7aafdaccceffa4c4a5/0.mp4",
+      "download_video": "https://apimedia.live/media/results/e378be83a5141f7aafdaccceffa4c4a5/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/e378be83a5141f7aafdaccceffa4c4a5/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/614.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/e378be83a5141f7aafdaccceffa4c4a5/0_thumb.webp",
+      "script": "References\n@Image1 — use for identity only: exact face, skin tone, hair color and texture from this photo. No beautifying, no restyling of facial features, no elongating or stretching the head or face — natural facial proportions throughout. Body build may be stylized taller and more athletic/slim, editorial-fashion proportions — only the body build is stylized, never the face.\n@Image2 — tennis ball reference. Reproduce exactly: same ball color, felt texture, seam pattern and any printed branding shown. Do not redesign or invent a different ball design.\n\nWardrobe & setting\nA classic white pleated tennis skirt and a fitted white sleeveless polo, white leather tennis shoes, hair pulled back into a low sleek ponytail or braid, small gold stud earrings. Location: a private old-money country-club tennis court — manicured grass court with crisp white line markings, a cream-and-white clubhouse with ivy climbing the brick facade in the background, tall clipped hedges, a wooden umpire's chair off to the side, warm golden late-afternoon light. No crowd, no other players, quiet and exclusive atmosphere.\n\nCore scene\nThe character from @Image1 is already mid-service-motion, tossing the ball up and drawing the racket back, about to serve. She strikes the ball from @Image2 with the racket at normal speed — the exact instant of contact is the trigger point where the footage ramps smoothly into slow motion. From that instant, the camera stops following her and instead tracks the ball itself: the topspin-rotating ball, seams clearly visible as it spins, arcing over the net in slow motion, the court and clubhouse sliding past softly out of focus in the background as the camera moves to keep pace with the ball's flight, all the way to the far side of the court where it lands. The camera framing changes come from the camera itself panning/tracking to follow the ball — never from the ball slowing down in its actual physical trajectory; only the footage's apparent frame rate slows, the ball's real-world arc, gravity and spin stay physically consistent throughout.\n\nGlobal setup / style\nPhotorealistic, warm golden-hour daylight, soft natural light with gentle long shadows across the grass, natural film grain, crisp fine detail on the ball's felt texture and seams during the slow-motion tracking. Camera is static and eye-level during the serve itself (0:00–0:02), then transitions into a smooth tracking move that follows only the ball once the slow-motion ramp begins — her own body is never the subject of camera movement, only the ball is. Vertical 9:16. No on-screen text, no logos, no watermark.\n\nTimeline\n0:00–0:02 — Normal speed. Static camera, medium-wide, eye level. She is already mid-toss, ball rising above her head, racket drawing back, body coiling into the serve motion, continuous natural motion throughout (weight shifting onto her front foot, arm extending).\n\n0:02–0:02.5 — Normal speed continues into the strike: racket makes contact with the ball from @Image2. The exact moment of contact is the ramp point.\n\n0:02.5–0:05 — Slow motion begins here. The camera releases from her and begins tracking the ball in flight — spinning with visible seam rotation, arcing over the net, camera moving smoothly to keep the ball centered in frame as the court and clubhouse blur gently in the background.\n\n0:05–0:08 — Slow motion continues. The ball keeps arcing across the court in a physically consistent trajectory (real gravity, real spin, no floaty or unnatural deceleration of the ball itself — only the footage plays back slowed), camera still tracking it closely, until it lands and bounces near the far service line, a small puff of dust or a spray of grass clippings kicking up on contact.\n\nSound\nNatural location audio only:\n<the sharp thwack of the racket strings hitting the ball at 0:02.5>\n<a low, stretched, pitched-down whoosh as the ball flies in slow motion>\n<faint ambient birdsong and a light breeze>\n<a soft, deep bounce/thud when the ball lands and a spray of grass/dust kicks up>\nNo music, no dialogue, no voiceover.\n\nPhysics/continuity lock\nHer face matches @Image1 exactly throughout the serve — natural facial proportions, no elongating or stretching the head or face. Only her body build/height may be stylized taller and slimmer, never the face. The ball matches @Image2 exactly — same color, felt texture, seams and branding, unaltered. The ball's physical trajectory, spin and gravity stay realistic and consistent even though the footage's frame rate slows down at 0:02.5 — the ball never floats, hovers, or moves in a way inconsistent with real physics, it only appears slowed on screen. The camera does not move during the serve itself (0:00–0:02.5); once the slow-motion ramp begins, all camera movement tracks the ball exclusively, never cutting back to follow her. Her hand and grip on the racket are anatomically correct — five fingers, natural grip, no distortion. She is never static/frozen within a shot — continuous small natural motion throughout, even in the brief pre-contact moment. No extra people, no other players, no crowd, no logos, no watermarks, no on-screen text, no duplicated character.\n\nStyle lock\nElegant old-money country-club tennis aesthetic — grass court, ivy-covered clubhouse, warm golden light, understated white wardrobe — cut like a high-end sports commercial: a clean, controlled real-time serve giving way to a beautifully tracked slow-motion ball flight, with the ball's own physics staying grounded and real throughout.",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/614.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/614.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/614-img-0.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/614-img-1.webp",
+        "https://cdn.neuralbox.io/seedance/1512/997266052827797c8e2fe34c0c60eea5.jpg",
+        "https://cdn.neuralbox.io/seedance/1512/5ca6b6430b35da700a7c6a955bf7dfb2.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": "9",
+          "resolution": "480p"
+        },
+        "aspect_ratio": "9:16"
+      },
+      "created_at": "2026-08-30 21:30:30.205334Z",
+      "like_count": 100
+    },
+    {
+      "id": 717,
+      "title": "Rich girl / Porsche",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "cinema",
+        "fashion",
+        "ads"
+      ],
+      "video_url": "https://apimedia.live/media/results/bc9ca2356f62b78e70bb0eaf3ee4b03b/0.mp4",
+      "download_video": "https://apimedia.live/media/results/bc9ca2356f62b78e70bb0eaf3ee4b03b/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/bc9ca2356f62b78e70bb0eaf3ee4b03b/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/717.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/bc9ca2356f62b78e70bb0eaf3ee4b03b/0_thumb.webp",
+      "script": "🎬 SEEDANCE 2.5 — 9 SEC | 9:16\n\nRich girl / Porsche / luxury transition / viral fashion video\n\nУльтрареалистичное вертикальное fashion-video 9:16, 9 секунд.\nСтиль: dark luxury, rich girl aesthetic, premium fashion commercial, cinematic 2026.\n\nОдна и та же взрослая эффектная блондинка с идеальной спортивной фигурой. Длинные ухоженные волосы холодного блонда. На ней облегающий чёрный комбинезон, чёрные ботфорты на каблуке, чёрная кожаная косуха. В руках несколько дорогих shopping bags из ЦУМа.\n\nЛокация: стильный тёмный подземный паркинг / подземный переход, бетон, мягкий холодный свет, отражения на полу. Рядом стоит чёрный Porsche с глянцевым кузовом.\n\nБез слов. Без текста. Без субтитров.\nФоном играет мощная стильная fashion-music с басом и акцентами под переходы.\n\n⸻\n\n0:00–0:01.2 — ХУК\n\nНизкий cinematic ракурс у пола.\nВ кадр эффектно входят чёрные ботфорты девушки. Она уверенно идёт вперёд, пакеты красиво покачиваются в руках.\nНа сильный удар музыки камера быстро поднимается вверх и показывает весь образ.\n\n0:01.2–0:02.6\n\nДевушка идёт прямо к камере как модель. Волосы слегка двигаются, взгляд уверенный.\nОдин shopping bag резко проходит перед объективом и полностью закрывает кадр.\n\n0:02.6–0:04.2 — ПЕРЕХОД\n\nBAH transition: после закрытия кадра пакетом девушка уже оказывается рядом с чёрным Porsche.\nБагажник автоматически открывается.\nОна подходит к машине, красиво наклоняется и ставит пакеты в багажник.\n\n0:04.2–0:06.8 — ВАУ-МОМЕНТ\n\nДевушка выпрямляется, откидывает волосы назад.\nПод мощный бит делает эффектное контролируемое движение — высоко поднимает прямую правую ногу в красивый почти вертикальный шпагат.\nНоском ботфорта аккуратно касается крышки багажника и закрывает багажник ногой.\nПереход должен быть очень плавным и эффектным.\n\n0:06.8–0:09.0 — ФИНАЛ\n\nПосле закрытия багажника она медленно опускает ногу, поворачивается к камере.\nПоправляет косуху, проводит рукой по волосам, делает шаг к камере.\nСмотрит прямо в объектив с лёгкой дерзкой полуулыбкой.\nПозади мягко вспыхивают фары Porsche.\nФинал — stylish freeze-like ending на бит.\n\n⸻\n\nВАЖНО:\n\n* одна и та же девушка во всём видео\n* один и тот же чёрный Porsche\n* анатомически правильные руки, ноги, лицо\n* пакеты не исчезают, пока она реально не поставит их в багажник\n* реалистичная физика движения, одежды, волос и машины\n* переходы должны быть дорогие, чистые, плавные, viral-style\n* no subtitles, no text, no dialogue, no morphing, no extra limbs @image1",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/717.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/717.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/717-img-0.webp",
+        "https://cdn.neuralbox.io/seedance/104646/7e591c5cf2509c13375748552696ef6a.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": "9",
+          "resolution": "480p"
+        },
+        "aspect_ratio": "9:16"
+      },
+      "created_at": "2026-09-08 12:10:04.245846Z",
+      "like_count": 91
+    },
+    {
+      "id": 705,
+      "title": "Виртуальный гардероб",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "fashion",
+        "ads"
+      ],
+      "video_url": "https://apimedia.live/media/results/afad772fdc2d65ed30e74184b1dff200/0.mp4",
+      "download_video": "https://apimedia.live/media/results/afad772fdc2d65ed30e74184b1dff200/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/afad772fdc2d65ed30e74184b1dff200/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/705.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/afad772fdc2d65ed30e74184b1dff200/0_thumb.webp",
+      "script": "🎬 SEEDANCE 2.5 — VIRTUAL WARDROBE / MATRIX OUTFIT | 15 SEC | 9:16\n\nУльтрареалистичное вертикальное fashion-видео 9:16, 15 секунд, эстетика luxury Instagram Reels / futuristic fashion interface / clean 2026 style.\n\nВ кадре одна и та же взрослая эффектная блондинка. Строго сохранять одно лицо, фигуру, волосы и пропорции на протяжении всего видео.\n\nЛокация: современная светлая гардеробная или минималистичная квартира с большим зеркалом, каменным полом и мягким дневным светом.\n\nПеред девушкой в воздухе появляется полупрозрачный виртуальный интерфейс, как футуристическая гардеробная: вокруг неё аккуратно висят отдельные прямоугольные fashion-карточки с изображениями вещей — топ, брюки, серьги, сумка, сапоги, пальто.\n\nКарточки выглядят как дорогой AR-интерфейс, не как мультфильм.\n\nДевушка нажимает пальцем на выбранную карточку — мгновенный clean flash / snap transition — выбранная вещь сразу оказывается на ней.\n\nНикакого плавного морфинга одежды.\n\n⸻\n\n0:00–0:02 — ХУК 🔥\n\nБлондинка стоит перед камерой в простом базовом образе:\n\nкороткий чёрный облегающий топ + чёрные минималистичные шорты, босиком.\n\nОна смотрит вокруг с лёгким выражением: «Что сегодня надеть?»\n\nПеред ней резко появляются 6 парящих fashion-карточек.\n\nОна удивлённо улыбается и протягивает руку к первой.\n\n⸻\n\n0:02–0:04 — ВЕРХ 🤍\n\nПервая карточка показывает современный молочно-белый облегающий топ с длинным рукавом, минималистичный, дорогой, с красивой линией декольте.\n\nОна нажимает пальцем на карточку.\n\nBAH — короткая световая вспышка.\n\nЧёрный короткий топ мгновенно заменяется на выбранный белый luxury top.\n\nОна быстро смотрит на себя и одобрительно улыбается.\n\n⸻\n\n0:04–0:06 — БРЮКИ 🤎\n\nОна нажимает на карточку с брюками.\n\nНа ней мгновенно появляются:\n\nшоколадно-коричневые широкие брюки с высокой талией, длинные, свободные, идеально сидящие по фигуре.\n\nТкань дорогая, плотная, красиво двигается.\n\nНикакой юбки или джинсов.\n\n⸻\n\n0:06–0:07,5 — СЕРЬГИ ✨\n\nДевушка нажимает на маленькую карточку с украшениями.\n\nМгновенный flash transition.\n\nНа ушах появляются крупные современные золотые серьги sculptural style.\n\nОна слегка касается одной серьги пальцами.\n\n⸻\n\n0:07,5–0:09 — СУМКА 👜\n\nОна нажимает на изображение сумки.\n\nХОП — на её плече мгновенно появляется современная структурированная сумка глубокого шоколадного оттенка.\n\nСредний размер, минималистичный luxury design, золотая фурнитура.\n\nОна поправляет ремешок.\n\n⸻\n\n0:09–0:11 — САПОГИ 👢\n\nДевушка нажимает на карточку с обувью.\n\nКамера на секунду слегка опускается вниз.\n\nМгновенный transition:\n\nна ногах появляются шоколадные кожаные остроносые сапоги на устойчивом каблуке, современная форма 2026 года.\n\nБрюки красиво ложатся поверх сапог.\n\n⸻\n\n0:11–0:13 — ПАЛЬТО 🔥\n\nПоследняя карточка — длинное пальто.\n\nОна нажимает на неё чуть увереннее.\n\nBAH — яркий clean flash.\n\nНа девушке появляется шикарное длинное пальто цвета тёмного шоколада / mocha brown, свободного современного кроя, длиной почти до щиколотки, с выраженными плечами и широкими лацканами.\n\nПальто остаётся слегка распахнутым, чтобы был виден весь собранный образ.\n\n⸻\n\n0:13–0:15 — ФИНАЛЬНЫЙ LOOK 🔥\n\nВсе виртуальные карточки вокруг неё одновременно исчезают.\n\nОстаётся полностью собранный образ:\n\nмолочный fitted top + шоколадные wide-leg trousers + золотые серьги + шоколадная сумка + остроносые сапоги + длинное mocha пальто.\n\nДевушка уверенно поправляет пальто, перекидывает волосы назад и делает 2 шага прямо к камере, как по подиуму.\n\nКамера слегка отъезжает назад.\n\nНа последней секунде она слегка улыбается и проходит мимо камеры.\n\nCUT.\n\n❗ КРИТИЧЕСКИ ВАЖНО\n\nONE SAME BLONDE WOMAN. SAME EXACT FACE, SAME BODY, SAME HAIR THROUGHOUT THE ENTIRE VIDEO.\n\nКаждая вещь появляется ТОЛЬКО после физического нажатия пальцем на соответствующую виртуальную карточку.\n\nПоследовательность строго:\n\nTOP → TROUSERS → EARRINGS → BAG → BOOTS → COAT.\n\nВещи не должны превращаться, вытекать или постепенно расти на теле.\n\nПосле каждого нажатия:\n\ntap → tiny flash → complete new item instantly appears.\n\nУже выбранные вещи остаются на девушке при следующих выборах. К концу видео на ней одновременно должен быть полностью собранный образ.\n\nВиртуальные карточки не закрывают лицо девушки.\n\nРеалистичный палец действительно касается каждой карточки.\n\nNo clothing morphing, no random outfit changes, no duplicated clothes, no disappearing accessories, no extra fingers, no distorted hands, no duplicate woman, no face morphing, no body changes, no random text, no subtitles, no brand logos.\n\nUltra-realistic 2026 fashion, luxury clean aesthetic, futuristic AR wardrobe, realistic fabric physics, premium iPhone fashion reel. @image1",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/705.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/705.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/705-img-0.webp",
+        "https://cdn.neuralbox.io/seedance/104646/9945970c64bf736d9e9521f7111ae2d5.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": "15",
+          "resolution": "480p"
+        },
+        "aspect_ratio": "9:16"
+      },
+      "created_at": "2026-09-06 18:32:07.682818Z",
+      "like_count": 84
+    },
+    {
+      "id": 713,
+      "title": "Новогодний стол, 1988",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "ads",
+        "nature",
+        "holiday"
+      ],
+      "video_url": "https://apimedia.live/media/results/4342dfb23e26d43618565d50beb443d1/0.mp4",
+      "download_video": "https://apimedia.live/media/results/4342dfb23e26d43618565d50beb443d1/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/4342dfb23e26d43618565d50beb443d1/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/713.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/4342dfb23e26d43618565d50beb443d1/0_thumb.webp",
+      "script": "🎬 SEEDANCE 2.5 — «НОВОГОДНИЙ СТОЛ, 1988» | 20 СЕК | 9:16\n\nUltra-realistic cinematic vertical video, 9:16, exactly 20 seconds.\nДействие происходит 31 декабря 1988 года, поздний вечер, обычная уютная квартира СССР.\n\nЭстетика: genuine late-1980s Soviet home atmosphere, warm tungsten lighting, subtle 35mm film grain, slightly faded warm colors, soft golden highlights, realistic vintage optics, authentic household details, cinematic but not glossy or modern.\n\nНикакого текста на видео. Никаких субтитров. Никакой речи. Никакой современной музыки.\nТолько настоящие бытовые ASMR-звуки: нож по доске, открытие банки, звон хрусталя, шуршание упаковок, ложка по салатнице, хлопок пробки, тихая работа телевизора, стук тарелок.\n\nГЛАВНАЯ ГЕРОИНЯ\n\nОдна и та же взрослая женщина около 30–40 лет.\n\nВолосы — объёмная химическая завивка конца 80-х, пышные мелкие кудри.\n\nВ начале она готовит в домашнем нарядном платье: платье миди с мелким цветочным или геометрическим принтом, поверх светлый фартук.\n\nМакияж характерный для конца 1980-х: выразительные ресницы, немного голубовато-серых теней, яркая красная помада, естественная кожа.\n\nОна двигается быстро, привычно, по-хозяйски. Без постановочных модельных движений.\n\n⸻\n\n🏠 КУХНЯ И КВАРТИРА — ОЧЕНЬ ВАЖНО\n\nНебольшая кухня конца 80-х:\n\n* светлая плитка с простым узором;\n* старенькая газовая плита;\n* эмалированный чайник;\n* белые эмалированные кастрюли с тёмной каймой;\n* металлический дуршлаг;\n* деревянные разделочные доски;\n* советские ножи;\n* простые стеклянные банки;\n* баночки для круп и специй;\n* настенные половники и лопатки;\n* небольшая старая холодильная камера;\n* тканевая/клеёнчатая скатерть;\n* фарфоровые тарелки;\n* большие стеклянные салатницы;\n* гранёные стаканы;\n* хрустальные бокалы;\n* вазочка для конфет.\n\nНикаких современных кухонных островов, LED-подсветки, микроволновок нового типа, капсульных кофемашин, смартфонов, пластиковых современных контейнеров.\n\n⸻\n\n🎞 СЦЕНАРИЙ ПО СЕКУНДАМ\n\n0:00–0:02 — СИЛЬНЫЙ ХУК 🎄\n\nСразу праздничный кадр.\n\nЖенщина одним движением ставит на новогодний стол большую стеклянную салатницу с оливье.\n\nКамера быстро проходит вдоль уже частично накрытого стола:\n\nмандарины → хрустальные бокалы → конфеты → тарелка со шпротами → гирлянда на ёлке в глубине комнаты.\n\nТёплый золотистый свет.\n\nНа фоне негромко работает старый телевизор.\n\nС первой секунды должно быть понятно:\n\nНОВЫЙ ГОД В СССР.\n\n⸻\n\n0:02–0:04 — ОЛИВЬЕ\n\nБыстрый clean cut на кухню.\n\nMacro close-up.\n\nЖенщина быстро режет на деревянной доске:\n\nварёный картофель → морковь → яйца → варёную колбасу → солёные огурцы.\n\nЧёткие быстрые движения ножа.\n\nСледующий кадр — она открывает старым металлическим консервным ключом банку зелёного горошка.\n\nГорошек высыпается в большую стеклянную салатницу.\n\n⸻\n\n0:04–0:06 — МАЙОНЕЗ И САЛАТ\n\nЖенщина добавляет майонез в салат.\n\nБольшой ложкой энергично перемешивает оливье.\n\nМакро: картофель, колбаса, огурцы, морковь, яйца и зелёный горошек действительно остаются отдельными кусочками.\n\nОна пробует совсем немного салата с ложки и довольно кивает.\n\nБез речи.\n\n⸻\n\n0:06–0:08 — ШПРОТЫ / БУТЕРБРОДЫ\n\nClean cut.\n\nНа белый хлеб или батон выкладываются:\n\nтонкий слой масла → шпрота → небольшой кусочек солёного огурца или лимона.\n\nКрупный план металлической банки со шпротами старого типа без современного дизайна.\n\nЖенщина быстро раскладывает готовые бутерброды на овальное блюдо.\n\n⸻\n\n0:08–0:10 — СЕЛЁДКА ПОД ШУБОЙ\n\nБыстрая сборка ещё одного праздничного блюда.\n\nВ прозрачной салатнице видны слои:\n\nселёдка → лук → картофель → морковь → свёкла → тонкий слой майонеза.\n\nЖенщина ложкой аккуратно разглаживает яркий свекольный верх.\n\nСверху совсем немного тёртого яйца.\n\nКамера быстро делает красивый close-up слоёв.\n\n⸻\n\n0:10–0:12 — МАНДАРИНЫ + КОНФЕТЫ 🍊\n\nЖенщина достаёт из авоськи мандарины и высыпает их в большую стеклянную вазу.\n\nОдин мандарин прокатывается по столу — она ловит его рукой.\n\nClean cut.\n\nВ хрустальную конфетницу высыпает разноцветные завернутые конфеты.\n\nШуршание фантиков — выразительный ASMR.\n\n⸻\n\n0:12–0:14 — ПРАЗДНИЧНЫЙ СТОЛ\n\nОна переносит блюда из кухни в комнату.\n\nБыстрые последовательные действия:\n\nоливье → селёдка под шубой → бутерброды со шпротами → хлеб → мандарины.\n\nНа столе:\n\n* белая праздничная скатерть;\n* хрустальные бокалы;\n* небольшие рюмки;\n* фарфоровые тарелки;\n* столовые приборы;\n* свечи по желанию;\n* салфетки;\n* бутылка советского шампанского.\n\nВ глубине — небольшая наряженная ёлка с простыми стеклянными игрушками, дождиком и разноцветной гирляндой.\n\n⸻\n\n0:14–0:16 — ФИНАЛЬНАЯ ПОДГОТОВКА ✨\n\nЖенщина снимает фартук.\n\nБыстрый natural match cut.\n\nТеперь она уже в нарядном вечернем платье конца 80-х, волосы всё та же объёмная химия, но слегка поправлены.\n\nОна подходит к столу, быстро поправляет тарелку и кладёт рядом ещё несколько мандаринов.\n\nКрупно — её рука включает гирлянду.\n\nЁлка мягко загорается разноцветными огнями.\n\n⸻\n\n0:16–0:18 — ШАМПАНСКОЕ 🥂\n\nЖенщина берёт бутылку шампанского.\n\nАккуратно снимает фольгу и проволоку.\n\nХЛОПОК ПРОБКИ.\n\nНебольшая натуральная пена у горлышка.\n\nОна наливает шампанское в хрустальный бокал.\n\nMacro close-up пузырьков и отблесков гирлянды в стекле.\n\n⸻\n\n0:18–0:20 — ФИНАЛ ❤️\n\nКамера медленно, но без slow motion, проходит по полностью накрытому столу:\n\nоливье → селёдка под шубой → шпроты → мандарины → конфеты → хрусталь → шампанское.\n\nЖенщина садится за стол.\n\nБерёт один мандарин, улыбается, смотрит в сторону ёлки.\n\nВ глубине мягко мерцает телевизор и праздничная гирлянда.\n\nПоследний кадр — очень уютный общий план новогоднего стола 1988 года.\n\nCUT.\n\n⸻\n\n❗ КРИТИЧЕСКИ ВАЖНО ДЛЯ SEEDANCE\n\nИсторическая последовательность и визуальная эпоха должны сохраняться во всех кадрах.\n\nЭто именно конец 1980-х, а не 1950-е, не современная «ретро-стилизация».\n\nВсе предметы выглядят реально использованными домашними вещами, а не музейным реквизитом.\n\nЕда физически реалистична.\n\nОливье не превращается между кадрами в другой салат.\n\nШпроты остаются шпротами.\n\nСелёдка под шубой имеет реальные слои.\n\nМандарины одинакового натурального размера.\n\nПузырьки шампанского реалистичны.\n\nONE SAME WOMAN THROUGHOUT THE VIDEO.\n\nNo modern kitchen appliances.\nNo smartphone.\nNo modern packaging.\nNo LED kitchen lights.\nNo modern fashion.\nNo modern cookware.\nNo random text.\nNo subtitles.\nNo logos.\nNo spoken dialogue.\nNo slow motion.\nNo food morphing.\nNo duplicated hands.\nNo extra fingers.\nNo warped dishes.\n\nFast realistic cooking actions, authentic Soviet household ASMR, warm nostalgic cinematic atmosphere, late-1980s domestic realism, subtle film grain, natural camera movement. @image1",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/713.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/713.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/713-img-0.webp",
+        "https://cdn.neuralbox.io/seedance/104646/d971e3ce24cb3eba8e85cced7765c864.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": "20",
+          "resolution": "480p"
+        },
+        "aspect_ratio": "9:16"
+      },
+      "created_at": "2026-09-08 12:09:38.247787Z",
+      "like_count": 56
+    },
+    {
+      "id": 1419,
+      "title": "Пресс-конференция GTA VI",
+      "model": "bytedance/seedance-2-5-flash",
+      "model_name": "bytedance/seedance-2-5-flash",
+      "media_type": "video",
+      "topics": [
+        "cinema",
+        "ads"
+      ],
+      "video_url": "https://apimedia.live/media/results/b8d1d1409e0b12db178e0a13c49d9e70/0.mp4",
+      "download_video": "https://apimedia.live/media/results/b8d1d1409e0b12db178e0a13c49d9e70/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/b8d1d1409e0b12db178e0a13c49d9e70/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/1419.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/b8d1d1409e0b12db178e0a13c49d9e70/0_thumb.webp",
+      "script": "9:16 vertical video, 7 seconds, realistic handheld off-screen camera recording of a live broadcast press conference, slightly grainy TV screen look, clean full-frame without social media UI, overlays, or split-screen.\n0s to 1.2s: Wide shot of a professional keynote stage at a major gaming press event. A male executive in a dark blazer and black t-shirt stands behind a podium in front of a massive glowing screen showing pink and sunset-orange Vice City palm trees and a giant \"VI\" logo, matching the first reference image.\n1.2s to 5.5s: Fast broadcast cut to a tight close-up of the middle-aged executive with short brown hair and light stubble speaking seriously to the camera, matching the second reference image. He says clearly: \"I am sorry to announce that due to issues, GTA Online for GTA 6 is delayed until March 23rd, 2031.\"\n5.5s to 7s: Cut back to the wide stage shot with the giant \"VI\" logo and palm trees behind the speaker, matching the third reference image. Massive, bold white sans-serif text with a thick black outline slams onto the center of the screen on two lines reading: \"March 23,\" on the top line and \"2031\" on the bottom line. A dramatic, melancholic piano outro plays as the stream ends, and the crowd start booing. @image1 @image2 @image3",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/1419.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/1419.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/1419-img-0.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/1419-img-1.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/1419-img-2.webp",
+        "https://cdn.neuralbox.io/seedance/18/33df89c7fd5f0c54776cbec9521ccfd2.jpg",
+        "https://cdn.neuralbox.io/seedance/18/1b32898a998312031e803c260fef93d0.jpg",
+        "https://cdn.neuralbox.io/seedance/18/a8807a3815fe333a6f7f1444b54f9b15.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": "7",
+          "resolution": "480p"
+        },
+        "aspect_ratio": "9:16",
+        "generate_audio": true
+      },
+      "created_at": "2026-11-18 21:38:15.813721Z",
+      "like_count": 50
+    },
+    {
+      "id": 844,
+      "title": "Империя в Туле",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "ads",
+        "fantasy"
+      ],
+      "video_url": "https://apimedia.live/media/results/8f558c5915944f6f603f3534db59fdd5/0.mp4",
+      "download_video": "https://apimedia.live/media/results/8f558c5915944f6f603f3534db59fdd5/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/8f558c5915944f6f603f3534db59fdd5/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/844.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/8f558c5915944f6f603f3534db59fdd5/0_thumb.webp",
+      "script": "Сделай ролик где @image1они едут в Тулу и начинают свою империю и приглашают всех игроков присоединиться к их фаме SOXERO SUPREME золотой и серый цвет",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/844.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/844.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/844-img-0.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/844-img-1.webp",
+        "https://cdn.neuralbox.io/seedance/163444/7377155dba1886888012573c87ade525.jpg",
+        "https://cdn.neuralbox.io/seedance/163444/95c1017910ce6af2310d8a31d960a3b7.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": "15",
+          "resolution": "480p"
+        },
+        "aspect_ratio": "16:9"
+      },
+      "created_at": "2026-09-27 03:39:07.765179Z",
+      "like_count": 32
+    },
+    {
+      "id": 778,
+      "title": "Вирусный рецепт",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "face",
+        "ads",
+        "food"
+      ],
+      "video_url": "https://apimedia.live/media/results/75e5b5dc5db049342200655dc6e6b903/0.mp4",
+      "download_video": "https://apimedia.live/media/results/75e5b5dc5db049342200655dc6e6b903/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/75e5b5dc5db049342200655dc6e6b903/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/778.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/75e5b5dc5db049342200655dc6e6b903/0_thumb.webp",
+      "script": "ПРОМТ — ВИРУСНАЯ ВЕРСИЯ, 16 СЕКУНД, 9:16\n\nСоздай ультрареалистичное вертикальное видео 9:16 длительностью 16 секунд, как дорогой вирусный Instagram Reels с рецептом. Очень быстрый, цепляющий монтаж, крупные food-макро, динамичные склейки в движении, лёгкие speed ramp, натуральная съёмка как на iPhone Pro. Ролик должен выглядеть как реально снятый популярным food/lifestyle-блогером, а не как AI-видео.\n\nЕдинственная героиня — взрослая блондинка с загруженного фото. Строго сохранить её лицо, индивидуальные черты, карие глаза, пухлые губы, форму носа, скул и подбородка. Длинные прямые светло-блонд волосы с центральным пробором. На ней всё время то же белое кружевное мини-платье с длинными расклешёнными рукавами. Во всех кадрах одна и та же девушка. Лицо, волосы, фигура и платье не меняются.\n\nСветлая современная кухня, чистая светлая столешница, мягкое дневное освещение из окна, дорогая, но домашняя атмосфера. На столе аэрогриль, нарезанная куриная грудка, свежая брокколи, специи и тёмный соус.\n\n0:00–0:01.2 — СИЛЬНЫЙ ХУК.\nОчень аппетитный экстремальный макрокадр уже готовой золотистой курицы и поджаренной брокколи внутри открытого аэрогриля. Камера быстро и плавно приближается. Курица сочная, покрыта блестящим соусом, видны карамелизированные края, поднимается лёгкий настоящий пар. Максимально аппетитный первый кадр, который сразу останавливает скролл.\n\n0:01.2–0:02.3\nОчень быстрая склейка на блондинку. Средний кадр: она стоит за кухонным островом, смотрит прямо в камеру и одним уверенным движением выдвигает корзину аэрогриля в сторону объектива. Лёгкая естественная улыбка. Камера немного движется вместе с корзиной.\n\n0:02.3–0:03.5\nMatch cut по движению корзины → верхний крупный план. Девушка одним движением высыпает внутрь кусочки сырой курицы. Кусочки красиво и натурально падают в корзину.\n\n0:03.5–0:04.4\nБыстрая склейка. Сверху в корзину падают свежие ярко-зелёные соцветия брокколи. Несколько соцветий приземляются поверх курицы. Живое естественное движение.\n\n0:04.4–0:05.5\nЭкстремальный макро сверху. Девушка щедрым движением посыпает продукты специями. Красная паприка и сухие приправы эффектно летят через солнечный свет и оседают на курице и брокколи. Краткое красивое микро-замедление именно в момент падения специй.\n\n0:05.5–0:06.6\nСуперкрупный food-shot. Тонкая струя густого тёмного блестящего соуса льётся сверху на курицу. Камера очень близко: видно, как соус растекается по поверхности мяса и брокколи. Аппетитные блики.\n\n0:06.6–0:08.0\nДевушка двумя руками берёт корзину и резко, но естественно несколько раз встряхивает её. Продукты эффектно переворачиваются и равномерно покрываются специями и соусом. Небольшой speed ramp: первое движение быстрое, середина чуть замедленная, затем снова быстро.\n\n0:08.0–0:09.0\nРезкий крупный план панели аэрогриля. Палец девушки нажимает сенсорную кнопку. Экран моментально загорается. Очень короткий технологичный кадр, чистый и дорогой.\n\n0:09.0–0:09.7\nБыстрый переход через движение: корзина задвигается внутрь аэрогриля прямо в сторону камеры → затемнение на долю секунды.\n\n0:09.7–0:11.5\nСразу открывается уже готовая корзина. Экстремально аппетитный макро: золотистая сочная курица, слегка подрумяненная брокколи, блеск соуса, лёгкий пар. Камера медленно проходит очень близко над едой. Один кусочек курицы находится почти перед объективом.\n\n0:11.5–0:13.1\nОчень динамичный крупный кадр тарелки. Девушка металлическими щипцами или небольшой лопаткой выкладывает курицу и брокколи на светлую тарелку. Один сочный кусочек падает сверху в центр тарелки. Камера следует за движением еды.\n\n0:13.1–0:14.3\nМакрокадр готовой тарелки. Вилка входит в самый аппетитный кусочек курицы и поднимает его. Камера фокусируется только на курице, фон мягко размыт. Соус блестит в естественном свете.\n\n0:14.3–0:16.0 — ФИНАЛЬНЫЙ HERO SHOT.\nСредний кадр блондинки. Она стоит за кухонным островом в том же белом кружевном платье, держит вилку с кусочком курицы близко к камере и слегка улыбается. Сначала фокус на курице, затем быстрый естественный перевод фокуса на лицо девушки. Она смотрит прямо в объектив. В самом конце — очень лёгкое приближение камеры к ней. Красивый уверенный финал, как у популярного lifestyle/food-блогера.\n\nВизуальная подача: быстрые чистые hard cuts, match cuts по движению рук и корзины, чередование макро и среднего плана, лёгкие speed ramps только в ключевых моментах, никакого хаотичного монтажа. Настоящая оптика смартфона, естественный autofocus, небольшое живое handheld-движение камеры, реалистичный motion blur.\n\nКритически важно: лицо блондинки абсолютно стабильно во всех кадрах; никаких других людей; естественная кожа с порами; отдельные волоски; реалистичная физика кружевных рукавов; анатомически правильные руки; ровно пять пальцев; еда не левитирует; продукты физически правильно падают, перемешиваются и выкладываются. Реалистичный пар, настоящий блеск соуса, натуральная текстура приготовленной курицы и брокколи.\n\nБез текста, без титров, без субтитров, без логотипов, без музыки и речи. Только визуальный ролик.\n\nНегативный промт: CGI, пластиковая кожа, beauty filter, мультяшность, изменение лица, face morphing, face flicker, другая девушка, смена причёски, смена платья, лишние люди, лишние пальцы, деформированные руки, раздвоенные предметы, дублирующаяся еда, левитация продуктов, резиновые движения, деформация аэрогриля, мерцание кухни, скачки масштаба, неестественный пар, слишком сильное размытие. @image1",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/778.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/778.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/778-img-0.webp",
+        "https://cdn.neuralbox.io/seedance/104646/4e07f96d48861b3495be1e2d12c3882d.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": "16",
+          "resolution": "480p"
+        },
+        "aspect_ratio": "9:16"
+      },
+      "created_at": "2026-09-19 12:08:30.510865Z",
+      "like_count": 24
+    },
+    {
+      "id": 829,
+      "title": "Beauty night routine",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "fashion",
+        "ads"
+      ],
+      "video_url": "https://apimedia.live/media/results/bfa82e537fd5bf2f98356f39f977ae9d/0.mp4",
+      "download_video": "https://apimedia.live/media/results/bfa82e537fd5bf2f98356f39f977ae9d/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/bfa82e537fd5bf2f98356f39f977ae9d/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/829.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/bfa82e537fd5bf2f98356f39f977ae9d/0_thumb.webp",
+      "script": "ПРОМТ — BEAUTY NIGHT ROUTINE | 15 СЕКУНД\n\nФОРМАТ: 15 секунд, вертикальное видео 9:16.\n\nСТИЛЬ: реалистичный вечерний Beauty Lifestyle / skincare vlog в гостиничном номере. Уютный тёплый свет, эстетичная атмосфера, натуральная кожа, лёгкая аналоговая плёночная текстура. Видео должно ощущаться как настоящий личный beauty-влог, а не рекламная съёмка.\n\nКАМЕРА: динамичная ручная съёмка, преимущественно крупные и макро-планы. Быстрые естественные переходы, лёгкое движение камеры, реалистичный автофокус. Камера никогда не видна.\n\n0–3 СЕКУНДЫ — МАСЛО\n\nКрупный план открытой косметички на столике в гостиничном номере. В кадре видны только руки девушки.\n\nОна достаёт точно гидрофильное масло с первой фотографии — MIXIT Your Skin Mango Cleansing Oil, оранжевый флакон с белой помпой.\n\nДважды нажимает на помпу, выдавливая масло в ладонь.\n\nСлышен приятный ASMR-звук помпы.\n\nБыстрый переход на лицо — девушка наносит масло и мягко массирует кожу.\n\n3–7 СЕКУНД — СЫВОРОТКА\n\nОна быстро вытирает лицо салфеткой.\n\nДостаёт из косметички точно сыворотку со второй фотографии — MIXIT STOP ACNE Face Serum с зелёной пипеткой.\n\nОткрывает флакон, набирает сыворотку пипеткой и наносит несколько капель на лицо.\n\nМакро-план капель на коже.\n\nСлышны реалистичные ASMR-звуки открытия флакона, пипетки и нанесения сыворотки.\n\nОна быстро распределяет сыворотку пальцами.\n\n7–11 СЕКУНД — КРЕМ\n\nОна достаёт точно крем с третьей фотографии — MIXIT Vitamin C Face Cream, бежевый тюбик с зелёной крышкой.\n\nОткрывает крышку, выдавливает крем на руку и наносит его на лицо.\n\nКрупный план пальцев, мягко растирающих крем по коже.\n\nНатуральные ASMR-звуки.\n\n11–15 СЕКУНД — ФИНАЛ\n\nКамера плавно приближается к лицу.\n\nОчень крупный beauty close-up.\n\nКожа выглядит свежей, увлажнённой, гладкой и естественно сияющей. Реалистичная текстура кожи, без эффекта пластика или чрезмерной ретуши.\n\nДевушка смотрит в объектив, слегка улыбается и чётко говорит на русском:\n\n«Пошла я спать. Всем пока.»\n\nОна улыбается, и запись заканчивается.\n\nВАЖНО: все три продукта должны быть визуально идентичны загруженным фотографиям: форма, цвет упаковки, крышка, этикетка и название. Не менять дизайн упаковки и не добавлять другие косметические средства. @image1 @image2 @image3 @image4",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/829.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/829.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/829-img-0.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/829-img-1.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/829-img-2.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/829-img-3.webp",
+        "https://cdn.neuralbox.io/seedance/104646/706c9aa37125a4b924b2b0cf144e0a58.jpg",
+        "https://cdn.neuralbox.io/seedance/104646/495205b0c028cf958335b6cdb3f616b4.jpg",
+        "https://cdn.neuralbox.io/seedance/104646/4c2a5c7b131aaedee131e30e8bd02482.jpg",
+        "https://cdn.neuralbox.io/seedance/104646/0e4aa71dfc47daa65309d11aedae6615.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": "15",
+          "resolution": "480p"
+        },
+        "aspect_ratio": "9:16"
+      },
+      "created_at": "2026-09-26 10:39:04.178086Z",
+      "like_count": 21
+    },
+    {
+      "id": 751,
+      "title": "Утро в университете",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "fashion",
+        "ads",
+        "nature"
+      ],
+      "video_url": "https://apimedia.live/media/results/2f6e643660aa10303d884d30669328c3/0.mp4",
+      "download_video": "https://apimedia.live/media/results/2f6e643660aa10303d884d30669328c3/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/2f6e643660aa10303d884d30669328c3/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/751.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/2f6e643660aa10303d884d30669328c3/0_thumb.webp",
+      "script": "Да. Для 17 секунд я бы не делала по секунде на каждую вещь — получится дёргано. Лучше часть действий объединить в естественные быстрые движения рук. Вот готовый промт для Seedance 2.5.\n\nПРОМТ — 17 СЕКУНД, 9:16\n\nМаксимально фотореалистичное вертикальное lifestyle-видео 9:16, длительность ровно 17 секунд. Эстетика настоящего casual university morning / GRWM / “what’s in my bag”. Видео должно выглядеть как реальная съёмка на iPhone, а не как AI: натуральная текстура кожи рук, естественные микродвижения пальцев, правильная физика предметов, реалистичный вес сумки, ткани и аксессуаров, лёгкое естественное дрожание камеры, настоящий motion blur, натуральная автоэкспозиция телефона. Никакого CGI, пластиковой кожи, морфинга предметов, исчезающих вещей, лишних пальцев, деформации кистей, мерцания или внезапной смены расположения предметов.\n\nЛокация: небольшая настоящая комната девушки в студенческом общежитии. Немного тесная, жилая и уютная, не luxury-интерьер. На заднем плане кровать, обычная мебель, книги и мелкие бытовые детали. Перед камерой стоит старый деревянный студенческий стол с небольшой потёртостью и следами использования.\n\nНа столе стоит открытая большая коричневая кожаная сумка с брелоками. Вокруг неё неидеально и хаотично, словно девушка только что собиралась на занятия, лежат: светлый пенал, несколько ручек, тетрадь по физике, чёрные солнечные очки, красно-коричневый флакон духов, кошелёк, нюдовая помада и остальные небольшие женские принадлежности. Не раскладывать предметы ровными рядами как flat lay. Они должны лежать естественно: немного под углом, частично перекрывать друг друга.\n\nДо момента селфи девушку целиком не показывать — в кадре только её ухоженные женские руки с аккуратным маникюром. Все действия выполняет одна и та же пара рук.\n\n0:00–2:30. Камера сверху и немного под углом снимает стол и открытую сумку. Руки быстро берут пенал, открывают его, другой рукой собирают со стола ручки, аккуратно помещают их внутрь. Пенал естественно закрывается молнией и сразу отправляется внутрь сумки. Никаких исчезновений — физически показать каждое действие.\n\n2:30–4:70. Правая рука берёт флакон духов. Девушка снимает крышку, направляет распылитель немного в сторону от камеры и делает два коротких настоящих распыления. В воздухе на мгновение виден очень тонкий реалистичный парфюмерный mist. Она надевает крышку обратно и кладёт духи внутрь сумки.\n\n4:70–6:30. Обе руки берут тетрадь по физике, поднимают её со стола и одним плавным движением вертикально помещают в основное отделение сумки. Тетрадь остаётся внутри — не исчезает и не меняет форму.\n\n6:30–8:20. Девушка берёт кошелёк, открывает его перед камерой. Внутри естественно лежат банковские карты и видна российская банкнота номиналом 1000 рублей. Коротко показывает содержимое, не задерживая кадр, затем закрывает кошелёк и кладёт его в сумку.\n\n8:20–9:70. Рука берёт нюдовую помаду. Девушка открывает её, на мгновение показывает настоящий стик помады крупнее камере, аккуратно закрывает и кладёт в сумку.\n\n9:70–11:20. На столе остаются чёрные солнечные очки. Девушка берёт их двумя руками за дужки и поднимает прямо к камере. Движение очков естественно частично перекрывает объектив — использовать это как мягкий органичный переход.\n\n11:20–13:50. Камера плавно разворачивается на девушку, словно она сама перевела телефон в режим короткого селфи. Впервые полностью появляется та же взрослая блондинка со второго референса. Не менять её лицо. Максимально точно сохранить черты лица, карие глаза, форму носа, губ, бровей и естественные пропорции.\n\nОна уже надела чёрные солнечные очки и одета точно в образ со второго референса: коричневый приталенный жакет с чёрным тонким ремнём, белый топ, чёрные облегающие брюки/легинсы, светлые лоферы и чёрная структурированная сумка. Волосы блонд собраны в расслабленный аккуратный низкий пучок, несколько тонких прядей естественно обрамляют лицо.\n\nОна смотрит в камеру, одной рукой слегка поправляет прядь волос около лица и делает короткое уверенное, спокойное выражение — никакого модельного позирования или искусственной улыбки, будто реально проверила себя перед выходом на пары.\n\n13:50–14:50. Девушка естественным движением снова разворачивает камеру от себя обратно на стол.\n\n14:50–15:50. Камера показывает тот же самый старый стол. Теперь стол действительно практически пустой, потому что все вещи физически были сложены в сумку. Никакого магического исчезновения предметов. На столе остаются только естественные мелочи комнаты, которые не собирались в сумку.\n\n15:50–17:00. Рука уверенно берёт коричневую сумку за две ручки. Сумка естественно приподнимается, немного меняет форму под весом вещей. Девушка уносит её со стола и выходит из кадра. Камера на секунду остаётся смотреть на пустой стол и комнату. Конец как у настоящего короткого утреннего Reels.\n\nКРИТИЧЕСКИ ВАЖНО: непрерывная пространственная логика. Каждый предмет существует физически и остаётся там, куда его положили. Ничего не телепортируется, не дублируется и не превращается в другой предмет. Пять пальцев на каждой руке, естественные суставы и хват предметов. Сумка на протяжении всей сцены одна и та же. Девушка в селфи — строго та же блондинка из референса. Никаких посторонних людей.\n\nВизуал: raw iPhone footage, realistic student dorm room, candid morning routine, imperfect handheld realism, natural indoor daylight, realistic exposure, genuine skin texture, believable object physics, subtle motion blur, no beauty filter, no glossy AI aesthetic, no cinematic CGI camera, no artificial slow motion.\n\nИ тут я специально оставила коричневую сумку из первого референса на столе, а во время короткого селфи — образ девушки со второго фото. Это должно выглядеть именно как одно настоящее утро: собрала вещи → надушилась → проверила себя в камере → схватила сумку → ушла. @image1 @image2",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/751.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/751.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/751-img-0.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/751-img-1.webp",
+        "https://cdn.neuralbox.io/seedance/104646/1c8617826b0498576d7e50856a8fbace.jpg",
+        "https://cdn.neuralbox.io/seedance/104646/adb06fe0dfac66c4c78846765ffd1532.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": "17",
+          "resolution": "480p"
+        },
+        "aspect_ratio": "9:16"
+      },
+      "created_at": "2026-09-14 16:03:41.017173Z",
+      "like_count": 13
+    },
+    {
+      "id": 701,
+      "title": "Драники в аэрогриле",
+      "model": "bytedance/seedance-2",
+      "model_name": "bytedance/seedance-2",
+      "media_type": "video",
+      "topics": [
+        "ads",
+        "food"
+      ],
+      "video_url": "https://apimedia.live/media/results/da5cf299d77caa992720e80185ce3ca6/0.mp4",
+      "download_video": "https://apimedia.live/media/results/da5cf299d77caa992720e80185ce3ca6/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/da5cf299d77caa992720e80185ce3ca6/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/701.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/da5cf299d77caa992720e80185ce3ca6/0_thumb.webp",
+      "script": "🎬 SEEDANCE 2.5 — ДРАНИКИ В АЭРОГРИЛЕ | 8 СЕК | 9:16\n\nУльтрареалистичное вертикальное food-video 9:16, длительность ровно 8 секунд. Светлая современная кухня, красивый аэрогриль на столешнице, мягкий дневной свет, крупные аппетитные планы еды, женские ухоженные руки со светлым маникюром.\n\nСтиль: viral Instagram food reel, premium food aesthetic, realistic ASMR, macro food shots. Без речи, музыки и текста. Только натуральные звуки приготовления.\n\n🔥 0–1,5 сек — ХУК\n\nСразу показать готовый горячий золотистый драник.\n\nЖенская рука вилкой разламывает его пополам.\n\nСнаружи — очень хрустящая золотистая корочка, внутри — мягкий сочный картофель. Лёгкий пар.\n\nРядом густая белая сметана. Кусочек драника макают в сметану.\n\nМаксимально аппетитный крупный план.\n\n1,5–3 сек — КАРТОФЕЛЬ\n\nОчищенный картофель быстро натирают на крупной тёрке.\n\nНатёртый картофель хорошо отжимают руками от лишней жидкости.\n\nБыстрый clean cut.\n\n3–4,5 сек — СМЕШИВАЕМ\n\nКартофель в миске.\n\nДобавляют:\n\n1 яйцо → измельчённый чеснок → соль → чёрный перец → любимые сушёные травы.\n\nБыстро перемешивают ложкой до однородности.\n\n4,5–6 сек — АЭРОГРИЛЬ\n\nКорзина аэрогриля слегка смазана маслом.\n\nЛожкой выкладывают небольшие порции картофельной массы и формируют 4–5 аккуратных круглых плоских драников.\n\nКорзину быстро задвигают в аэрогриль.\n\nMatch cut.\n\nСразу выдвигают обратно — драники уже золотистые и хрустящие.\n\n6–8 сек — ФИНАЛ 🔥\n\nГотовые драники выкладывают на красивую тарелку.\n\nОдин драник поднимают вилкой и снова разламывают пополам.\n\nОчень крупный макро-разрез: хрустящая корочка, нежный картофель внутри, лёгкий пар.\n\nЗатем кусочек драника медленно макают в густую сметану.\n\nФинальный кадр максимально похож на первый — для красивого loop-эффекта.\n\n❗ СТРОГО\n\nОдинаковые драники на протяжении всего ролика. Не превращать их в котлеты, оладьи или картофельные шарики.\n\nДраники должны быть тонкими, круглыми, золотистыми и хрустящими, внутри полностью приготовленными.\n\nРеалистичная картофельная текстура, натуральный пар и хруст.\n\nNo food morphing, no extra fingers, no duplicated hands, no random ingredients, no raw potato in final shot, no text, no subtitles",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/701.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/701.json",
+      "source_files": [],
+      "params": {
+        "input": {
+          "duration": "10",
+          "resolution": "480p"
+        },
+        "aspect_ratio": "9:16"
+      },
+      "created_at": "2026-09-06 14:53:07.580561Z",
+      "like_count": 12
+    },
+    {
+      "id": 816,
+      "title": "Мощь без газа",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "ads"
+      ],
+      "video_url": "https://apimedia.live/media/results/pxb_4f1989b8906d7a710fac72b7/0.mp4",
+      "download_video": "https://apimedia.live/media/results/pxb_4f1989b8906d7a710fac72b7/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/pxb_4f1989b8906d7a710fac72b7/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/816.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/pxb_4f1989b8906d7a710fac72b7/0_thumb.webp",
+      "script": "Формат: Вертикальное (Reels/Shorts) или горизонтальное.\nХронометраж: 10 сек.\nКлючевое сообщение: Мощь без газа. Сварка там, где это реально нужно.\n(0-4 сек) Контраст и вызов\n\n· Действие: Камера показывает уличную площадку, ветер, строительную площадку. Сварщик подключает аппарат. В кадре ОТСУТСТВУЕТ газовый баллон. Крупным планом — порошковая проволока в коробке.(фото во вложении ) @image1\n· Звук: Шум ветра/стройки, затем включение аппарата.\n\n(4-7сек) Сварка крупным планом\n\n· Действие: Зажигание дуги. В процессе сварки видно характерное для порошковой проволоки обильное искрообразование и дым — это нормально! Снимайте это красиво, как мощный и контролируемый процесс. Видно, как проволока уверенно плавится и заполняет шов.\n· Звук: Ритмичное шипение и треск сварки (звук более «жёсткий», чем у омедненной).\n\n(7-10сек) Зачистка шва (ДЕМОНСТРАЦИЯ)\n\n· Действие: Сварка завершена. Сварщик берёт молоток или скребок и лёгким движением сбивает шлаковую корку. Под ней открывается чистый, плотный металл шва.\n· Звук: Звук отбивания шлака (это важно — он показывает, что сварка получилась).\n\n(10 сек) Итог и применение\n\n· Действие: Сварщик проверяет шов, одобрительно кивает. Камера показывает конечное изделие (например, забор, ворота или ферму). В кадре — ветер, солнце, стройка.\n· Текст на экране: S-Weld\nНе показывай лицо сварщика",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/816.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/816.json",
+      "source_files": [],
+      "params": {
+        "input": {
+          "duration": 10,
+          "resolution": "720p"
+        },
+        "resolution": "720p",
+        "aspect_ratio": "9:16"
+      },
+      "created_at": "2026-09-24 08:25:48.867818Z",
+      "like_count": 11
+    },
+    {
+      "id": 1122,
+      "title": "Аромат с характером",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "fashion",
+        "ads"
+      ],
+      "video_url": "https://apimedia.live/media/results/8c2db5f3c10e92e5a79aeb64a5eb9542/0.mp4",
+      "download_video": "https://apimedia.live/media/results/8c2db5f3c10e92e5a79aeb64a5eb9542/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/8c2db5f3c10e92e5a79aeb64a5eb9542/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/1122.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/8c2db5f3c10e92e5a79aeb64a5eb9542/0_thumb.webp",
+      "script": "Сценарий Reels «Аромат с характером» — 25–30 секунд\n\n0–5 сек. Женщина сидит в кресле, задумчиво смотрит перед собой.\nЖенщина говорит вслух:\n«Знаете, что мне нравится в духах ESSENS? Их невозможно просто описать одним словом…»@image1\n\n5–9 сек. Она берёт флакон, рассматривает его и слегка улыбается.\nЖенщина говорит:\n«У каждого аромата — своё настроение и своя история».@image2@image3\n\n9–14 сек. Женщина встаёт, заходит за спинку кресла, поворачивается лицом к зрителю,снимает пиджак и аккуратно вешает его на спинку кресла.\nЖенщина говорит:\n«Иногда достаточно одного вдоха, чтобы перенестись в особенный момент…»@image4\n\n14–21 сек. Подходит к окну, подносит флакон к лицу и нюхает духи. Затем переводит взгляд на город вдали.\nЖенщина говорит:\n«Этот аромат раскрывается постепенно — и каждый слышит в нём что-то своё».\n@image5\n21–27 сек. Пауза у окна. Она задумчиво смотрит вдаль, легко держит флакон в руке.\nЖенщина говорит:\n«А какой аромат стал бы вашей историей?»@image5\n\nФинальный кадр: флакон на кресле или в руке.\nНадпись на экране: «ESSENS. Найдите аромат, который откликается именно вам».\nПризыв: «Напишите мне — помогу подобрать». @image1 @image2 @image3 @image4 @image5",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/1122.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/1122.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/1122-img-0.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/1122-img-1.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/1122-img-2.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/1122-img-3.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/1122-img-4.webp",
+        "https://cdn.neuralbox.io/seedance/197680/db306590c2f7b39226537f9079b524d9.jpg",
+        "https://cdn.neuralbox.io/seedance/197680/db8350979ee9497d86b1f67f84597211.jpg",
+        "https://cdn.neuralbox.io/seedance/197680/7b0356ee310bc611860ee8a7da46b7cc.jpg",
+        "https://cdn.neuralbox.io/seedance/197680/57c6f45f25b8864074bb6084e3cecfda.jpg",
+        "https://cdn.neuralbox.io/seedance/197680/4354ee802aa862113744e1f82a508b84.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": "19",
+          "resolution": "480p"
+        },
+        "aspect_ratio": "9:16",
+        "generate_audio": true
+      },
+      "created_at": "2026-10-23 20:04:52.893865Z",
+      "like_count": 0
+    }
+  ]
+}

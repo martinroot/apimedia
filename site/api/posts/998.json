@@ -1,0 +1,42 @@
+{
+  "id": 998,
+  "title": "Танец «Дьявол носит Праду» (Prada) — вариант 4",
+  "model": "higgsfield-genjutsu",
+  "model_name": "higgsfield-genjutsu",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "fashion",
+    "portrait"
+  ],
+  "video_url": "https://apimedia.live/media/results/1e70d4f2-d0d7-43cb-a38a-6b02a13380b1/0.mp4",
+  "download_video": "https://apimedia.live/media/results/1e70d4f2-d0d7-43cb-a38a-6b02a13380b1/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/1e70d4f2-d0d7-43cb-a38a-6b02a13380b1/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/998.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/1e70d4f2-d0d7-43cb-a38a-6b02a13380b1/0_thumb.webp",
+  "script": "Replace the woman in the video with the person from @image1. Take her face exactly from @image1: facial features, face shape, nose, lips, eye shape, eye color and skin tone. Take her hair color from @image1 as well.\n\nKeep the hairstyle from the original video, only in the hair color from @image1:\n- indoor scene: long loose hair below the shoulders with a center part, soft natural waves, slightly messy, a few strands falling on the face\n- outdoor night scene: big voluminous tousled curls, 70s-style blowout waves with lots of volume at the roots, hair moving in the wind\n\nKeep the makeup from the original video: glowing tanned skin, bronzed sculpted cheekbones, soft peach blush, well-defined brushed-up brows, soft brown smoky eyeliner with a small wing, long lashes, nude-pink glossy overlined lips.\n\nKeep everything else unchanged: white strapless feathered top, thin silver necklace and bracelet, chunky gold hoop earrings in the night scene, light pink almond nails, all movements, gestures, facial expressions, lip movements, camera angles, lighting, backgrounds and transitions. The face must stay consistent and realistic in every frame, natural skin texture, no blur or distortion.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/998.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/998.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/998-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/998-img-1.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/998-img-2.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/998-img-3.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/998-img-4.webp",
+    "https://cdn.neuralbox.io/images/183108/c353f56d767f39cb70b280cd2429c28f.jpeg",
+    "https://cdn.neuralbox.io/images/183108/c0ac71d47488c25bca5dc642550edf9e.jpg",
+    "https://cdn.neuralbox.io/images/183108/8f8af9719cc4cbb83191c4d3d49c4a79.jpg",
+    "https://cdn.neuralbox.io/images/183108/a4287765e4f3b5200533438e16776a9b.jpg",
+    "https://cdn.neuralbox.io/images/183108/ff90a48d9d07b091a3d8a444ed49aea1.jpg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/998-0.webp",
+    "https://cdn.neuralbox.io/videos/1512/359e6fb3b4c4564fe38effca03bfc67c.mp4"
+  ],
+  "params": {
+    "input": {
+      "video_url": "https://cdn.neuralbox.io/videos/1512/359e6fb3b4c4564fe38effca03bfc67c.mp4",
+      "resolution": "720p"
+    }
+  },
+  "created_at": "2026-10-12 00:49:07.411509Z",
+  "like_count": 0
+}

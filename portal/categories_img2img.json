@@ -1,0 +1,47 @@
+[
+  {
+    "id": "events",
+    "name": "Events",
+    "icon": "bi-folder"
+  },
+  {
+    "id": "art_modes",
+    "name": "Art Modes",
+    "icon": "bi-folder"
+  },
+  {
+    "id": "Fantasy",
+    "name": "Fantasy",
+    "icon": "bi-folder"
+  },
+  {
+    "id": "live_photo",
+    "name": "Live photo",
+    "icon": "bi-folder"
+  },
+  {
+    "id": "children",
+    "name": "Children",
+    "icon": "bi-folder"
+  },
+  {
+    "id": "anime_mood",
+    "name": "Anime Mood",
+    "icon": "bi-folder"
+  },
+  {
+    "id": "hairstyle",
+    "name": "Hairstyle",
+    "icon": "bi-folder"
+  },
+  {
+    "id": "profile_aura",
+    "name": "Profile Aura",
+    "icon": "bi-folder"
+  },
+  {
+    "id": "photo_session",
+    "name": "Photo Session",
+    "icon": "bi-folder"
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "id": 810,
+  "title": "Создай видео с приятной музыкой и c афирмацией \" Я есть Любовь,я есть радость,я е…",
+  "model": "bytedance/seedance-2-5",
+  "model_name": "bytedance/seedance-2-5",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "nature",
+    "holiday"
+  ],
+  "video_url": "https://apimedia.live/media/results/0c98b3133901afb6a23e048083f9cf32/0.mp4",
+  "download_video": "https://apimedia.live/media/results/0c98b3133901afb6a23e048083f9cf32/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/0c98b3133901afb6a23e048083f9cf32/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/810.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/0c98b3133901afb6a23e048083f9cf32/0_thumb.webp",
+  "script": "Создай видео с приятной музыкой и c афирмацией \" Я есть Любовь,я есть радость,я есть счастье,я есть изобилие,я есть здоровье,я имею эту виллу.\n\nГЛАВНЫЙ ГЕРОЙ (Андрей-Я): мужчина 30 лет,который в  прикрепленых файлах,короткие светлые волосы,\nсветлая щетина, спортивное накачанное тело и моя мама,дочь и Наталья,купаемся ,ныряем,пьём сок,кушаем фрукты и потом перемещаемся на красивом современном вертолёте в свою красивую квартиру и там пьём сок и кушаем фрукты\n\nНАСТРОЕНИЕ: радость, счастье,гармония, изобилие\nВсе улыбаются. \nКинематографичный стиль, высокая детализация, 4K. @image1 @image7 @image7 @image7 @image7 @image2 @image3 @image7 @image4 @image7 @image5 @image6",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/810.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/810.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/810-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/810-img-1.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/810-img-2.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/810-img-3.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/810-img-4.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/810-img-5.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/810-img-6.webp",
+    "https://cdn.neuralbox.io/seedance/78365/1518e36e779d2197fffc767a8cc6a791.jpg",
+    "https://cdn.neuralbox.io/seedance/78365/ebbdf2b8101b9eeb169abecef8200d4f.jpg",
+    "https://cdn.neuralbox.io/seedance/78365/826ec616c834878f45f331b5b8bc6a99.jpg",
+    "https://cdn.neuralbox.io/seedance/78365/9197990817deea9adfe1ee2c9e784559.jpg",
+    "https://cdn.neuralbox.io/seedance/78365/c406be5fe7e414cb18da89d7885bcc09.jpg",
+    "https://cdn.neuralbox.io/seedance/78365/e79ec85805cd60ba76b0710eefa4973f.jpg",
+    "https://cdn.neuralbox.io/seedance/78365/9c1d6e546f0fb901c04af9e2c54009d8.jpg"
+  ],
+  "params": {
+    "input": {
+      "duration": "10",
+      "resolution": "480p"
+    },
+    "aspect_ratio": "16:9"
+  },
+  "created_at": "2026-09-23 17:55:29.374515Z",
+  "like_count": 52
+}

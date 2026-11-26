@@ -1,0 +1,35 @@
+{
+  "id": 1055,
+  "title": "Дурачимся вдвоём",
+  "model": "higgsfield-genjutsu",
+  "model_name": "higgsfield-genjutsu",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "humor"
+  ],
+  "video_url": "https://apimedia.live/media/results/2c8fee76-20cc-4189-8e0a-07fcc8c6a063/0.mp4",
+  "download_video": "https://apimedia.live/media/results/2c8fee76-20cc-4189-8e0a-07fcc8c6a063/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/2c8fee76-20cc-4189-8e0a-07fcc8c6a063/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1055.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/2c8fee76-20cc-4189-8e0a-07fcc8c6a063/0_thumb.webp",
+  "script": "Fully replace both people in @video1 with the people from the references: the person on the left is replaced with the person from @image1, the person on the right is replaced with the person from @image2. The replacement people can be of any gender, appearance and age, take them exactly as they are in the reference photos.\n\nFrom each reference take the head, clothing and body: face, facial features, face shape and proportions, eyes and eye color, eyebrows, nose, lips, skin tone, hairstyle, hair color, facial hair, clothing, shoes and body build exactly as in the reference photo, so each person is clearly recognizable. Nothing from the original people's appearance should remain, only their movements, gestures and emotions. Do not take the background from the reference photos.\n\nKeep every gesture, movement and object in the hands exactly as in @video1.\n\n0-1 sec: color shot, both stand close to the camera and make playful finger gestures near their heads with funny faces. The person from @image1 on the left, the person from @image2 on the right.\n\n1-2 sec: color shot, both turn their backs to the camera, the person from @image2 flips their hair.\n\n2-2.5 sec: transition, the hair of the person from @image2 sweeps across the camera and the video turns black and white.\n\n2.5-4 sec: black and white from here to the end. Both stand side by side, the person from @image1 holds a small dark object near their mouth, the person from @image2 looks at the camera.\n\n4-6 sec: the person from @image1 claps and gestures, the person from @image2 laughs and gestures with one hand.\n\n6-8 sec: closer shot, the person from @image2 applies lipstick, the person from @image1 holds an object near their mouth and makes faces.\n\n8-10 sec: the person from @image1 leans down and comes back up, holds the object near their lips, the person from @image2 flips their hair.\n\n10-11.5 sec: wide shot, both dance, the person from @image2 raises both arms.\n\n11.5-12 sec: close-up of both, the person from @image2 applies lipstick again.\n\n12-13.5 sec: wide shot, they dance together, the person from @image1 spins the person from @image2 by the hand.\n\n13.5 sec to the end: both stand side by side and pose for the camera.\n\nKeep the black and white look from 2.5 sec to the end, the clothing from the references must appear in black and white there too. Do not change the room with the marble wall, door and lights, the objects in their hands, lighting, colors, camera angles, framing, cuts and timing from @video1. Both people must stay consistent from frame to frame and in every shot, with no flickering, warping, face mixing between the two people or visible seams.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1055.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1055.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1055-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1055-img-1.webp",
+    "https://cdn.neuralbox.io/images/1512/26c1a4b729bcd9422c1d786d40e4b55e.jpg",
+    "https://cdn.neuralbox.io/images/1512/08f82388cc839b41d3fb6257c8e98201.jpg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1055-0.webp",
+    "https://cdn.neuralbox.io/videos/1512/a0909934e20f8dc14bbc778aed94de21.mp4"
+  ],
+  "params": {
+    "input": {
+      "video_url": "https://cdn.neuralbox.io/videos/1512/a0909934e20f8dc14bbc778aed94de21.mp4",
+      "resolution": "720p"
+    }
+  },
+  "created_at": "2026-10-17 11:43:23.904192Z",
+  "like_count": 384
+}

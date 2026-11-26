@@ -1,0 +1,63 @@
+TASK: Replace both people in the original video using the two reference images.
+
+Completely replace the original woman and man with the people from the reference images.
+
+IDENTITY REFERENCES:
+
+* @Image1 = The new woman.
+* @Image2 = The new man.
+
+Take the entire appearance of each person directly from their respective reference image:
+
+* Exact facial features and identity.
+* Face shape, eyes, nose, lips and eyebrows.
+* Skin tone and complexion.
+* Hair color, length, texture and hairstyle.
+* Body appearance and proportions.
+* Clothing, outfit, colors and accessories.
+
+Do not preserve any appearance details from the original people. Do not mix identities or transfer features between the two references.
+
+SECOND-BY-SECOND ACTIONS
+
+0:00–0:01.5
+The woman stands close to the camera, looking directly into it. She slightly moves her head and speaks naturally. Replace her with @Image1, preserving all original movements and expressions.
+
+0:01.5–0:02.5
+The man enters the frame from the left and moves close to the woman. Replace him with @Image2. The woman turns her head and looks up at him.
+
+0:02.5–0:04.0
+Both stand very close, facing each other. The man looks down at the woman while she looks up at him. Preserve their exact positions, eye contact and body language.
+
+0:04.0–0:06.0
+The woman slightly tilts her head and moves her lips as if speaking. The man maintains eye contact and subtly smiles. Reproduce the original expressions and movements.
+
+0:06.0–0:08.0
+The woman raises her chin slightly, smiles and continues interacting with the man. The man remains close, looking down at her naturally.
+
+0:08.0–0:10.0
+The woman smiles, slightly tilts her head and maintains eye contact. The man subtly changes his facial expression and continues looking at her.
+
+0:10.0–0:12.8
+The woman smiles and looks up at the man. The man remains close to her. Preserve all final movements, expressions and positions.
+
+PRESERVE FROM THE ORIGINAL VIDEO
+
+* All original movements, gestures and body positions.
+* Facial expressions, head movements and interaction.
+* Exact camera angle, framing and perspective.
+* Background, nighttime setting, lighting and shadows.
+* Cars and all surrounding objects.
+* Original video duration and frame rate.
+
+STRICT REQUIREMENTS
+
+Ultra-realistic photorealistic result.
+
+Both people must look exactly like their respective reference images throughout the entire video. Their faces, hairstyles, hair colors, skin tones and outfits must remain consistent in every frame.
+
+Natural hair movement, realistic skin texture, accurate anatomy and seamless integration with the original lighting.
+
+No identity mixing, face morphing, flickering, facial distortion or changes in appearance between frames.
+
+FINAL RESULT: The original video with the woman from @Image1 and the man from @Image2. Their complete appearance, including faces, hair, skin tone and clothing, must come exclusively from the reference images. All movements and surroundings must remain from the original video.

@@ -1,0 +1,32 @@
+{
+  "id": 1418,
+  "title": "FACE SWAP ONLY.",
+  "model": "higgsfield-genjutsu",
+  "model_name": "higgsfield-genjutsu",
+  "media_type": "video",
+  "topics": [
+    "face"
+  ],
+  "video_url": "https://apimedia.live/media/results/e02f105f-639e-48e9-85c5-5b755392e57b/0.mp4",
+  "download_video": "https://apimedia.live/media/results/e02f105f-639e-48e9-85c5-5b755392e57b/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/e02f105f-639e-48e9-85c5-5b755392e57b/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1418.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/e02f105f-639e-48e9-85c5-5b755392e57b/0_thumb.webp",
+  "script": "FACE SWAP ONLY. Replace only the face of the girl in @video1 with the face from @image1. The face is the ONLY thing that changes. Every other pixel of the video stays identical to @video1.\n\nTake from @image1 only the facial identity: face shape, eyes, nose, lips, eyebrows and skin tone of the face. Adapt it naturally to the original head angles, expressions, lighting and camera movement in @video1.\n\nDO NOT change anything else. Keep 100% identical to @video1, frame by frame: the long brown hair in high pigtails with face-framing strands, same color, length, volume and movement. The black thin-framed glasses, same shape, size and position on the face. The Halloween zombie makeup with red blood smears and scratches on the face, neck, chest, arms and legs, same shape, color and placement of every smear. The red eye makeup. The black strapless mini dress with the big white bow and white ruffled petticoat. Black knee-high socks. The bloody papers in her hand. Tattoos on the arm. Body shape, skin tone of the body, pose, gait and walking motion.\n\nThe blood smears, scratches and red eye makeup must be transferred onto the new face exactly in the same places as in @video1. The glasses stay on the new face in exactly the same position. Do not clean, soften, remove or redesign the makeup.\n\nDo not restyle, recolor or retouch the hair, outfit, makeup, body or props. Do not add new elements. Do not change the underground parking background, lighting, colors, camera framing, timing or motion.\n\nRealistic skin texture, seamless blending at the hairline, jaw and neck, no flickering, no face distortion between frames.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1418.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1418.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1418-img-0.webp",
+    "https://cdn.neuralbox.io/images/198945/31d35e8c94f350d2f9a5570e8bebbca5.jpg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1418-0.webp",
+    "https://cdn.neuralbox.io/videos/1512/88cc915cf7907accf3a319a22502c883.mp4"
+  ],
+  "params": {
+    "input": {
+      "video_url": "https://cdn.neuralbox.io/videos/1512/88cc915cf7907accf3a319a22502c883.mp4",
+      "resolution": "720p"
+    }
+  },
+  "created_at": "2026-11-18 21:20:59.570826Z",
+  "like_count": 0
+}

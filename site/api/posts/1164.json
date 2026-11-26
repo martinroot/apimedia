@@ -1,0 +1,36 @@
+{
+  "id": 1164,
+  "title": "Cinematic fashion music-video shot.",
+  "model": "bytedance/seedance-2-5",
+  "model_name": "bytedance/seedance-2-5",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "cinema",
+    "portrait"
+  ],
+  "video_url": "https://apimedia.live/media/results/69c221e255c3517c40da108fcd4568ff/0.mp4",
+  "download_video": "https://apimedia.live/media/results/69c221e255c3517c40da108fcd4568ff/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/69c221e255c3517c40da108fcd4568ff/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1164.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/69c221e255c3517c40da108fcd4568ff/0_thumb.webp",
+  "script": "Cinematic fashion music-video shot. A young man from @image1 and a young woman from @image2 walk slowly toward the camera down the middle of an empty wet asphalt country road, holding hands, with calm, serious, confident faces. Overcast grey sky, flat green fields and a distant tree line on both sides. Behind them on the road two cars are parked side by side: a black Mercedes G-Class and a bright orange Lamborghini Urus. The man wears an oversized black suit jacket over a white t-shirt and black trousers; the woman wears a black halter crop top, a white puffy bubble mini skirt with a big black satin bow at the waist, black tights and a pearl bracelet.\n\nThe camera tracks backward at their walking pace, steady, eye level, framing them from the knees up. As they walk, the man raises a bottle of champagne in his free hand and pops the cork, and foam sprays out. Without stopping or looking back, he casually tosses the open bottle high over his shoulder behind them, and it spins through the air.\n\nThe moment the bottle lands, a huge fiery explosion erupts on the road behind them: a giant orange fireball fills the whole background, swallowing both cars, and the couple becomes a dark backlit silhouette against the flames. They keep walking calmly, not reacting, hair and clothes slightly moving from the blast wave. Then the image smoothly fades to black and white, the fire turns into rolling grey smoke, and elegant thin white serif text HAPPY BIRTHDAY appears in the center of the frame above their heads.\n\nRealistic film look, shallow depth of field, natural skin texture, subtle film grain, moody desaturated colors before the explosion, warm high-contrast lighting during it, monochrome ending. Sound: wind, champagne cork pop, a deep cinematic explosion boom, no dialogue.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1164.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1164.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1164-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1164-img-1.webp",
+    "https://cdn.neuralbox.io/seedance/1512/74627889b2e038254135df3717c2d496.jpg",
+    "https://cdn.neuralbox.io/seedance/1512/81856d1bf04ae7c8ab1bf5839a687a46.jpg"
+  ],
+  "params": {
+    "input": {
+      "duration": "10",
+      "resolution": "720p"
+    },
+    "aspect_ratio": "9:16",
+    "generate_audio": true
+  },
+  "created_at": "2026-10-26 18:20:03.675848Z",
+  "like_count": 309
+}

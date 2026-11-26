@@ -1,0 +1,32 @@
+{
+  "id": 632,
+  "title": "``` References: — exact face, hairstyle, hair color/length and outfit throughout.",
+  "model": "bytedance/seedance-2-5",
+  "model_name": "bytedance/seedance-2-5",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "animals"
+  ],
+  "video_url": "https://apimedia.live/media/results/07dbead897ae5c13564fddac0e0d551d/0.mp4",
+  "download_video": "https://apimedia.live/media/results/07dbead897ae5c13564fddac0e0d551d/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/07dbead897ae5c13564fddac0e0d551d/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/632.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/07dbead897ae5c13564fddac0e0d551d/0_thumb.webp",
+  "script": "```\nReferences:\n@Image1 — exact face, hairstyle, hair color/length and outfit throughout. Do not use image background/lighting. She has a very slim build, straight poised posture, wearing an oversized black hoodie, loose fit, sleeves slightly long.\n\nCore scene\nMidday, open calm water. Cold open: from the very first frame, the character from @Image1 is already sitting in a small boat with her gaze fixed on the water just ahead of the boat, spine straight, still and watchful, as if she already expects something to surface. Filmed by a second person in the same boat holding a compact point-and-shoot camera (not a phone, not a selfie) — always framing her from the outside.\nA whale suddenly breaches close to the boat in an explosive splash, rocking it hard. She stays calm despite the jolt. As the whale circles and settles beside the boat, she leans out, pets it, kisses its snout, then embraces its head like a beloved pet.\nNo dialogue — only breath and small non-verbal gasps. One continuous handheld take, no cuts.\n\nGlobal setup / style\nRealistic compact-digicam footage, vertical 9:16, found-footage authenticity: soft plastic-lens rendering, mild chromatic aberration, faint shadow noise, slight rolling-shutter wobble, natural shutter lag. Handheld shake, sharper jolts when the boat rocks. Boat edge/rope barely visible at frame edges. No subtitles, no timestamp, no music, no smartphone-sharp clarity.\nCamera always stays with the second person, outside her body, never her own POV, never cuts to another angle. She never leaves the boat.\n\nTimeline\n0:00–0:02 — Video opens already mid-moment: she is already staring intently at the water just ahead of the boat, no lead-in, no glancing around first — her gaze is locked from frame one. Whale breaches explosively nearby, huge splash, boat rocks hard, camera jolts from the filmer's flinch then steadies.\n0:02–0:05 — Boat still rocking, she braces on the edge, calm, watches the whale circle closer through the water, wake trailing behind. She moves from seat to kneeling at the edge, reaching a hand out.\n0:05–0:08 — Whale's snout surfaces beside the boat. She rests a hand on its wet skin, then leans down and kisses its snout gently. It presses back into her palm.\n0:08–0:12 — Whale lifts its head to rest against the boat's edge, water sloshing. She leans over, wraps both arms around its head, hoodie sleeves darkening with water, presses her face against it briefly. Camera holds steady with the boat's gentle rocking. No cut.\n\nSound\n<explosive splash>, <hull creaking as boat rocks>, <water sloshing/dripping>, <her steady breathing with one sharp inhale at the breach>, <quiet gasp from the off-screen filmer, no words>, <faint whale exhale>. No music, no dialogue.\n\nPhysics/continuity lock\nWhale anatomically correct, realistic mass/inertia — powerful breach, then slow controlled circling, no unnatural sliding. Contact stays physically coherent (hands/arms on real wet skin, fabric darkening with water). Her appearance stays identical throughout. No duplicated character/whale, no other people or boats, no teleportation.\n\nStyle lock\nRaw digicam footage from a companion's camera in the same boat — soft optics, real noise, not phone-sharp. Motion arc: she's already watching the water → violent jolt → grounded affectionate calm, as if greeting a large pet she expected to find.\n```",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/632.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/632.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/632-img-0.webp",
+    "https://cdn.neuralbox.io/seedance/1512/ee04b9e4f8eefe1c6aa41f594efe79f2.jpg"
+  ],
+  "params": {
+    "input": {
+      "duration": "10",
+      "resolution": "480p"
+    },
+    "aspect_ratio": "9:16"
+  },
+  "created_at": "2026-08-30 21:35:14.058775Z",
+  "like_count": 67
+}

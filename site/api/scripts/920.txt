@@ -1,0 +1,698 @@
+Create a highly realistic cinematic vertical fashion film that closely reproduces the provided reference video's composition, pacing, shot progression, camera language, subject appearance, lighting, environment and overall visual rhythm. Do not reinterpret the concept. Preserve the exact visual logic of the reference: dark gothic fashion editorial on a stormy rocky seashore, an elegant woman in a long black lace gown, ravens surrounding her, enormous flocks of birds, cold overcast atmosphere, slow graceful movements and dramatic cinematic scale.
+
+GLOBAL VISUAL STYLE
+
+Ultra-photorealistic cinematic fashion editorial, premium high-end fashion campaign photographed on film.
+
+Dark gothic romantic aesthetic.
+
+Cold desaturated color grading: graphite black, charcoal, cold gray, muted blue-gray, steel blue.
+
+No warm golden tones.
+
+Overcast stormy daylight, extremely soft diffused illumination, low contrast highlights, deep blacks, subtle atmospheric haze.
+
+Wet environment after rain.
+
+Dark wet rounded sea pebbles covering the entire beach.
+
+Wild rocky coastline.
+
+Large turbulent gray ocean behind the woman, powerful white foamy waves crashing against dark rocks.
+
+Heavy low storm clouds filling the sky.
+
+Fine mist, sea spray, tiny droplets of rain suspended in the air.
+
+Natural wet skin, realistic water droplets on face and hair.
+
+Subtle analog film grain.
+
+Very high dynamic range.
+
+Natural cinematic exposure.
+
+Realistic skin texture with visible pores and tiny imperfections.
+
+Photorealistic human anatomy.
+
+Photorealistic fabric simulation.
+
+Photorealistic bird anatomy and flight physics.
+
+Realistic wind physics affecting hair, dress and lace sleeves.
+
+No fantasy CGI appearance.
+
+No artificial glossy skin.
+
+No plastic skin.
+
+No excessive beauty retouching.
+
+No oversharpening.
+
+No surreal colors.
+
+No text.
+
+No subtitles.
+
+No captions.
+
+No logos.
+
+No watermark.
+
+No interface elements.
+
+
+---
+
+MAIN CHARACTER — LOCK HER APPEARANCE THROUGHOUT THE ENTIRE VIDEO
+
+The exact same woman must appear in every shot.
+
+Young adult woman, tall, elegant, striking high-fashion appearance.
+
+Long perfectly straight dark black hair reaching approximately the waist.
+
+Strong sculpted eyebrows.
+
+Very long dark eyelashes.
+
+Large almond-shaped dark eyes.
+
+Defined sculptural cheekbones.
+
+Full lips.
+
+Elegant straight nose.
+
+Refined symmetrical facial structure.
+
+Warm medium-tan skin.
+
+Sophisticated matte nude makeup.
+
+Subtle dark smoky eye makeup.
+
+Natural matte lips.
+
+No change in facial structure between shots.
+
+No change in hairstyle.
+
+No change in age.
+
+No change in skin tone.
+
+No face morphing.
+
+No identity drift.
+
+She must look like the same real woman photographed by the same fashion photographer throughout the entire film.
+
+Her expression is calm, mysterious, emotionally restrained and hypnotic.
+
+She never smiles.
+
+Her movements are slow, graceful, deliberate and controlled, like a professional haute couture fashion model.
+
+
+---
+
+COSTUME — KEEP IDENTICAL IN EVERY SHOT
+
+The woman wears exactly the same long black gothic lace gown throughout the entire video.
+
+Tight-fitting floor-length black lace dress.
+
+Extremely elegant body-contouring silhouette.
+
+High lace stand-up collar covering the neck.
+
+Long sleeves made entirely from delicate semi-transparent black lace.
+
+The sleeves become extremely long and wide toward the wrists and extend almost to the ground.
+
+When both arms are extended horizontally, the lace sleeves create a dramatic wing-like silhouette.
+
+Intricate floral lace pattern.
+
+Semi-transparent lace sections around the upper chest and shoulders.
+
+Heavy black fabric beneath the lace.
+
+Long flowing train touching the wet pebbles.
+
+The dress is physically realistic and reacts naturally to strong coastal wind.
+
+The lace must remain detailed and coherent.
+
+No costume changes.
+
+No changes to sleeve length.
+
+No changes to collar.
+
+No changes to dress silhouette.
+
+
+---
+
+ENVIRONMENT
+
+Remote wild rocky beach.
+
+Thousands of wet rounded black and dark-gray pebbles.
+
+Dark volcanic-looking rocks.
+
+Violent gray ocean.
+
+Huge white breaking waves.
+
+Cold stormy sea.
+
+Heavy gray clouds.
+
+Low horizon.
+
+Wind coming from the ocean.
+
+Fine sea mist.
+
+Wet reflective stones.
+
+The environment remains visually consistent throughout the entire video.
+
+
+---
+
+RAVENS
+
+Use realistic black ravens with anatomically correct bodies, feathers, wings, legs and flight behavior.
+
+Several ravens are physically present around the woman at the beginning.
+
+Later, dozens and eventually hundreds of ravens fill the sky.
+
+Birds must have natural independent movement.
+
+They must not fly in synchronized artificial formations.
+
+Different birds move at different speeds and directions.
+
+Natural wing beats.
+
+Occasional gliding.
+
+Realistic flock dynamics.
+
+Black feathers with subtle natural highlights.
+
+No duplicated birds.
+
+No mutated wings.
+
+No extra wings.
+
+No distorted anatomy.
+
+No birds morphing into each other.
+
+
+---
+
+EXACT VIDEO STRUCTURE
+
+SHOT 1 — 0.0–2.2 seconds
+
+LOW GROUND-LEVEL FASHION SHOT
+
+Camera is extremely low, approximately 20–40 cm above the wet pebbles.
+
+Vertical 9:16 composition.
+
+The lower half of the frame is dominated by wet dark rounded stones.
+
+The woman's long black lace gown and train occupy the center of the frame.
+
+The woman is standing in the background, mostly visible from approximately the knees downward.
+
+Several black ravens stand around the train.
+
+One raven is relatively large in the foreground.
+
+Other ravens are positioned around both sides of the dress.
+
+They naturally walk across the stones, turn their heads and move their feet.
+
+The wet stones have realistic reflections.
+
+In the background, partially out of focus, violent white ocean waves crash against dark rocks.
+
+Cold gray sky.
+
+Camera slowly pushes forward and very slightly rises.
+
+The dress moves subtly in the coastal wind.
+
+Near the end of this shot, several ravens suddenly take flight.
+
+Their black wings pass very close to the camera lens, creating natural foreground motion blur and partially obscuring the frame.
+
+Important: the first shot must feel like an expensive gothic fashion film, not a horror movie.
+
+
+---
+
+HARD CUT — approximately 2.2 seconds
+
+Abrupt cinematic editorial cut.
+
+
+---
+
+SHOT 2 — 2.2–5.03 seconds
+
+EXTREME BEAUTY CLOSE-UP
+
+Immediate transition to an extreme close-up of the woman's face.
+
+Three-quarter profile gradually approaching frontal.
+
+She initially looks toward the left side of frame.
+
+Camera is at eye level.
+
+Her face occupies most of the vertical frame.
+
+Clearly visible:
+
+long eyelashes,
+
+defined eyebrow,
+
+sculpted cheekbone,
+
+full lips,
+
+realistic skin texture,
+
+black lace high collar,
+
+long dark hair.
+
+One loose strand of black hair crosses diagonally over her cheek and partially across her face.
+
+Strong coastal wind gently moves the strand.
+
+Behind her is a heavily blurred gray ocean and storm sky.
+
+Very shallow depth of field.
+
+Soft cinematic bokeh.
+
+She slowly turns her head toward the camera.
+
+By the end of the shot she looks directly into the lens.
+
+Her expression remains calm, serious, mysterious and completely controlled.
+
+Do not exaggerate facial movement.
+
+Do not make her smile.
+
+No talking.
+
+No lip movement.
+
+
+---
+
+HARD CUT — approximately 5.03 seconds
+
+
+---
+
+SHOT 3 — 5.03–8.57 seconds
+
+SIDE-PROFILE WALKING FASHION SHOT
+
+Medium-long to full-body profile shot.
+
+The woman moves slowly toward screen right along the rocky beach.
+
+Camera tracks smoothly alongside her, maintaining a consistent side profile.
+
+Her entire body and long black gown remain visible.
+
+Her extremely long straight black hair blows dramatically backward in the strong wind.
+
+The long lace train and wide sleeves flow behind her.
+
+The dress physically interacts with the wind.
+
+Behind her, a massive white wave crashes against dark coastal rocks.
+
+Sea spray rises into the air.
+
+Several ravens are visible on rocks around her.
+
+As she continues walking, an enormous flock of ravens suddenly rises into the stormy sky behind and above her.
+
+The birds spread throughout the frame.
+
+Some birds fly very close to the camera.
+
+Others remain far away.
+
+The flock gradually fills the upper half of the frame.The woman remains the visual anchor.
+
+Camera movement is smooth, slow and elegant.
+
+No handheld shaking.
+
+No rapid movement.
+
+No running.
+
+She walks like a high-fashion runway model.
+
+
+---
+
+HARD CUT — approximately 8.57 seconds
+
+
+---
+
+SHOT 4 — 8.57–12.53 seconds
+
+FRONTAL ICONIC GOTHIC FASHION POSE
+
+Cut to a full-body frontal composition.
+
+The woman stands directly facing the camera on the wet pebble beach.
+
+Ocean and storm waves behind her.
+
+Camera is centered directly in front of her.
+
+She occupies the center of the frame.
+
+A huge flock of ravens fills the stormy sky behind her.
+
+She slowly raises both arms sideways.
+
+As her arms extend, the extremely long wide lace sleeves unfold and hang downward.
+
+The sleeves form enormous black lace shapes resembling wings.
+
+This is the key iconic fashion pose.
+
+The lace must remain transparent enough to reveal subtle portions of her arms and body beneath it.
+
+She holds the pose.
+
+Wind continuously moves the lace.
+
+Large waves crash behind her.
+
+Ravens fly across the background and occasionally cross the foreground.
+
+The camera slowly moves backward / slightly widens while remaining perfectly centered.
+
+The woman maintains a calm expression.
+
+She looks directly into the camera.
+
+The composition should feel symmetrical, powerful and editorial.
+
+
+---
+
+HARD CUT — approximately 12.53 seconds
+
+
+---
+
+SHOT 5 — 12.53–15.17 seconds
+
+EXTREME FRONTAL BEAUTY PORTRAIT
+
+Immediate hard cut to an extremely close frontal portrait.
+
+Only her face, neck and upper part of the black lace collar are visible.
+
+Face fills almost the entire frame.
+
+Her eyes are closed.
+
+Expression completely calm and serene.
+
+She remains almost perfectly still.
+
+Tiny realistic droplets of rain/water are visible on her forehead, cheeks and skin.
+
+Hair is slightly wet near the roots.
+
+Individual skin pores and natural facial texture remain visible.
+
+No beauty-filter appearance.
+
+No artificial smoothing.
+
+A single black raven feather slowly falls in front of the lens.
+
+The feather rotates naturally as it falls.
+
+It briefly crosses the woman's face.
+
+Subtle cinematic motion blur on the feather.
+
+The background is extremely soft and indistinct.
+
+Very shallow depth of field.
+
+Soft cold gray lighting.
+
+At the end of the shot, the image subtly darkens before the next cut.
+
+
+---
+
+HARD CUT — approximately 15.17 seconds
+
+
+---
+
+SHOT 6 — 15.17–18.0 seconds
+
+EPIC FINAL WIDE SHOT
+
+Abrupt transition to a dramatically distant wide shot.
+
+The woman is now standing as a small dark silhouette on top of a tall isolated black sea cliff.
+
+The cliff rises vertically from a violently turbulent ocean.
+
+Huge white waves explode against the cliff below.
+
+Massive clouds of sea spray and mist surround the rock.
+
+The woman raises both arms above her head.
+
+The enormous lace sleeves extend upward.
+
+The two sleeves meet above her head and create a distinctive dark triangular / diamond-like gothic silhouette.
+
+The woman remains completely silhouetted against the gray sky.
+
+Above her is an enormous flock consisting of hundreds of ravens.
+
+The birds form a dense moving cloud in the sky.
+
+The flock moves naturally upward and outward.
+
+The birds gradually disperse into the enormous gray sky.
+
+Camera slowly pulls backward and slightly upward.
+
+The scale of the scene continuously increases.
+
+The woman becomes smaller relative to the cliff, ocean, waves and flock.
+
+Final composition:
+
+tiny dark female silhouette,
+
+towering black cliff,
+
+violent white waves,
+
+huge gray storm sky,
+
+massive flock of black ravens dispersing above her.
+
+End on a powerful still-like cinematic composition.
+
+
+---
+
+CAMERA / CINEMATOGRAPHY
+
+Vertical 9:16.
+
+Duration exactly 18 seconds.
+
+30 fps or cinematic 24 fps appearance.
+
+Premium cinema camera.
+
+Large-format cinematic look.
+
+Natural optical depth of field.
+
+High-end fashion cinematography.
+
+No digital-looking camera movement.
+
+No random camera rotation.
+
+No excessive handheld movement.
+
+No zoom artifacts.
+
+No fisheye distortion.
+
+No wide-angle facial distortion.
+
+Use realistic lenses appropriate to each shot:
+
+Shot 1: low 35–50 mm equivalent.
+
+Shot 2: 85–100 mm beauty lens / macro-like close-up.
+
+Shot 3: approximately 50–85 mm tracking lens.
+
+Shot 4: approximately 50–70 mm frontal fashion lens.
+
+Shot 5: approximately 100 mm macro/beauty lens.
+
+Shot 6: approximately 35–50 mm cinematic wide lens.
+
+Smooth controlled dolly movements.
+
+Smooth tracking.
+
+Very subtle natural motion blur.
+
+No artificial camera shake.
+
+
+---
+
+EDITING RHYTHM
+
+The video must contain six distinct cinematic shots separated by hard editorial cuts:
+
+0.0 → 2.2
+ground-level dress + ravens
+
+2.2 → 5.03
+extreme profile beauty portrait
+
+5.03 → 8.57
+woman walking in profile + huge raven flock
+
+8.57 → 12.53
+frontal full-body pose + wing-like lace sleeves
+
+12.53 → 15.17
+extreme close-up with closed eyes + falling feather
+
+15.17 → 18.0
+epic cliff silhouette + hundreds of ravens
+
+The transitions must be hard cuts, not dissolves.
+
+Do not add additional shots.
+
+Do not rearrange the shot order.
+
+Do not extend one shot by stealing time from another.
+
+
+---
+
+PHYSICAL REALISM
+
+Everything must obey real-world physics.
+
+Hair reacts to wind.
+
+Lace reacts to wind.
+
+Dress train drags naturally across wet stones.
+
+Water droplets behave naturally on skin.
+
+Ocean waves have realistic fluid dynamics.
+
+Sea spray behaves naturally.
+
+Ravens have realistic wing beats and flock behavior.
+
+Foreground birds can produce realistic motion blur.
+
+The woman maintains realistic balance while standing and walking on uneven wet stones.
+
+No impossible fabric behavior.
+
+No floating objects.
+
+No teleportation.
+
+No morphing between shots.
+
+
+---
+
+ABSOLUTE CONSISTENCY RULE
+
+The woman is one continuous real person photographed during one fashion shoot.
+
+Her face must remain identical throughout all six shots.
+
+Her hair must remain identical.
+
+Her makeup must remain identical.
+
+Her black lace dress must remain identical.
+
+Her collar must remain identical.
+
+Her body proportions must remain identical.
+
+The location must remain the same coastline.
+
+The weather must remain the same.
+
+The color grade must remain the same.
+
+The visual style must remain the same.
+
+No character redesign.
+
+No face swapping.
+
+No age change.
+
+No hairstyle change.
+
+No clothing change.
+
+No color change. @image1

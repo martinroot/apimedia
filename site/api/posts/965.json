@@ -1,0 +1,33 @@
+{
+  "id": 965,
+  "title": "Танец «Дьявол носит Праду» (Prada) — вариант 2",
+  "model": "higgsfield-genjutsu",
+  "model_name": "higgsfield-genjutsu",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "portrait"
+  ],
+  "video_url": "https://apimedia.live/media/results/102d0c89-0321-4670-8e20-c9b432974851/0.mp4",
+  "download_video": "https://apimedia.live/media/results/102d0c89-0321-4670-8e20-c9b432974851/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/102d0c89-0321-4670-8e20-c9b432974851/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/965.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/102d0c89-0321-4670-8e20-c9b432974851/0_thumb.webp",
+  "script": "Replace the woman in the video with the person from @image1. Take her face exactly from @image1: facial features, face shape, nose, lips, eye shape, eye color and skin tone. Take her hair color from @image1 as well.\n\nKeep the hairstyle from the original video, only in the hair color from @image1:\n- indoor scene: long loose hair below the shoulders with a center part, soft natural waves, slightly messy, a few strands falling on the face\n- outdoor night scene: big voluminous tousled curls, 70s-style blowout waves with lots of volume at the roots, hair moving in the wind\n\nKeep the makeup from the original video: glowing tanned skin, bronzed sculpted cheekbones, soft peach blush, well-defined brushed-up brows, soft brown smoky eyeliner with a small wing, long lashes, nude-pink glossy overlined lips.\n\nKeep everything else unchanged: white strapless feathered top, thin silver necklace and bracelet, chunky gold hoop earrings in the night scene, light pink almond nails, all movements, gestures, facial expressions, lip movements, camera angles, lighting, backgrounds and transitions. The face must stay consistent and realistic in every frame, natural skin texture, no blur or distortion.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/965.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/965.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/965-img-0.webp",
+    "https://cdn.neuralbox.io/images/1512/8df56e7860471a667ff2d35ac5059789.jpg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/965-0.webp",
+    "https://cdn.neuralbox.io/videos/1512/8568dfc51949ba0dd9a98b4d86259c3c.mp4"
+  ],
+  "params": {
+    "input": {
+      "video_url": "https://cdn.neuralbox.io/videos/1512/8568dfc51949ba0dd9a98b4d86259c3c.mp4",
+      "resolution": "720p"
+    }
+  },
+  "created_at": "2026-10-08 08:34:27.736863Z",
+  "like_count": 377
+}

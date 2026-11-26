@@ -1,0 +1,33 @@
+{
+  "id": 1159,
+  "title": "Cinematic dark medieval fairytale trailer, film grain, soft backlight, smooth cam…",
+  "model": "bytedance/seedance-2-5",
+  "model_name": "bytedance/seedance-2-5",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "cinema"
+  ],
+  "video_url": "https://apimedia.live/media/results/0d8d3e2fa507934c7ca17dd97132c768/0.mp4",
+  "download_video": "https://apimedia.live/media/results/0d8d3e2fa507934c7ca17dd97132c768/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/0d8d3e2fa507934c7ca17dd97132c768/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1159.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/0d8d3e2fa507934c7ca17dd97132c768/0_thumb.webp",
+  "script": "Cinematic dark medieval fairytale trailer, film grain, soft backlight, smooth camera movement. The heroine is the girl from @image1, her face and appearance stay consistent in every shot. The second character is a faceless knight in blackened steel plate armor, wearing a fully closed great helm with the visor shut and a crown of dry thorn branches on top, a torn black cloak on his shoulders. The knight never removes his helmet, his face is never shown, the visor slit is pitch black inside.\n\n0-2s: Ancient gothic cathedral, candles, stained glass windows. The girl from @image1 in an off-shoulder white wedding dress stands at the altar in front of a priest. The groom in a burgundy coat stands with his back to the camera in the foreground, out of focus and cut off by the frame edge, his face is never visible. The girl slowly looks back over her shoulder with an anxious expression.\n\n2-4s: Shot from behind the groom down the aisle between rows of guests, only his blurred burgundy shoulder in frame. The huge doors at the end of the cathedral swing open, the knight appears as a dark silhouette in blinding white light, closed helmet on his head, face not visible.\n\n4-6s: Medium shot of the knight from the chest up, closed great helm with thorn crown, visor shut, completely dark inside, no eyes, no skin visible. Slow push in.\n\n6-8s: Flashback. A hill at sunset, pink and orange sky. The girl in a red dress sits in the grass and rests her head on the shoulder of the knight, the knight wears his closed helmet, face not visible.\n\n8-10s: A huge oak tree in a green field. The knight in his closed helmet covers the girl with his black cloak, face not visible. She laughs and steps out from under the tree into the field.\n\n10-12s: Golden wheat field in warm light. The girl in the red dress and the knight run side by side, the knight wears his closed helmet, face not visible, her hair flies in the wind, side tracking camera.\n\n12-14s: Top-down shot. The girl and the knight lie side by side in tall dark green grass, the knight wears his closed helmet, face not visible. She has her eyes closed and smiles.\n\n14-17s: Back in the cathedral. The knight in his closed helmet slowly walks down the aisle between the guests, face not visible, stops, turns around and walks away toward the open doors, his silhouette dissolves into bright light.\n\nNo text, no titles, no captions, no logos, no watermarks. Epic melancholic orchestral music, no dialogue.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1159.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1159.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1159-img-0.webp",
+    "https://cdn.neuralbox.io/seedance/1512/0a6534df9c5e3f06053d217e6c9734ca.jpg"
+  ],
+  "params": {
+    "input": {
+      "duration": "17",
+      "resolution": "720p"
+    },
+    "aspect_ratio": "16:9",
+    "generate_audio": true
+  },
+  "created_at": "2026-10-26 13:58:21.52593Z",
+  "like_count": 190
+}

@@ -1,0 +1,28 @@
+```
+References:
+@Image1 — exact face, hairstyle, hair color/length and outfit throughout. Do not use image background/lighting. She has a very slim build, straight poised posture, wearing an oversized black hoodie, loose fit, sleeves slightly long.
+
+Core scene
+Midday, open calm water. Cold open: from the very first frame, the character from @Image1 is already sitting in a small boat with her gaze fixed on the water just ahead of the boat, spine straight, still and watchful, as if she already expects something to surface. Filmed by a second person in the same boat holding a compact point-and-shoot camera (not a phone, not a selfie) — always framing her from the outside.
+A whale suddenly breaches close to the boat in an explosive splash, rocking it hard. She stays calm despite the jolt. As the whale circles and settles beside the boat, she leans out, pets it, kisses its snout, then embraces its head like a beloved pet.
+No dialogue — only breath and small non-verbal gasps. One continuous handheld take, no cuts.
+
+Global setup / style
+Realistic compact-digicam footage, vertical 9:16, found-footage authenticity: soft plastic-lens rendering, mild chromatic aberration, faint shadow noise, slight rolling-shutter wobble, natural shutter lag. Handheld shake, sharper jolts when the boat rocks. Boat edge/rope barely visible at frame edges. No subtitles, no timestamp, no music, no smartphone-sharp clarity.
+Camera always stays with the second person, outside her body, never her own POV, never cuts to another angle. She never leaves the boat.
+
+Timeline
+0:00–0:02 — Video opens already mid-moment: she is already staring intently at the water just ahead of the boat, no lead-in, no glancing around first — her gaze is locked from frame one. Whale breaches explosively nearby, huge splash, boat rocks hard, camera jolts from the filmer's flinch then steadies.
+0:02–0:05 — Boat still rocking, she braces on the edge, calm, watches the whale circle closer through the water, wake trailing behind. She moves from seat to kneeling at the edge, reaching a hand out.
+0:05–0:08 — Whale's snout surfaces beside the boat. She rests a hand on its wet skin, then leans down and kisses its snout gently. It presses back into her palm.
+0:08–0:12 — Whale lifts its head to rest against the boat's edge, water sloshing. She leans over, wraps both arms around its head, hoodie sleeves darkening with water, presses her face against it briefly. Camera holds steady with the boat's gentle rocking. No cut.
+
+Sound
+<explosive splash>, <hull creaking as boat rocks>, <water sloshing/dripping>, <her steady breathing with one sharp inhale at the breach>, <quiet gasp from the off-screen filmer, no words>, <faint whale exhale>. No music, no dialogue.
+
+Physics/continuity lock
+Whale anatomically correct, realistic mass/inertia — powerful breach, then slow controlled circling, no unnatural sliding. Contact stays physically coherent (hands/arms on real wet skin, fabric darkening with water). Her appearance stays identical throughout. No duplicated character/whale, no other people or boats, no teleportation.
+
+Style lock
+Raw digicam footage from a companion's camera in the same boat — soft optics, real noise, not phone-sharp. Motion arc: she's already watching the water → violent jolt → grounded affectionate calm, as if greeting a large pet she expected to find.
+```

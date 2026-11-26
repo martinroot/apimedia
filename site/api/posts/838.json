@@ -1,0 +1,32 @@
+{
+  "id": 838,
+  "title": "Поменяй девушку на виде на человека с прикрепленного фото",
+  "model": "higgsfield-genjutsu",
+  "model_name": "higgsfield-genjutsu",
+  "media_type": "video",
+  "topics": [
+    "face"
+  ],
+  "video_url": "https://apimedia.live/media/results/bbf7669a-6787-4d2e-832f-f253bdbdfab4/0.mp4",
+  "download_video": "https://apimedia.live/media/results/bbf7669a-6787-4d2e-832f-f253bdbdfab4/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/bbf7669a-6787-4d2e-832f-f253bdbdfab4/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/838.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/bbf7669a-6787-4d2e-832f-f253bdbdfab4/0_thumb.webp",
+  "script": "Поменяй девушку на виде на человека с прикрепленного фото",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/838.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/838.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/838-img-0.webp",
+    "https://cdn.neuralbox.io/images/1512/d41580f231b9266243f3f535dff42a60.jpg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/838-0.webp",
+    "https://cdn.neuralbox.io/videos/1512/2ad51ba86d7d34eafb7dcc20d66e4191.mp4"
+  ],
+  "params": {
+    "input": {
+      "video_url": "https://cdn.neuralbox.io/videos/1512/2ad51ba86d7d34eafb7dcc20d66e4191.mp4",
+      "resolution": "720p"
+    }
+  },
+  "created_at": "2026-09-26 19:21:06.502248Z",
+  "like_count": 325
+}

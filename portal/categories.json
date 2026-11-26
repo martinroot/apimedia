@@ -1,0 +1,77 @@
+[
+  {
+    "id": "Baby",
+    "name": "Transformations",
+    "icon": "bi-folder"
+  },
+  {
+    "id": "cute_&_fun",
+    "name": "Cute & Fun",
+    "icon": "bi-folder"
+  },
+  {
+    "id": "motion_&_action",
+    "name": "Motion & Action",
+    "icon": "bi-folder"
+  },
+  {
+    "id": "events",
+    "name": "Events",
+    "icon": "bi-folder"
+  },
+  {
+    "id": "restoration",
+    "name": "Restoration",
+    "icon": "bi-folder"
+  },
+  {
+    "id": "cringe",
+    "name": "Cringe",
+    "icon": "bi-palette"
+  },
+  {
+    "id": "reels_trends",
+    "name": "Reels / Trends",
+    "icon": "bi-camera-video"
+  },
+  {
+    "id": "pets",
+    "name": "Pets",
+    "icon": "bi-folder"
+  },
+  {
+    "id": "uniform",
+    "name": "Uniform",
+    "icon": "bi-folder"
+  },
+  {
+    "id": "happy_birthday",
+    "name": "Happy Birthday",
+    "icon": "bi-folder"
+  },
+  {
+    "id": "nba_fan_cam",
+    "name": "NBA Fan Cam",
+    "icon": "bi-folder"
+  },
+  {
+    "id": "news_prank",
+    "name": "News Prank",
+    "icon": "bi-folder"
+  },
+  {
+    "id": "ai_travel_vlog",
+    "name": "AI Travel Vlog",
+    "icon": "bi-folder"
+  },
+  {
+    "id": "cartoon",
+    "name": "Cartoon",
+    "icon": "bi-folder"
+  },
+  {
+    "id": "ai_dance",
+    "name": "AI Dance",
+    "icon": "bi-folder"
+  }
+]

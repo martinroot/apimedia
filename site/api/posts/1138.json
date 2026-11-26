@@ -1,0 +1,39 @@
+{
+  "id": 1138,
+  "title": "ЗАДАЧА: ПЕРЕНОС ТОЛЬКО ДВИЖЕНИЙ С ВИДЕО НА ДЕВУШКУ С ФОТОГРАФИИ ИСТОЧНИК ВНЕШНОСТ…",
+  "model": "wan/3-0-video",
+  "model_name": "wan/3-0-video",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "fashion",
+    "portrait"
+  ],
+  "video_url": "https://apimedia.live/media/results/1ceacac7-ce47-499b-826a-d82c6e4b0d86/0.mp4",
+  "download_video": "https://apimedia.live/media/results/1ceacac7-ce47-499b-826a-d82c6e4b0d86/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/1ceacac7-ce47-499b-826a-d82c6e4b0d86/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1138.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/1ceacac7-ce47-499b-826a-d82c6e4b0d86/0_thumb.webp",
+  "script": "ЗАДАЧА: ПЕРЕНОС ТОЛЬКО ДВИЖЕНИЙ С ВИДЕО НА ДЕВУШКУ С ФОТОГРАФИИ\n\nИСТОЧНИК ВНЕШНОСТИ — ФОТОГРАФИЯ.\nИСТОЧНИК ДВИЖЕНИЙ — ЗАГРУЖЕННОЕ ВИДЕО.\n\nСоздай реалистичное видео, в котором девушка с предоставленной фотографии в точности воспроизводит движения девушки из исходного видео.\n\n1. ВНЕШНОСТЬ — СТРОГО С ФОТОГРАФИИ\n\nИспользуй фотографию как единственный источник идентичности персонажа.\n\nСохрани без изменений:\n\n* Точное лицо девушки с фотографии: форму лица, глаза, брови, нос, губы и пропорции.\n* Цвет кожи, макияж и индивидуальные черты внешности.\n* Светлые волосы, длину, цвет, форму стрижки и укладку.\n* Чёрное блестящее платье без бретелей с открытыми плечами, корсетным силуэтом и характерной сборкой материала.\n* Телосложение и пропорции девушки с фотографии.\n\nНе заменяй девушку с фотографии девушкой из видео. Не смешивай их внешность. Не используй лицо, причёску или одежду девушки из исходного видео.\n\n2. ДВИЖЕНИЯ — СТРОГО ИЗ ВИДЕО\n\nПеренеси на девушку с фотографии исключительно движения из исходного видео:\n\n* Положение тела и последовательность движений.\n* Движения головы, рук, плеч и корпуса.\n* Повороты, наклоны и изменения позы.\n* Направление взгляда и естественную мимику в соответствии с движениями.\n* Темп, ритм и продолжительность каждого движения.\n* Перемещения относительно камеры и траекторию движения, если они присутствуют в оригинале.\n\nПовтори хореографию и последовательность действий максимально точно, кадр за кадром.\n\nНе добавляй собственных движений. Не меняй порядок действий. Не придумывай новые жесты.\n\n3. КАМЕРА И КОМПОЗИЦИЯ\n\nСохрани движение камеры, ракурс, кадрирование и динамику исходного видео, насколько это возможно, не изменяя идентичность девушки.\n\n4. ФОТОРЕАЛИЗМ\n\nМаксимальный реализм: естественная пластика тела, правдоподобная физика волос и ткани, реалистичные движения рук, стабильное лицо во всех кадрах.\n\nПлатье должно оставаться тем же чёрным глянцевым платьем с фотографии. Его материал реалистично отражает свет и естественно реагирует на движения тела.\n\nNEGATIVE PROMPT\n\nDifferent woman, source video woman’s face, identity swap, face morphing, mixed identities, different hairstyle, changed hair color, different dress, outfit replacement, altered facial features, face flicker, identity drift, distorted hands, extra fingers, unnatural body movement, warped anatomy, invented gestures, changed choreography, CGI look, plastic skin, excessive beauty filter.\n\nГЛАВНОЕ ПРАВИЛО: фотография определяет, КТО находится в видео. Исходное видео определяет, КАК она двигается. Переноси движения, а не внешность.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1138.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1138.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1138-img-0.webp",
+    "https://cdn.neuralbox.io/images/104646/67ae47f61be9dc930cd8a527d953e3c1.jpg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1138-0.webp",
+    "https://cdn.neuralbox.io/videos/104646/0daf133bf6b6cec14eff2353c3d7c004.mov"
+  ],
+  "params": {
+    "input": {
+      "duration": 12,
+      "resolution": "720P",
+      "reference_video_urls": [
+        "https://cdn.neuralbox.io/videos/104646/0daf133bf6b6cec14eff2353c3d7c004.mov"
+      ]
+    },
+    "aspect_ratio": "9:16",
+    "generate_audio": true
+  },
+  "created_at": "2026-10-25 12:37:57.97231Z",
+  "like_count": 1
+}

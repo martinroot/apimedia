@@ -1,0 +1,35 @@
+{
+  "id": 941,
+  "title": "The character from image 1 performs the movements of the girl from the reference…",
+  "model": "higgsfield-genjutsu",
+  "model_name": "higgsfield-genjutsu",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "cinema"
+  ],
+  "video_url": "https://apimedia.live/media/results/d15a1cbf-959d-4ee0-8f35-25f62c80743c/0.mp4",
+  "download_video": "https://apimedia.live/media/results/d15a1cbf-959d-4ee0-8f35-25f62c80743c/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/d15a1cbf-959d-4ee0-8f35-25f62c80743c/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/941.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/d15a1cbf-959d-4ee0-8f35-25f62c80743c/0_thumb.webp",
+  "script": "The character from image 1 performs the movements of the girl from the reference video, the character from image 2 performs the movements of the young man. Each character keeps their appearance from their image: hairstyle, body proportions and outfit. Follow the original motion, poses, gestures and camera movement. Same background and lighting as in the video, realistic and smooth.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/941.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/941.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/941-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/941-img-1.webp",
+    "https://cdn.neuralbox.io/images/1512/628341a9a89723b8b4e9b8c31c877349.jpg",
+    "https://cdn.neuralbox.io/images/1512/4ad568df19d943930c14404eced6d9b0.jpg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/941-0.webp",
+    "https://cdn.neuralbox.io/videos/1512/bd221ac7053969ae429053592e0a73f3.mp4"
+  ],
+  "params": {
+    "input": {
+      "video_url": "https://cdn.neuralbox.io/videos/1512/bd221ac7053969ae429053592e0a73f3.mp4",
+      "resolution": "720p"
+    }
+  },
+  "created_at": "2026-10-06 13:15:40.430345Z",
+  "like_count": 222
+}

@@ -1,0 +1,39 @@
+{
+  "id": 1136,
+  "title": "STRICT CHARACTER PRESERVATION — MOTION TRANSFER ONLY Use the reference photo as t…",
+  "model": "wan/3-0-video",
+  "model_name": "wan/3-0-video",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "fashion",
+    "portrait"
+  ],
+  "video_url": "https://apimedia.live/media/results/ad3ec1b5-69ae-46cb-9a62-0325e36683e8/0.mp4",
+  "download_video": "https://apimedia.live/media/results/ad3ec1b5-69ae-46cb-9a62-0325e36683e8/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/ad3ec1b5-69ae-46cb-9a62-0325e36683e8/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1136.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/ad3ec1b5-69ae-46cb-9a62-0325e36683e8/0_thumb.webp",
+  "script": "STRICT CHARACTER PRESERVATION — MOTION TRANSFER ONLY\n\nUse the reference photo as the absolute and exclusive source of the character’s appearance. Use the source video exclusively as the source of motion.\n\n1. PHOTO = COMPLETE APPEARANCE LOCK\n\nReproduce the exact woman from the reference photo.\n\nPreserve her identity with maximum accuracy in every frame:\n\n* Exact face, facial structure, eyes, eyebrows, nose, lips and all individual facial features.\n* Exact skin tone, complexion, makeup and natural skin texture.\n* Exact blonde hair color, haircut, length, hairstyle, volume and hairline.\n* Exact body shape, proportions and anatomy.\n* Exact clothing, including the black lace corset, leopard-print cups, matching leopard-print skirt, straps, lace patterns, fabric textures and colors.\n* All visible accessories and other appearance details from the reference photo.\n\nThe woman must look exactly like the woman in the photo throughout the entire video. Do not redesign, reinterpret, beautify, replace or modify her appearance.\n\n2. VIDEO = MOVEMENT ONLY\n\nExtract and reproduce ONLY the motion from the source video.\n\nTransfer:\n\n* Body movement and posture.\n* Head movements and turns.\n* Arm, hand and shoulder movements.\n* Movement timing, speed, rhythm and transitions.\n* Gaze direction and facial expressions only as required to reproduce the movement.\n\nFollow the original movement sequence as closely as possible.\n\nDo not copy the appearance of the person in the video.\n\n3. ABSOLUTE SOURCE SEPARATION\n\nThe reference photo determines WHAT THE WOMAN LOOKS LIKE.\n\nThe source video determines ONLY HOW THE WOMAN MOVES.\n\nThe source video must have ZERO influence on the character’s identity, face, hairstyle, hair color, makeup, body shape, clothing, accessories or visual appearance.\n\nNever combine the identities of the two women. Never substitute the original woman with the person shown in the video.\n\n4. FRAME-BY-FRAME CONSISTENCY\n\nMaintain the same recognizable face, hairstyle, clothing and body proportions from the first frame to the last.\n\nNo identity drift, no facial morphing, no clothing changes, no hairstyle changes, no flickering, no body deformation.\n\nPhotorealistic result with natural human motion and realistic fabric and hair physics.\n\nFINAL NON-NEGOTIABLE INSTRUCTION: 100% APPEARANCE FROM THE PHOTO. 100% MOVEMENT FROM THE VIDEO. NOTHING ELSE FROM THE VIDEO.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1136.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1136.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1136-img-0.webp",
+    "https://cdn.neuralbox.io/images/104646/b9b8eae200bdad5530733533cfac2997.jpg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1136-0.webp",
+    "https://cdn.neuralbox.io/videos/104646/6df85fcb02b42e085da70921ee64b370.mov"
+  ],
+  "params": {
+    "input": {
+      "duration": 12,
+      "resolution": "720P",
+      "reference_video_urls": [
+        "https://cdn.neuralbox.io/videos/104646/6df85fcb02b42e085da70921ee64b370.mov"
+      ]
+    },
+    "aspect_ratio": "9:16",
+    "generate_audio": true
+  },
+  "created_at": "2026-10-25 12:28:30.57208Z",
+  "like_count": 1
+}

@@ -1,0 +1,9 @@
+Replace the woman in the video with the person from @image1. Take her face exactly from @image1: facial features, face shape, nose, lips, eye shape, eye color and skin tone. Take her hair color from @image1 as well.
+
+Keep the hairstyle from the original video, only in the hair color from @image1:
+- indoor scene: long loose hair below the shoulders with a center part, soft natural waves, slightly messy, a few strands falling on the face
+- outdoor night scene: big voluminous tousled curls, 70s-style blowout waves with lots of volume at the roots, hair moving in the wind
+
+Keep the makeup from the original video: glowing tanned skin, bronzed sculpted cheekbones, soft peach blush, well-defined brushed-up brows, soft brown smoky eyeliner with a small wing, long lashes, nude-pink glossy overlined lips.
+
+Keep everything else unchanged: white strapless feathered top, thin silver necklace and bracelet, chunky gold hoop earrings in the night scene, light pink almond nails, all movements, gestures, facial expressions, lip movements, camera angles, lighting, backgrounds and transitions. The face must stay consistent and realistic in every frame, natural skin texture, no blur or distortion.

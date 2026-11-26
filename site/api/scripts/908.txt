@@ -1,0 +1,5 @@
+Replace the face and hair of the person in the video with the face and hair of the woman from the reference photo. Transfer her facial features exactly as they are: face shape, eyes, eye color, eyebrows, nose, lips, skin tone, freckles and moles if any. Hair must match the reference exactly: color, shade, length, texture and hairstyle.
+
+Keep everything else from the original video unchanged: body, clothes, pose, movements, facial expressions, head turns, lip movements, background, lighting and camera motion. The new face must follow the original expressions and blink naturally, with lighting and shadows on the face matching the scene.
+
+Photorealistic result, natural skin texture, no blur, no artifacts on face edges or hairline, consistent identity in every frame, no flickering.

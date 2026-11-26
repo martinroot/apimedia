@@ -1,0 +1,38 @@
+{
+  "id": 839,
+  "title": "Танец в парке",
+  "model": "higgsfield-genjutsu",
+  "model_name": "higgsfield-genjutsu",
+  "media_type": "video",
+  "topics": [
+    "face"
+  ],
+  "video_url": "https://apimedia.live/media/results/8388832d-5505-404d-94d7-7179d88f8e01/0.mp4",
+  "download_video": "https://apimedia.live/media/results/8388832d-5505-404d-94d7-7179d88f8e01/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/8388832d-5505-404d-94d7-7179d88f8e01/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/839.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/8388832d-5505-404d-94d7-7179d88f8e01/0_thumb.webp",
+  "script": "Замени людей на видео на людей с референсных изображений, в таком же порядке, как я их прикрепила. Лица держи до самого конца видео, включая дальний план. Эмоции всех людей бери из оригинального видео.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/839.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/839.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/839-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/839-img-1.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/839-img-2.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/839-img-3.webp",
+    "https://cdn.neuralbox.io/images/1512/d834e03314b04b59f943e9030a9daf32.jpg",
+    "https://cdn.neuralbox.io/images/1512/b210de439e1b9f0b84621262454c7cc6.jpg",
+    "https://cdn.neuralbox.io/images/1512/2d80647324c9300ccb13cb4f1a352a0d.jpg",
+    "https://cdn.neuralbox.io/images/1512/4d33c37cfede9c7724c9265ab818b791.jpg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/839-0.webp",
+    "https://cdn.neuralbox.io/videos/1512/7b2cb9a69b8eeb0d023dceb39992bc0d.mp4"
+  ],
+  "params": {
+    "input": {
+      "video_url": "https://cdn.neuralbox.io/videos/1512/7b2cb9a69b8eeb0d023dceb39992bc0d.mp4",
+      "resolution": "720p"
+    }
+  },
+  "created_at": "2026-09-26 19:21:09.810001Z",
+  "like_count": 520
+}

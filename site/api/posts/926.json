@@ -1,0 +1,33 @@
+{
+  "id": 926,
+  "title": "Use the face from the reference photo as the main character: a teacher.",
+  "model": "bytedance/seedance-2-5",
+  "model_name": "bytedance/seedance-2-5",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "portrait",
+    "holiday"
+  ],
+  "video_url": "https://apimedia.live/media/results/2bdd63a1c465b797ed926622764f51ba/0.mp4",
+  "download_video": "https://apimedia.live/media/results/2bdd63a1c465b797ed926622764f51ba/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/2bdd63a1c465b797ed926622764f51ba/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/926.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/2bdd63a1c465b797ed926622764f51ba/0_thumb.webp",
+  "script": "Use the face from the reference photo as the main character: a teacher. Keep the facial features, skin tone, eyes and hairstyle identical to the reference throughout the video. Only the teacher's face is visible, the second person is never shown, only their hand and arm entering the frame.\n\nThe teacher wears a classic formal teacher's outfit: a neat tailored suit with a jacket and a crisp white shirt, the same outfit in every shot.\n\nA classroom in warm evening autumn light. The teacher sits at the teacher's desk surrounded by tall messy stacks of school notebooks and textbooks. Holding a red pen, the teacher checks a notebook, rubs the eyes, leans the head on one hand, looking very tired and exhausted.\n\nA hand enters the frame from the side and places an elegant empty champagne glass on the desk right in front of the teacher. The teacher looks up in surprise. The hand then offers a bottle of champagne, and the teacher takes it. With a light sweep, the hand brushes the stacks of notebooks off the desk, they slide and fall to the floor. The hand places a beautiful autumn bouquet of flowers in a vase on the cleared desk.\n\nThe teacher exhales with relief, shoulders relax, a soft smile appears. The teacher pours champagne into the glass, raises it toward the camera as a toast and takes a sip with a happy, relaxed expression.\n\nWarm cinematic lighting, cozy atmosphere, warm color grading, shallow depth of field, gentle film grain, realistic style, smooth camera movement, no text, no captions, no distortion of face or hands. @image1",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/926.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/926.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/926-img-0.webp",
+    "https://cdn.neuralbox.io/seedance/1512/58aec69856d62c22aab2ebd3204ceb34.jpg"
+  ],
+  "params": {
+    "input": {
+      "duration": "8",
+      "resolution": "720p"
+    },
+    "aspect_ratio": "9:16"
+  },
+  "created_at": "2026-10-05 12:21:23.364044Z",
+  "like_count": 123
+}

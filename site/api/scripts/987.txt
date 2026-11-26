@@ -1,0 +1,7 @@
+Replace both dancers in the video with the characters from the reference images. The person on the left becomes the character from image1. The person on the right becomes the character from image2.
+
+Transfer each character's appearance completely and exactly from their reference image: face and facial features, skin tone, hairstyle and hair color, body type and build, height and body proportions, clothing, colors, fabrics, textures, shoes, accessories and all small details. Do not keep anything from the original dancers: no military uniforms, no peaked caps, no sunglasses, unless they are present in the reference images. Do not mix up the characters: image1 is always on the left, image2 is always on the right.
+
+Keep everything else from the original video unchanged: the synchronized dance choreography, every movement, pose, gesture and arm position, head turns, facial expressions, the low camera angle, camera movement and framing, the concert stage, the crowd with raised hands in the foreground, stage smoke, laser beams, spotlights, timing.
+
+Each character must look identical in every frame, without flickering or drifting back to the original dancers. Match the concert lighting: strong red stage light on the bodies, purple and blue lasers, bright backlight through the smoke, deep shadows, so the characters blend naturally into the scene. Clothing must move naturally with the dance. Photorealistic, high detail, sharp faces, no distortions, no extra limbs or fingers.

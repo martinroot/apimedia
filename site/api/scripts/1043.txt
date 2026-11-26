@@ -1,0 +1,9 @@
+Replace the girl in @video1 with the person from @image1 and dress her in the outfit from @image2.
+
+Her face must look exactly like in @image1: same facial features, face shape, nose, lips, eyebrows, skin tone, eye color and hair color, so she is clearly recognizable. Keep the same long hair length and the way the hair moves in the wind and as she walks in @video1.
+
+Replace all of her clothing and shoes with the outfit from @image2, matching the colors, fabric, fit, length and details as closely as possible. Apply the outfit consistently in every shot of @video1, including the close-ups of the legs and shoes, the close-up of the face and the shots where she walks away from the camera.
+
+Keep everything else from @video1: her walk, poses, hand movements, the moment she puts in the wired earphones, head turns and facial expressions. Keep the autumn park with orange trees, fallen leaves and the path unchanged, along with the warm sunlight, colors, camera angles, camera movement and editing from @video1.
+
+The new face, hair and clothing must match the lighting of each scene and stay consistent from frame to frame, with no flickering, warping or visible seams.

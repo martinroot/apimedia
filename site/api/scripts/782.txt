@@ -1,0 +1,44 @@
+Reference:
+@image1 — one photo of an animal in its real surroundings. Absolute source of truth for everything: the animal (species, breed, body shape, fur or feather pattern, colors, eye color, any collar or accessory) AND the location, objects, lighting, weather and time of day. Do not redesign, do not stylize, do not relight, do not move the animal to another place.
+
+Core scene:
+The photo comes alive. The first frame is an exact reproduction of @image1 — same framing, same pose, same background. Then the camera snaps around the animal from angle to angle in one continuous take, showing it from every side while staying inside the same location. The animal never leaves its spot — it only breathes, blinks, shifts its ears and turns its head to follow the camera. All movement in the frame comes from the camera, not from the animal.
+
+Camera rhythm:
+This is the most important part of the shot. The camera does NOT glide smoothly and does NOT move at a constant speed. It works in sharp beats: a fast 0.2–0.3 second throw to the next viewpoint with heavy directional motion blur, then a micro-deceleration — the move slightly overshoots and settles back — and then a 0.4–0.5 second hold where the camera is almost completely still, sharp and clean, with only faint handheld breathing. Then the next throw. Roughly twelve viewpoints in ten seconds. Every hold is a clean, readable, in-focus frame; motion blur exists only inside the throws. Snappy and punchy, never floaty, never a slow even orbit.
+
+Global setup / style:
+Handheld home-video look. Lighting, color, time of day, weather and image noise level are taken from @image1 exactly as they are and never changed. No color grading, no cinematic LUT, no added film grain, no slow motion. Mild wide-angle distortion only in the closest shots. Vertical framing, animal kept centered in every hold.
+
+World extension:
+Everything outside the borders of @image1 must be invented once, plausibly extended from what is visible in the photo — same place, same surfaces, same kind of objects, same light direction — and then kept absolutely identical for the rest of the shot. If the photo is indoors the unseen space stays the same interior; if outdoors it stays the same outdoor location. No new people, animals or objects that contradict the photo.
+
+Timeline:
+00:00–00:00.7 — Exact frame of @image1, completely still for a beat, then it comes alive: the animal breathes, blinks once, an ear twitches.
+00:00.7–00:01.4 — Fast throw backwards, settle. Hold: wide front view, animal small and centered, the location open around it.
+00:01.4–00:02.1 — Throw left, settle. Hold: front three-quarter view at the animal's eye height, medium size in frame.
+00:02.1–00:02.8 — Throw down and left, settle. Hold: left side, camera almost on the ground, tilted up at the animal.
+00:02.8–00:03.5 — Throw up and around, settle. Hold: rear-left, high angle looking down on the animal.
+00:03.5–00:04.2 — Throw around, settle. Hold: directly behind the animal at mid height, its back and the far side of the location visible.
+00:04.2–00:04.9 — Throw down and around, settle. Hold: rear-right, near ground level.
+00:04.9–00:05.6 — Throw forward, settle. Hold: right side at eye height, closer, the animal filling more of the frame.
+00:05.6–00:06.3 — Throw up and forward, settle. Hold: right three-quarter front, high angle.
+00:06.3–00:07.0 — Throw far back, settle. Hold: widest frame of the shot, animal small, whole location visible.
+00:07.0–00:07.7 — Throw in and down, settle. Hold: very low and close in front of the animal, looking up at it.
+00:07.7–00:08.6 — Throw up, settle. Hold: front three-quarter, medium, the animal looking straight into the lens.
+00:08.6–00:10 — Final fast push-in to an extreme close-up of the animal's face and eyes, decelerating hard into the last frame, holding eye contact and ending on a soft blink.
+
+Between-beat life:
+During every hold the animal is not frozen — it keeps breathing, its ears rotate slightly, its eyes track the lens, whiskers or fur move faintly. Only the camera stops, never the animal.
+
+Sound:
+<ambience matching the location in @image1> <soft breathing of the animal> <faint sound of the animal shifting its weight on the surface it sits on> <one quiet snuff near the end>. No music, no human voice, no narration.
+
+Physics / continuity lock:
+The animal stays anchored on exactly the same spot for the whole shot — it must not slide, drift, stand up, walk, or be re-placed between camera angles. The scene is one consistent 3D space: every object visible in @image1 keeps the same position and the same relationship to the animal as the camera moves around; nothing appears or disappears between angles. Light direction, shadow direction and shadow length stay exactly as in @image1 at every angle. The animal's real-world size stays constant and correct relative to the objects visible in @image1.
+
+Anatomy lock:
+The animal keeps exactly the number of legs, eyes, ears and tails it has in @image1 — no extra or missing limbs, no duplicated tails, no morphing paws. Head-to-body proportion correct for that animal, never oversized or doll-like. Coat pattern, colors and markings identical to @image1 from every single angle, including the back and both sides — invent the unseen side once and keep it consistent. Any collar or accessory keeps the same color and position.
+
+Clean frame:
+Nothing but the location and the animal in frame. No camera operator, no hands, no reflections of a person, no other animals or people. No on-screen text, subtitles, captions, watermarks, logos, timestamps, recording indicators, frames, borders or any interface overlay of any kind. The viewpoint changes are fast blurred camera moves, not edits — no cuts, no jump cuts, no transitions, one continuous take.

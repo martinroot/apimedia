@@ -1,0 +1,38 @@
+{
+  "id": 1133,
+  "title": "**WAN VIDEO PROMPT — SCENE 6: “OUR FUTURE FAMILY”** **Duration:** exactly 10 seco…",
+  "model": "wan/3-0-video",
+  "model_name": "wan/3-0-video",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "cinema",
+    "portrait"
+  ],
+  "video_url": "https://apimedia.live/media/results/610a9ced-b247-482c-b726-7da41f10cbfa/0.mp4",
+  "download_video": "https://apimedia.live/media/results/610a9ced-b247-482c-b726-7da41f10cbfa/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/610a9ced-b247-482c-b726-7da41f10cbfa/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1133.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/610a9ced-b247-482c-b726-7da41f10cbfa/0_thumb.webp",
+  "script": "**WAN VIDEO PROMPT — SCENE 6: “OUR FUTURE FAMILY”**\n\n**Duration:** exactly 10 seconds\n**Format:** vertical 9:16\n**Style:** photorealistic live-action cinematic family drama, real human actors, natural movements, realistic facial expressions, professional film quality.\n\n**CHARACTER REFERENCE LOCK — VERY IMPORTANT**\n\n**Image 1 — Amina:** Use the provided reference image of Amina. Preserve her exact face, facial features, eye shape, nose, lips, hairstyle, body proportions and natural skin tone. Do not lighten or darken her facial skin or change its undertone. She wears a fitted cream square-neck long-sleeve top, elegant beige wide-leg trousers and white sneakers. Her long dark brown hair falls naturally over her shoulders.\n\n**Image 2 — Kamil:** Use the provided reference image of Kamil. Preserve his exact face, short dark brown hair, neatly trimmed beard, eye color, body proportions and natural skin tone. Do not lighten or darken his facial skin or change its undertone. He wears a plain white shirt with sleeves casually rolled up and dark blue jeans. No accessories.\n\n**LOCATION:** A cozy, modern living room in the couple’s first shared apartment. Beige sofa, soft cushions, warm floor lamp, neutral walls and gentle evening light. Intimate, peaceful atmosphere.\n\n**ACTION AND TIMING**\n\n**0–2 seconds:** Amina and Kamil sit close together on the sofa, looking at each other lovingly. Medium two-shot, natural eye contact. Amina gently asks in Russian: «А ты хочешь детей?»\n\n**2–4 seconds:** Kamil smiles warmly and answers in Russian: «Хочу. Чтобы у нас была большая семья».\n\n**4–6 seconds:** Amina looks into his eyes with a hopeful, affectionate expression and asks in Russian: «И ты будешь помогать мне?»\n\n**6–10 seconds:** Kamil gives a gentle, natural laugh, smiles at Amina and replies in Russian: «Конечно. Мы же одна команда». Amina smiles warmly. They share a tender, loving look.\n\n**CAMERA:** Smooth, subtle cinematic movement. Begin with a medium two-shot, then use gentle alternating close-ups during the dialogue. Keep both characters visually consistent throughout the entire clip.\n\n**AUDIO:** All dialogue spoken clearly in Russian, with accurate lip synchronization. Natural adult voices, intimate conversational tone, realistic pauses. Very soft emotional instrumental background music, lower than the dialogue.\n\n**NEGATIVE PROMPT:** No face changes, no identity swapping, no skin tone changes, no skin lightening, no skin darkening, no hairstyle changes, no clothing changes, no extra characters, no additional dialogue, no subtitles, no text on screen, no distorted hands, no unnatural facial expressions, no exaggerated laughter, no artificial plastic skin, no cartoon appearance, no abrupt camera cuts, no fast speech.\n\n**ENDING:** End at exactly 10 seconds on the couple smiling at each other, conveying trust, love and hope for their future family.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1133.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1133.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1133-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1133-img-1.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1133-img-2.webp",
+    "https://cdn.neuralbox.io/images/201236/a08209ccc55a313d279e424b51df1a9b.jpg",
+    "https://cdn.neuralbox.io/images/201236/db24c835430a8f4c9b513bce4295c030.jpg",
+    "https://cdn.neuralbox.io/images/201236/39b85b737de50536d11ff7913cf2d034.jpeg"
+  ],
+  "params": {
+    "input": {
+      "duration": 10,
+      "resolution": "720P"
+    },
+    "aspect_ratio": "9:16",
+    "generate_audio": true
+  },
+  "created_at": "2026-10-24 16:22:56.303015Z",
+  "like_count": 1
+}

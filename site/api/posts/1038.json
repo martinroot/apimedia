@@ -1,0 +1,38 @@
+{
+  "id": 1038,
+  "title": "Окно напротив",
+  "model": "bytedance/seedance-2-5",
+  "model_name": "bytedance/seedance-2-5",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "ads",
+    "humor"
+  ],
+  "video_url": "https://apimedia.live/media/results/8254951ce5f8937039a8a090fcbcd4af/0.mp4",
+  "download_video": "https://apimedia.live/media/results/8254951ce5f8937039a8a090fcbcd4af/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/8254951ce5f8937039a8a090fcbcd4af/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1038.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/8254951ce5f8937039a8a090fcbcd4af/0_thumb.webp",
+  "script": "Handheld telephoto shot filmed from an apartment window in the building across the street, voyeur style, like a neighbor secretly filming. The camera is positioned slightly higher and off to the side, so the window is seen at an oblique diagonal angle, about three-quarter view, not straight-on. The window frame lines converge in perspective, the side wall of the window opening is visible on one side, the room inside is seen at an angle. Evening, blue hour, a typical panel apartment building facade with white plastic window frames, cool blue tones outside, a few windows glowing warm.\n\nThe camera slowly zooms in on one warmly lit window on a middle floor until the window fills most of the frame, keeping the same diagonal angle throughout. Slight handshake, small focus breathing, faint reflections on the glass, the window frame visible around the edges.\n\nInside a small cozy room with warm light: the person from @image1 sits at a small table by the window, turned toward the window, holding the item from @image2 and enjoying it with closed eyes and pure blissful pleasure, interacting with it in the natural way this item is meant to be used, slowly savoring the moment. The table is clean, only the item from @image2 is in focus.\n\nBehind them in the background, comedic detail: a man sits tied to a chair with a rope, a strip of grey duct tape over his mouth, staring at the item from @image2 with sad envious eyes, motionless. Funny, absurd, not scary.\n\nSuddenly the person from @image1 opens their eyes and notices they are being filmed. They turn their head and stare directly into the camera with a cold, suspicious expression. A short pause, then they put the item down on the table, stand up, walk to the window and sharply pull a grey curtain closed right in front of the camera. Final shot: the closed curtain filling the window at the same diagonal angle, still swaying slightly.\n\nSound: throughout the entire video, the off-screen people filming are laughing close to the microphone, muffled giggles and snickering they try to hold back, getting louder and bursting into loud laughter when the person stares into the camera and closes the curtain. Quiet evening city ambience in the background. No music, no dialogue from the people in the room.\n\nRealistic, cinematic, natural iPhone telephoto look, soft film grain, comedic tone. Preserve the face, gender and appearance of the person from @image1 and the exact look and design of the item from @image2. No text, no captions, no subtitles, no logos, no watermarks, no lettering anywhere in the frame.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1038.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1038.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1038-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1038-img-1.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1038-img-2.webp",
+    "https://cdn.neuralbox.io/seedance/1512/b934feac12b8bf8876b57e19555bef0d.jpg",
+    "https://cdn.neuralbox.io/seedance/1512/1e3010e1d2fb00b8863fcb8e98ff2d80.jpg",
+    "https://cdn.neuralbox.io/seedance/1512/f607b2db3acae16098fccfa63790808f.jpg"
+  ],
+  "params": {
+    "input": {
+      "duration": "10",
+      "resolution": "720p"
+    },
+    "aspect_ratio": "9:16",
+    "generate_audio": true
+  },
+  "created_at": "2026-10-14 11:26:18.745649Z",
+  "like_count": 337
+}

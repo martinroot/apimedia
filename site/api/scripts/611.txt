@@ -1,0 +1,43 @@
+References
+@Image1 is the woman's facial identity reference only: exact face, skin tone, eye color and hair color/texture. Do not copy the pose, clothing, framing or background from this photo — the entire scene, outfit and body are built from this text.
+@Image2 (optional) is her dress: absolute source of truth for cut, fabric and color. Do not redesign it. If @Image2 is not attached, use the dress described below.
+
+Core scene
+A young woman gallops on a black horse, bareback, across the open Scottish Highlands. She wears a luxurious floor-length ivory-white gown: fitted V-neck bodice on thin spaghetti straps, bare shoulders, and an enormous pleated crinkled-organza skirt that spills like a cloud over the horse's back and hindquarters, with one bare leg visible through the open split of the skirt. She is barefoot — no shoes, no heels, no sandals, bare feet with five clearly separated toes on each foot. She sits astride, leaning slightly forward with the gallop, back long, both hands gripping the horse's black mane at the withers, fingers buried in the hair. Serene, composed, editorial — power without panic. One continuous journey across one landscape, filmed from four camera positions.
+
+Global setup
+Location: wide rolling Scottish Highland moorland — soft green hills layered one behind another, tall wind-combed grass, patches of heather, a grey loch and misty ridges far in the distance. No buildings, no roads, no other people, no animals besides the horse.
+Weather and light: heavy overcast, flat milky-grey sky, completely soft diffuse light with no hard shadows and no sun. Light haze on the far hills. Strong airflow — her long hair blows almost horizontally back, the pleats of the skirt lift and float.
+Horse: a glossy black horse of Andalusian/Friesian type, no white markings, long flowing mane and forelock, long tail. Completely bare — no saddle, no saddle pad, no stirrups, no bridle, no reins, no rope, no tack of any kind anywhere on the horse. She rides bareback and holds on by the mane. Realistic equine anatomy and a realistic, powerful four-beat gallop throughout.
+Empty sky: the sky is completely empty. No drone, no aircraft, no helicopter, no flying machine, no propellers, no rotor blades, no flying object of any kind is ever visible in the frame or in the sky, in any shot. No shadow of any flying object on the ground.
+Camera and lens: cinematic long-lens look (85–135mm feel) with compressed perspective, shallow depth of field, the hills soft and blurred behind. 9:16 vertical. Natural motion blur.
+
+Timeline (10 seconds)
+
+0.0–3.0s — SHOT 1, low front three-quarter, SLOW MOTION (hero shot).
+The video opens on this shot. This beat is in smooth cinematic slow motion, roughly 40% speed, high-frame-rate look with no stutter — every later shot is real time. Camera at the height of the horse's chest, roughly 1.2 meters above the ground, lens tilted slightly up at the rider so she is framed against the flat grey sky with the green hills behind her. The horse gallops toward the lens at a slight three-quarter front angle, its head toward the left of frame, whole horse in shot from ears to hooves, rider full-length. The camera moves smoothly backward at exactly the horse's speed, holding the subject in the same position in the frame, while at the same time pushing in slowly and steadily so the framing tightens over the beat — from full-length rider and whole horse at the start to a noticeably closer framing on her upper body and face by the end of the shot, a smooth continuous push, no jump or zoom snap. Both of her hands grip the black mane at the withers, arms relaxed and slightly bent, fingers closed around the hair. Her bare feet hang naturally against the horse's sides, five toes on each foot. In slow motion: the mane and her hair unfurl and float, the pleated skirt swells and ripples, the horse's forelegs reach out and fold in mid-stride, all four hooves briefly off the ground. At the start of the beat she looks ahead, past the lens. As the camera pushes in, she slowly turns her head a small amount toward the camera — a subtle, unhurried quarter turn of the head only, chin staying level, shoulders and body unchanged — until she is looking directly into the lens at the end of the shot. Calm, unsmiling, steady gaze. Her face is clearly visible and matches @Image1 exactly. The sky behind her is empty.
+
+3.0–5.0s — SHOT 2, first-person POV. Real time.
+Hard cut, and speed snaps back to real time. Camera is the rider's own eyes, at her eye level, with a fast rhythmic surge and dip in time with the gallop. In the lower frame: her own hands gripping the black mane in front of her, five fingers on each hand clearly separated and closed around the hair, bare shoulders and arms, and the pale pleated skirt streaming back across the horse's withers. Ahead: the black neck and ears of the horse, the mane whipping in the airflow, and the moorland rushing past toward the misty hills and the loch. Empty grey sky above the horizon — nothing flying in it. Her face is not visible in this shot.
+
+5.0–7.5s — SHOT 3, side tracking. Real time.
+Hard cut. Camera travels parallel to the horse in a clean profile side view at chest height, matching its speed exactly, full body of horse and rider in frame. The full extension and suspension of the gallop reads clearly in profile, the long ivory train streams out horizontally behind, layered hills slide past in soft focus.
+
+7.5–10.0s — SHOT 4, overhead. Real time.
+Hard cut. The camera floats about 4 meters above the woman's head, just behind her, angled down at roughly 45–60 degrees. Horse and rider still dominate the frame — her shoulders and the top of her head, the cloud of ivory pleats spread across the horse's back, the black neck and head reaching forward beneath — with a band of moorland and grass visible around them. The camera travels with them at their speed and holds that height — it does not climb further, does not pull away, and never becomes a wide top-down landscape shot. Grass streams past below, a thin track of pressed grass trailing behind them. Nothing flying is visible in the frame; the camera itself is never seen and casts no shadow.
+
+Sound
+<fast rhythmic galloping hoofbeats on wet turf> <constant rush of wind> <deep rhythmic horse breathing> <flutter and snap of pleated fabric> <distant birds over the moor>. The opening slow-motion beat is a low, stretched, muffled version of this ambience, then the sound snaps to full at the first cut. A quiet, restrained low string drone underneath. No dialogue, no voice-over, no on-screen text, no subtitles. No mechanical or buzzing sound anywhere.
+
+Physics and anatomy lock
+The woman's face is identical to @Image1 in every shot where her face is visible; identity must not drift between shots.
+Five fingers on each hand, correctly shaped and separated — never four, never six, never fused.
+Five toes on each bare foot, correctly shaped and separated — never four, never six, never fused. Realistic bare feet with natural arches and ankles, no shoes of any kind.
+Head size approximately 1/7–1/8 of total body height, never oversized or doll-like relative to shoulders and torso; realistic natural waist, no artificially cinched or narrowed waist; realistic arms, shoulders and legs.
+Realistic weight and balance: she rides bareback, seated securely on the horse's back with her legs against its sides and both hands gripping the mane. Her body absorbs the gallop — she never floats, bounces above the horse, or sits detached from its back. Her fingers close around real strands of mane and never pass through the horse's neck.
+Horse: four legs only, correct equine anatomy and proportions, a correct four-beat gallop with a real suspension phase, hooves genuinely contacting the ground, mane and tail driven by real airflow.
+Fabric behaves like real pleated organza — it has weight and volume, it floats and settles, it never stretches, melts or clips through the horse or her body.
+Same woman, same dress, same horse, same landscape, same weather and same light in all four shots. Continuous forward motion across the cuts — no teleporting, no reversal of direction. Only the opening beat is slowed; the horse's speed over the ground is unchanged.
+
+Style lock
+Photorealistic high-fashion editorial. Muted, desaturated grading — cool greens, grey sky, warm ivory fabric, milky soft highlights, low contrast, gentle film grain, slight atmospheric haze. No fantasy glow, no sparkles, no glowing particles, no sun rays, no lens flares, no color pops, no stylization or illustration look. Quiet, weightless, elegant realism.

@@ -1,0 +1,36 @@
+{
+  "id": 1214,
+  "title": "Замени людей на видео на людей с референсных изображений, в таком же порядке, как…",
+  "model": "higgsfield-genjutsu",
+  "model_name": "higgsfield-genjutsu",
+  "media_type": "video",
+  "topics": [
+    "face"
+  ],
+  "video_url": "https://apimedia.live/media/results/73c5f654-f970-48e5-bae3-1c714991181c/0.mp4",
+  "download_video": "https://apimedia.live/media/results/73c5f654-f970-48e5-bae3-1c714991181c/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/73c5f654-f970-48e5-bae3-1c714991181c/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1214.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/73c5f654-f970-48e5-bae3-1c714991181c/0_thumb.webp",
+  "script": "Замени людей на видео на людей с референсных изображений, в таком же порядке, как я их прикрепила. Лицо человека с третьего фото держи до самого конца видео, включая дальний план. Эмоции всех людей бери из оригинального видео: у мужчины сначала серьёзное лицо, потом улыбка, смех и танцы.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1214.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1214.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1214-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1214-img-1.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1214-img-2.webp",
+    "https://cdn.neuralbox.io/images/85943/af567cf7dfdba3770b5f218ae3c376ab.jpg",
+    "https://cdn.neuralbox.io/images/85943/986e3514a3d0384bd10065d1f02496af.jpg",
+    "https://cdn.neuralbox.io/images/85943/1aa1d2fdb8d047b8fb851bbb85e21e66.jpg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1214-0.webp",
+    "https://cdn.neuralbox.io/videos/1512/82b8b5a5a5375d33a39a72737a2ea06f.mov"
+  ],
+  "params": {
+    "input": {
+      "video_url": "https://cdn.neuralbox.io/videos/1512/82b8b5a5a5375d33a39a72737a2ea06f.mov",
+      "resolution": "480p"
+    }
+  },
+  "created_at": "2026-11-02 12:22:50.305389Z",
+  "like_count": 0
+}

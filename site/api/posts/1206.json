@@ -1,0 +1,35 @@
+{
+  "id": 1206,
+  "title": "The person from is the main character.",
+  "model": "bytedance/seedance-2-5",
+  "model_name": "bytedance/seedance-2-5",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "cinema",
+    "portrait",
+    "nature"
+  ],
+  "video_url": "https://apimedia.live/media/results/d33b6685cca2f7a93ea056e9790eb1d6/0.mp4",
+  "download_video": "https://apimedia.live/media/results/d33b6685cca2f7a93ea056e9790eb1d6/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/d33b6685cca2f7a93ea056e9790eb1d6/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1206.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/d33b6685cca2f7a93ea056e9790eb1d6/0_thumb.webp",
+  "script": "The person from @image1 is the main character. Take only the face and hair from @image1 and keep them exactly the same. Ignore the clothing from @image1: the person is always dressed in a black equestrian riding outfit.\n\nBlack and white cinematic footage. The person rides alone on a light palomino horse at a gallop straight toward the camera along a dusty dirt path through a field, with dense trees and bushes in the background. Outfit: a fitted black zip-up riding jacket with a high collar, black riding gloves, black riding breeches and tall black leather riding boots. The horse has a dark leather bridle and saddle.\n\nSlight slow motion: the horse's mane and the person's hair move naturally with each stride, dust rises from the hooves, the rider sits confidently with a calm, focused expression looking into the camera. No other riders, horses or people in the frame.\n\nThe camera slowly tracks backward in front of the rider, keeping them centered from the waist up to full body, shallow depth of field, background softly blurred.\n\nStyle: monochrome, high contrast, film grain, editorial fashion look, realistic motion, photorealistic, high detail. No text, no logos, no captions on screen.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1206.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1206.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1206-img-0.webp",
+    "https://cdn.neuralbox.io/seedance/1512/3d246bfb511655cebfc78a24f2790e4a.jpg"
+  ],
+  "params": {
+    "input": {
+      "duration": "8",
+      "resolution": "720p"
+    },
+    "aspect_ratio": "9:16",
+    "generate_audio": true
+  },
+  "created_at": "2026-11-01 14:53:51.228716Z",
+  "like_count": 190
+}

@@ -1,0 +1,31 @@
+{
+  "id": 635,
+  "title": "Оживить фото",
+  "model": "kling-3.0/video",
+  "model_name": "kling-3.0/video",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "portrait"
+  ],
+  "video_url": "https://apimedia.live/media/results/ua_4265078112915b9a0675e052/0.mp4",
+  "download_video": "https://apimedia.live/media/results/ua_4265078112915b9a0675e052/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/ua_4265078112915b9a0675e052/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/635.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/ua_4265078112915b9a0675e052/0_thumb.webp",
+  "script": "Use @Image1 exactly as reference: same face, hairstyle, skin tone, body proportions, pose, outfit, background and lighting — no beautifying, no restyling. First analyze what's in the photo (pose, expression, setting, light source), then add only subtle, natural motion based on it: slow blink, soft breathing, hair or fabric shifting slightly, gentle head tilt, weight settling. If the photo implies an action, continue it naturally — don't invent new actions. Background stays consistent, only ambient motion where plausible (light flicker, soft shadow shift). Camera stays static or drifts almost imperceptibly — no dynamic movement, no handheld shake, no zoom. Framing and aspect ratio match the source photo exactly. Lighting and color grade match the photo, not restyled. Motion should settle into a calm, loopable idle state by the end, subject staying in essentially the same pose and position throughout. No teleporting, duplicating, deforming, or identity changes. No new objects, people, logos, watermarks, or text. No walking, no scene changes, no camera flythroughs. Sound: only faint ambient tone matching the scene, no music, no dialogue unless implied by the photo itself. Overall style: keep the photo's own realistic aesthetic — a believable \"photo breathing to life,\" not a new creative scene.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/635.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/635.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/635-img-0.webp",
+    "https://cdn.neuralbox.io/images/1512/4cb9953cce3fc3f8a02ec732bae266a2.jpeg"
+  ],
+  "params": {
+    "input": {
+      "duration": "5"
+    },
+    "aspect_ratio": "9:16"
+  },
+  "created_at": "2026-08-30 23:29:57.585969Z",
+  "like_count": 129
+}

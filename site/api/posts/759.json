@@ -1,0 +1,40 @@
+{
+  "id": 759,
+  "title": "PROMPT — 10 SEC / HIGGSFIELD SEEDANCE 2.5 STRICT REFERENCE-BASED VIDEO.",
+  "model": "bytedance/seedance-2-5",
+  "model_name": "bytedance/seedance-2-5",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "cinema",
+    "fashion"
+  ],
+  "video_url": "https://apimedia.live/media/results/b7ceba8971020e81557a05d5923ca8bd/0.mp4",
+  "download_video": "https://apimedia.live/media/results/b7ceba8971020e81557a05d5923ca8bd/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/b7ceba8971020e81557a05d5923ca8bd/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/759.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/b7ceba8971020e81557a05d5923ca8bd/0_thumb.webp",
+  "script": "PROMPT — 10 SEC / HIGGSFIELD SEEDANCE 2.5\n\nSTRICT REFERENCE-BASED VIDEO. Duration exactly 10 seconds. Vertical 9:16.\n\nUse @video1 ONLY as motion, camera, transition and VFX reference: reproduce the flying-phone mechanics, phone rotation, sudden blackout, woman appearing inside the phone, hand emerging through the screen, portal pull and final floating smartphone-interface environment.\n\nDo NOT copy the woman from @video1.\n\n@image1 = IDENTITY ONLY. Preserve the exact blonde woman’s face, brown eyes, facial proportions, long blonde hair, skin tone and body proportions. NEVER use the white tank top or grey shorts from @image1.\n\n@image2 = EXACT LOOK 1 AND METRO LOOK. Before entering the phone she wears exactly: black-and-white striped fitted corset top, light-blue wide-leg distressed jeans, black high-heeled sandals, black structured handbag, long straight blonde hair.\n\n@image3 = EXACT LOOK 2. Inside the phone and digital world she wears the exact red lace outfit from @image3 with the SAME face and long blonde hair.\n\nONE WOMAN. ONE IDENTITY. TWO LOOKS.\n\n⸻\n\n0:00–1:30 — SHOT 1: THROW\n\nEmpty realistic metro carriage, no passengers. Camera centered low in the aisle.\n\nAt the far end stands the woman from @image1 wearing EXACT LOOK 1 from @image2.\n\nFull body visible.\n\nShe dynamically leans sideways exactly following @video1 and throws ONE smartphone directly toward the camera.\n\nHer body remains near the doors.\n\nOnly the phone flies forward.\n\nNatural human-speed movement.\n\n⸻\n\n1:30–2:70 — SHOT 2: FLYING PHONE\n\nThe smartphone flies through the empty carriage toward the camera in controlled slow motion.\n\nMatch @video1.\n\nIt physically rotates:\n\nBACK CAMERAS → SIDE EDGE → SCREEN FACING CAMERA.\n\nRealistic inertia, reflections and motion blur.\n\nThe phone rapidly grows in frame because it approaches the lens.\n\nDo NOT teleport or deform the phone.\n\n⸻\n\n2:70–3:20 — SHOT 3: BLACKOUT\n\nExactly when the screen faces the viewer:\n\nMETRO LIGHTS INSTANTLY SWITCH OFF.\n\nLIGHT → CLICK → DARK.\n\nNo fade.\n\nThe carriage becomes dark and the smartphone screen becomes the main bright light source.\n\n⸻\n\n3:20–4:50 — SHOT 4: GIRL INSIDE PHONE\n\nThe smartphone is now huge in the foreground.\n\nInside the bright screen appears THE SAME BLONDE WOMAN from @image1 wearing EXACT RED LOOK 2 from @image3.\n\nSame face. Same brown eyes. Same blonde hair.\n\nShe looks directly outward through the screen.\n\nThe dark metro remains physically visible around the edges of the phone.\n\n⸻\n\n4:50–5:80 — SHOT 5: HAND THROUGH SCREEN\n\nThe woman inside the phone raises ONE hand.\n\nHer fingertips physically cross through the smartphone glass.\n\nThen palm → wrist → forearm.\n\nThe arm remains anatomically connected to her body inside the screen.\n\nShe spreads her five fingers toward the camera.\n\nBecause her hand approaches the lens it becomes dramatically large through perspective, exactly like @video1.\n\nExactly five anatomically correct fingers.\n\nShe rotates her open hand in one deliberate pulling motion.\n\n⸻\n\n5:80–7:00 — SHOT 6: PULLED INTO PHONE\n\nHer hand gesture creates a strong physical pull toward the screen.\n\nThe real-world blonde in LOOK 1 is pulled toward the smartphone.\n\nHer long blonde hair and loose clothing react naturally to the airflow.\n\nThe handbag moves with believable inertia.\n\nThe camera travels forward with her.\n\nPhone screen rapidly fills the entire frame.\n\nPHONE SCREEN FULL-FRAME OCCLUSION → MATCH CUT THROUGH SCREEN.\n\nNo body morphing.\n\nWe physically pass through the phone.\n\n⸻\n\n7:00–8:00 — SHOT 7: DIGITAL WORLD\n\nWe emerge inside a luminous white digital smartphone world.\n\nThe metro is gone.\n\nNow there is ONLY ONE woman, wearing EXACT RED LOOK 2 from @image3.\n\nShe stands centered and looks around with genuine surprise.\n\nHer face remains exactly @image1.\n\n⸻\n\n8:00–10:00 — SHOT 8: UI WORLD / HERO ENDING\n\nSmartphone interface elements begin floating around her at MEDIUM, controlled speed, matching @video1.\n\nWi-Fi symbol, battery indicator, search icon, browser compass, share symbol, blue toggle switches, sliders, arrows, notification panels, percentages, status indicators and abstract smartphone UI fragments.\n\nCreate true 3D depth:\n\nsome elements behind her, some beside her, some passing naturally in front of her, several very close to the camera.\n\nShe slowly turns her head and follows the floating elements with her eyes.\n\nA soft digital airflow moves through the scene.\n\nHer long blonde hair blows beautifully backward and around her face, individual strands moving naturally.\n\nShe looks directly into camera for the final moment while UI elements continue floating around her.\n\nStrong final hero frame.\n\n⸻\n\nABSOLUTE LOCKS\n\n@image1 = FACE + IDENTITY + BODY ONLY.\n@image2 = LOOK 1 ONLY.\n@image3 = LOOK 2 ONLY.\n@video1 = MOTION + CAMERA + TIMING + VFX ONLY.\n\nNever copy clothing or identity from @video1.\n\nNever show white tank top or grey shorts from @image1.\n\n0:00–7:00: @image2 outfit.\nInside phone + after portal: @image3 red outfit.\n\nSame woman throughout. Outfit change occurs ONLY behind the phone-screen transition.\n\nNo brunette. No second identity. No face blending.\n\nREALISM CODE\n\nAuthentic real-camera footage. Real skin pores and texture, natural blinking and breathing, realistic hair physics, clothing physics, handbag inertia, smartphone weight, glass reflections, screen illumination and physically correct shadows.\n\nNatural human speed except the deliberate slow-motion flying phone.\n\nNo CGI look, plastic skin, face flicker, identity drift, morphing, extra fingers, warped hands, duplicated phone, teleportation, floating body, melting environment, artificial speed ramps or impossible object physics.\n\nThe impossible VFX must look as though it was physically filmed in a real metro carriage.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/759.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/759.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/759-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/759-img-1.webp",
+    "https://cdn.neuralbox.io/seedance/104646/54351a9f307352dec4dca0fdc3a6202d.jpg",
+    "https://cdn.neuralbox.io/seedance/104646/d87fa22ee400b0882d93f3c765359419.jpg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/759-0.webp",
+    "https://cdn.neuralbox.io/videos/104646/daa2a3cefb6b8462dcca78c6b2467de3.mp4"
+  ],
+  "params": {
+    "input": {
+      "duration": "11",
+      "resolution": "480p",
+      "reference_video_urls": [
+        "https://cdn.neuralbox.io/videos/104646/daa2a3cefb6b8462dcca78c6b2467de3.mp4"
+      ]
+    },
+    "aspect_ratio": "9:16"
+  },
+  "created_at": "2026-09-15 09:19:09.080159Z",
+  "like_count": 21
+}

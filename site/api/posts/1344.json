@@ -1,0 +1,34 @@
+{
+  "id": 1344,
+  "title": "Вертикальное видео 9:16, 8 секунд.",
+  "model": "bytedance/seedance-2-5",
+  "model_name": "bytedance/seedance-2-5",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "art",
+    "cinema"
+  ],
+  "video_url": "https://apimedia.live/media/results/20b1cceeb0879db6e1085c995b5cf2f8/0.mp4",
+  "download_video": "https://apimedia.live/media/results/20b1cceeb0879db6e1085c995b5cf2f8/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/20b1cceeb0879db6e1085c995b5cf2f8/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1344.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/20b1cceeb0879db6e1085c995b5cf2f8/0_thumb.webp",
+  "script": "Вертикальное видео 9:16, 8 секунд. Начать точно с загруженного кадра, сохранить лица и 3D-стиль.\n\n0–2 секунды: брюнетка уже находится в прыжке. Делает один замах ракеткой в правой руке, но промахивается по зелёному мячу. Мяч пролетает мимо ракетки и падает позади неё. Она естественно приземляется на обе ноги, слегка сгибая колени.\n\n2–4 секунды: её кудрявый партнёр в синей футболке поворачивается к ней и раздражённо говорит:\n«Ну я же сказал, куда бить!»\n\n4–6 секунд: она смотрит на него и тихо отвечает:\n«Я первый раз…»\n\n6–8 секунд: он сухо отвечает:\n«Это заметно».\nОна опускает взгляд.\n\nКамера плавно приближается к главной паре, сохраняя обоих в кадре. Во время диалога видны их лица. Естественная русская речь, точная синхронизация губ. Говорит только тот, чья реплика звучит.\n\nПарень в синем левша, остальные правши. Ракетки не перекладывать. Один зелёный мяч, один замах, одно приземление. Сохранить одежду, анатомию, сетку и логотип OLA. Без дополнительных прыжков, субтитров и музыки. @image1",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1344.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1344.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1344-img-0.webp",
+    "https://cdn.neuralbox.io/seedance/246407/1e99977c7dbbdf7e04df150e1293d088.jpg"
+  ],
+  "params": {
+    "input": {
+      "duration": "8",
+      "resolution": "480p"
+    },
+    "aspect_ratio": "9:16",
+    "generate_audio": true
+  },
+  "created_at": "2026-11-12 21:18:03.220494Z",
+  "like_count": 0
+}

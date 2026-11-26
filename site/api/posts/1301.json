@@ -1,0 +1,34 @@
+{
+  "id": 1301,
+  "title": "TASK: Replace both people in the original video using the two reference images.",
+  "model": "higgsfield-genjutsu",
+  "model_name": "higgsfield-genjutsu",
+  "media_type": "video",
+  "topics": [
+    "face"
+  ],
+  "video_url": "https://apimedia.live/media/results/ee034370-b8b0-425a-8165-33ce8ef71709/0.mp4",
+  "download_video": "https://apimedia.live/media/results/ee034370-b8b0-425a-8165-33ce8ef71709/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/ee034370-b8b0-425a-8165-33ce8ef71709/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1301.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/ee034370-b8b0-425a-8165-33ce8ef71709/0_thumb.webp",
+  "script": "TASK: Replace both people in the original video using the two reference images.\n\nCompletely replace the original woman and man with the people from the reference images.\n\nIDENTITY REFERENCES:\n\n* @Image1 = The new woman.\n* @Image2 = The new man.\n\nTake the entire appearance of each person directly from their respective reference image:\n\n* Exact facial features and identity.\n* Face shape, eyes, nose, lips and eyebrows.\n* Skin tone and complexion.\n* Hair color, length, texture and hairstyle.\n* Body appearance and proportions.\n* Clothing, outfit, colors and accessories.\n\nDo not preserve any appearance details from the original people. Do not mix identities or transfer features between the two references.\n\nSECOND-BY-SECOND ACTIONS\n\n0:00–0:01.5\nThe woman stands close to the camera, looking directly into it. She slightly moves her head and speaks naturally. Replace her with @Image1, preserving all original movements and expressions.\n\n0:01.5–0:02.5\nThe man enters the frame from the left and moves close to the woman. Replace him with @Image2. The woman turns her head and looks up at him.\n\n0:02.5–0:04.0\nBoth stand very close, facing each other. The man looks down at the woman while she looks up at him. Preserve their exact positions, eye contact and body language.\n\n0:04.0–0:06.0\nThe woman slightly tilts her head and moves her lips as if speaking. The man maintains eye contact and subtly smiles. Reproduce the original expressions and movements.\n\n0:06.0–0:08.0\nThe woman raises her chin slightly, smiles and continues interacting with the man. The man remains close, looking down at her naturally.\n\n0:08.0–0:10.0\nThe woman smiles, slightly tilts her head and maintains eye contact. The man subtly changes his facial expression and continues looking at her.\n\n0:10.0–0:12.8\nThe woman smiles and looks up at the man. The man remains close to her. Preserve all final movements, expressions and positions.\n\nPRESERVE FROM THE ORIGINAL VIDEO\n\n* All original movements, gestures and body positions.\n* Facial expressions, head movements and interaction.\n* Exact camera angle, framing and perspective.\n* Background, nighttime setting, lighting and shadows.\n* Cars and all surrounding objects.\n* Original video duration and frame rate.\n\nSTRICT REQUIREMENTS\n\nUltra-realistic photorealistic result.\n\nBoth people must look exactly like their respective reference images throughout the entire video. Their faces, hairstyles, hair colors, skin tones and outfits must remain consistent in every frame.\n\nNatural hair movement, realistic skin texture, accurate anatomy and seamless integration with the original lighting.\n\nNo identity mixing, face morphing, flickering, facial distortion or changes in appearance between frames.\n\nFINAL RESULT: The original video with the woman from @Image1 and the man from @Image2. Their complete appearance, including faces, hair, skin tone and clothing, must come exclusively from the reference images. All movements and surroundings must remain from the original video.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1301.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1301.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1301-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1301-img-1.webp",
+    "https://cdn.neuralbox.io/images/1512/6f80d337f4453adbba700529e1505cf2.jpg",
+    "https://cdn.neuralbox.io/images/1512/9de41bd36d2934c4941c4b2e910e537d.jpeg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1301-0.webp",
+    "https://cdn.neuralbox.io/videos/1512/3764ec0ceeee8069f0e4aceefe0eccfa.mp4"
+  ],
+  "params": {
+    "input": {
+      "video_url": "https://cdn.neuralbox.io/videos/1512/3764ec0ceeee8069f0e4aceefe0eccfa.mp4",
+      "resolution": "720p"
+    }
+  },
+  "created_at": "2026-11-09 10:26:04.726525Z",
+  "like_count": 290
+}

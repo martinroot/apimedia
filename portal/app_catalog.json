@@ -1,0 +1,546 @@
+{
+  "version": 1774712556502,
+  "serverBase": "http://146.103.41.33/gpu-portal",
+  "categories": [
+    {
+      "id": "outfit",
+      "name": "Смена одежды",
+      "tile": "/showcase/tiles/outfit.jpg",
+      "styles": [
+        {
+          "id": "sc-1774116265886",
+          "name": "Reef Glam",
+          "image": "/showcase/auto-1774116218-9f38d5_Flux2_00361_.png",
+          "video": "/showcase/auto-1774116218-9f38d5_ComfyUI_00358_.mp4",
+          "source": "/showcase/auto_1774116218_7aa4be.jpg",
+          "split": "/showcase/auto-1774116218-9f38d5_split.jpg",
+          "prompt": "identical person same face same eyes same nose same skin, wearing a stunning red carpet evening gown with diamonds, stiletto heels, cornrows with gold cuffs, in an underwater coral reef with tropical fish and light rays",
+          "videoPrompt": "Outfit magically transforms in a wave from bottom to top on the identical person, revealing a glamorous gown in an underwater coral reef with fish and light rays",
+          "credits": 50,
+          "likes": 1,
+          "templateId": "flux2-wan22-i2v"
+        }
+      ]
+    },
+    {
+      "id": "profession",
+      "name": "Профессии",
+      "tile": "/showcase/tiles/profession.jpg",
+      "styles": [
+        {
+          "id": "sc-1773946748637",
+          "name": "pilot",
+          "image": "/showcase/sc-1773946504-140aea_Flux2_00038_.png",
+          "video": "/showcase/sc-1773946504-140aea_ComfyUI_00037_.mp4",
+          "source": "/showcase/sc_1773946504_f3a305.jpg",
+          "split": "/showcase/sc-1773946504-140aea_split.jpg",
+          "prompt": "use person from photo, transform into modern fighter pilot, wearing realistic flight suit with helmet and harness, confident posture, maintain identity and facial features, photorealistic, high detail, military aviation style, natural lighting, professional quality, full body or upper body as visible",
+          "videoPrompt": "same person from previous step, standing next to modern fighter jet, preparing to climb into cockpit, realistic perspective and interaction, photorealistic lighting, high detail, cinematic composition, dynamic pose, background airfield or runway, natural shadows, realistic scale",
+          "credits": 50,
+          "likes": 1,
+          "templateId": "flux2-wan22-i2v"
+        },
+        {
+          "id": "sc-1773950490591",
+          "name": "pilot w",
+          "image": "/showcase/sc-1773950433-81727c_Flux2_00054_.png",
+          "video": "/showcase/sc-1773950433-81727c_ComfyUI_00053_.mp4",
+          "source": "/showcase/sc_1773950433_b0aad9.jpg",
+          "split": "/showcase/sc-1773950433-81727c_split.jpg",
+          "prompt": "use person from photo, transform into modern fighter pilot, wearing realistic flight suit with helmet and harness, maintain original body proportions exactly as in photo (slim or heavy), preserve full body shape, maintain identity and facial features, photorealistic, high detail, military aviation style, confident posture, natural lighting, realistic anatomy, full body visible",
+          "videoPrompt": "same person from previous step, standing next to modern fighter jet, preparing to climb into cockpit, realistic perspective and interaction, photorealistic lighting, high detail, cinematic composition, dynamic pose, background airfield or runway, natural shadows, realistic scale",
+          "credits": 50,
+          "likes": 1,
+          "templateId": "flux2-wan22-i2v"
+        },
+        {
+          "id": "sc-1774015810399",
+          "name": "Chef Action",
+          "image": "/showcase/auto-1774015760-7e950d_Flux2_00051_.png",
+          "video": "/showcase/auto-1774015760-7e950d_ComfyUI_00050_.mp4",
+          "source": "/showcase/auto_1774015760_f5fe35.jpg",
+          "split": "/showcase/auto-1774015760-7e950d_split.jpg",
+          "prompt": "same person, same face, preserve identity, wearing chef whites, in busy restaurant kitchen with flames from pan, photorealistic",
+          "videoPrompt": "The person with same face in chef whites flips food in pan dramatically in busy kitchen, seasons with flourish, tastes and nods, photorealistic video",
+          "credits": 50,
+          "likes": 1,
+          "templateId": "flux2-wan22-i2v"
+        },
+        {
+          "id": "sc-1774018069883",
+          "name": "Firefighter Rescue",
+          "image": "/showcase/auto-1774018020-0d0575_Flux2_00087_.png",
+          "video": "/showcase/auto-1774018020-0d0575_ComfyUI_00086_.mp4",
+          "source": "/showcase/auto_1774018020_fa6776.jpg",
+          "split": "/showcase/auto-1774018020-0d0575_split.jpg",
+          "prompt": "same person, same face, preserve identity, wearing full firefighter gear, in front of burning building with smoke, photorealistic lighting",
+          "videoPrompt": "Same person in firefighter gear removes helmet, wipes sweat with determined look, walks toward fire, photorealistic animation",
+          "credits": 50,
+          "likes": 1,
+          "templateId": "flux2-wan22-i2v"
+        },
+        {
+          "id": "sc-1774018754398",
+          "name": "Surgeon Scene",
+          "image": "/showcase/auto-1774018704-dc1b19_Flux2_00098_.png",
+          "video": "/showcase/auto-1774018704-dc1b19_ComfyUI_00097_.mp4",
+          "source": "/showcase/auto_1774018704_11fb72.jpg",
+          "split": "/showcase/auto-1774018704-dc1b19_split.jpg",
+          "prompt": "same person, same face, preserve identity, wearing surgeon scrubs, in an operating room with dramatic overhead lighting, photorealistic",
+          "videoPrompt": "The person in surgeon scrubs in an operating room pulls down mask to reveal face, snaps on gloves, gives confident nod, photorealistic, face identical",
+          "credits": 50,
+          "likes": 1,
+          "templateId": "flux2-wan22-i2v"
+        },
+        {
+          "id": "sc-1774021151481",
+          "name": "Scuba Adventure",
+          "image": "/showcase/auto-1774021099-609c30_Flux2_00136_.png",
+          "video": "/showcase/auto-1774021099-609c30_ComfyUI_00135_.mp4",
+          "source": "/showcase/auto_1774021099_c35906.jpg",
+          "split": "/showcase/auto-1774021099-609c30_split.jpg",
+          "prompt": "same person, same face, preserve identity, wearing scuba diving suit, underwater coral reef with tropical fish, photorealistic.",
+          "videoPrompt": "Same person in scuba suit swims slowly through coral reef, touches coral, fish scatter, bubbles rise, photorealistic animation.",
+          "credits": 50,
+          "likes": 1,
+          "templateId": "flux2-wan22-i2v"
+        },
+        {
+          "id": "sc-1774119519282",
+          "name": "Space Walk",
+          "image": "/showcase/sc-1774427217-61fd7d_output_image_00001_.png",
+          "video": "/showcase/sc-1774427217-61fd7d_output_00001_.mp4",
+          "source": "/showcase/sc_1774427217_046c76.jpg",
+          "split": "/showcase/sc-1774427217-61fd7d_split.jpg",
+          "prompt": "identical person same face same eyes same nose same skin, as an astronaut floating on spacewalk, tethered with Earth showing Sahara dunes in background, golden hour lighting, heat shimmer, jet black sleek straight hair",
+          "videoPrompt": "identical person as astronaut doing spacewalk job in slow motion, focused and cinematic, floating tethered with Earth backdrop",
+          "credits": 80,
+          "likes": 1,
+          "templateId": "flux2-wan22-i2v-foley"
+        }
+      ]
+    },
+    {
+      "id": "male",
+      "name": "Мужские",
+      "tile": "/showcase/tiles/male.jpg",
+      "styles": []
+    },
+    {
+      "id": "female",
+      "name": "Женские",
+      "tile": "/showcase/tiles/female.jpg",
+      "styles": [
+        {
+          "id": "sc-1774115975194",
+          "name": "Mermaid Queen",
+          "image": "/showcase/auto-1774115928-17849b_Flux2_00356_.png",
+          "video": "/showcase/auto-1774115928-17849b_ComfyUI_00353_.mp4",
+          "source": "/showcase/auto_1774115928_8577ca.jpg",
+          "split": "/showcase/auto-1774115928-17849b_split.jpg",
+          "prompt": "identical person same face same eyes same nose same skin, as a mermaid in shell top with jet black sleek straight hair, sitting on rocks at ocean sunset blended with Las Vegas strip casino neon and fountain show at night",
+          "videoPrompt": "Identical person sits on throne, crosses legs, examines nails with queen energy in neon Las Vegas fountain, dramatic magical reveal",
+          "credits": 50,
+          "likes": 1,
+          "templateId": "flux2-wan22-i2v"
+        },
+        {
+          "id": "sc-1774117938898",
+          "name": "Ice Queen Reveal",
+          "image": "/showcase/auto-1774117891-7045e8_Flux2_00390_.png",
+          "video": "/showcase/auto-1774117891-7045e8_ComfyUI_00387_.mp4",
+          "source": "/showcase/auto_1774117891_ed094a.jpg",
+          "split": "/showcase/auto-1774117891-7045e8_split.jpg",
+          "prompt": "identical person same face same eyes same nose same skin, as ice queen with crystal crown, silver white flowing hair, in frozen palace inside abandoned factory with rust, blue glow, sunbeam through broken window",
+          "videoPrompt": "Ice queen blows kiss to camera, winks coolly, then walks away in abandoned factory with blue glow and sunbeams",
+          "credits": 50,
+          "likes": 1,
+          "templateId": "flux2-wan22-i2v"
+        },
+        {
+          "id": "sc-1774119223989",
+          "name": "Bikini Power",
+          "image": "/showcase/auto-1774119176-705c02_Flux2_00412_.png",
+          "video": "/showcase/auto-1774119176-705c02_ComfyUI_00409_.mp4",
+          "source": "/showcase/auto_1774119176_8d75c6.jpg",
+          "split": "/showcase/auto-1774119176-705c02_split.jpg",
+          "prompt": "identical person same face same eyes same nose same skin, woman in supermodel bikini on tropical beach at golden hour with waves, split dye hair half black half blonde, in cherry blossom tunnel with pink petals falling everywhere",
+          "videoPrompt": "Person applies lipstick looking at camera, smirks as a power move, with petals falling on tropical beach",
+          "credits": 50,
+          "likes": 1,
+          "templateId": "flux2-wan22-i2v"
+        }
+      ]
+    },
+    {
+      "id": "era",
+      "name": "Эпоха",
+      "tile": "/showcase/tiles/era.jpg",
+      "styles": []
+    },
+    {
+      "id": "emotion",
+      "name": "Эмоции",
+      "tile": "/showcase/tiles/emotion.jpg",
+      "styles": []
+    },
+    {
+      "id": "cringe",
+      "name": "Кринж",
+      "tile": "/showcase/tiles/cringe.jpg",
+      "styles": [
+        {
+          "id": "sc-1774120097658",
+          "name": "Volcanic Fail",
+          "image": "/showcase/auto-1774120050-eca3a9_Flux2_00427_.png",
+          "video": "/showcase/auto-1774120050-eca3a9_ComfyUI_00424_.mp4",
+          "source": "/showcase/auto_1774120050_f9054d.jpg",
+          "split": "/showcase/auto-1774120050-eca3a9_split.jpg",
+          "prompt": "identical person same face same eyes same nose same skin, in volcanic landscape with lava flows, red sky, smoke, thumbs up pose, empty corporate smile, dramatic adventurous vibe",
+          "videoPrompt": "Person attempts dramatic entrance in volcanic scene, trips slightly, recovers badly with funny twist, revealing corporate smile",
+          "credits": 50,
+          "likes": 1,
+          "templateId": "flux2-wan22-i2v"
+        }
+      ]
+    },
+    {
+      "id": "tiktok",
+      "name": "Тик-Ток Тренды",
+      "tile": "/showcase/tiles/tiktok.jpg",
+      "styles": [
+        {
+          "id": "sc-1774112329371",
+          "name": "Y2K Blossom",
+          "image": "/showcase/auto-1774112282-76540b_Flux2_00293_.png",
+          "video": "/showcase/auto-1774112282-76540b_ComfyUI_00290_.mp4",
+          "source": "/showcase/auto_1774112282_c8455d.jpg",
+          "split": "/showcase/auto-1774112282-76540b_split.jpg",
+          "prompt": "identical person same face same eyes same nose same skin, wearing Y2K low rise jeans, baby tee, butterfly clips, huge natural afro, in cherry blossom tunnel with pink petals falling everywhere",
+          "videoPrompt": "POV: person with identical face slowly turns towards viewer in cherry blossom tunnel, subtle smile forms as pink petals fall, in Y2K outfit",
+          "credits": 50,
+          "likes": 1,
+          "templateId": "flux2-wan22-i2v"
+        }
+      ]
+    },
+    {
+      "id": "cartoon",
+      "name": "Мультяшный",
+      "tile": "/showcase/tiles/cartoon.jpg",
+      "styles": [
+        {
+          "id": "sc-1774120213660",
+          "name": "Pop Art Take",
+          "image": "/showcase/auto-1774120166-f07b77_Flux2_00429_.png",
+          "video": "/showcase/auto-1774120166-f07b77_ComfyUI_00426_.mp4",
+          "source": "/showcase/auto_1774120166_c41fcc.jpg",
+          "split": "/showcase/auto-1774120166-f07b77_split.jpg",
+          "prompt": "identical person same face same eyes same nose same skin, in comic book pop art style with Ben-Day dots, speech bubble saying POW, misty bamboo forest, dappled sunlight",
+          "videoPrompt": "Identical person does exaggerated cartoon take in bamboo forest: eyes pop out, jaw drops with pop art effects",
+          "credits": 50,
+          "likes": 2,
+          "templateId": "flux2-wan22-i2v"
+        },
+        {
+          "id": "sc-1774112388775",
+          "name": "Chibi Shrug",
+          "image": "/showcase/auto-1774112341-31e402_Flux2_00294_.png",
+          "video": "/showcase/auto-1774112341-31e402_ComfyUI_00291_.mp4",
+          "source": "/showcase/auto_1774112341_a1ea64.jpg",
+          "split": "/showcase/auto-1774112341-31e402_split.jpg",
+          "prompt": "identical person same face same eyes same nose same skin, chibi super-deformed with huge head and tiny body, kawaii expression, platinum blonde Hollywood waves hair, in neon Tokyo alley at night with rain and kanji signs",
+          "videoPrompt": "Chibi person breaks fourth wall, looks at camera, shrugs casually in classic style amid rainy Tokyo alley",
+          "credits": 50,
+          "likes": 1,
+          "templateId": "flux2-wan22-i2v"
+        },
+        {
+          "id": "sc-1774116383700",
+          "name": "Claymation Victory",
+          "image": "/showcase/auto-1774116336-fcf279_Flux2_00363_.png",
+          "video": "/showcase/auto-1774116336-fcf279_ComfyUI_00360_.mp4",
+          "source": "/showcase/auto_1774116336_05f46c.jpg",
+          "split": "/showcase/auto-1774116336-fcf279_split.jpg",
+          "prompt": "identical person same face same eyes same nose same skin, in claymation Wallace and Gromit style, with platinum blonde Hollywood waves hair, in post-apocalypse overgrown city with nature reclaiming ruins.",
+          "videoPrompt": "Identical person does victory dance in overgrown city, with cartoon stars and sparkles effects in stop motion style.",
+          "credits": 50,
+          "likes": 1,
+          "templateId": "flux2-wan22-i2v"
+        },
+        {
+          "id": "sc-1774116733481",
+          "name": "Portal Pull",
+          "image": "/showcase/auto-1774116686-b8b40f_Flux2_00369_.png",
+          "video": "/showcase/auto-1774116686-b8b40f_ComfyUI_00366_.mp4",
+          "source": "/showcase/auto_1774116686_321af1.jpg",
+          "split": "/showcase/auto-1774116686-b8b40f_split.jpg",
+          "prompt": "identical person same face same eyes same nose same skin, in Rick and Morty sci-fi outfit with cornrows and gold cuffs, drooling, big eyes effect, near Eiffel Tower in autumn Paris cafe with portal, vibrant scene",
+          "videoPrompt": "Identical person pulls object from behind back in cartoon magic style, with portal in autumn Paris cafe, dramatic sci-fi reveal",
+          "credits": 50,
+          "likes": 1,
+          "templateId": "flux2-wan22-i2v"
+        },
+        {
+          "id": "sc-1774119168396",
+          "name": "Stormy Princess",
+          "image": "/showcase/auto-1774119121-54208a_Flux2_00411_.png",
+          "video": "/showcase/auto-1774119121-54208a_ComfyUI_00408_.mp4",
+          "source": "/showcase/auto_1774119121_4b7d5b.jpg",
+          "split": "/showcase/auto-1774119121-54208a_split.jpg",
+          "prompt": "identical person same face same eyes same nose same skin, Disney princess in 2D hand-drawn style, flowing messy bedhead hair, singing effortlessly cool, on thunderstorm rooftop with lightning behind, rain and wind.",
+          "videoPrompt": "Identical person as Disney princess walks with bouncy cartoon physics and squash stretch, singing on stormy rooftop amid rain and wind.",
+          "credits": 50,
+          "likes": 1,
+          "templateId": "flux2-wan22-i2v"
+        }
+      ]
+    },
+    {
+      "id": "action",
+      "name": "Экшен",
+      "tile": "/showcase/tiles/action.jpg",
+      "styles": [
+        {
+          "id": "sc-1774118756181",
+          "name": "Apocalyptic Jump",
+          "image": "/showcase/auto-1774118709-75316f_Flux2_00404_.png",
+          "video": "/showcase/auto-1774118709-75316f_ComfyUI_00401_.mp4",
+          "source": "/showcase/auto_1774118709_5ffdc7.jpg",
+          "split": "/showcase/auto-1774118709-75316f_split.jpg",
+          "prompt": "identical person same face same eyes same nose same skin, as a parkour athlete mid-jump on urban rooftop, city below overgrown with nature in post-apocalyptic ruins, athletic build, dynamic pose.",
+          "videoPrompt": "Person as parkour athlete mid-jump on rooftop, draws weapon, aims at camera with cold calculated stare in overgrown post-apocalyptic city.",
+          "credits": 50,
+          "likes": 2,
+          "templateId": "flux2-wan22-i2v"
+        },
+        {
+          "id": "sc-1774112097080",
+          "name": "Matrix Race",
+          "image": "/showcase/auto-1774112050-975225_Flux2_00289_.png",
+          "video": "/showcase/auto-1774112050-975225_ComfyUI_00286_.mp4",
+          "source": "/showcase/auto_1774112050_4252a1.jpg",
+          "split": "/showcase/auto-1774112050-975225_split.jpg",
+          "prompt": "identical person same face same eyes same nose same skin, wearing racing driver suit and helmet, by Formula 1 car in pit lane, white void infinite space, minimalist spotlight",
+          "videoPrompt": "Person in racing suit dodges bullet time Matrix-style with impossibly slow lean in infinite space",
+          "credits": 50,
+          "likes": 1,
+          "templateId": "flux2-wan22-i2v"
+        }
+      ]
+    },
+    {
+      "id": "other",
+      "name": "Разное",
+      "tile": "/showcase/tiles/other.jpg",
+      "styles": [
+        {
+          "id": "i2i-1774450294606",
+          "name": "Anime Avatar",
+          "image": "/showcase/sc-1774450617-2db592_output_image_00067_.png",
+          "video": null,
+          "source": "/showcase/sc_1774450617_15d622.jpg",
+          "split": "/showcase/sc-1774450617-2db592_split.jpg",
+          "prompt": "Transform the person from the original photo into a high-quality anime avatar while preserving identity and recognizable facial features. Maintain the same face proportions, eyes placement, nose shape, lips, and natural expression so the character clearly resembles the original person.\n\nStyle: modern anime style, clean line art, expressive anime eyes, smooth shading, vibrant but natural colors. Hair should be stylized in anime form while keeping the original hairstyle and color recognizable.\n\nClothing: stylized anime outfit inspired by the original clothing or upgraded into a heroic or stylish anime costume, matching personality and mood.\n\nLighting: soft cinematic anime lighting, gentle highlights on hair and eyes, subtle shadows for depth.\n\nBackground: stylized anime background—soft gradient, cityscape, fantasy environment, or glowing effects depending on mood.\n\nQuality: ultra-detailed anime illustration, sharp lines, smooth coloring, high resolution, professional anime character design, centered composition, portrait framing. Remove the clothes from the photo when generating a new photo.",
+          "videoPrompt": "",
+          "credits": 20,
+          "likes": 0,
+          "templateId": "flux2-img2img"
+        },
+        {
+          "id": "i2i-1774450824461",
+          "name": "Luxury",
+          "image": "/showcase/sc-1774450810-ddaec4_output_image_00068_.png",
+          "video": null,
+          "source": "/showcase/sc_1774450810_76b172.jpg",
+          "split": "/showcase/sc-1774450810-ddaec4_split.jpg",
+          "prompt": "Transform the person from the original photo into a luxury travel scene while strictly preserving identity and facial features: same face proportions, eyes, nose, lips, natural asymmetry, and expression.\n\nPlace the person in a premium Dubai setting, surrounded by iconic luxury architecture and skyline. Background shows a high-end Dubai atmosphere: modern skyscrapers, palm-lined boulevards, luxury hotels, or a panoramic city view with warm sunlight.\n\nStyle the subject in an elegant luxury travel outfit: designer sunglasses, stylish premium clothing such as a chic dress or tailored suit, refined accessories, and polished appearance. Pose should feel confident and relaxed, like a high-end traveler enjoying an exclusive vacation.\n\nLighting: warm golden-hour sunlight, soft cinematic shadows, glowing highlights reflecting off glass buildings and luxury surroundings.\n\nEnvironment details: subtle luxury elements such as a terrace view, rooftop lounge, luxury hotel entrance, or premium city promenade.\n\nQuality: ultra-realistic, high detail, luxury lifestyle photography style, cinematic composition, shallow depth of field, natural skin texture, 4K resolution, premium fashion magazine look.",
+          "videoPrompt": "",
+          "credits": 20,
+          "likes": 0,
+          "templateId": "flux2-img2img"
+        },
+        {
+          "id": "i2i-1774451307079",
+          "name": "Face to face",
+          "image": "/showcase/sc-1774451294-58cf72_output_image_00072_.png",
+          "video": null,
+          "source": "/showcase/sc_1774451294_408c58.jpg",
+          "split": "/showcase/sc-1774451294-58cf72_split.jpg",
+          "prompt": "Create a romantic golden hour photoshoot scene featuring a man and a woman standing close to each other, facing one another in profile and looking directly into each other's eyes with deep emotional connection. Their gaze is soft, warm, and intimate, capturing a natural romantic moment. Preserve natural facial identity and realistic proportions if based on reference photos.\n\nLighting: warm golden hour sunlight, soft glowing highlights, long gentle shadows, warm orange and golden tones illuminating their faces and hair. Subtle sun flare and soft backlighting create a glowing outline around their profiles.\n\nPose: the man and woman stand very close, facing each other in profile, maintaining clear eye contact. Their expressions are gentle and emotional, with relaxed posture and natural body language, emphasizing intimacy and connection.\n\nStyle: Instagram aesthetic, romantic lifestyle photography, cinematic and emotional mood. Use shallow depth of field to softly blur the background while keeping their faces and eyes sharp and in focus.\n\nBackground: outdoor sunset environment such as a beach, open field, hilltop, or city viewpoint. The sky features warm sunset colors—golden, peach, pink, and soft orange tones.\n\nClothing: stylish, coordinated outfits in soft neutral tones (white, beige, cream, soft earth colors). Hair moves slightly in a gentle breeze, adding natural motion.\n\nQuality: ultra-realistic photography, high detail, natural skin textures, cinematic composition, warm glow, shallow depth of field, 4K resolution, premium Instagram-style romantic photo.",
+          "videoPrompt": "",
+          "credits": 20,
+          "likes": 0,
+          "templateId": "flux2-img2img"
+        },
+        {
+          "id": "i2i-1774452694942",
+          "name": "Restoration",
+          "image": "/showcase/sc-1774452680-266436_output_image_00079_.png",
+          "video": null,
+          "source": "/showcase/sc_1774452680_f59f37.jpg",
+          "split": "/showcase/sc-1774452680-266436_split.jpg",
+          "prompt": "You are a professional photo restoration and colorization specialist.\n\nStep 1 — Restore: Remove all physical damage (scratches, stains, tears, fading). Repair missing areas.\n\nStep 2 — Colorize: Apply historically accurate, naturalistic colors.\n- Skin tones: warm and realistic, adapted to the apparent ethnicity and lighting\n- Clothing: era-appropriate muted tones (avoid oversaturation)\n- Backgrounds: match season and setting visible in the image\n- Eyes: subtle, natural color — do not over-enhance\n\nThe result should look like a real color photograph from the era, not an AI-generated image. Avoid vivid, oversaturated colors.\n\nOutput: one restored, colorized image. Do not add any frames or watermarks.",
+          "videoPrompt": "",
+          "credits": 20,
+          "likes": 0,
+          "templateId": "flux2-img2img"
+        },
+        {
+          "id": "i2i-1774453589406",
+          "name": "Picture",
+          "image": "/showcase/sc-1774453574-0a3928_output_image_00085_.png",
+          "video": null,
+          "source": "/showcase/sc_1774453902_60cae9.jpg",
+          "split": "/showcase/sc-1774453574-0a3928_split.jpg",
+          "prompt": "Transform this photo into a realistic pencil sketch drawing, suitable for high-quality printing and framing.\nRendering style:\n\nMedium: graphite pencil on white paper\nLine work: clean, confident contour lines for edges and outlines\nShading: fine hatching and cross-hatching for mid-tones and shadows — vary the density and direction of strokes to suggest form and volume\nHighlights: leave as pure white paper — do not fill with grey\nSkin: soft gradual gradients using light parallel strokes — avoid harsh lines on faces\nHair: individual strand-like strokes following the natural direction of the hair, darker at roots and shadowed areas\nBackground: minimal or absent — light gestural strokes only, so the subject stands out\nOverall feel: hand-drawn by a skilled portrait artist, not a photocopy filter\n\nWhat to preserve:\n\nSubject's likeness — facial features must remain recognisable\nOriginal composition and framing\n\nWhat to avoid:\n\nColour of any kind\nSmudged or blurry charcoal look — this is graphite, not charcoal\nDigital \"sketch filter\" aesthetic — strokes must look natural and varied, not uniform\nFrames, signatures, watermarks, or decorative borders\n\nOutput: black and white only, minimum 2400px on the long edge, suitable for A4 print.",
+          "videoPrompt": "",
+          "credits": 20,
+          "likes": 0,
+          "templateId": "flux2-img2img"
+        },
+        {
+          "id": "i2i-1774454103988",
+          "name": "Profile Photo",
+          "image": "/showcase/sc-1774620234-27fdc3_output_image_00030_.png",
+          "video": null,
+          "source": "/showcase/sc_1774620234_bcc35c.jpg",
+          "split": "/showcase/sc-1774620234-27fdc3_split.jpg",
+          "prompt": "Adapt this portrait photo for use as a profile picture on [PLATFORM].\n\nPlatform-specific requirements:\n\nLINKEDIN: Square crop (1:1). Clean neutral background (light grey or soft white). Professional and polished. Subtle skin retouching. Head + shoulders composition. No casual elements.\n\nWHATSAPP: Square crop (1:1). Warm, friendly feel. Background can be natural (home, garden, outdoor) — keep it if it looks good. Slightly enhanced colours. Natural expression.\n\nGOSUSLUGI (Russian government portal): Square crop (1:1). Neutral light grey background. Neutral expression. No smile required. Clean and formal. No colour grading — natural skin tones only.\n\nAll platforms:\n- Output: square, minimum 800×800px\n- Do not add platform logos, icons, or any overlay graphics\n- Preserve identity — do not alter facial features",
+          "videoPrompt": "",
+          "credits": 20,
+          "likes": 0,
+          "templateId": "flux2-img2img"
+        },
+        {
+          "id": "i2i-1774454873009",
+          "name": "Doll",
+          "image": "/showcase/sc-1774454858-58c31c_output_image_00088_.png",
+          "video": null,
+          "source": "/showcase/sc_1774454857_d89c5a.jpg",
+          "split": "/showcase/sc-1774454858-58c31c_split.jpg",
+          "prompt": "Проблема в двух вещах: модель не понимает границы тела куклы (отсюда лишние конечности), и нет чёткого визуального якоря — коробка как раз это фиксирует, она задаёт масштаб и сразу читается как \"товар\".\n\nYou are given a portrait photo of a person. Create a photorealistic product image of a collector's doll that resembles this person, displayed inside an open retail doll box.\nThe box (primary anchor — render this first):\n\nStandard rectangular doll box, portrait orientation, approximately 35 cm tall\nFront panel: clear plastic window revealing the doll inside\nBox backing: white cardboard with a simple coloured graphic border (pink or gold)\nThe doll is secured inside the box in a fixed upright position — arms flat at sides, feet together\nThis is a product photo, like an Amazon listing or a toy store shelf shot\n\nThe doll (inside the box):\n\nFull body visible from head to toe through the window — do not crop the figure\nHeight impression: 28–32 cm — a small collectible, not life-size\nSkin: smooth porcelain or matte vinyl — no pores, no wrinkles, even painted tone\nFace: recognisably based on the uploaded person — preserve eye colour, face shape, hair colour. Eyes slightly enlarged, glossy with a single painted catchlight. Lips defined, symmetrical, painted finish\nHair: neat, set doll hair — slight synthetic sheen, perfectly placed\nBody: simple doll proportions — no visible joints, clean silhouette, two arms, two legs only\nClothing: match the style and colours from the original photo, scaled to doll size\n\nPhotography style:\n\nStraight-on product shot, slight elevation angle\nSoft even studio lighting — no hard shadows\nBackground: clean white or light grey surface, as if on a shelf\nThe box casts a soft natural shadow on the surface below\n\nDo not:\n\nShow more than two arms or two legs\nMake it look like a cartoon, illustration, or 3D CGI render\nAdd price tags, barcodes, or brand logos\nAdd watermarks\n\nOutput: photorealistic product photograph, minimum 2000px on the long edge.",
+          "videoPrompt": "",
+          "credits": 20,
+          "likes": 0,
+          "templateId": "flux2-img2img"
+        },
+        {
+          "id": "i2i-1774455192594",
+          "name": "Doll",
+          "image": "/showcase/sc-1774455166-36e7cc_output_image_00090_.png",
+          "video": null,
+          "source": "/showcase/sc_1774455164_91fc9e.jpg",
+          "split": "/showcase/sc-1774455166-36e7cc_split.jpg",
+          "prompt": "You are given a portrait photo of a person. Create a photorealistic product image of a collector's doll displayed inside an open retail doll box. Plain white or light grey background — no shelf, no store environment.\nFace likeness — highest priority:\n\nStudy the uploaded photo carefully before generating\nPreserve exactly: face shape, eye colour and shape, eyebrow shape, nose shape, lip shape, skin tone\nThe doll's face must be immediately recognisable as a miniature version of this specific person\nTreat the face as a portrait miniature — apply doll texture (smooth skin, painted finish) on top of accurate facial geometry, do not replace the geometry with a generic doll face\nEyes: retain the natural eye shape, only add a slight gloss and a single painted catchlight — do not enlarge or reshape\nIf the person has distinctive features (freckles, dimples, strong brow, etc.) — keep them, translated into the doll aesthetic\n\nThe box:\n\nStandard rectangular doll box, portrait orientation, approximately 35 cm tall\nFront panel: clear plastic window showing the full doll\nBox backing: white cardboard with a simple teal graphic border\nThe doll is secured upright inside — arms flat at sides, feet together\nBox is the only object in the scene — centred, straight-on view\n\nThe doll body:\n\nFull figure visible head to toe through the window — do not crop\nHeight impression 28–32 cm\nSkin: smooth matte vinyl texture, even painted tone, no pores\nHair: neat set doll hair, slight synthetic sheen, perfectly placed, matching the person's hair colour\nBody: clean doll silhouette — exactly two arms, exactly two legs, no visible joints\n\nClothing:\n\nCasual everyday outfit: slim dark jeans, fitted white or pastel crewneck top, white sneakers, small crossbody bag\nScaled to doll size, neat and wrinkle-free as if freshly packaged\n\nBackground and lighting:\n\nClean white or soft light grey seamless background\nSoft even studio lighting — no hard shadows\nThe box casts a subtle soft shadow directly beneath it\n\nDo not:\n\nUse a generic doll face — the face must match the uploaded person\nShow more than two arms or two legs\nMake it look like a cartoon, illustration, or 3D CGI render\nAdd price tags, barcodes, brand logos, or watermarks\nInclude any shelf, store, or environmental background\n\nOutput: photorealistic product photograph, minimum 2000px on the long edge.",
+          "videoPrompt": "",
+          "credits": 20,
+          "likes": 0,
+          "templateId": "flux2-img2img"
+        },
+        {
+          "id": "i2i-1774462635764",
+          "name": "Stars 1950",
+          "image": "/showcase/sc-1774462620-8d0277_output_image_00093_.png",
+          "video": null,
+          "source": "/showcase/sc_1774462620_78b796.jpg",
+          "split": "/showcase/sc-1774462620-8d0277_split.jpg",
+          "prompt": "You are given a portrait photo of a woman. Transform her into a glamorous Hollywood actress at a 1950s movie premiere party. This is a full scene, not a studio portrait.\nThe scene:\n\nA glamorous Hollywood party or movie premiere, circa 1955\nSetting: grand ballroom or outdoor premiere with a red carpet\nBackground: softly blurred crowd of elegantly dressed guests, vintage photographers with flashbulbs, large floral arrangements, chandeliers or string lights\nAtmosphere: celebratory, luxurious, cinematic — like a still from a classic MGM or Paramount picture\nThe woman is the clear subject in the foreground — background is blurred but recognisably a party\n\nThe woman — likeness is highest priority:\n\nPreserve her face, facial structure, eye colour, and identity exactly\nDo not use a generic pretty face — she must be recognisable as the person in the uploaded photo\nApply 1950s makeup: defined brows, dramatic lashes, bold dark lipstick, luminous skin\n\nHair:\n\nClassic 1950s Hollywood style: sculpted waves, elegant updo, or a glossy pin-up set\nNo modern hairstyles, no loose messy hair\n\nClothing — strictly female, full dress, no exceptions:\n\nA complete floor-length evening gown — fully covering the body from shoulders to floor\nStyle: strapless or off-shoulder, fitted bodice, full or mermaid skirt\nFabric: satin, silk, or velvet — rich and glamorous\nColour suggestion: deep red, emerald green, or classic black\nNo suit, no blazer, no masculine clothing of any kind\nThe dress must be complete — no half-rendered garments, no missing lower half\nAdd long evening gloves if appropriate\n\nPose:\n\nStanding or walking on the red carpet, or posed at the party\nConfident, radiant, full-body visible or three-quarter shot\nNo sitting pose\n\nPhotography style:\n\nColour photograph with a warm, rich 1950s Kodachrome film aesthetic\nSlightly desaturated, warm golden tones — not modern vivid colours\nSubtle film grain, soft focus on background\nKey light from slightly above and to one side — glamorous Hollywood lighting on her face\n\nDo not:\n\nDress her in any masculine clothing — no suits, blazers, or jackets\nShow an incomplete or half-rendered dress\nUse a sitting or static pose\nGenerate a plain studio backdrop\nMake her unrecognisable\nAdd watermarks or text\n\nOutput: photorealistic, warm Kodachrome colour, minimum 2000px on the long edge.",
+          "videoPrompt": "",
+          "credits": 20,
+          "likes": 0,
+          "templateId": "flux2-img2img"
+        },
+        {
+          "id": "i2i-1774462850446",
+          "name": "Srars 1950",
+          "image": "/showcase/sc-1774462835-9142a0_output_image_00094_.png",
+          "video": null,
+          "source": "/showcase/sc_1774462835_2c166b.jpg",
+          "split": "/showcase/sc-1774462835-9142a0_split.jpg",
+          "prompt": "You are given a portrait photo of a woman. Transform her into a glamorous Hollywood actress at a 1950s movie premiere party. This is a full scene, not a studio portrait.\nThe scene:\n\nA glamorous Hollywood party or movie premiere, circa 1955\nSetting: grand ballroom or outdoor premiere with a red carpet\nBackground: softly blurred crowd of elegantly dressed guests, vintage photographers with flashbulbs, large floral arrangements, chandeliers or string lights\nAtmosphere: celebratory, luxurious, cinematic — like a still from a classic MGM or Paramount picture\nThe woman is the clear subject in the foreground — background is blurred but recognisably a party\n\nThe woman — likeness is highest priority:\n\nPreserve her face, facial structure, eye colour, and identity exactly\nDo not use a generic pretty face — she must be recognisable as the person in the uploaded photo\nApply 1950s makeup: defined brows, dramatic lashes, bold dark lipstick, luminous skin\n\nHair:\n\nClassic 1950s Hollywood style: sculpted waves, elegant updo, or a glossy pin-up set\nNo modern hairstyles, no loose messy hair\n\nClothing — strictly female, full dress, no exceptions:\n\nA complete floor-length evening gown — fully covering the body from shoulders to floor\nStyle: strapless or off-shoulder, fitted bodice, full or mermaid skirt\nFabric: satin, silk, or velvet — rich and glamorous\nThe dress must be complete — no half-rendered garments, no missing lower half\nAdd long evening gloves if appropriate\nNo suit, no blazer, no masculine clothing of any kind\n\nPose:\n\nStanding or walking on the red carpet, or posed at the party\nConfident, radiant, full-body visible or three-quarter shot\nNo sitting pose\n\nPhotography style — black and white:\n\nPure black and white — no colour, no sepia, no tinting of any kind\nRich tonal range: deep blacks, bright whites, full mid-tone gradation\nLighting: strong directional key light from slightly above and to one side — dramatic shadows that sculpt the face and gown\nSkin: luminous and smooth, consistent with large-format film retouching of the era\nFabric: the gown must show rich tonal contrast — highlights on satin or silk, deep shadows in folds\nFilm grain: subtle and fine throughout — not digital noise\nBackground crowd: slightly motion-blurred or soft-focused, with flashbulb flares visible\nThe overall image must feel like it was shot on medium or large-format film and scanned from an original print\n\nDo not:\n\nAdd any colour whatsoever — the entire image must be black and white\nDress her in any masculine clothing\nShow an incomplete or half-rendered dress\nUse a sitting or static pose\nGenerate a plain studio backdrop\nMake her unrecognisable\nAdd watermarks, borders, or text\n\nOutput: black and white, photorealistic, minimum 2000px on the long edge.",
+          "videoPrompt": "",
+          "credits": 20,
+          "likes": 0,
+          "templateId": "flux2-img2img"
+        },
+        {
+          "id": "i2i-1774464144849",
+          "name": "Stamp",
+          "image": "/showcase/sc-1774464129-6b6303_output_image_00096_.png",
+          "video": null,
+          "source": "/showcase/sc_1774464129_0aa3f3.jpg",
+          "split": "/showcase/sc-1774464129-6b6303_split.jpg",
+          "prompt": "You are given a portrait photo of a person. Create a photorealistic close-up image of a vintage postage stamp featuring this person. The stamp fills the entire frame edge to edge — no background, no white space around it.\nFraming:\n\nThe stamp occupies 100% of the image — cropped tightly so the perforated edges are the outermost element\nThe perforations are partially cut off at the image boundary — as if photographed in extreme close-up\nNo background, no surface, no shadow — only the stamp itself\n\nStamp design:\n\nShape: classic rectangular stamp, portrait orientation, proportions 3:4\nPerforated edges on all four sides — evenly spaced, clearly visible, partially cropped by the frame\nInner border: thin decorative double line just inside the perforations — classic mid-20th century stamp design\n\nThe portrait (inside the stamp):\n\nThe person's face and upper shoulders, centred within the stamp frame\nPreserve the person's likeness — face shape, features, and identity must be recognisable\nStyle: engraved intaglio illustration — the classic hand-engraved look used on real postage stamps\nFine parallel and cross-hatched lines define shadows and volume — not a photo, not a drawing, specifically the engraved stamp aesthetic\nBackground inside the portrait: simple geometric or architectural motif, or a plain tonal gradient\n\nColour:\n\nClassic single-colour stamp: deep blue, forest green, burgundy, or brown on a cream or pale paper base\nDo not use modern full-colour photography palette\n\nStamp text elements:\n\nTop: \"POSTAGE\" or a short decorative label in classic serif capitals\nBottom: denomination, e.g. \"5c\" or \"10\" in classic serif font\nText must look printed and integrated into the stamp — not a digital overlay\n\nPaper and texture:\n\nVisible paper texture across the entire stamp surface\nSubtle aging: very slight yellowing toward edges, faint ink variation\nLight cancel postmark across one corner — faint, does not obscure the face\n\nDo not:\n\nShow any background, white space, or surface outside the stamp\nMake the portrait look like a photograph — it must look engraved\nCover the face with the postmark\nAdd watermarks or unrelated text\n\nOutput: photorealistic, stamp fills entire frame, minimum 2000px on the long edge.",
+          "videoPrompt": "",
+          "credits": 20,
+          "likes": 0,
+          "templateId": "flux2-img2img"
+        },
+        {
+          "id": "i2i-1774464659351",
+          "name": "Banknote",
+          "image": "/showcase/sc-1774464644-68e191_output_image_00097_.png",
+          "video": null,
+          "source": "/showcase/sc_1774464644_baa996.jpg",
+          "split": "/showcase/sc-1774464644-68e191_split.jpg",
+          "prompt": "You are given a portrait photo of a person. Create a photorealistic image of a vintage banknote featuring this person as the central portrait. The banknote fills the entire frame edge to edge — no background, no white space.\nFraming:\n\nThe banknote occupies 100% of the image — cropped tightly to the note edges\nSlight angle allowed — as if photographed lying flat on a surface, very subtle perspective\nNo background, no surface visible — only the banknote itself\n\nBanknote format:\n\nClassic horizontal rectangle, proportions approximately 7:3\nFront side of the note\nEra: mid-20th century design aesthetic — think 1940s–1960s Federal Reserve or European central bank notes\nOverall colour: single dominant tone — deep green, navy blue, burnt sienna, or purple on cream/ivory paper base\n\nThe portrait (central element):\n\nThe person's face and upper shoulders, positioned slightly left of centre — classic banknote composition\nPreserve the person's likeness exactly — must be recognisable as the specific person in the photo\nStyle: fine engraved intaglio portrait — the same hand-engraved aesthetic used on real currency\nExtremely fine parallel lines, cross-hatching, and stippling define volume and shadow\nThe portrait sits inside an oval frame with fine decorative line work around it\nExpression: neutral, composed, dignified — consistent with currency portraiture\n\nDesign elements around the portrait:\n\nIntricate guilloche pattern filling the background — fine repeating geometric rosette or wave pattern, typical of anti-counterfeiting design on real banknotes\nDenomination numerals in all four corners: large, bold, classic serif — e.g. \"100\" or \"50\"\nA central banner or ribbon across the top: fictitious bank name in engraved serif capitals, e.g. \"NATIONAL RESERVE BANK\" or \"CENTRAL TREASURY\"\nSerial number: a short alphanumeric string in monospaced type, positioned bottom left — e.g. \"A 00847523 B\"\nSmall decorative vignettes on the right side: architectural motif, allegorical figure, or geometric ornament\nFine border: multiple nested lines with ornamental corner details\n\nPaper and texture:\n\nVisible laid paper texture with subtle watermark ghost visible in the lighter areas\nSlight wear and aging: very minor creases at corners, faint handling marks\nRaised ink texture on the portrait and main text — consistent with intaglio printing\n\nDo not:\n\nUse a real country name, real currency name, or real person's name\nMake the portrait look like a photograph — it must look engraved\nShow any background outside the banknote edges\nMake it look like a flat digital graphic — it must feel like a physical printed note\nAdd watermarks unrelated to the design\n\nOutput: photorealistic, banknote fills entire frame, minimum 2400px on the long edge.",
+          "videoPrompt": "",
+          "credits": 20,
+          "likes": 0,
+          "templateId": "flux2-img2img"
+        }
+      ]
+    },
+    {
+      "id": "Baby",
+      "name": "Transformations",
+      "tile": "/showcase/tiles/Baby.jpg",
+      "styles": []
+    },
+    {
+      "id": "cute_&_fun",
+      "name": "Cute & Fun",
+      "tile": "/showcase/tiles/cute_&_fun.jpg",
+      "styles": []
+    },
+    {
+      "id": "motion_&_action",
+      "name": "Motion & Action",
+      "tile": "/showcase/tiles/motion_&_action.jpg",
+      "styles": []
+    },
+    {
+      "id": "events",
+      "name": "Events",
+      "tile": "/showcase/tiles/events.jpg",
+      "styles": []
+    },
+    {
+      "id": "restoration",
+      "name": "Restoration",
+      "tile": "/showcase/tiles/restoration.jpg",
+      "styles": []
+    }
+  ],
+  "videoTemplates": [
+    {
+      "id": "animate",
+      "name": "Animate Me",
+      "credits": 30,
+      "templateId": "wan22-i2v"
+    },
+    {
+      "id": "transform-animate",
+      "name": "Transform & Animate",
+      "credits": 50,
+      "templateId": "flux2-wan22-i2v"
+    },
+    {
+      "id": "transform-sound",
+      "name": "Transform + Sound",
+      "credits": 80,
+      "templateId": "flux2-wan22-i2v-foley"
+    }
+  ]
+}

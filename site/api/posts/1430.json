@@ -1,0 +1,33 @@
+{
+  "id": 1430,
+  "title": "Replace the person in the video with the character from the reference image.",
+  "model": "higgsfield-genjutsu",
+  "model_name": "higgsfield-genjutsu",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "art"
+  ],
+  "video_url": "https://apimedia.live/media/results/1f7aeae6-5052-4048-afc2-01155dfb114f/0.mp4",
+  "download_video": "https://apimedia.live/media/results/1f7aeae6-5052-4048-afc2-01155dfb114f/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/1f7aeae6-5052-4048-afc2-01155dfb114f/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1430.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/1f7aeae6-5052-4048-afc2-01155dfb114f/0_thumb.webp",
+  "script": "Replace the person in the video with the character from the reference image. The girl becomes the character from the reference image.\n\nTransfer the character's appearance completely and accurately from the reference image: face and facial features, skin tone, hairstyle and hair color, body type and build, height and body proportions, clothing, colors, fabrics, textures, accessories, and all small details. Do not retain any features of the original person.\n\nKeep everything else in the original video unchanged: movements, poses, gestures, facial expressions, lip movements, and head turns.\n\nThe character must drive and sing the song just like the original person, and speak in the same way. The mouth of the character from the reference image must open in sync with the original person's speech and singing.\n\nThe character must look identical in every frame and every shot, without flickering or reverting to the original person. Match the scene's daylight lighting and shadows so that the character blends naturally into the footage. Photorealistic, high detail, sharp face, no distortions, no extra limbs or fingers.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1430.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1430.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1430-img-0.webp",
+    "https://cdn.neuralbox.io/images/169524/cedcc32c2beeb1042c90857329d93217.jpg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1430-0.webp",
+    "https://cdn.neuralbox.io/videos/169524/bb32bbf117b59092352751c34cf24cfc.mp4"
+  ],
+  "params": {
+    "input": {
+      "video_url": "https://cdn.neuralbox.io/videos/169524/bb32bbf117b59092352751c34cf24cfc.mp4",
+      "resolution": "480p"
+    }
+  },
+  "created_at": "2026-11-19 16:03:48.616234Z",
+  "like_count": 0
+}

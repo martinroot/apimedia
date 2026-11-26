@@ -1,0 +1,35 @@
+{
+  "id": 929,
+  "title": "- the girl.",
+  "model": "bytedance/seedance-2-5",
+  "model_name": "bytedance/seedance-2-5",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "fashion",
+    "holiday"
+  ],
+  "video_url": "https://apimedia.live/media/results/5c0cb2eaeae0048821b50ec16d7617e1/0.mp4",
+  "download_video": "https://apimedia.live/media/results/5c0cb2eaeae0048821b50ec16d7617e1/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/5c0cb2eaeae0048821b50ec16d7617e1/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/929.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/5c0cb2eaeae0048821b50ec16d7617e1/0_thumb.webp",
+  "script": "@image1 - the girl. Keep her face, features and hairstyle exactly as in @image1.\n@image2 - the car. Keep the exact car model, color, wheels and details from @image2.\n\nThe girl from @image1 is wearing a white lace strapless corset mini dress with a sweetheart neckline, long sheer white lace opera gloves reaching above the elbows, and a fluffy white feather choker around her neck. Bare shoulders, long hair blowing in the wind.\n\nNight scene on an empty highway, street lamps, wet shiny asphalt. The car from @image2 is driving, a guy is at the wheel. The girl sits on the rear passenger window frame, her upper body leaning out of the car, laughing and celebrating her birthday. A bunch of red heart-shaped foil balloons is tied to the roof of the car and flutters in the wind.\n\nShe shakes a bottle of champagne and pops it, champagne sprays high into the air in a foamy stream. She laughs, then throws the bottle high up into the night sky, pulls out a handgun, aims up and shoots it, the bottle bursts in mid-air into glass sparkles and champagne mist. She lowers the gun, smiles at the camera and sends an air kiss.\n\nThe camera pulls back and to the side, showing the whole car from @image2 with heart balloons driving away along the night highway, tail lights reflecting on the wet road. Elegant white handwritten text \"Happy Birthday\" appears in the sky above the car.\n\nHandheld smartphone footage, cinematic night lighting, realistic motion, wind in hair, luxurious party vibe.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/929.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/929.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/929-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/929-img-1.webp",
+    "https://cdn.neuralbox.io/seedance/1512/720dd76c5d5d8d2009fa1abce18778e5.jpg",
+    "https://cdn.neuralbox.io/seedance/1512/e61b2fc0408d18782db8fc6513688b1b.jpg"
+  ],
+  "params": {
+    "input": {
+      "duration": "10",
+      "resolution": "720p"
+    },
+    "aspect_ratio": "9:16"
+  },
+  "created_at": "2026-10-05 13:06:56.978368Z",
+  "like_count": 197
+}

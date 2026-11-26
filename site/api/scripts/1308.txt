@@ -1,0 +1,52 @@
+GENJUTSU - VIDEO CHARACTER REPLACEMENT
+
+Use the attached 10.8-second video as the primary reference. Perform a complete, photorealistic replacement of both people while preserving the original video exactly.
+
+CHARACTER ASSIGNMENT
+
+@Image1 - WOMAN: Replace the woman who appears first, with long dark hair, lying horizontally across the man’s shoulders. Use the exact face, facial structure, hairstyle, hair color, skin tone, body proportions, and complete outfit from @Image1.
+
+@Image2 - MAN: Replace the man holding a black smartphone and filming in the bathroom mirror. Use the exact face, facial structure, hairstyle, hair color, skin tone, body proportions, and complete outfit from @Image2.
+
+SECOND-BY-SECOND TIMELINE
+
+00:00–00:01: Close-up of the woman lying across the man’s shoulders. She looks into the mirror and begins moving her lips. Replace her appearance with @Image1. Preserve the exact head angle, gaze, expression, and hair movement. The man’s hand and smartphone remain in the foreground.
+
+00:01–00:02: The woman briefly closes her eyes, smiles, and continues speaking. Reproduce her exact eyelid movements, lip synchronization, facial expressions, and subtle head motion using @Image1.
+
+00:02–00:03: She opens her eyes, looks toward the mirror, and continues talking. Maintain consistent facial identity and realistic hair movement.
+
+00:03–00:04: She slightly tilts her head, changes her expression, and looks directly into the mirror. Preserve the original camera framing and natural facial movements.
+
+00:04–00:05: The woman continues speaking, making a playful facial expression. Keep her body lying horizontally across the man’s shoulders, without changing the position of her torso or legs.
+
+00:05–00:06: She smiles broadly while the camera begins to reveal more of the man’s body. Maintain the exact original motion and realistic interaction between both characters.
+
+00:06–00:07: The camera pulls back, revealing the man’s face. Replace him completely with @Image2. He smiles while holding the black smartphone in front of the mirror. The woman remains lying across his shoulders.
+
+00:07–00:08: The man smiles and looks at his smartphone screen. Preserve his head position, hand movements, facial expressions, and posture. Keep the woman partially visible beside his head.
+
+00:08–00:09: The man continues filming, smiling and slightly moving his body. The woman’s body naturally follows his movement. Maintain accurate shoulder contact, anatomy, and weight distribution.
+
+00:09–00:10: The camera widens, showing the man’s upper body, bathroom sink, and the woman stretched horizontally across his shoulders. Preserve the original positions, gestures, and timing.
+
+00:10–00:10.8: Both characters are visible in the mirror. The man holds the phone and supports the woman across his shoulders. Preserve their exact final expressions, positions, and camera movement.
+
+CRITICAL INSTRUCTIONS
+
+* This is a character replacement task, not a video recreation.
+* Replace BOTH characters completely, including faces, hair, skin, body appearance, and clothing.
+* @Image1 must always be the woman.
+* @Image2 must always be the man holding the phone.
+* Never swap, blend, or mix their identities.
+* Preserve the original facial expressions, lip movements, blinking, gestures, and body movements frame by frame.
+* Preserve the exact pose of the woman lying horizontally across the man’s shoulders.
+* Maintain realistic physical contact between the characters.
+* Keep the original black smartphone, bathroom mirror, marble walls, sink, lighting, reflections, and background unchanged.
+* Preserve the original camera movement, framing, perspective, and timing.
+* Do not add or remove objects or people.
+* Do not change the original choreography.
+* No facial morphing, identity drift, flickering, distorted anatomy, extra limbs, or unnatural clothing.
+* Maintain photorealistic skin texture, accurate reflections, and consistent identities in every frame.
+
+FINAL OUTPUT: An identical 10.8-second vertical 9:16 video with the two original people seamlessly replaced by @Image1 and @Image2, including their complete reference outfits. Everything else must remain unchanged.

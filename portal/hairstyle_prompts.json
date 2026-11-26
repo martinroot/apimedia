@@ -1,0 +1,115 @@
+{
+  "category": "hairstyle",
+  "source": "showcase.json",
+  "count": 9,
+  "items": [
+    {
+      "id": "i2i-1776858996897",
+      "name": "Kare",
+      "type": "img2img",
+      "categories": [
+        "other",
+        "hairstyle"
+      ],
+      "prompt": "Look at this photo. Keep the face, all facial features, skin tone, eye color, expression, and background completely unchanged. Change only the hairstyle to a bob cut (carré) without bangs — clean center or side part, no fringe. Do not change anything else. Photorealistic, studio lighting, 8K, sharp focus.",
+      "negative_prompt": "",
+      "video_prompt": ""
+    },
+    {
+      "id": "i2i-1776861435534",
+      "name": "In Black",
+      "type": "img2img",
+      "categories": [
+        "other",
+        "hairstyle"
+      ],
+      "prompt": "Look at this photo. Keep the face, all facial features, skin tone, eye color, expression, hairstyle, and background completely unchanged. Change only the hair color to pure black. Do not change anything else. Photorealistic, studio lighting, 8K, sharp focus.",
+      "negative_prompt": "",
+      "video_prompt": ""
+    },
+    {
+      "id": "i2i-1776954135582",
+      "name": "Curls",
+      "type": "img2img",
+      "categories": [
+        "other",
+        "hairstyle"
+      ],
+      "prompt": "Keep the person's exact facial features, face shape, skin tone, and eye color from the photo. Change only the hairstyle to natural curly hair — soft bouncy curls, same hair color as original. Do not change anything else. Photorealistic, 8K",
+      "negative_prompt": "",
+      "video_prompt": ""
+    },
+    {
+      "id": "i2i-1776954488387",
+      "name": "Braid",
+      "type": "img2img",
+      "categories": [
+        "other",
+        "hairstyle"
+      ],
+      "prompt": "Keep the person's exact facial features, face shape, skin tone, and eye color from the photo. Change only the hairstyle to a long braid — classic three-strand braid over one shoulder, same hair color as original. Do not change anything else. Photorealistic, 8K",
+      "negative_prompt": "",
+      "video_prompt": ""
+    },
+    {
+      "id": "i2i-1776954631928",
+      "name": "Long hair",
+      "type": "img2img",
+      "categories": [
+        "other",
+        "hairstyle"
+      ],
+      "prompt": "Keep the person's facial features, face shape, skin tone, and eye and hair color in the photo. Only change the hairstyle to long, straight hair that reaches the shoulders, with the same color as the uploaded photo. Do not change anything else. Photorealistic image, 8K",
+      "negative_prompt": "",
+      "video_prompt": ""
+    },
+    {
+      "id": "i2i-1788430398784",
+      "name": "Briefly",
+      "type": "img2img",
+      "categories": [
+        "other",
+        "hairstyle"
+      ],
+      "prompt": "Keep the person's facial features, face shape, skin tone, and eye color in the photo. Only change the hairstyle to a very short buzz cut (clippers/machine cut), evenly trimmed all over, with the same hair color as in the uploaded photo. Do not change anything else. Photorealistic image, 8K.",
+      "negative_prompt": "",
+      "video_prompt": ""
+    },
+    {
+      "id": "i2i-1789474383310",
+      "name": "Buzz Cut",
+      "type": "img2img",
+      "categories": [
+        "other",
+        "hairstyle"
+      ],
+      "prompt": "Professional photo of a person with a buzz cut haircut (very short, clipper cut, uniform length all over, done with hair clippers, no scissors work). Preserve everything from the reference photo exactly as it is — original facial features, face shape, gender, skin tone, pose, body position, angle, expression, background, lighting, and setting must all remain unchanged. Gender should be automatically detected and preserved from the reference image — do not alter or assume gender.\nOnly change: the hairstyle, replaced with a clean buzz cut.\nDo not change the background. Do not change the pose. Do not change the camera angle or framing.\nRealistic hair texture matching natural hair color from the reference photo, seamlessly blended with the person's head and skin tone.\nStyle: photorealistic, high resolution, natural consistent lighting matching the original photo.",
+      "negative_prompt": "",
+      "video_prompt": ""
+    },
+    {
+      "id": "i2i-1789474884712",
+      "name": "Beard",
+      "type": "img2img",
+      "categories": [
+        "other",
+        "hairstyle"
+      ],
+      "prompt": "Professional photo of a person from the reference photo, with a well-groomed, neatly trimmed beard added. Beard color must exactly match the natural hair color from the reference photo (same shade, tone, and texture consistency — no mismatched or unnatural color). Preserve original facial features, face shape, gender, skin tone, and haircut exactly as in the reference photo — only add the beard, do not change anything else about the face or hair.\nBeard style: short-to-medium groomed beard, clean defined edges, trimmed neckline and cheek line, natural density, well-maintained barbershop-style beard.\nPose: person sitting in a barber chair, facing forward, straight-on frontal view, facing the camera directly, shoulders squared to the camera.\nSetting: person seated in a classic barber chair, positioned slightly off-center in the frame, with a large mirror directly behind them, mirror and background heavily blurred (bokeh), warm ambient barbershop lighting, hints of grooming products and tools visible out of focus in the background.\nShot on professional camera, shallow depth of field (strong background blur, subject in sharp focus), soft studio-style lighting on the face, sharp focus on beard and face, realistic skin and facial hair texture, natural expression, looking directly at the camera.\nStyle: editorial barbershop photography, high resolution, photorealistic.",
+      "negative_prompt": "",
+      "video_prompt": ""
+    },
+    {
+      "id": "i2i-1789475424635",
+      "name": "Undercut",
+      "type": "img2img",
+      "categories": [
+        "other",
+        "hairstyle"
+      ],
+      "prompt": "Professional photo of a person with an undercut haircut (sides and back closely shaved or clipper-cut very short, sharp contrast with noticeably longer hair left on top, disconnected or faded transition between top and sides), preserving their original facial features, face shape, gender, and skin tone exactly as in the reference photo. Gender should be automatically detected and preserved from the reference image — do not alter or assume gender.\nFacial hair: if the reference photo already has a beard or mustache, keep it as is (same style, length, and color as in the reference photo). If the reference photo shows a clean-shaven face, keep it clean-shaven — do not add facial hair.\nEyewear: if the person wears prescription glasses in the reference photo, keep the glasses exactly as they are. Remove only decorative or non-functional accessories: no sunglasses (unless clearly prescription), no earrings, no piercings, no necklaces, no hats, no headbands, no other visible jewelry.\nHairstyle detail: top hair styled neatly (swept back or textured, natural hair color and texture from reference photo), sides and back short and clean, sharp defined line between long top and short sides.\nPose and background: keep the pose, body position, camera angle, framing, background, and lighting exactly as in the reference photo — do not change them. Only the hairstyle should be modified.\nShot on professional camera, sharp focus on hair and face, realistic skin texture, natural expression, consistent lighting matching the original photo.\nStyle: photorealistic, high resolution.",
+      "negative_prompt": "",
+      "video_prompt": ""
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": 724,
+  "title": "{ \"duration\": \"15s\", \"aspect_ratio\": \"9:16\", \"format\": { \"type\": \"UGC selfie vlog…",
+  "model": "bytedance/seedance-2",
+  "model_name": "bytedance/seedance-2",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "humor"
+  ],
+  "video_url": "https://apimedia.live/media/results/ca8c8add4b1b3b2ed614d716406b01c2/0.mp4",
+  "download_video": "https://apimedia.live/media/results/ca8c8add4b1b3b2ed614d716406b01c2/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/ca8c8add4b1b3b2ed614d716406b01c2/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/724.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/ca8c8add4b1b3b2ed614d716406b01c2/0_thumb.webp",
+  "script": "{\n  \"duration\": \"15s\",\n  \"aspect_ratio\": \"9:16\",\n  \"format\": {\n    \"type\": \"UGC selfie vlog, one continuous take on a smartphone front camera, then flipped to film the room, never cut\",\n    \"camera\": \"handheld phone at arm's length, constant natural arm shake and drift, face slightly too close and off-center at the start, occasional autofocus breathing, one shaky pan toward the bed, heavy flailing motion on the scare, no cuts, no zoom, no reframing, no angle changes, the perspective never breaks\",\n    \"look\": \"flat smartphone HDR, dim warm desk-lamp light, low-light grain and noise, mild edge distortion, no color grading, no stabilization, no captions, no watermark\"\n  },\n  \"character\": {\n    \"id\": \"VLOGGER\",\n    \"appearance\": \"exactly as start image: early twenties, messy brown hair under a black hoodie, hood up, pale tired face, puffy hungover eyes\",\n    \"voice\": \"young male, casual UK accent, croaky low-energy morning voice, slightly slurred hungover delivery\",\n    \"acting\": \"non-actor realism, deadpan tired, small micro-expressions only, never performs for the camera; the later scream is a genuine cracked-voice startle, not acted\"\n  },\n  \"scene\": {\n    \"location\": \"exactly as start image: dim messy bedroom, desk with laptop and bowl, clothes hanging, warm lamp light\",\n    \"key_element\": \"an unmade single bed with a crumpled thick grey duvet behind him; a large shape lies still under the duvet, ambiguous, could be a person\"\n  },\n  \"timeline\": [\n    {\n      \"time\": \"0:00-0:04\",\n      \"action\": \"VLOGGER talks flatly into the front camera, arm shake constant, rubs one eye mid-sentence.\",\n      \"dialogue\": \"Best party of my life last night. I remember... nothing.\"\n    },\n    {\n      \"time\": \"0:04-0:06\",\n      \"action\": \"A loud rustle off-screen; the shape under the duvet shifts visibly. His eyes flick sideways, he freezes mid-breath.\",\n      \"dialogue\": \"...what was that?\"\n    },\n    {\n      \"time\": \"0:06-0:09\",\n      \"action\": \"He turns the phone away from his face toward the bed, shaky imperfect pan with a brief focus hunt: the duvet rises and falls with slow breathing, then jerks once. Floor creaks as he stands and walks two steps closer, phone in one hand. Only his breathing on the mic, no dialogue.\"\n    },\n    {\n      \"time\": \"0:09-0:12\",\n      \"action\": \"His free hand enters frame, grips the duvet corner, hesitates half a second, yanks it off in one pull. A real full-grown grey donkey lies on the mattress, legs folded, head on the pillow. It jerks its head up, startled. VLOGGER screams hard and stumbles backwards, phone flailing, wall and ceiling flashing past; the donkey answers with a loud harsh bray, ears back, scrambling upright on the bed, hooves tangling the sheets.\",\n      \"dialogue\": \"AAAH!\"\n    },\n    {\n      \"time\": \"0:12-0:15\",\n      \"action\": \"He flips the phone back to his face, backed against the wall, hood half fallen, genuinely out of breath, eyes darting between lens and bed; the donkey stays visible over his shoulder standing on the mattress. He half-laughs in shock.\",\n      \"dialogue\": \"Why is there a DONKEY in my bed?!\"\n    }\n  ],\n  \"physics\": \"the donkey has real weight: the mattress sinks deeply under it, the bed frame creaks, the pillow is crushed, sheets drag on its legs, it barely fits the single bed\",\n  \"audio\": {\n    \"layers\": \"dialogue close and boomy like a phone mic at arm's length, room tone, duvet rustle at 0:04, one low muffled animal huff from under the duvet at 0:05, floor creak, duvet whoosh at 0:09, loud donkey bray overlapping the human scream at 0:10, hooves on mattress springs, ragged breathing close on the mic at the end\",\n    \"priority\": \"dialogue and the scream-bray overlap clean and prominent, ambience subtle\",\n    \"forbidden\": \"no music, no narration, no designed-sounding effects\"\n  }\n}",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/724.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/724.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/724-img-0.webp",
+    "https://cdn.neuralbox.io/seedance/18/6f6a4d50520e138ff706ec5b73f698a1.jpg"
+  ],
+  "params": {
+    "input": {
+      "duration": "15",
+      "resolution": "720p"
+    },
+    "aspect_ratio": "9:16"
+  },
+  "created_at": "2026-09-09 14:20:30.084923Z",
+  "like_count": 193
+}

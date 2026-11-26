@@ -1,0 +1,33 @@
+{
+  "id": 803,
+  "title": "Create a 15-second cinematic travel vlog montage in Paris, France.",
+  "model": "bytedance/seedance-2",
+  "model_name": "bytedance/seedance-2",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "fashion",
+    "nature"
+  ],
+  "video_url": "https://apimedia.live/media/results/538b45ad106f2922d8c68363ea7f4361/0.mp4",
+  "download_video": "https://apimedia.live/media/results/538b45ad106f2922d8c68363ea7f4361/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/538b45ad106f2922d8c68363ea7f4361/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/803.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/538b45ad106f2922d8c68363ea7f4361/0_thumb.webp",
+  "script": "Create a 15-second cinematic travel vlog montage in Paris, France. Use the uploaded woman’s face consistently throughout every shot. She is a stylish young female travel creator wearing fashionable oversized European streetwear: long burgundy leather coat, shoulder bag, relaxed modern outfit, natural makeup, cheerful personality.\n\n\nThe entire video should feel like real smartphone footage, with handheld camera movement, imperfect framing, accidental lens flare, slight motion blur, rolling shutter, high ISO noise at night, autofocus hunting, overexposed highlights, slight barrel distortion from a phone wide-angle lens, tiny lens smudges, and natural camera shake. No polished commercial look.\n\n\nStory Flow — 15s\n\n\n0.0–1.0s\nLow-angle selfie near the Eiffel Tower.\nShe smiles naturally while adjusting the phone.\nSlightly tilted horizon.\nBright overexposed cloudy sky.\nTiny fingerprint on lens.\nReal tourist vlog feeling.\n\n\n1.0–2.0s\nWalking along the Seine river.\nShe looks back at the camera while walking.\nWind moves her hair and coat.\nSoft morning light on the water.\nSlight handheld shake.\n\n\n2.0–3.0s\nCrossing a Parisian street near a Haussmann building.\nClassic cream stone architecture, balconies, scooters, cafés in the background.\nQuick whip-pan transition.\nSlight motion blur.\n\n\n3.0–4.0s\nInside a small Paris bakery.\nShe holds a fresh croissant close to the camera.\nPlayful eyebrow raise.\nWarm interior light.\nBackground shelves with pastries softly blurred.\n\n\n4.0–5.0s\nSitting at a tiny outdoor café table.\nCup of coffee, small dessert, Paris street behind her.\nShe looks away from camera in a quiet candid moment.\nSoft focus miss, natural smartphone exposure.\n\n\n5.0–6.0s\nWalking through Montmartre.\nNarrow street, old buildings, stairs, warm shop lights.\nShe turns around with a smile.\nNatural camera shake.\nSlight rolling shutter.\n\n\n6.0–7.0s\nStanding near the Louvre glass pyramid.\nWide-angle low shot.\nShe appears stylish and small against the architecture.\nSky slightly blown out.\nSubtle lens flare.\n\n\n7.0–8.0s\nMetro platform scene.\nShe waits for the train, then glances toward camera.\nHarsh underground lighting.\nTrain movement creates motion blur.\nRealistic noise and autofocus hunting.\n\n\n8.0–9.0s\nInside a vintage Parisian bookshop or magazine kiosk.\nShe flips through a book or postcard.\nWarm low light.\nClose handheld framing.\nSoft grain.\n\n\n9.0–10.0s\nEating a small crêpe or macaron outdoors.\nInstant happy reaction after first bite.\nShe laughs naturally.\nSlight blur from movement.\n\n\n10.0–11.0s\nWalking under glowing street lamps at night.\nWet pavement reflects yellow lights.\nCoat moves in the wind.\nCamera follows behind, then she turns back.\n\n\n11.0–12.0s\nMirror/reflection shot in a Paris shop window.\nCity lights layered on glass.\nShe looks outside thoughtfully.\nLight streaks and subtle double reflection.\n\n\n12.0–13.0s\nStanding on a bridge over the Seine at sunset.\nGolden sky, river reflections, silhouettes of buildings.\nShe leans on the railing and looks at the view.\nSoft wind, natural blinking.\n\n\n13.0–14.0s\nNight shot near the Arc de Triomphe or Champs-Élysées.\nCar lights, city glow, slight high ISO noise.\nShe walks toward the camera with confident travel energy.\nFast match cut.\n\n\n14.0–15.0s\nRooftop selfie overlooking Paris skyline.\nEiffel Tower lights visible in the distance.\nWind blows hair across the camera lens.\nSlightly tilted horizon.\nOverexposed city lights.\nShe laughs naturally while extending one arm toward the skyline.\n\n\nEditing Style:\nFast whip-pan transitions.\nSpeed ramps.\nMatch cuts.\nNatural jump cuts.\nHandheld camera movement.\nSlight rolling shutter.\nSmartphone HDR exposure.\nReal travel vlog energy.\nNo slow motion.\nNo polished commercial grading.\nAuthentic TikTok creator aesthetic.\nWarm skin tones.\nHigh realism.\nConsistent face identity across every scene.\nParis, France must be clearly recognizable in every location.\n16:9 landscape. \n@image1",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/803.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/803.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/803-img-0.webp",
+    "https://cdn.neuralbox.io/seedance/104646/cab3346c44f03d74ce44d2be5f0d7948.jpg"
+  ],
+  "params": {
+    "input": {
+      "duration": "15",
+      "resolution": "480p"
+    },
+    "aspect_ratio": "9:16"
+  },
+  "created_at": "2026-09-23 08:17:32.849044Z",
+  "like_count": 207
+}

@@ -1,0 +1,35 @@
+{
+  "id": 1183,
+  "title": "Заменить девушку на на девушку с Внешность полностью взять с черты лица, пропорци…",
+  "model": "lockstep",
+  "model_name": "lockstep",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "fashion",
+    "holiday"
+  ],
+  "video_url": "https://apimedia.live/media/results/6bceaab78ee2b2b8ec91b4ce/0.mp4",
+  "download_video": "https://apimedia.live/media/results/6bceaab78ee2b2b8ec91b4ce/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/6bceaab78ee2b2b8ec91b4ce/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1183.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/6bceaab78ee2b2b8ec91b4ce/0_thumb.webp",
+  "script": "Заменить девушку на @video1 на девушку с @image1. Внешность полностью взять с @image1: черты лица, пропорции, форму глаз, носа, губ, линию челюсти, цвет кожи, цвет глаз и цвет волос. Сохранить сходство 1 в 1, без идеализации. Длину, объем и укладку волос оставить как на @video1 - длинные волнистые локоны, но в цвете волос с @image1.\n\nИз @video1 без изменений оставить: черную ведьминскую шляпу с широкими полями и прозрачной вуалью сзади, черное мини-платье с открытыми плечами и пышной юбкой, длинные черные перчатки выше локтя, черные колготки с узором паутины, черные лакированные туфли на шпильке. Макияж оставить как на @video1: матовые черные губы и грим в виде красных порезов на лбу, щеке и подбородке на тех же местах.\n\nДвижения, походку, мимику, ракурсы камеры, освещение от уличных фонарей, ночную улицу с тыквами, скелетами и опавшими листьями сохранить полностью как на @video1. Ультрареализм, естественная кожа, без искажений лица в движении.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1183.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1183.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1183-img-0.webp",
+    "https://cdn.neuralbox.io/images/1512/acabc81243c9bf8b648484ab602fe841.jpg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1183-0.webp",
+    "https://cdn.neuralbox.io/videos/1512/48673134ca37225d00834edf5b19af8b.mp4"
+  ],
+  "params": {
+    "input": {
+      "video_url": "https://cdn.neuralbox.io/videos/1512/48673134ca37225d00834edf5b19af8b.mp4"
+    },
+    "duration": 15.159773,
+    "resolution": "720p"
+  },
+  "created_at": "2026-10-29 12:50:51.842969Z",
+  "like_count": 265
+}

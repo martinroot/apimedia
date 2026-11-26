@@ -1,0 +1,11 @@
+The character from image 1 performs all movements of the person filming with the phone in the reference video, the character from image 2 performs all movements of the dancing man. Each character fully keeps their appearance from their image: face, hairstyle, body proportions, outfit and accessories. Each character stays in their own position, never swap characters. Follow the original motion, dance moves, poses, gestures and camera movement exactly.
+
+The video is one continuous shot in a home hallway with a wooden floor, no cuts. The character from image 2 dances in the middle of the hallway in the background, facing the camera. The character from image 1 is in the right foreground, crouching with his back half-turned to the camera, holding a phone vertically with both hands and filming the character from image 2.
+
+0:00-0:02 - the character from image 2 starts dancing with arms spread wide, then bounces with hands at chest level. The character from image 1 crouches low on the right and films.
+0:02-0:04 - the character from image 2 does quick dance steps and kicks. The character from image 1 copies the moves while filming, lifting one knee, then moves closer to the character from image 2.
+0:04-0:09 - the character from image 2 keeps dancing with swinging arms and footwork. The character from image 1 squats deep right next to him, holding the phone close and bouncing in rhythm.
+0:09-0:12 - the character from image 2 raises both hands up and dances energetically. The character from image 1 moves back a little to the right and keeps filming in a squat.
+0:12-end - the character from image 2 finishes the dance with leg swings and raised open palms. The character from image 1 stays in a squat on the right, filming.
+
+Same hallway, wall lamps, warm light and reflections on the floor as in the video, realistic and smooth.

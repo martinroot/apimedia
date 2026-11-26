@@ -1,0 +1,36 @@
+{
+  "id": 1057,
+  "title": "Оживи фотографию собаки Барри в коротком мультфильме длительностью 9 секунд.",
+  "model": "grok-imagine/image-to-video",
+  "model_name": "grok-imagine/image-to-video",
+  "media_type": "video",
+  "topics": [
+    "animals",
+    "art",
+    "fantasy"
+  ],
+  "video_url": "https://apimedia.live/media/results/9c72088015aa44cf22cedee685c4beb3/0.mp4",
+  "download_video": "https://apimedia.live/media/results/9c72088015aa44cf22cedee685c4beb3/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/9c72088015aa44cf22cedee685c4beb3/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1057.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/9c72088015aa44cf22cedee685c4beb3/0_thumb.webp",
+  "script": "Оживи фотографию собаки Барри в коротком мультфильме длительностью 9 секунд. Барри — весёлый чёрный пёс с белым пятнышком на груди, карими глазами и ярко-зелёной игрушкой-кольцом. Он радостно виляет хвостом, наклоняет голову, затем берёт кольцо лапами. Кольцо мягко светится волшебным зелёным светом. Барри смотрит на него с удивлением и радостью. Сохрани внешность собаки и окраску, как на исходной фотографии. Естественные движения, добрая сказочная атмосфера, плавная камера, качественная 3D-анимация, 16:9, 6 секунд.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1057.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1057.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1057-img-0.webp",
+    "https://cdn.neuralbox.io/images/180976/3be11fceb9c05cabf8bb58fa06fc16ce.jpg"
+  ],
+  "params": {
+    "input": {
+      "duration": "10",
+      "resolution": "480p"
+    },
+    "aspect_ratio": "16:9",
+    "model_fields": {
+      "grok_mode": "normal"
+    }
+  },
+  "created_at": "2026-10-17 13:04:38.264379Z",
+  "like_count": 0
+}

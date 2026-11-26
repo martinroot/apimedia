@@ -1,0 +1,136 @@
+Create a 28-second emotional cinematic short film, vertical 9:16, about a person entering their favorite video game and meeting the characters they have played with for 13 years.
+
+The story begins in photorealistic live action and transitions into a recognizable stylized 3D open-world video game universe.
+
+REFERENCE IMAGES
+
+@Image1 — MAIN CHARACTER IDENTITY ONLY. Recreate the person using their exact facial features, hairstyle, hair color, skin tone, body proportions and clothing. Never display the original photograph as an image, poster, television content or video frame.
+
+@Image2 — GAME WORLD REFERENCE. Recreate the environment, streets, buildings, palm trees, colors, lighting and 3D graphics style.
+
+@Image3 — GAME CHARACTERS REFERENCE. Preserve the recognizable appearances, hairstyles, faces and clothing of the characters.
+
+00:00–00:04 | THE REAL WORLD
+
+A peaceful evening in a cozy apartment.
+
+The person from @Image1 sits on a couch holding a game controller, playing an open-world video game.
+
+Camera positioned BEHIND the player, looking over their shoulder toward a large television DIRECTLY IN FRONT OF THEM.
+
+The television is on the opposite wall, facing the couch.
+
+The screen displays the game environment from @Image2.
+
+The television suddenly begins glowing with a mysterious blue light. The player leans forward in surprise.
+
+00:04–00:08 | ENTERING THE GAME
+
+The person is gently lifted from the couch by an invisible force and pulled forward toward the television.
+
+The controller falls onto the couch.
+
+The camera follows the person through the glowing television screen in one continuous cinematic movement.
+
+Their photorealistic body gradually transforms into a stylized 3D video game avatar.
+
+Preserve their exact recognizable face, hairstyle and clothing.
+
+The transformation is smooth, magical and visually impressive.
+
+00:08–00:12 | THE GAME WORLD
+
+The character lands on their feet on a sunny street in the 3D game world from @Image2.
+
+Everything is now rendered in authentic-looking 3D video game graphics.
+
+The character slowly looks around, confused at first.
+
+They recognize the palm trees, familiar streets and buildings.
+
+Their expression changes to amazement.
+
+A car engine approaches from behind.
+
+00:12–00:16 | THE ENCOUNTER
+
+A car approaches and stops next to the main character.
+
+Inside are three familiar game characters from @Image3.
+
+The driver lowers the window, looks at the main character with curiosity and asks in Russian:
+
+“Эй, ты кто такая?”
+
+The main character looks at the passengers in disbelief.
+
+00:16–00:19 | THE RECOGNITION
+
+One of the passengers suddenly recognizes the main character.
+
+He smiles warmly, turns toward his friends and says in Russian:
+
+“Она 13 лет за нас играла. Садись, подвезём!”
+
+His voice is friendly, sincere and slightly nostalgic.
+
+The main character freezes, overwhelmed by emotion.
+
+00:19–00:23 | THE FIRST HUG
+
+Close-up of the main character’s face.
+
+Their eyes fill with tears of happiness.
+
+A small, trembling smile appears.
+
+One of the game characters opens the car door and steps outside.
+
+The main character walks toward him and embraces him tightly, like a person reuniting with a dear old friend after many years.
+
+The game character initially looks genuinely surprised by the unexpected hug.
+
+00:23–00:28 | THE EMOTIONAL ENDING
+
+While being hugged, the game character looks over the main character’s shoulder toward his two friends.
+
+The friends exchange surprised glances.
+
+A brief, meaningful silence.
+
+Then they all smile warmly.
+
+The first character gently hugs the main character back.
+
+The other two characters step out of the car and join them.
+
+All four characters embrace in one heartfelt group hug.
+
+The main character smiles through happy tears.
+
+The camera slowly pulls away, showing the four friends embracing on a beautiful sunlit street.
+
+Warm golden sunlight, peaceful atmosphere, soft nostalgic piano music.
+
+Hold the final group hug for a moment before the video ends.
+
+CRITICAL INSTRUCTIONS
+
+* First 8 seconds: realistic live-action footage.
+* After entering the TV: entirely stylized 3D video game graphics matching @Image2 and @Image3.
+* @Image1 must ONLY be used as a character identity reference, never inserted as an actual photograph.
+* The TV must be directly IN FRONT of the seated player, never behind them.
+* Preserve the main character’s exact face, hair and clothing throughout.
+* Preserve the game characters’ appearances from @Image3.
+* Natural Russian dialogue, accurate lip synchronization.
+* The driver speaks first; a different passenger delivers the second line.
+* The main character begins crying only AFTER hearing the second line.
+* The hug happens AFTER the invitation.
+* The first game character reacts with surprise BEFORE smiling and returning the hug.
+* The other two characters exchange glances BEFORE joining the group hug.
+* Natural facial expressions, subtle tears, believable body movements.
+* Slow, emotional pacing during the final 10 seconds.
+* No unnecessary dialogue.
+* No subtitles, captions, text overlays or watermarks.
+* Warm, nostalgic and deeply heartfelt atmosphere.
+* Vertical 9:16, total duration 28 seconds.

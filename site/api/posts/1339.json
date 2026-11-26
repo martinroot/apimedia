@@ -1,0 +1,37 @@
+{
+  "id": 1339,
+  "title": "TASK: COMPLETE CHARACTER REPLACEMENT — THREE PEOPLE Recreate the uploaded 12-seco…",
+  "model": "higgsfield-genjutsu",
+  "model_name": "higgsfield-genjutsu",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "humor"
+  ],
+  "video_url": "https://apimedia.live/media/results/4ab38f5f-2064-4dd0-96e9-b8e0718013f3/0.mp4",
+  "download_video": "https://apimedia.live/media/results/4ab38f5f-2064-4dd0-96e9-b8e0718013f3/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/4ab38f5f-2064-4dd0-96e9-b8e0718013f3/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1339.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/4ab38f5f-2064-4dd0-96e9-b8e0718013f3/0_thumb.webp",
+  "script": "TASK: COMPLETE CHARACTER REPLACEMENT — THREE PEOPLE\n\nRecreate the uploaded 12-second reference video with identical timing, camera movement, composition, body movements, facial expressions and interactions. Replace ALL THREE original people with the individuals from the provided reference images.\n\nCHARACTER ASSIGNMENT:\n\n* @image1 — WOMAN: Replace the woman who appears first and remains on the right side of the frame. Transfer her complete appearance from @image1: exact facial features, face shape, eye color, skin tone, skin texture, hairstyle, hair color, hair length, eyebrows, body proportions, and entire outfit. Preserve every clothing detail, including fabric, colors and accessories.\n* @image2 — FIRST MAN: Replace the tall man who appears second, standing directly opposite the woman on the left side. Use the exact identity from @image2: facial structure, eye color, skin tone, hairstyle, hairline, beard, mustache, facial hair density, body proportions and complete clothing. Do not retain the original man’s suit unless it is present in @image2.\n* @image3 — SECOND MAN: Replace the man who enters from the background near the end and places his hand on the first man’s shoulder. Transfer his complete identity from @image3, including facial features, eye color, skin tone, hair, beard, mustache, all facial and body hair, physique and exact clothing.\n\nSECOND-BY-SECOND TIMELINE:\n\n00:00–00:01\nClose-up of the woman (@image1), initially alone in the frame. She faces the camera and moves her lips naturally while speaking. Preserve her original head movement, expression and position. Replace her entire appearance and clothing with @image1.\n\n00:01–00:02\nThe first man (@image2) enters from the left and moves close to the woman. She turns toward him. Both characters are now visible in a tight shot. Preserve their exact positioning, movement and eye contact.\n\n00:02–00:03\nThe woman (@image1) and first man (@image2) stand face-to-face at close distance. She looks upward toward him while speaking. He looks down at her with a subtle smile. Maintain their original expressions and body language.\n\n00:03–00:04\nThe intimate face-to-face interaction continues. The woman moves her head and lips while talking. The man remains mostly still, watching her. Preserve their profiles and exact distance.\n\n00:04–00:05\nThe third character (@image3) begins approaching from the dark background, appearing between the two foreground characters. The woman and first man continue their interaction without interruption.\n\n00:05–00:06\nThe third man (@image3) becomes clearly visible behind the first man. He approaches and places his hand on the first man’s shoulder. Preserve the exact timing, arm movement, hand placement and physical contact.\n\n00:06–00:07\nAll three characters are visible. The first man (@image2) remains on the left, the woman (@image1) on the right, and the third man (@image3) behind them with his hand resting on the first man’s shoulder. The woman continues speaking.\n\n00:07–00:08\nThe third man leans slightly forward between them, looking toward the couple. The woman continues her facial expressions and lip movements. The first man maintains a subtle smile.\n\n00:08–00:09\nMaintain the same three-person composition. The woman smiles more noticeably while speaking. The third man watches from behind, keeping his hand on the shoulder.\n\n00:09–00:10\nThe woman continues talking and smiling while looking up toward the first man. The first man maintains eye contact. The third man stays behind them, with his face clearly visible.\n\n00:10–00:11\nPreserve the natural interaction, subtle head movements, eye contact and facial expressions of all three characters. Maintain accurate facial identities from their respective images.\n\n00:11–00:12\nContinue the original final interaction without changing the framing. All three characters retain their assigned identities, clothing and physical positions until the video ends.\n\nSTRICT IDENTITY AND VISUAL CONSISTENCY RULES:\n\n1. Replace the COMPLETE appearance of every person, not just their face.\n2. Use @image1 exclusively for the woman, @image2 exclusively for the first man and @image3 exclusively for the man entering from behind.\n3. Match eye color, skin tone, facial proportions, hair texture, hairstyle, facial hair, beard shape, mustache, eyebrows and clothing exactly to each reference image.\n4. Clothing must be transferred from the reference images, including collars, sleeves, patterns, textures, accessories and visible details.\n5. Preserve the original video choreography, timing, gestures, body orientation, lip movements, eye contact and facial expressions.\n6. Maintain consistent identities in frontal, profile and three-quarter views.\n7. Do not blend identities or exchange faces between characters.\n8. No facial morphing, flickering, distorted hands, changing hairstyles, altered outfits or identity drift.\n9. Preserve the original nighttime background, lighting direction, shadows, camera angle, framing and continuous movement.\n10. Do not add extra people, objects, cuts, camera movements or transitions.\n\nFINAL RESULT: Photorealistic 12-second video, visually identical to the original reference in action and composition, with all three original people completely replaced by @image1, @image2 and @image3. Maximum identity fidelity, temporal consistency and realistic physical interactions.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1339.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1339.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1339-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1339-img-1.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1339-img-2.webp",
+    "https://cdn.neuralbox.io/images/1512/44de386f7b75a34ffeb5fcff73c0785c.jpeg",
+    "https://cdn.neuralbox.io/images/1512/7bc4a0ec4fb375f413c0a5fadb735d12.jpeg",
+    "https://cdn.neuralbox.io/images/1512/794878036d60febb49b2a6968a3bea62.jpeg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1339-0.webp",
+    "https://cdn.neuralbox.io/videos/1512/b42a99f0ef7796dd673d70d6bb6fd6c3.mp4"
+  ],
+  "params": {
+    "input": {
+      "video_url": "https://cdn.neuralbox.io/videos/1512/b42a99f0ef7796dd673d70d6bb6fd6c3.mp4",
+      "resolution": "720p"
+    }
+  },
+  "created_at": "2026-11-12 17:20:35.622863Z",
+  "like_count": 296
+}

@@ -1,0 +1,54 @@
+STRICT CHARACTER PRESERVATION — MOTION TRANSFER ONLY
+
+Use the reference photo as the absolute and exclusive source of the character’s appearance. Use the source video exclusively as the source of motion.
+
+1. PHOTO = COMPLETE APPEARANCE LOCK
+
+Reproduce the exact woman from the reference photo.
+
+Preserve her identity with maximum accuracy in every frame:
+
+* Exact face, facial structure, eyes, eyebrows, nose, lips and all individual facial features.
+* Exact skin tone, complexion, makeup and natural skin texture.
+* Exact blonde hair color, haircut, length, hairstyle, volume and hairline.
+* Exact body shape, proportions and anatomy.
+* Exact clothing, including the black lace corset, leopard-print cups, matching leopard-print skirt, straps, lace patterns, fabric textures and colors.
+* All visible accessories and other appearance details from the reference photo.
+
+The woman must look exactly like the woman in the photo throughout the entire video. Do not redesign, reinterpret, beautify, replace or modify her appearance.
+
+2. VIDEO = MOVEMENT ONLY
+
+Extract and reproduce ONLY the motion from the source video.
+
+Transfer:
+
+* Body movement and posture.
+* Head movements and turns.
+* Arm, hand and shoulder movements.
+* Movement timing, speed, rhythm and transitions.
+* Gaze direction and facial expressions only as required to reproduce the movement.
+
+Follow the original movement sequence as closely as possible.
+
+Do not copy the appearance of the person in the video.
+
+3. ABSOLUTE SOURCE SEPARATION
+
+The reference photo determines WHAT THE WOMAN LOOKS LIKE.
+
+The source video determines ONLY HOW THE WOMAN MOVES.
+
+The source video must have ZERO influence on the character’s identity, face, hairstyle, hair color, makeup, body shape, clothing, accessories or visual appearance.
+
+Never combine the identities of the two women. Never substitute the original woman with the person shown in the video.
+
+4. FRAME-BY-FRAME CONSISTENCY
+
+Maintain the same recognizable face, hairstyle, clothing and body proportions from the first frame to the last.
+
+No identity drift, no facial morphing, no clothing changes, no hairstyle changes, no flickering, no body deformation.
+
+Photorealistic result with natural human motion and realistic fabric and hair physics.
+
+FINAL NON-NEGOTIABLE INSTRUCTION: 100% APPEARANCE FROM THE PHOTO. 100% MOVEMENT FROM THE VIDEO. NOTHING ELSE FROM THE VIDEO.

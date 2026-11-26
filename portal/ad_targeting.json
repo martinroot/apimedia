@@ -1,0 +1,160 @@
+{
+  "defaults": {
+    "onboarding_set_id": "default",
+    "boost_section_id": ""
+  },
+  "adsets": {
+    "120249250314190760": {
+      "adset_name": "TalkingHead",
+      "campaign": "Web2App. iOS. Motionfy. 1st tier. 31.07.2026 - Copy - Copy - Copy (120249250314020760)facebook_web",
+      "partner": "facebook_web",
+      "onboarding_set_id": "hairstyle",
+      "boost_section_id": "hairstyle",
+      "updated_at": 1791358124
+    },
+    "120248761199630760": {
+      "adset_name": "iOS. Motionfy. 03.08.2026",
+      "campaign": "0708_USco (120248761199560760)facebook",
+      "partner": "",
+      "onboarding_set_id": "default",
+      "boost_section_id": "cartoon",
+      "updated_at": 1788961278
+    },
+    "120249414641480760": {
+      "adset_name": "TalkingHead",
+      "campaign": "SCALING. Web2App. iOS. Motionfy. Top Creos. 10.09.2026 (120249414619680760)facebook_web",
+      "partner": "",
+      "onboarding_set_id": "hairstyle",
+      "boost_section_id": "hairstyle",
+      "updated_at": 1791358133
+    },
+    "120249314245150760": {
+      "adset_name": "Hair-LATAM-PT",
+      "campaign": "TEST. Web2App. iOS. Motionfy. 1st tier. 31.08.2026 (120249250314020760)facebook_web",
+      "partner": "",
+      "onboarding_set_id": "hairstyle",
+      "boost_section_id": "hairstyle",
+      "updated_at": 1790165707
+    },
+    "120249265540950760": {
+      "adset_name": "Hair12",
+      "campaign": "TEST. Web2App. iOS. Motionfy. 1st tier. 31.08.2026 (120249250314020760)facebook_web",
+      "partner": "",
+      "onboarding_set_id": "hairstyle",
+      "boost_section_id": "hairstyle",
+      "updated_at": 1790165751
+    },
+    "120249414648300760": {
+      "adset_name": "Hair12",
+      "campaign": "SCALING. Web2App. iOS. Motionfy. Top Creos. 10.09.2026 (120249414619680760)facebook_web",
+      "partner": "",
+      "onboarding_set_id": "hairstyle",
+      "boost_section_id": "hairstyle",
+      "updated_at": 1790165753
+    },
+    "120254025578460528": {
+      "adset_name": "2109_ann creo_HB WW",
+      "campaign": "Web2App. iOS. Motionfy. Top Creo 1509 (120253920707070528)facebook_web",
+      "partner": "",
+      "onboarding_set_id": "birthday",
+      "boost_section_id": "happy_birthday",
+      "updated_at": 1790185195
+    },
+    "120249661136640760": {
+      "adset_name": "03. Birthday PT10. BR. 22.09.2026",
+      "campaign": "TEST. Web2App. iOS. Motionfy. 1st tier. 31.08.2026 (120249250314020760)facebook_web",
+      "partner": "",
+      "onboarding_set_id": "birthday",
+      "boost_section_id": "happy_birthday",
+      "updated_at": 1790186190
+    },
+    "120249663226780760": {
+      "adset_name": "04. HappyBirthday_EN_2026-09-22",
+      "campaign": "TEST. Web2App. iOS. Motionfy. 1st tier. 31.08.2026 (120249250314020760)facebook_web",
+      "partner": "",
+      "onboarding_set_id": "",
+      "boost_section_id": "happy_birthday",
+      "updated_at": 1790186201
+    },
+    "120254117548140528": {
+      "adset_name": "2709_ann creo_HB WWen - Copy",
+      "campaign": "Web2App. iOS. Motionfy. Top Creo 1509 (120253920707070528)facebook_web",
+      "partner": "",
+      "onboarding_set_id": "birthday",
+      "boost_section_id": "happy_birthday",
+      "updated_at": 1790602473
+    },
+    "120254244209580528": {
+      "adset_name": "0510_ann creo_HB _US",
+      "campaign": "Web2App. iOS. Motionfy. Top Creo 1509 (120253920707070528)facebook_web",
+      "partner": "",
+      "onboarding_set_id": "most_heartfelt_wish",
+      "boost_section_id": "happy_birthday",
+      "updated_at": 1791367618
+    },
+    "120254245157770528": {
+      "adset_name": "0510_ann creo_CARTOON _US_1",
+      "campaign": "Web2App. iOS. Motionfy. Top Creo 1509 (120253920707070528)facebook_web",
+      "partner": "",
+      "onboarding_set_id": "cartoon",
+      "boost_section_id": "cartoon",
+      "updated_at": 1791367646
+    },
+    "120254249375340528": {
+      "adset_name": "0510_ann creo_HALLOWEEN _US_1",
+      "campaign": "Web2App. iOS. Motionfy. Top Creo 1509 (120253920707070528)facebook_web",
+      "partner": "",
+      "onboarding_set_id": "cartoon",
+      "boost_section_id": "halloween_costumes",
+      "updated_at": 1791394075
+    },
+    "120249866728340760": {
+      "adset_name": "2109_ann creo_HB WW",
+      "campaign": "SCALING Web2App 06.10.2026 (120249866723510760)facebook_web",
+      "partner": "",
+      "onboarding_set_id": "most_heartfelt_wish",
+      "boost_section_id": "happy_birthday",
+      "updated_at": 1791394079
+    },
+    "120254245112050528": {
+      "adset_name": "0510_ann creo_HB _WWenV_1",
+      "campaign": "Web2App. iOS. Motionfy. Top Creo 1509 (120253920707070528)facebook_web",
+      "partner": "",
+      "onboarding_set_id": "most_heartfelt_wish",
+      "boost_section_id": "happy_birthday",
+      "updated_at": 1791394082
+    },
+    "120249866725810760": {
+      "adset_name": "0510_ann creo_HALLOWEEN _US_fam",
+      "campaign": "SCALING Web2App 06.10.2026 (120249866723510760)facebook_web",
+      "partner": "",
+      "onboarding_set_id": "",
+      "boost_section_id": "halloween_costumes",
+      "updated_at": 1791394090
+    },
+    "120254249375350528": {
+      "adset_name": "0510_ann+creo_HALLOWEEN+_US_fam",
+      "campaign": "Web2App.+iOS.+Motionfy.+Top+Creo+1509 (120253920707070528)facebook_web",
+      "partner": "",
+      "onboarding_set_id": "",
+      "boost_section_id": "halloween_costumes",
+      "updated_at": 1791394094
+    },
+    "120249866726920760": {
+      "adset_name": "0510_ann creo_CARTOON _US_1",
+      "campaign": "SCALING Web2App 06.10.2026 (120249866723510760)facebook_web",
+      "partner": "",
+      "onboarding_set_id": "cartoon",
+      "boost_section_id": "cartoon",
+      "updated_at": 1791394109
+    },
+    "120249844428820760": {
+      "adset_name": "Flexible Winners 05.10.2026",
+      "campaign": "FLEXIBLE Web2App 03.10.2026 (120249824758580760)facebook_web",
+      "partner": "",
+      "onboarding_set_id": "hairstyle",
+      "boost_section_id": "cartoon",
+      "updated_at": 1791394125
+    }
+  }
+}

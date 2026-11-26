@@ -1,0 +1,33 @@
+{
+  "id": 1073,
+  "title": "Заезд по трассе-петле",
+  "model": "bytedance/seedance-2-5",
+  "model_name": "bytedance/seedance-2-5",
+  "media_type": "video",
+  "topics": [
+    "animals",
+    "fantasy"
+  ],
+  "video_url": "https://apimedia.live/media/results/a7cd1c751b546dd4032b97f712074108/0.mp4",
+  "download_video": "https://apimedia.live/media/results/a7cd1c751b546dd4032b97f712074108/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/a7cd1c751b546dd4032b97f712074108/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1073.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/a7cd1c751b546dd4032b97f712074108/0_thumb.webp",
+  "script": "TRACK POSITION AND GEOMETRY: A gigantic C-shaped stunt track is positioned entirely on the RIGHT SIDE of the frame. The track must clearly look like a huge open letter C from the side. The curved structure occupies the right side of the composition, while the LEFT SIDE is mostly empty open space reserved for the airborne stunt and landing. The lower end of the C begins near ground level on the right side. The track curves upward into a massive vertical arc and bends LEFTWARD at the top. The upper launch edge points toward the LEFT SIDE of the frame.\n\nThe pet from @image1 starts at the LOWER RIGHT section of the track. It runs extremely fast along the inner surface of the C-shaped track: LOWER RIGHT → UPWARD → VERTICAL SECTION → UPPER RIGHT. At the top, the pet pushes off and launches OFF THE TRACK TOWARD THE LEFT.\n\nAt the exact moment of takeoff, powerful jets of dense white vapor blast out from the pet's paws, like the cold gas thrusters on the flying Tesla Roadster: tight, high-pressure, straight focused jets with a sharp hiss, expanding into thick billowing clouds behind them. The jets keep firing from the paws throughout the flight.\n\nImmediately after leaving the ramp, the pet performs EXACTLY ONE complete 360-degree BACKFLIP in mid-air. The rotation is end-over-end around the horizontal axis: 0° → 90° → upside down at 180° → 270° → exactly 360°. During the backflip, the vapor jets from the paws rotate together with the pet, drawing a dramatic spiral trail of white-blue smoke with realistic turbulence and volume, while the pet stays clearly visible. The fur ripples from the airflow. The pet continues traveling LEFTWARD through the air while completing the backflip.\n\nAfter exactly one rotation, the pet stops rotating, becomes upright with paws facing down and descends naturally under gravity. The paw jets fire downward to soften the descent, kicking up a cloud of smoke and dust around the landing spot. The pet lands cleanly on its paws on the FLAT GROUND TO THE LEFT OF THE C-SHAPED TRACK, the jets fade out, and the pet calmly looks around. The pet keeps the exact appearance, species, breed, fur color, markings and proportions from @image1 throughout the entire shot.\n\nCAMERA: Wide side-profile view. The gigantic C-shaped track always remains on the RIGHT SIDE of the composition. The left side remains open so the viewer can clearly see the entire launch, 360° backflip trajectory and landing. The camera follows the pet slightly upward and leftward during the jump, then downward toward the landing.\n\nDo NOT mirror the composition. Do NOT place the ramp on the left. Do NOT launch the pet toward the right. Do NOT make the pet return onto the ramp.\n\nOne continuous shot. Photorealistic live-action nighttime engineering test. Pitch-black background, industrial steel structure, grey track, illuminated red/pink track edges, dramatic test lighting, realistic fur detail and realistic smoke.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1073.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1073.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1073-img-0.webp",
+    "https://cdn.neuralbox.io/seedance/1512/87da88c1475845a1a52e3aec5ba5f0a1.jpg"
+  ],
+  "params": {
+    "input": {
+      "duration": "10",
+      "resolution": "720p"
+    },
+    "aspect_ratio": "9:16",
+    "generate_audio": true
+  },
+  "created_at": "2026-10-18 09:06:55.988535Z",
+  "like_count": 181
+}

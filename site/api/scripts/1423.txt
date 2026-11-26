@@ -1,0 +1,58 @@
+TASK: COMPLETE CAT REPLACEMENT — VIDEO-TO-VIDEO
+
+Replace BOTH original cats in the uploaded 11-second video with the cats from the reference images.
+
+* @image1: Replace the orange cat on the LEFT.
+* @image2: Replace the gray-and-white cat on the RIGHT.
+
+Transfer the COMPLETE appearance of each reference cat: exact fur color, patterns, markings, fur length, texture, eye color, eye shape, nose, muzzle, whiskers, ears, head shape, body proportions, paws and tail.
+
+SECOND-BY-SECOND TIMELINE:
+
+00:00–00:01
+Two cats stand upright on their hind legs on a nighttime city sidewalk. The left cat (@image1) faces the camera with its mouth open. The right cat (@image2) dances energetically, raising its front paws and bouncing.
+
+00:01–00:02
+Both cats continue dancing upright. The right cat swings its paws outward and shifts its weight. The left cat makes smaller rhythmic movements while looking toward the camera.
+
+00:02–00:03
+The left cat suddenly jumps closer to the camera, extending its front paws. The right cat continues bouncing in the background. Preserve the exact jump trajectory and camera perspective.
+
+00:03–00:04
+Both cats return to the center of the frame. The left cat stands upright with its mouth open, while the right cat raises one paw and moves sideways.
+
+00:04–00:05
+The camera moves closer to the right cat (@image2), which dances in the foreground, lifting its front paws and balancing on its hind legs. The left cat remains partially visible behind it.
+
+00:05–00:06
+The camera shifts toward the left cat (@image1). Both cats continue their energetic upright dance. The left cat begins moving closer to the lens.
+
+00:06–00:07
+Close-up of the left cat jumping toward the camera with both front paws raised. Its face becomes large in the frame. The right cat remains dancing behind it.
+
+00:07–00:08
+The camera pulls back to reveal both cats near the streetlight pole and trash bin. The left cat stands farther back, while the right cat dances closer to the camera.
+
+00:08–00:09
+The right cat (@image2) approaches the camera with quick bouncing movements, raising its paws. The left cat (@image1) continues dancing in the background.
+
+00:09–00:10
+The right cat performs energetic upright movements in the foreground, spreading its paws. The left cat remains farther away, standing on its hind legs.
+
+00:10–00:11
+The left cat moves toward the camera while dancing, eventually jumping very close to the lens. Its face fills the final frame, creating the original close-up ending.
+
+STRICT IDENTITY PRESERVATION:
+
+1. Replace both cats completely, not just their faces.
+2. Left cat must match @image1 exactly.
+3. Right cat must match @image2 exactly.
+4. Preserve all original dance movements, paw gestures, jumps, facial expressions and timing frame by frame.
+5. Maintain the exact fur patterns, colors, eye colors, facial features, tail shapes and body proportions from each reference photo.
+6. Preserve natural feline anatomy even during upright dancing.
+7. Maintain consistent identities during fast movement, close-ups and partial occlusion.
+8. Do not mix fur patterns or facial features between the two cats.
+9. Preserve the original nighttime city street, sidewalk, trash bin, streetlight pole, buildings, traffic, lighting and handheld camera movement.
+10. No extra animals, no clothing, no morphing, no flickering, no identity switching or anatomical distortions.
+
+FINAL RESULT: An 11-second photorealistic video with two dancing cats matching @image1 and @image2 exactly. Preserve the original choreography, funny movements, jumps, camera motion, nighttime atmosphere and final close-up. Maximum identity accuracy and temporal consistency.

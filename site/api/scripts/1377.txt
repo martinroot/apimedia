@@ -1,0 +1,24 @@
+Replace both animals in the reference video with the pets from the uploaded photos.
+
+@Image1 — Replace the brown dachshund on the LEFT with the pet from @Image1.
+
+@Image2 — Replace the fluffy white cat on the RIGHT with the pet from @Image2.
+
+Identity preservation:
+Transfer the exact appearance of each pet from its reference photo, including breed, body proportions, fur color, fur length, markings, facial features, eyes, ears, paws and tail. Preserve their unique identities consistently throughout the entire video.
+
+Motion and timing (0–15 seconds):
+
+* 0–3s: Both pets stand upright on their hind legs, facing the camera. They begin dancing, lifting and waving their front paws.
+* 3–6s: The pet on the left raises one paw high while the pet on the right follows with similar playful movements.
+* 6–10s: Both continue their synchronized dance, alternating front paw movements and gently swaying their bodies.
+* 10–15s: Both pets keep dancing upright, moving their paws rhythmically while maintaining their original positions.
+
+Strict video preservation:
+Keep the exact original choreography, timing, camera angle, framing, lighting, background and movements. Preserve the original vertical 9:16 format.
+
+Adapt the movements naturally to each replacement pet’s anatomy without changing the choreography.
+
+No morphing, no identity swapping, no extra limbs, no distorted paws, no flickering, no changes to the background.
+
+Only replace the two animals. Everything else must remain identical to the original video.

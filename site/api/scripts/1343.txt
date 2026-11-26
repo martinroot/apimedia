@@ -1,0 +1,118 @@
+TASK: COMPLETE CHARACTER REPLACEMENT — GENJUTSU VIDEO-TO-VIDEO
+
+Replace BOTH original actors in the uploaded 24.33-second reference video with the individuals from @image1 and @image2.
+
+@image1 = FEMALE CHARACTER (original woman wearing red).
+
+@image2 = MALE CHARACTER (original man wearing dark clothing).
+
+ABSOLUTE IDENTITY PRESERVATION
+
+Transfer the COMPLETE physical appearance of each person from their respective reference image:
+
+* Exact facial structure, facial proportions and distinctive features.
+* Exact eye color, eye shape, eyebrows and eyelashes.
+* Exact skin tone, complexion and skin texture.
+* Exact hairstyle, hair color, length, hairline and hair texture.
+* Exact beard, mustache, stubble and visible body hair.
+* Exact body shape, height proportions and physique.
+* Exact clothing, including colors, materials, textures, fit, neckline, sleeves and accessories.
+
+Do NOT preserve the original actors’ faces, hairstyles, hair colors or outfits.
+
+SECOND-BY-SECOND TIMELINE
+
+00:00–00:01
+The woman (@image1) runs toward the camera through a dark, empty city street. She is breathing heavily, with an intense expression. Cut to a close-up of the man (@image2), standing in the same nighttime environment, looking forward with a surprised expression.
+
+00:01–00:02
+Close-up of the man (@image2). His face is illuminated by warm streetlights. He looks ahead with his mouth slightly open. Preserve the exact facial expression, head orientation and camera framing.
+
+00:02–00:03
+Cut to the woman (@image1) running toward the camera. Her hair moves naturally with her running motion. Preserve her expression, mouth movements, arm gestures and exact running speed.
+
+00:03–00:04
+The woman continues running. Cut back to the man, who begins moving forward. His shoulders and arms start moving as he prepares to run.
+
+00:04–00:05
+Medium shot of the man running toward the camera. His jacket moves with his body. He looks ahead and begins extending his arms slightly outward.
+
+00:05–00:06
+The man continues running forward, spreading his arms as if preparing to meet the woman. Preserve his stride, body position, gestures and facial expression.
+
+00:06–00:07
+Quick close-up of the woman running with her mouth open, followed by a shot of the man extending one arm forward. Maintain the exact original editing rhythm.
+
+00:07–00:08
+The man continues moving forward with one arm raised. Cut to the woman running from a side angle, turning her head slightly. Her hair flows backward naturally.
+
+00:08–00:09
+Extreme close-up of an arm with illuminated digital markings. Preserve the original arm movement, camera angle, lighting and visible markings. Replace the skin appearance with the appropriate reference identity.
+
+00:09–00:10
+Continue the extreme close-up of the arm and glowing numerical markings. Maintain the original focus, perspective and movement.
+
+00:10–00:11
+Wide shot of the empty nighttime street. The man (@image2) approaches from the left, while the woman (@image1) approaches from the right. Both run directly toward each other.
+
+00:11–00:12
+The characters meet near the center of the street. The man reaches toward the woman, catches her and begins lowering his body. Preserve their exact physical contact, positions and momentum.
+
+00:12–00:13
+The man drops to his knees while holding the woman. Her body tilts backward, and her legs extend along the pavement. Preserve the precise choreography and body mechanics.
+
+00:13–00:14
+The man continues supporting the woman as she lies back on the pavement. His arms hold her upper body while he kneels beside her. Preserve the exact pose and interaction.
+
+00:14–00:15
+Close-up of the woman lying on the asphalt. Her head is tilted sideways, her hair spread across the ground. Her eyes are partially open. Preserve her expression, breathing and head position.
+
+00:15–00:16
+Overhead shot of the man leaning over the woman. He supports her head and shoulders, looking down at her with concern. Maintain accurate facial identities in this unusual camera angle.
+
+00:16–00:17
+The man continues holding the woman. He looks at her face, then moves one arm upward. Preserve his exact hand movements and emotional expression.
+
+00:17–00:18
+Close-up of the man’s arm and hand, including the visible digital markings on his skin. Maintain the original lighting, camera movement and details.
+
+00:18–00:19
+Continue the close-up of the arm. Preserve the exact placement and appearance of the numerical markings, adjusting only the skin tone and physical characteristics to match @image2.
+
+00:19–00:20
+Medium shot of the man kneeling over the woman. He supports her upper body and begins adjusting her position. His expression is distressed and emotional.
+
+00:20–00:21
+The man gently lifts and supports the woman’s head and shoulders. Her hair falls naturally as her body moves. Preserve the original physical interaction and hand placement.
+
+00:21–00:22
+The man leans closer toward the woman, looking down into her face. She remains supported in his arms. Maintain their exact positions and facial expressions.
+
+00:22–00:23
+The man bends further forward toward the woman’s face. His head lowers, and their faces move close together. Preserve the original intimate gesture and camera framing.
+
+00:23–00:24.33
+The man continues leaning over the woman as the scene transitions into darkness. Preserve the final movement, original timing and fade to black.
+
+CRITICAL REPLACEMENT RULES
+
+1. Replace the entire appearance of BOTH actors, not just their faces.
+2. @image1 must remain the same woman throughout every shot.
+3. @image2 must remain the same man throughout every shot.
+4. All clothing must match the reference photos exactly. Do not retain the original red dress or dark jacket unless they appear in the reference images.
+5. Maintain identical hairstyles, hair colors, facial features, skin tones and eye colors throughout the entire video.
+6. Preserve the original running choreography, arm movements, falls, embraces and physical interactions.
+7. Preserve all original camera angles, shot transitions, close-ups, wide shots and editing.
+8. Maintain the nighttime street environment, warm cinematic lighting, buildings, asphalt and shadows.
+9. Ensure realistic hair physics, fabric movement, skin texture and anatomical proportions.
+10. No identity swapping, facial morphing, flickering, distorted hands, extra limbs or changing outfits.
+11. Preserve the original emotional expressions and natural lip movements.
+12. Do not add new scenes, gestures, people or camera movements.
+
+FINAL RESULT
+
+Create a photorealistic cinematic video identical to the original 24.33-second reference in choreography, editing, camera movement, lighting and emotional atmosphere.
+
+The ONLY major visual changes must be the complete replacement of the female character with @image1 and the male character with @image2, including their exact faces, hair, bodies, skin tones, facial hair and clothing.
+
+Maximum identity fidelity, temporal consistency and realistic physical interactions.

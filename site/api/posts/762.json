@@ -1,0 +1,38 @@
+{
+  "id": 762,
+  "title": "**Prompt (English)** Vertical 9:16 video, 5 seconds, one continuous shot, no cuts…",
+  "model": "bytedance/seedance-2-5",
+  "model_name": "bytedance/seedance-2-5",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "animals",
+    "portrait"
+  ],
+  "video_url": "https://apimedia.live/media/results/597c127374d4cbadca8da9144e42d396/0.mp4",
+  "download_video": "https://apimedia.live/media/results/597c127374d4cbadca8da9144e42d396/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/597c127374d4cbadca8da9144e42d396/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/762.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/597c127374d4cbadca8da9144e42d396/0_thumb.webp",
+  "script": "**Prompt (English)**\n\nVertical 9:16 video, 5 seconds, one continuous shot, no cuts, photorealistic, shot-on-phone look.\n\n@video1 is the base scene. Take the person, face, hairstyle, clothing, pose, interior, lighting and camera angle from @video1 and keep them unchanged.\n\n@image1 is the animal. Preserve the species, color, fur and feather pattern, body proportions and face from @image1 exactly.\n\nTask: seamlessly place the animal from @image1 into the scene from @video1. One [ANIMAL] from @image1 rests on the person's lap and arms while the person from @video1 slowly and calmly strokes its back and head. Two more identical animals from @image1 stand on the floor in the foreground, close to the camera, large in frame, partly cropped by the edges.\n\nMotion: the animal from @image1 breathes, shifts slightly, turns its head and blinks, its fur reacts to the touch of the hand. The two animals on the floor slowly turn their heads and step in place. The person from @video1 moves naturally: blinks, tilts the head slightly, looks into the camera.\n\nCamera: keep the framing of @video1, static shot with subtle handheld breathing, very slow dolly-in toward the end.\n\nLight and physics: the lighting, color temperature and grain of the animal from @image1 match @video1 exactly. Soft contact shadows under its body and where the hands touch it, the animal overlaps the clothing, fingers rest on top of the fur and press it down slightly.\n\nAudio: quiet indoor ambience from @video1, no music, no speech.\n\nNegative: no cuts, no flicker, no face or hand distortion of the person from @video1, no change of species or color from @image1, no glow or halo around the animal, no floating body, no extra people or objects, no text or logos in frame, no cartoon style.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/762.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/762.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/762-img-0.webp",
+    "https://cdn.neuralbox.io/seedance/1512/f823e54192a01868a928a3b3025ff8d9.jpg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/762-0.webp",
+    "https://cdn.neuralbox.io/videos/1512/8199a6f16447b717148e34d6ffe9f2cc.mov"
+  ],
+  "params": {
+    "input": {
+      "duration": "-1",
+      "resolution": "720p",
+      "reference_video_urls": [
+        "https://cdn.neuralbox.io/videos/1512/8199a6f16447b717148e34d6ffe9f2cc.mov"
+      ]
+    },
+    "aspect_ratio": "9:16"
+  },
+  "created_at": "2026-09-15 14:33:07.576357Z",
+  "like_count": 201
+}

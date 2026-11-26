@@ -1,0 +1,34 @@
+{
+  "id": 977,
+  "title": "Танец «Дьявол носит Праду» (Prada) — в чёрном",
+  "model": "higgsfield-genjutsu",
+  "model_name": "higgsfield-genjutsu",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "fashion",
+    "portrait"
+  ],
+  "video_url": "https://apimedia.live/media/results/33d85ff9-c3bb-4405-90e5-7dc0f8bb4d1c/0.mp4",
+  "download_video": "https://apimedia.live/media/results/33d85ff9-c3bb-4405-90e5-7dc0f8bb4d1c/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/33d85ff9-c3bb-4405-90e5-7dc0f8bb4d1c/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/977.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/33d85ff9-c3bb-4405-90e5-7dc0f8bb4d1c/0_thumb.webp",
+  "script": "Replace the girl in this video with the person from the reference photo. Her face must look exactly like in the photo: same facial features, face shape, nose, lips, eyebrows, skin tone and eye color, so she is clearly recognizable.\n\nChange her hair color to match the reference photo exactly, keeping the same long length, volume and the way the hair moves, flips and falls over her face in every shot.\n\nKeep everything else from the original video: her black long-sleeve top, hand gestures, rings, head movements, hair flips, playful facial expressions, open-mouth smiles and lip movements.\n\nKeep both locations unchanged: the indoor room with curtains at the start and the night outdoor scene with bushes lit by the camera flash. Keep the original lighting, flash glare, colors, motion blur, selfie camera angle and editing.\n\nThe new face and hair must match the lighting of each scene, stay consistent from frame to frame and move naturally with the head, with no flickering, warping or visible seams around the face and hairline.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/977.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/977.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/977-img-0.webp",
+    "https://cdn.neuralbox.io/images/1512/7b99d57187073ec7c9036a725610cba0.jpg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/977-0.webp",
+    "https://cdn.neuralbox.io/videos/1512/14ddbc3dc711941359c29637a47cf702.mp4"
+  ],
+  "params": {
+    "input": {
+      "video_url": "https://cdn.neuralbox.io/videos/1512/14ddbc3dc711941359c29637a47cf702.mp4",
+      "resolution": "720p"
+    }
+  },
+  "created_at": "2026-10-09 14:08:20.233114Z",
+  "like_count": 243
+}

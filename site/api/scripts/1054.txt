@@ -1,0 +1,17 @@
+Replace only the heads of the two men in @video1 with the heads of the people from the references: the man in the dark suit with the red tie gets the head of the person from @image1, the man in the grey suit gets the head of the person from @image2. Everything below the head stays exactly as in @video1.
+
+From each reference take only the head: face, facial features, face shape and proportions, eyes and eye color, eyebrows, nose, lips, ears, skin tone, hairstyle, hair color and facial hair exactly as in the reference photo, so each person is clearly recognizable. Do not take clothing, body, hands, objects or background from the reference photos. Blend the neck smoothly into the original collar so the head and body look like one person.
+
+Do not change anything except the heads. Keep exactly as in @video1: the suits, shirts, ties, body build, hands, every gesture and finger position, and every object in the hands and on the table.
+
+0-2.5 sec: medium shot of the man in the dark suit with the red tie with the head of @image1. He sits at the table by the large windows, talks and holds up a small glass vial with a black cap between his fingers, showing it to the other man. The vial, his hand, fingers and gesture stay exactly as in @video1. Keep his lip movements, head turns and facial expressions exactly as in @video1.
+
+2.5-4 sec: close-up of the man in the grey suit with the head of @image2. He listens, looks at the speaker and slightly smiles.
+
+4-8 sec: back to the man in the dark suit with the red tie with the head of @image1. He keeps talking, points his finger up, then reaches his hand forward toward the camera. All hand gestures stay exactly as in @video1.
+
+8-9 sec: close-up of the man in the grey suit with the head of @image2. He looks up and to the side with a smile.
+
+9 sec to the end: the man in the dark suit with the red tie with the head of @image1 talks emotionally and gestures with both hands, clenching his fist, exactly as in @video1.
+
+Do not change the background people at other tables, the restaurant, the large windows with the city view, the table, glasses and white flowers. Keep the lighting, colors, camera angles, framing, cuts and timing exactly as in @video1. Each head must match the daylight from the windows, stay consistent from frame to frame

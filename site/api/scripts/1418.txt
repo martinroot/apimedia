@@ -1,0 +1,11 @@
+FACE SWAP ONLY. Replace only the face of the girl in @video1 with the face from @image1. The face is the ONLY thing that changes. Every other pixel of the video stays identical to @video1.
+
+Take from @image1 only the facial identity: face shape, eyes, nose, lips, eyebrows and skin tone of the face. Adapt it naturally to the original head angles, expressions, lighting and camera movement in @video1.
+
+DO NOT change anything else. Keep 100% identical to @video1, frame by frame: the long brown hair in high pigtails with face-framing strands, same color, length, volume and movement. The black thin-framed glasses, same shape, size and position on the face. The Halloween zombie makeup with red blood smears and scratches on the face, neck, chest, arms and legs, same shape, color and placement of every smear. The red eye makeup. The black strapless mini dress with the big white bow and white ruffled petticoat. Black knee-high socks. The bloody papers in her hand. Tattoos on the arm. Body shape, skin tone of the body, pose, gait and walking motion.
+
+The blood smears, scratches and red eye makeup must be transferred onto the new face exactly in the same places as in @video1. The glasses stay on the new face in exactly the same position. Do not clean, soften, remove or redesign the makeup.
+
+Do not restyle, recolor or retouch the hair, outfit, makeup, body or props. Do not add new elements. Do not change the underground parking background, lighting, colors, camera framing, timing or motion.
+
+Realistic skin texture, seamless blending at the hairline, jaw and neck, no flickering, no face distortion between frames.

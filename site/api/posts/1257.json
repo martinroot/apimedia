@@ -1,0 +1,33 @@
+{
+  "id": 1257,
+  "title": "Cinematic night scene in the mountains.",
+  "model": "bytedance/seedance-2-5",
+  "model_name": "bytedance/seedance-2-5",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "holiday"
+  ],
+  "video_url": "https://apimedia.live/media/results/d0c8b28045eb9d20b86b4a682d5a6569/0.mp4",
+  "download_video": "https://apimedia.live/media/results/d0c8b28045eb9d20b86b4a682d5a6569/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/d0c8b28045eb9d20b86b4a682d5a6569/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1257.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/d0c8b28045eb9d20b86b4a682d5a6569/0_thumb.webp",
+  "script": "Cinematic night scene in the mountains. A dark starry sky, a sharp mountain peak on the horizon, thick fog rolling over an empty asphalt road. Two bright round headlights appear out of the fog and slowly come closer. A black Mercedes G-Class drives out of the mist toward the camera and stops sideways in front of it, wet asphalt glistening in the light.\n\nThe rear door opens and the woman from @image1 steps out of the car. She keeps the face, hair and appearance from @image1 exactly. She wears a black fur coat over a short white dress and tall black leather boots, and holds an ornate golden bow with a golden arrow. She walks toward the camera with confidence, stops, raises the bow and draws the string, aiming straight into the lens. Smooth push-in to a close-up: the golden bow is in the foreground, slightly out of focus, her face is sharp behind it. She winks playfully, the arrowhead begins to glow and gives off golden sparks.\n\nShe releases the arrow. The camera follows the glowing arrow as it flies up into the sky over the mountain peak, leaving a long trail of golden sparks. High above the peak the arrow bursts into a huge golden firework that fills the whole sky. Among the falling sparks, a glowing golden handwritten inscription Happy Birthday to Me slowly appears, written as if drawn with light, above the dark mountain.\n\nStyle: premium luxury commercial, cinematic lighting, cold blue night tones with warm golden accents, soft volumetric fog, shallow depth of field, smooth camera movement, photorealistic, high detail.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1257.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1257.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1257-img-0.webp",
+    "https://cdn.neuralbox.io/seedance/1512/00b7eba63cee6d254ce3d2b02f23c3f7.jpg"
+  ],
+  "params": {
+    "input": {
+      "duration": "10",
+      "resolution": "720p"
+    },
+    "aspect_ratio": "9:16",
+    "generate_audio": true
+  },
+  "created_at": "2026-11-06 12:53:30.189514Z",
+  "like_count": 167
+}

@@ -1,0 +1,1507 @@
+<!doctype html>
+<html lang="en" data-bs-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ApiMedia — AI Media APIs</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
+<style>
+  :root{ --mf-accent:#ff6b36; --mf-accent2:#ffb347; --mf-header-height:64px; --mf-sidebar-width:258px; }
+  body{ color:var(--bs-fg-body,#f5f5f7); background:radial-gradient(900px 500px at 18% -10%,rgba(255,107,54,.1),transparent 62%),#08090d; }
+  .navbar{ height:var(--mf-header-height); min-height:var(--mf-header-height); backdrop-filter:blur(12px); background:rgba(10,10,14,.94); border-bottom:1px solid rgba(255,255,255,.08); }
+  .navbar-brand.apimedia-brand{ display:flex; align-items:center; gap:.55rem; padding-block:0; color:#f6f6f8; font-size:1.12rem; font-weight:750; letter-spacing:-.035em; text-decoration:none; }
+  .flame-mark{ width:1.8rem; height:1.8rem; filter:drop-shadow(0 0 10px rgba(255,113,47,.28)); }
+  .brand-accent{ color:#ffad63; }
+  .gradient-text{ background: linear-gradient(90deg, var(--mf-accent), var(--mf-accent2));
+                  -webkit-background-clip: text; background-clip: text; color: transparent; }
+
+  /* Full-height catalog navigation */
+  .app-shell{ min-height:100vh; padding-top:var(--mf-header-height); }
+  .app-main{ min-width:0; margin-inline-start:var(--mf-sidebar-width); padding:0 clamp(1rem,2.2vw,2.25rem) 2rem; }
+  .site-footer{ margin-inline-start:var(--mf-sidebar-width); }
+  .catalog-drawer{ display:block; position:fixed; inset-block-start:var(--mf-header-height); inset-inline-start:0; width:var(--mf-sidebar-width); height:calc(100vh - var(--mf-header-height)); max-width:none; max-height:none; margin:0; padding:0; overflow:hidden; border:0; border-inline-end:1px solid rgba(255,255,255,.08); background:#0c0d12; color:#f4f4f7; z-index:1025; }
+  .catalog-drawer::backdrop{ background:rgba(0,0,0,.62); }
+  .catalog-drawer .drawer-header{ display:none; }
+  .catalog-drawer .drawer-body{ height:100%; overflow-y:auto; padding:.7rem .65rem 1rem; }
+  .catalog-side{ min-height:100%; }
+  .sidebar-kicker{ margin:0 0 .35rem .45rem; color:#9296a2; font-size:.61rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; }
+  .sidebar-section + .sidebar-section{ margin-top:.85rem; padding-top:.65rem; border-top:1px solid rgba(255,255,255,.08); }
+  .sidebar-icon{ width:1.05rem; height:1.05rem; flex:0 0 1.05rem; fill:none; stroke:currentColor; stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round; }
+  .tool-link{ display:flex; align-items:center; gap:.55rem; width:100%; min-height:36px; padding:.35rem .55rem; border-radius:.58rem; color:#e8e8ed; text-decoration:none; font-size:.8rem; font-weight:550; }
+  .tool-link .sidebar-icon{ color:#ffb17b; }
+
+  .tool-link:hover{ background:rgba(255,255,255,.06); color:#fff; }
+  .tool-link:hover .sidebar-icon{ color:#ffc15c; }
+  .tool-link.active{ background:rgba(255,107,54,.14); color:#fff; box-shadow:inset 2px 0 0 var(--mf-accent); }
+  .tool-link:focus-visible{ outline:2px solid var(--mf-accent); outline-offset:2px; }
+  .side-feature{ display:flex; align-items:center; gap:.75rem; width:100%; min-height:44px; margin:.2rem 0; padding:.55rem .65rem; border:0; border-radius:.65rem; background:transparent; color:#e8e8ed; text-align:start; font-weight:550; }
+  .side-feature:hover{ background:rgba(255,255,255,.06); color:#fff; }
+  .side-feature.active{ background:rgba(255,107,54,.15); color:#fff; box-shadow:inset 2px 0 0 var(--mf-accent); }
+  .side-feature .count{ margin-inline-start:auto; color:#9fa2ad; font-size:.75rem; font-variant-numeric:tabular-nums; }
+  .side-group + .side-group{ margin-top:.22rem; }
+  .side-group > summary{ display:flex; align-items:center; gap:.55rem; list-style:none; cursor:pointer; min-height:36px; padding:.34rem .55rem; border-radius:.58rem; color:#e8e8ed; font-size:.8rem; font-weight:600; }
+  .side-group > summary:focus-visible, .side-link:focus-visible, .side-feature:focus-visible{ outline:2px solid var(--mf-accent); outline-offset:2px; }
+  .side-group > summary::-webkit-details-marker{ display:none; }
+  .side-group > summary::after{ content:""; width:.38rem; height:.38rem; flex:0 0 .38rem; margin-inline-start:auto; border-inline-end:1.5px solid #8c909b; border-block-end:1.5px solid #8c909b; transform:rotate(45deg); transition:transform .16s ease; }
+  .side-group[open] > summary::after{ transform:rotate(225deg); }
+  .side-group > summary:hover{ background:rgba(255,255,255,.05); }
+  .side-flow-label{ flex:1; }
+  .side-subcategory-kicker{ padding:.15rem .55rem .08rem; color:#747986; font-size:.53rem; font-weight:750; letter-spacing:.09em; text-transform:uppercase; }
+  .side-link{ display:flex; align-items:center; gap:.4rem; width:100%; min-height:31px; padding:.28rem .55rem; border:0; border-radius:.5rem; background:transparent; color:#b9bbc4; text-align:start; font-size:.75rem; }
+  .side-link-label{ display:flex; align-items:center; gap:.48rem; min-width:0; flex:1; }
+  .side-link .sidebar-icon{ width:.66rem; height:.66rem; flex-basis:.66rem; color:#747986; }
+  .side-link:hover{ background:rgba(255,255,255,.06); color:#fff; }
+  .side-link.active{ background:rgba(255,107,54,.14); color:#fff; font-weight:600; }
+  .side-nested-flow{ margin-block:.12rem; }
+  .side-nested-summary{ display:flex; align-items:center; gap:.48rem; min-height:32px; padding:.28rem .5rem; border-radius:.5rem; color:#c5c7cf; cursor:pointer; list-style:none; font-size:.72rem; font-weight:650; }
+  .side-nested-summary::-webkit-details-marker{ display:none; }
+  .side-nested-summary::after{ content:""; width:.34rem; height:.34rem; flex:0 0 .34rem; margin-inline-start:auto; border-inline-end:1.5px solid #858a96; border-block-end:1.5px solid #858a96; transform:rotate(45deg); transition:transform .16s ease; }
+  .side-nested-flow[open] > .side-nested-summary::after{ transform:rotate(225deg); }
+  .side-nested-summary .sidebar-icon{ width:.82rem; height:.82rem; flex-basis:.82rem; color:#ffb17b; }
+  .side-nested-summary:hover{ background:rgba(255,255,255,.05); }
+  .side-nested-summary:focus-visible{ outline:2px solid var(--mf-accent); outline-offset:2px; }
+  .side-nested-summary.active{ background:rgba(255,107,54,.12); color:#fff; }
+  .side-nested-body{ gap:.05rem!important; margin-inline-start:.45rem; padding-inline-start:.3rem; border-inline-start:1px solid rgba(255,255,255,.1); }
+  .side-subflow-group .side-nested-body{ margin-inline-start:0; padding-inline-start:0; border-inline-start:0; }
+  .menu-item-stack{ gap:.08rem!important; }
+  .side-link-stack{ gap:.04rem!important; }
+  .catalog-mobile-control{ display:none; }
+  .product-card{ min-width:0; overflow:hidden; border:1px solid rgba(255,255,255,.1); border-radius:.8rem; background:#101116; color:#f5f5f7; cursor:pointer; transition:transform .2s ease,border-color .2s ease,background .2s ease; }
+  .product-card:focus-visible{ outline:2px solid var(--mf-accent); outline-offset:3px; }
+  @media (hover:hover) and (pointer:fine){ .product-card:hover{ transform:translateY(-3px); border-color:rgba(255,145,83,.7); background:#14151b; } }
+  .product-visual{ position:relative; overflow:hidden; aspect-ratio:9/16; background:#08090d; }
+  .product-visual::before{ content:""; position:absolute; inset:0; z-index:0; background:linear-gradient(110deg,#101117 8%,#1a1b23 18%,#101117 33%); background-size:200% 100%; animation:mediaShimmer 1.8s linear infinite; transition:opacity .25s ease; }
+  .product-visual.media-ready::before,.product-visual.media-error::before{ opacity:0; }
+  .product-visual.media-error::after{ content:"Preview unavailable"; position:absolute; inset:0; z-index:1; display:grid; place-items:center; color:#888d99; font-size:.68rem; }
+  @keyframes mediaShimmer{ to{background-position-x:-200%;} }
+  .product-visual > img,.product-visual > video{ position:absolute; inset:0; width:100%; height:100%; object-fit:contain; background:#08090d; }
+  .product-output{ z-index:0; transition:transform .55s cubic-bezier(.2,.7,.2,1),filter .45s ease; }
+  .flow-img2img:hover .product-output,.flow-img2img:focus-visible .product-output{ transform:scale(1.035); filter:saturate(1.08) brightness(1.04); }
+  .product-video{ z-index:2; opacity:0; transition:opacity .25s ease; pointer-events:none; }
+  .flow-video:hover .product-video,.flow-video:focus-visible .product-video{ opacity:1; }
+  .flow-video:hover .product-output,.flow-video:focus-visible .product-output{ opacity:0; }
+  .dual-inputs{ position:absolute; inset-block-start:.7rem; inset-inline:0; z-index:3; display:flex; justify-content:center; align-items:center; gap:.4rem; opacity:0; transform:translateY(-5px); transition:opacity .25s ease,transform .25s ease; pointer-events:none; }
+  .flow-dual:hover .dual-inputs,.flow-dual:focus-visible .dual-inputs{ opacity:1; transform:none; }
+  .dual-inputs img{ width:2.3rem; height:3.2rem; object-fit:contain; border:1px solid rgba(255,255,255,.35); border-radius:.38rem; background:#101116; box-shadow:0 5px 16px rgba(0,0,0,.35); }
+  .dual-plus{ color:#fff; font-size:1.1rem; text-shadow:0 1px 8px #000; }
+  .flow-chip{ position:absolute; inset-block-start:.55rem; inset-inline-start:.55rem; z-index:4; padding:.22rem .48rem; border:1px solid rgba(255,255,255,.18); border-radius:999px; background:rgba(8,9,13,.76); color:#f4f4f5; font-size:.6rem; font-weight:700; letter-spacing:.04em; backdrop-filter:blur(8px); }
+  .product-content{ display:flex; flex-direction:column; gap:.42rem; padding:.65rem .68rem .75rem; }
+  .product-title{ display:-webkit-box; overflow:hidden; color:#fff; font-size:.78rem; font-weight:650; line-height:1.22; -webkit-line-clamp:2; -webkit-box-orient:vertical; min-height:1.9em; }
+  .product-id-price{ display:flex; align-items:center; justify-content:space-between; gap:.25rem; min-width:0; }
+  .product-id{ overflow:hidden; color:#aeb1bc; font-size:.61rem; text-overflow:ellipsis; white-space:nowrap; }
+  .product-price{ flex:0 0 auto; color:#ffb17b; font-size:.66rem; font-weight:700; white-space:nowrap; }
+  .product-spec{ display:grid; grid-template-columns:3.1rem minmax(0,1fr); align-items:baseline; gap:.25rem; min-width:0; font-size:.62rem; line-height:1.25; }
+  .product-spec-label{ color:#777c89; font-size:.54rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; }
+  .product-spec-value{ overflow:hidden; color:#d0d1d8; text-overflow:ellipsis; white-space:nowrap; }
+  .product-pro-detail,.product-api-detail{ display:none; color:#999eaa; font-size:.6rem; line-height:1.35; }
+  .app-main[data-mode="pro"] .product-pro-detail{ display:block; }
+  .app-main[data-mode="api"] .product-api-detail{ display:block; }
+  .app-main[data-mode="api"] .product-pro-detail{ display:none; }
+  .product-api-detail code{ color:#ffbd91; font-size:.58rem; }
+  .home-hero{ padding:.2rem 0 .45rem; }
+  .home-hero-intro{ max-width:52rem; margin:0 auto; text-align:center; }
+  .home-hero-title{ margin:.18rem 0 .22rem; color:#f8f7f6; font-size:clamp(1.45rem,2.3vw,2.1rem); font-weight:730; letter-spacing:-.055em; line-height:1.02; }
+  .home-hero-subtitle{ margin:0; color:#a6a6ae; font-size:clamp(.68rem,.9vw,.82rem); }
+  .home-hero-art{ position:relative; width:min(410px,88%); height:clamp(124px,9.6vw,166px); margin:.38rem auto .15rem; }
+  .home-art-card{ position:absolute; inset-block-start:4%; inset-inline-start:50%; width:clamp(48px,4.7vw,78px); aspect-ratio:9/16; overflow:hidden; border:1px solid rgba(255,255,255,.2); border-radius:.7rem; background-color:#111217; background-position:center; background-size:cover; background-repeat:no-repeat; box-shadow:0 10px 24px rgba(0,0,0,.36); }
+  .home-art-card:nth-child(1){ z-index:1; opacity:.34; transform:translateX(-210%) rotate(-18deg) scale(.68); }
+  .home-art-card:nth-child(2){ z-index:2; opacity:.52; transform:translateX(-160%) rotate(-12deg) scale(.78); }
+  .home-art-card:nth-child(3){ z-index:3; opacity:.76; transform:translateX(-110%) rotate(-7deg) scale(.9); }
+  .home-art-card:nth-child(4){ z-index:7; transform:translateX(-50%) scale(1.04); }
+  .home-art-card:nth-child(5){ z-index:3; opacity:.76; transform:translateX(10%) rotate(7deg) scale(.9); }
+  .home-art-card:nth-child(6){ z-index:2; opacity:.52; transform:translateX(60%) rotate(12deg) scale(.78); }
+  .home-art-card:nth-child(7){ z-index:1; opacity:.34; transform:translateX(110%) rotate(18deg) scale(.68); }
+  .home-start-row{ display:flex; position:relative; z-index:10; justify-content:center; margin:.28rem 0 .62rem; }
+  .home-start-button{ position:relative; z-index:11; display:inline-flex; align-items:center; gap:.4rem; min-height:32px; padding:.38rem .78rem; border-radius:999px; box-shadow:0 6px 18px rgba(255,107,54,.18); font-size:.72rem; }
+  .home-composer{ width:min(100%,960px); margin:0 auto .6rem; padding:.42rem .5rem .36rem; border:1px solid rgba(255,255,255,.12); border-radius:.9rem; background:linear-gradient(145deg,rgba(22,23,30,.97),rgba(14,15,20,.98)); box-shadow:0 12px 36px rgba(0,0,0,.25); transition:border-color .18s,box-shadow .18s; }
+  .home-composer:focus-within{ border-color:rgba(255,143,82,.55); box-shadow:0 18px 60px rgba(0,0,0,.34),0 0 0 3px rgba(255,107,54,.07); }
+  .home-composer-top{ display:flex; align-items:center; gap:.35rem; min-height:27px; }
+  .home-reference-button{ display:inline-flex; align-items:center; gap:.3rem; min-height:26px; padding:.22rem .45rem; border:1px solid rgba(255,255,255,.06); border-radius:.55rem; background:rgba(255,255,255,.055); color:#ececf0; font-size:.6rem; font-weight:650; }
+  .home-reference-button .sidebar-icon{ width:.75rem; height:.75rem; flex-basis:.75rem; color:#ffb17b; }
+  .home-reference-name{ max-width:13rem; overflow:hidden; color:#858a96; font-size:.58rem; text-overflow:ellipsis; white-space:nowrap; }
+  .home-composer-spacer{ flex:1; }
+  .home-preset-chip{ display:none; }
+  .home-composer textarea{ display:block; width:100%; min-height:46px; margin:.2rem 0 .28rem; padding:.32rem .2rem; resize:vertical; border:0; border-radius:.4rem; outline:0; background:transparent; color:#f5f5f7; font:inherit; font-size:.78rem; line-height:1.38; }
+  .home-composer textarea::placeholder{ color:#6f737d; }
+  .home-composer textarea:focus-visible{ outline:2px solid rgba(255,143,82,.65); outline-offset:2px; }
+  .home-composer-footer{ display:flex; align-items:center; justify-content:space-between; gap:.45rem; padding-top:.25rem; border-top:1px solid rgba(255,255,255,.07); }
+  .home-composer-controls{ display:flex; align-items:center; flex-wrap:wrap; gap:.3rem; min-width:0; }
+  .home-control{ display:flex; align-items:center; gap:.28rem; min-height:28px; padding:.18rem .35rem; border:1px solid rgba(255,255,255,.07); border-radius:999px; background:rgba(255,255,255,.035); }
+  .home-control > span{ color:#8e929e; font-size:.55rem; font-weight:750; letter-spacing:.08em; }
+  .home-control select{ max-width:11rem; border:0; outline:0; background:transparent; color:#e9e9ee; font-size:.6rem; }
+  .home-control option{ background:#15161d; color:#f5f5f7; }
+  .home-output-chip{ color:#a4a8b3; font-size:.61rem; white-space:nowrap; }
+  .home-generate-button{ display:inline-flex; align-items:center; gap:.38rem; min-height:30px; padding:.35rem .68rem; border-radius:999px; white-space:nowrap; font-size:.68rem; }
+  .home-composer-status{ min-height:.7rem; margin-top:.16rem; color:#7e838f; font-size:.54rem; line-height:1.2; }
+  .catalog-heading{ display:flex; align-items:flex-end; justify-content:space-between; gap:1rem; margin:.25rem 0 .65rem; }
+  .catalog-heading h2{ margin:0; font-size:clamp(1.2rem,1.8vw,1.55rem); font-weight:680; letter-spacing:-.035em; line-height:1.1; }
+  .catalog-heading .subtitle{ margin-top:.26rem; color:#9296a2; font-size:.78rem; }
+  .catalog-toolbar{ display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:.65rem; margin:1rem 0 1.15rem; padding:.55rem .65rem; border:1px solid rgba(255,255,255,.08); border-radius:.85rem; background:rgba(17,18,23,.78); }
+  .catalog-sort{ display:flex; align-items:center; gap:.25rem; padding:.2rem; border-radius:.7rem; background:rgba(255,255,255,.04); }
+  .catalog-sort button,.flow-filter-button{ min-height:36px; border:0; border-radius:.58rem; background:transparent; color:#aaaeba; padding:.4rem .72rem; font-size:.73rem; font-weight:650; }
+  .catalog-sort button.active,.catalog-sort button[aria-pressed="true"]{ background:rgba(255,255,255,.1); color:#fff; }
+  .catalog-sort button:hover,.flow-filter-button:hover{ color:#fff; }
+  .flow-filter{ display:flex; align-items:center; gap:.55rem; padding-inline:.35rem; }
+  .flow-filter label{ margin:0; color:#858a97; font-size:.63rem; font-weight:750; letter-spacing:.1em; }
+  .flow-filter select{ min-width:8.5rem; min-height:36px; padding:.35rem 1.8rem .35rem .7rem; border:1px solid rgba(255,255,255,.12); border-radius:.58rem; background-color:#15161d; color:#f2f2f4; font-size:.73rem; }
+
+  .catalog-section{ margin-block:1.4rem 2rem; scroll-margin-top:calc(var(--mf-header-height) + 1rem); }
+  .catalog-section-heading{ display:flex; align-items:center; gap:.7rem; margin-block-end:.75rem; padding-block-end:.55rem; border-bottom:1px solid rgba(255,255,255,.09); }
+  .section-glyph{ display:grid; width:1.85rem; height:1.85rem; flex:0 0 1.85rem; place-items:center; border:1px solid rgba(255,255,255,.1); border-radius:.58rem; background:rgba(255,255,255,.045); color:#ffb17b; }
+  .section-glyph svg{ width:1rem; height:1rem; fill:none; stroke:currentColor; stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round; }
+  .section-title{ margin:0; color:#f3f3f6; font-size:.98rem; font-weight:680; letter-spacing:-.015em; }
+  .section-caption{ margin:.12rem 0 0; color:#888d99; font-size:.68rem; }
+  .section-count{ margin-inline-start:auto; color:#8c919d; font-size:.68rem; font-variant-numeric:tabular-nums; }
+  .catalog-section-grid{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.72rem; min-width:0; }
+  .catalog-section-grid > *{ min-width:0; }
+  @media (min-width:576px){ .catalog-section-grid{ grid-template-columns:repeat(3,minmax(0,1fr)); } }
+  @media (min-width:768px){ .catalog-section-grid{ grid-template-columns:repeat(3,minmax(0,1fr)); } }
+  @media (min-width:1024px){ .catalog-section-grid{ grid-template-columns:repeat(5,minmax(0,1fr)); } }
+  @media (min-width:1280px){ .catalog-section-grid{ grid-template-columns:repeat(6,minmax(0,1fr)); } }
+  @media (min-width:1440px){ .catalog-section-grid{ grid-template-columns:repeat(8,minmax(0,1fr)); } }
+  .home-promo{ padding:0 0 2.5rem; }
+  .home-promo-grid{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0; }
+  @media (min-width:576px){ .home-promo-grid{ grid-template-columns:repeat(4,minmax(0,1fr)); } }
+  @media (min-width:768px){ .home-promo-grid{ grid-template-columns:repeat(6,minmax(0,1fr)); } }
+  @media (min-width:1024px){ .home-promo-grid{ grid-template-columns:repeat(10,minmax(0,1fr)); } }
+  @media (min-width:1280px){ .home-promo-grid{ grid-template-columns:repeat(14,minmax(0,1fr)); } }
+  @media (min-width:1440px){ .home-promo-grid{ grid-template-columns:repeat(20,minmax(0,1fr)); } }
+  .home-promo-tile{ position:relative; display:block; width:100%; aspect-ratio:9/16; overflow:hidden; padding:0; border:0; border-radius:0; background-color:#0a0b10; background-position:center; background-size:cover; background-repeat:no-repeat; color:inherit; cursor:pointer; }
+  .home-promo-tile::before{ content:""; position:absolute; inset:0; z-index:0; background:linear-gradient(110deg,#101117 8%,#1a1b23 18%,#101117 33%); background-size:200% 100%; animation:mediaShimmer 1.8s linear infinite; transition:opacity .2s; }
+  .home-promo-tile.media-ready::before,.home-promo-tile.media-error::before{ display:none; opacity:0; }
+  .home-promo-tile img{ position:absolute; inset:0; z-index:1; width:100%; height:100%; object-fit:cover; opacity:0; }
+  .home-promo-tile:focus-visible{ z-index:2; outline:2px solid var(--mf-accent); outline-offset:-2px; }
+  @media (hover:hover) and (pointer:fine){ .home-promo-tile:hover{ filter:brightness(1.08); } }
+  .home-browse-row{ display:flex; justify-content:center; padding:.32rem 0 .6rem; }
+  .home-browse-button{ display:inline-flex; align-items:center; justify-content:center; gap:.55rem; min-width:min(90vw,270px); min-height:44px; padding:.58rem 1rem; border-radius:999px; box-shadow:0 7px 20px rgba(255,107,54,.18); font-size:.84rem; }
+  .feed-status{ display:flex; justify-content:center; min-height:4rem; padding:1.5rem; color:#9296a2; font-size:.78rem; }
+  .catalog-mobile-control{ display:none; }
+  @media (max-width:767.98px){
+    .app-main{ margin-inline-start:0; padding:0 .85rem 1.5rem; }
+    .site-footer{ margin-inline-start:0 !important; }
+    .catalog-drawer{ display:none; inset:0 auto 0 0; width:min(88vw,340px); height:100vh; height:100dvh; max-height:100dvh; border:0; border-radius:0; }
+    .catalog-drawer[open]{ display:block; }
+    .catalog-drawer .drawer-header{ display:flex; align-items:center; justify-content:space-between; padding:1rem 1rem .4rem; }
+    .catalog-drawer .drawer-body{ height:calc(100% - 3.75rem); padding:.5rem .8rem 1rem; }
+    .catalog-mobile-control{ display:flex; position:sticky; top:var(--mf-header-height); z-index:15; padding:.5rem 0 .35rem; background:rgba(8,9,13,.94); backdrop-filter:blur(10px); }
+    .catalog-mobile-control .btn-outline{ display:inline-flex; align-items:center; gap:.55rem; min-height:42px; }
+    .catalog-heading{ margin-top:.35rem; }
+    .catalog-toolbar{ gap:.45rem; padding:.45rem; }
+    .catalog-sort{ flex:1 1 auto; }
+    .catalog-sort button{ flex:1; }
+    .flow-filter{ flex:1 1 100%; justify-content:space-between; }
+    .flow-filter select{ flex:1; }
+    .catalog-section{ margin-block:1.15rem 1.5rem; }
+    .catalog-section-grid{ gap:.55rem; }
+    .product-content{ padding:.56rem; gap:.38rem; }
+    .product-title{ font-size:.72rem; }
+    .product-id-price{ flex-direction:column; align-items:flex-start; gap:.12rem; }
+    .product-id{ font-size:.58rem; }
+    .product-price{ font-size:.62rem; }
+    .product-spec{ grid-template-columns:1fr; gap:.04rem; font-size:.58rem; }
+    .product-spec-label{ font-size:.51rem; }
+    .product-spec-value{ display:block; white-space:normal; overflow:visible; overflow-wrap:anywhere; }
+    .home-hero{ padding:.25rem 0 .38rem; }
+    .home-hero-art{ width:100%; height:94px; margin:.15rem auto .06rem; }
+    .home-art-card{ width:46px; }
+    .home-composer{ margin-bottom:.5rem; padding:.33rem; border-radius:.78rem; }
+    .home-composer-footer{ align-items:flex-end; flex-direction:column; }
+    .home-composer-controls{ width:100%; }
+    .home-control select{ max-width:8rem; }
+    .home-generate-button{ align-self:flex-end; }
+    .home-reference-name{ max-width:7rem; }
+  }
+  @media (prefers-reduced-motion:reduce){
+    *,*::before,*::after{ scroll-behavior:auto !important; animation-duration:.01ms !important; animation-iteration-count:1 !important; transition-duration:.01ms !important; }
+  }
+  @supports not (aspect-ratio:9/16){ .product-visual::before{ content:""; display:block; padding-top:177.78%; } }
+
+  .dropzone{ border: 2px dashed rgba(255,255,255,.24); border-radius: 1rem; padding: 2rem; text-align: center;
+             cursor: pointer; transition: border-color .2s, background .2s; }
+  .dropzone:hover, .dropzone.dragover{ border-color: var(--mf-accent); background: rgba(255,107,54,.08); }
+  .flow-note{ font-size: .85rem; color: var(--bs-fg-2,#a7adb8); }
+  .avatar-initial{ width: 2rem; height: 2rem; border-radius: 50%; display: inline-flex; align-items: center;
+                   justify-content: center; background: var(--mf-accent); color: #fff; font-weight: 600; }
+  .toast-container{ z-index: 2000; }
+  .site-nav-drawer{ flex:1 1 auto; background:transparent; color:inherit; border:0; }
+  .site-nav-body{ width:100%; }
+  .site-nav-body .site-nav-menu{ margin-inline-start:auto; }
+  .site-nav-body .nav-link{ color:var(--bs-fg-body,#f5f5f7); text-decoration:none; font-size:.83rem; font-weight:560; }
+  .site-nav-body button.nav-link{ border:0; background:transparent; font-family:inherit; cursor:pointer; }
+  .site-nav-body .nav-link:hover,.site-nav-body .nav-link:focus-visible{ color:#ffbd91; }
+  .btn-solid.theme-accent{ background:linear-gradient(135deg,#ff8d4f,#ffb347); border-color:transparent; color:#24130a; font-weight:700; }
+  .btn-solid.theme-accent:hover,.btn-solid.theme-accent:focus-visible{ background:linear-gradient(135deg,#ffa166,#ffc266); border-color:transparent; color:#24130a; filter:brightness(1.03); }
+  .eyebrow{ color:#a5a8b1; font-size:.63rem; font-weight:750; letter-spacing:.14em; text-transform:uppercase; }
+  .mf-toast-secondary,.mf-toast-success,.mf-toast-danger,.mf-toast-warning,.mf-toast-info{ background:#171720; color:#f5f5f7; border:1px solid rgba(255,255,255,.12); border-inline-start:4px solid var(--mf-accent); }
+  .mf-toast-success{ border-inline-start-color:#37b986; }
+  .mf-toast-danger{ border-inline-start-color:#ef6877; }
+  .mf-toast-warning{ border-inline-start-color:#eab95c; }
+  .dialog::backdrop{ background:rgba(0,0,0,.68); }
+  #tplDialog,#infoDialog{ width:min(96vw,1120px); max-width:none; max-height:calc(100vh - 2rem); padding:0; border:1px solid rgba(255,255,255,.12); background:#111118; color:#f5f5f7; }
+  #tplDialog .dialog-body,#infoDialog .dialog-body{ overflow:auto; max-height:calc(100vh - 7rem); }
+  #tplDialog[open]{ visibility:visible!important; opacity:1!important; }
+  #tplDialog[open] .dialog-header,#tplDialog[open] .dialog-body{ visibility:visible!important; opacity:1!important; }
+  #tplDialog[open] .product-dialog-media > img{ visibility:visible!important; opacity:1!important; }
+  .product-dialog-media{ position:relative; overflow:hidden; aspect-ratio:9/16; border:1px solid rgba(255,255,255,.09); border-radius:.8rem; background:#08090d; }
+  .product-dialog-media::before{ content:""; position:absolute; inset:0; z-index:0; background:linear-gradient(110deg,#101117 8%,#1a1b23 18%,#101117 33%); background-size:200% 100%; animation:mediaShimmer 1.8s linear infinite; transition:opacity .25s ease; }
+  .product-dialog-media.media-ready::before,.product-dialog-media.media-error::before{ opacity:0; }
+  .product-dialog-media.media-error::after{ content:"Preview unavailable"; position:absolute; inset:0; z-index:1; display:grid; place-items:center; color:#888d99; font-size:.72rem; }
+  .product-dialog-media > img,.product-dialog-media > video{ position:absolute; inset:0; z-index:1; width:100%; height:100%; object-fit:contain; background:#08090d; }
+  .product-preview-empty{ position:absolute; inset:0; z-index:1; display:grid; place-items:center; padding:1rem; color:#868b97; font-size:.72rem; text-align:center; background:linear-gradient(145deg,#12131a,#08090d); }
+  .product-video-toggle{ position:absolute; inset-inline-end:.7rem; inset-block-end:.7rem; z-index:3; min-height:38px; padding:.45rem .75rem; border:1px solid rgba(255,255,255,.18); border-radius:999px; background:rgba(7,8,11,.82); color:#fff; font-size:.72rem; font-weight:650; }
+  .product-dialog-specs{ display:grid; gap:.55rem; padding:.85rem; border:1px solid rgba(255,255,255,.1); border-radius:.8rem; background:#15161c; }
+  .dialog-spec{ display:grid; grid-template-columns:5.5rem minmax(0,1fr); gap:.55rem; align-items:baseline; font-size:.76rem; }
+  .dialog-spec > span:first-child{ color:#858a96; font-size:.62rem; font-weight:750; letter-spacing:.09em; }
+  .dialog-spec code{ overflow-wrap:anywhere; color:#f3b486; font-size:.68rem; }
+  .dialog-spec strong{ color:#ffb17b; }
+  .price-disclaimer{ color:#888d99; font-size:.65rem; line-height:1.4; }
+  .product-tabs{ border-bottom:1px solid rgba(255,255,255,.1); }
+  .product-tabs .nav-link{ min-width:5rem; border-radius:.6rem .6rem 0 0; color:#9da1ad; font-size:.78rem; font-weight:700; }
+  .product-tabs .nav-link.active{ background:rgba(255,107,54,.15); color:#ffc093; }
+  .product-tab-content{ min-height:7rem; padding:.9rem .15rem .2rem; }
+  .api-code{ max-height:18rem; overflow:auto; padding:.9rem; border:1px solid rgba(255,255,255,.1); border-radius:.7rem; background:#08090d; color:#e9d7c9; font-size:.68rem; line-height:1.55; white-space:pre-wrap; overflow-wrap:anywhere; }
+  .info-grid{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.8rem; }
+  .info-block{ min-width:0; padding:.9rem; border:1px solid rgba(255,255,255,.1); border-radius:.8rem; background:#15161c; }
+  .info-block h3{ margin:0 0 .42rem; color:#f2f2f4; font-size:.83rem; font-weight:700; }
+  .info-block p,.info-block li{ color:#a7abb6; font-size:.75rem; line-height:1.5; }
+  .info-block code{ color:#ffbd91; font-size:.7rem; }
+  .info-note{ padding:.7rem .8rem; border:1px solid rgba(255,173,99,.2); border-radius:.7rem; background:rgba(255,107,54,.08); color:#e8c3a8; font-size:.72rem; }
+  .tool-stub{ max-width:42rem; margin:0 auto; padding:1.3rem .4rem; text-align:center; }
+  .tool-stub-glyph{ display:grid; width:3.5rem; height:3.5rem; margin:0 auto 1rem; place-items:center; border:1px solid rgba(255,177,123,.28); border-radius:1rem; background:linear-gradient(145deg,rgba(255,107,54,.18),rgba(255,179,71,.07)); color:#ffb17b; }
+  .tool-stub-glyph .sidebar-icon{ width:1.6rem; height:1.6rem; }
+  .tool-stub h3{ margin:.5rem 0; color:#f4f4f7; font-size:1.08rem; font-weight:700; }
+  .tool-stub p{ color:#a7abb6; font-size:.82rem; line-height:1.55; }
+  .tool-page{ min-height:calc(100vh - var(--mf-header-height)); padding:clamp(1.5rem,5vh,3.5rem) clamp(.5rem,2vw,2rem); }
+  .tool-page:not(.d-none){ display:grid; place-items:center; }
+  .tool-page-card{ width:min(100%,42rem); padding:clamp(1.5rem,5vw,3rem); border:1px solid rgba(255,255,255,.1); border-radius:1.2rem; background:linear-gradient(145deg,#15161d,#101116); box-shadow:0 24px 80px rgba(0,0,0,.28); text-align:center; }
+  .tool-page-card h1{ margin:.55rem 0 .85rem; color:#f4f4f7; font-size:clamp(1.6rem,4vw,2.3rem); font-weight:720; letter-spacing:-.04em; }
+  .tool-page-card p{ max-width:32rem; margin:1rem auto 1.5rem; color:#a7abb6; font-size:.9rem; line-height:1.65; }
+  .tool-page-actions{ display:flex; justify-content:center; gap:.7rem; flex-wrap:wrap; }
+  .workflow-page{ width:min(100%,1280px); min-height:calc(100vh - var(--mf-header-height)); margin-inline:auto; padding:1.15rem clamp(.75rem,2.2vw,2rem) 3rem; }
+  .workflow-breadcrumb{ display:flex; align-items:center; gap:.45rem; color:#858a96; font-size:.7rem; }
+  .workflow-breadcrumb a{ color:#b6bac4; text-decoration:none; }
+  .workflow-breadcrumb a:hover{ color:#ffbd91; }
+  .workflow-page-header{ display:flex; align-items:flex-end; justify-content:space-between; gap:1rem; margin:1rem 0 1.1rem; }
+  .workflow-page-title{ margin:.28rem 0 .18rem; color:#f7f6f5; font-size:clamp(1.45rem,2.7vw,2.25rem); font-weight:720; letter-spacing:-.045em; line-height:1.08; }
+  .workflow-page-subtitle{ margin:0; color:#a0a4af; font-size:.78rem; }
+  .workflow-page-actions{ display:flex; align-items:center; gap:.55rem; flex-wrap:wrap; }
+  .workflow-page-actions .btn-solid,.workflow-page-actions .btn-outline{ min-height:40px; }
+  .workflow-tab-list{ display:flex; gap:.3rem; padding:.25rem; border:1px solid rgba(255,255,255,.08); border-radius:.8rem; background:#111218; }
+  .workflow-tab-list .nav-link{ min-height:38px; min-width:5.1rem; border-radius:.6rem; color:#aeb1bc; font-size:.76rem; font-weight:700; }
+  .workflow-tab-list .nav-link.active{ background:rgba(255,107,54,.16); color:#ffd0ad; }
+  .workflow-tab-panel{ padding:1rem 0 .3rem; }
+  .preset-panel-card{ min-width:0; padding:1rem; border:1px solid rgba(255,255,255,.09); border-radius:1rem; background:linear-gradient(145deg,#15161d,#101116); }
+  .preset-panel-card h2,.preset-panel-card h3{ margin:0 0 .65rem; color:#f3f3f6; font-size:.92rem; font-weight:690; }
+  .preset-flow-steps{ display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:.55rem; }
+  .preset-flow-step{ min-width:0; padding:.7rem .75rem; border:1px solid rgba(255,255,255,.09); border-radius:.78rem; background:#101116; }
+  .preset-step-heading{ display:flex; align-items:center; justify-content:space-between; margin-bottom:.42rem; }
+  .preset-step-index{ color:#ffb17b; font-size:.57rem; font-weight:800; letter-spacing:.1em; }
+  .preset-step-arrow{ color:#858a96; font-size:.92rem; }
+  .preset-step-title{ display:block; color:#f0f0f3; font-size:.76rem; font-weight:680; }
+  .preset-step-note{ margin:.2rem 0 0; color:#8d929e; font-size:.66rem; line-height:1.4; }
+  .preset-preview-grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(145px,1fr)); gap:.7rem; }
+  .preset-media-card{ min-width:0; padding:.55rem; border:1px solid rgba(255,255,255,.09); border-radius:.78rem; background:#0f1015; }
+  .preset-media-label{ display:flex; align-items:center; justify-content:space-between; gap:.4rem; margin-bottom:.45rem; color:#c5c7cf; font-size:.68rem; font-weight:650; }
+  .preset-media-frame{ position:relative; overflow:hidden; aspect-ratio:9/16; border-radius:.55rem; background:#08090d; }
+  .preset-media-frame img,.preset-media-frame video{ position:absolute; inset:0; width:100%; height:100%; object-fit:contain; background:#08090d; }
+  .preset-media-empty{ display:grid; place-items:center; padding:.8rem; color:#747986; font-size:.67rem; text-align:center; }
+  .preset-prompt-details{ margin-top:.75rem; border-top:1px solid rgba(255,255,255,.08); padding-top:.65rem; }
+  .preset-prompt-details summary{ color:#c5c7cf; cursor:pointer; font-size:.7rem; font-weight:650; }
+  .preset-prompt-text{ max-height:18rem; overflow:auto; margin:.55rem 0 0; padding:.7rem; border:1px solid rgba(255,255,255,.08); border-radius:.65rem; background:#090a0f; color:#c6c8d0; font-size:.68rem; line-height:1.5; white-space:pre-wrap; overflow-wrap:anywhere; }
+  .preset-recipe-note{ margin:.7rem 0 0; color:#777d89; font-size:.62rem; line-height:1.45; }
+  .preset-pro-grid{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.75rem; }
+  .preset-pro-field{ min-width:0; padding:.75rem; border:1px solid rgba(255,255,255,.08); border-radius:.7rem; background:#101116; }
+  .preset-pro-field > span{ display:block; margin-bottom:.3rem; color:#858a96; font-size:.57rem; font-weight:750; letter-spacing:.09em; text-transform:uppercase; }
+  .preset-pro-field strong{ color:#ececf0; font-size:.77rem; font-weight:650; }
+  .preset-pro-controls{ display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:.7rem; }
+  .preset-pro-control{ display:flex; flex-direction:column; gap:.32rem; min-width:0; padding:.68rem; border:1px solid rgba(255,255,255,.08); border-radius:.7rem; background:#101116; color:#858a96; font-size:.63rem; font-weight:750; letter-spacing:.07em; text-transform:uppercase; }
+  .preset-pro-control strong{ color:#ececf0; font-size:.78rem; font-weight:650; letter-spacing:normal; text-transform:none; }
+  .preset-pro-control select{ min-height:36px; color:#f0f0f3; font-size:.72rem; letter-spacing:normal; text-transform:none; }
+  .preset-fast-layout{ display:grid; grid-template-columns:minmax(0,1.25fr) minmax(245px,.75fr); align-items:start; gap:.75rem; }
+  .preset-fast-layout .preset-media-frame{ height:164px; aspect-ratio:auto; }
+  .preset-fast-layout .preset-media-frame img,.preset-fast-layout .preset-media-frame video{ width:100%; height:100%; object-fit:contain; }
+  .preset-fast-form{ display:flex; flex-direction:column; gap:.65rem; min-width:0; padding:.9rem; border:1px solid rgba(255,255,255,.09); border-radius:1rem; background:linear-gradient(145deg,#15161d,#101116); }
+  .preset-fast-form h2{ margin:0; color:#f3f3f6; font-size:.9rem; font-weight:690; }
+  .preset-input-field{ display:flex; flex-direction:column; gap:.25rem; min-width:0; color:#bfc2ca; font-size:.7rem; font-weight:630; }
+  .preset-input-field .form-control{ min-width:0; padding:.42rem; font-size:.68rem; }
+  .preset-fast-status{ min-height:.8rem; margin:0; color:#ffbd91; font-size:.65rem; }
+  .preset-generate-button{ min-height:42px; margin-top:auto; }
+  .preset-fast-form .visually-hidden{ position:absolute; }
+  .preset-flow-equation{ display:flex; align-items:center; justify-content:center; gap:.55rem; margin:.4rem 0 .85rem; color:#ffb17b; font-size:1.1rem; font-weight:700; }
+  .workflow-page .api-code{ margin:.6rem 0 .8rem; }
+  @media (max-width:767.98px){
+    .workflow-page{ padding:.65rem .6rem 2rem; }
+    .workflow-page-header{ align-items:stretch; flex-direction:column; margin:.7rem 0 .85rem; }
+    .workflow-page-actions{ justify-content:flex-start; }
+    .workflow-page-actions .btn-solid,.workflow-page-actions .btn-outline{ flex:1 1 auto; }
+    .workflow-tab-panel{ padding-top:.7rem; }
+    .preset-panel-card{ padding:.72rem; }
+    .preset-flow-steps{ grid-template-columns:repeat(2,minmax(0,1fr)); gap:.4rem; }
+    .preset-flow-step{ padding:.55rem; }
+    .preset-preview-grid{ grid-template-columns:repeat(2,minmax(0,1fr)); gap:.45rem; }
+    .preset-media-card{ padding:.35rem; }
+    .preset-pro-grid,.preset-pro-controls,.preset-fast-layout{ grid-template-columns:1fr; }
+    .preset-fast-form{ padding:.7rem; }
+  }
+  #accountDialog{ width:min(94vw, 520px); max-width:none; max-height:calc(100vh - 2rem); padding:0; border:1px solid rgba(255,255,255,.12); background:#111118; color:#f5f5f7; }
+  @media (min-width:768px){
+    .catalog-drawer{ display:flex!important; position:fixed!important; inset-block:var(--mf-header-height) 0!important; inset-inline-start:0!important; inset-inline-end:auto!important; width:var(--mf-sidebar-width)!important; height:calc(100vh - var(--mf-header-height))!important; max-width:none!important; max-height:none!important; margin:0!important; padding:0!important; overflow:hidden!important; visibility:visible!important; transform:none!important; }
+    .catalog-drawer .drawer-body{ display:block!important; flex:1 1 auto; height:100%; overflow-y:auto!important; }
+    .navbar .container-fluid{ display:flex; align-items:center; gap:1rem; }
+    .navbar-toggler{ display:none; }
+    .site-nav-drawer{ display:flex; position:static; inset:auto; width:auto; height:auto; max-width:none; max-height:none; margin:0; padding:0; overflow:visible; border:0; }
+    .site-nav-drawer::backdrop{ display:none; }
+    .site-nav-drawer .drawer-header{ display:none; }
+    .site-nav-body{ display:flex; align-items:center; justify-content:flex-end; gap:.9rem; padding:0; }
+    .site-nav-body .navbar-nav{ display:flex; flex-direction:row; gap:.15rem; }
+    #navAuth{ margin-inline-start:.2rem; }
+  }
+  @media (max-width:767.98px){
+    .site-nav-drawer{ width:min(88vw,22rem); max-width:calc(100vw - 1rem); height:100vh; height:100dvh; max-height:100dvh; margin:0; padding:0; border:0; border-radius:0; background:#101017; color:#f5f5f7; }
+    .site-nav-drawer .drawer-header{ padding:1rem 1rem 0; }
+    .site-nav-body{ display:flex; flex-direction:column; align-items:stretch; gap:1rem; padding:1rem; }
+    .site-nav-body .navbar-nav{ display:flex; flex-direction:column; gap:.25rem; }
+    .site-nav-body .nav-link{ width:100%; min-height:42px; text-align:start; }
+    .site-nav-body .site-nav-menu{ margin-inline-start:0; }
+    #navAuth{ justify-content:flex-start; }
+    .info-grid{ grid-template-columns:1fr; }
+  }
+  #catalogSections{ min-width:0; }
+</style>
+</head>
+<body>
+
+<nav class="navbar md:navbar-expand fixed-top bg-1" aria-label="Main navigation">
+  <div class="container-fluid lg:px-4">
+    <a class="navbar-brand apimedia-brand" href="/" data-app-route data-nav-link aria-label="ApiMedia home">
+      <svg class="flame-mark" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="flameGradient" x1="0" x2="1" y1="1" y2="0"><stop offset="0" stop-color="#ff5d2e"/><stop offset="1" stop-color="#ffc15c"/></linearGradient></defs><path fill="url(#flameGradient)" d="M17.2 2.2c1.1 5.1-3.1 6.8-2.6 10.5.2 1.4 1 2.2 2 2.2 1.5 0 2.5-1.6 2.3-3.8 4.1 3.1 7 6.4 6.1 11.2-.8 4.7-4.5 7.5-9.2 7.5-5.3 0-9.1-3.4-9.1-8.5 0-4.1 2.2-7.3 5.8-10.4-.2 2.8.6 4.1 1.7 4.1.8 0 1.3-.7 1.3-1.7 0-3.3-2-6.3 1.7-11.1Z"/></svg>
+      <span>Api<span class="brand-accent">Media</span></span>
+    </a>
+    <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#siteDrawer" aria-controls="siteDrawer" aria-expanded="false" aria-label="Open navigation">
+      <span class="navbar-toggler-icon" aria-hidden="true"></span>
+    </button>
+    <dialog class="md:drawer drawer-end site-nav-drawer" id="siteDrawer" aria-labelledby="siteDrawerTitle">
+      <div class="drawer-header">
+        <h2 class="drawer-title" id="siteDrawerTitle">Explore ApiMedia</h2>
+        <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close navigation"></button>
+      </div>
+      <div class="drawer-body site-nav-body">
+        <ul class="nav navbar-nav site-nav-menu">
+          <li class="nav-item"><a class="nav-link" href="/catalog/all" data-app-route data-nav-link>Catalog</a></li>
+          <li class="nav-item"><button class="nav-link" type="button" data-info="api">API</button></li>
+          <li class="nav-item"><button class="nav-link" type="button" data-info="mcp">MCP</button></li>
+          <li class="nav-item"><button class="nav-link" type="button" data-info="agents">Agents</button></li>
+          <li class="nav-item"><button class="nav-link" type="button" data-info="price">Price</button></li>
+          <li class="nav-item"><button class="nav-link" type="button" data-info="model">Model</button></li>
+        </ul>
+        <div class="d-flex align-items-center gap-2" id="navAuth"></div>
+      </div>
+    </dialog>
+  </div>
+</nav>
+
+<main id="top" class="app-shell">
+  <dialog class="drawer drawer-start catalog-drawer" id="catalogDrawer" aria-labelledby="catalogDrawerTitle">
+    <div class="drawer-header">
+      <h2 class="drawer-title" id="catalogDrawerTitle">Browse catalog</h2>
+      <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close catalog menu"></button>
+    </div>
+    <div class="drawer-body">
+      <aside class="catalog-side" id="catalogSide" aria-label="Flow and category navigation"></aside>
+    </div>
+  </dialog>
+
+  <div class="app-main" id="mainContent">
+    <section id="toolPage" class="tool-page d-none" aria-live="polite"></section>
+    <div class="catalog-mobile-control" id="catalogMobileControl">
+      <button class="btn-outline theme-secondary" type="button" data-bs-toggle="drawer" data-bs-target="#catalogDrawer" aria-controls="catalogDrawer" aria-expanded="false">
+        <svg class="sidebar-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        Browse flows &amp; categories
+      </button>
+    </div>
+    <section id="workflowPage" class="workflow-page d-none" aria-live="polite"></section>
+
+    <section id="catalog" class="py-3" aria-label="AI workflow catalog">
+      <section id="homeHero" class="home-hero">
+        <div class="home-hero-intro">
+          <div class="eyebrow">ApiMedia · AI creation</div>
+          <h1 class="home-hero-title">Start creating with ApiMedia</h1>
+          <p class="home-hero-subtitle">Turn an idea into a vivid image or video.</p>
+        </div>
+        <div class="home-hero-art" id="heroPreviewStack" aria-hidden="true"></div>
+        <div class="home-start-row">
+          <button type="button" class="btn-solid theme-accent home-start-button" data-account-open>Start free now <span aria-hidden="true">→</span></button>
+        </div>
+        <form id="homePromptForm" class="home-composer" aria-label="Create from a prompt">
+          <div class="home-composer-top">
+            <input class="d-none" type="file" id="homeReferenceInput" accept="image/*">
+            <button type="button" class="home-reference-button" id="homeReferenceButton">
+              <svg class="sidebar-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+              <span>Image reference</span>
+            </button>
+            <span id="homeReferenceName" class="home-reference-name">No image selected</span>
+            <span class="home-composer-spacer"></span>
+            <span class="home-preset-chip">Prompt studio</span>
+          </div>
+          <label class="visually-hidden" for="homePromptInput">Describe what you want to create</label>
+          <textarea id="homePromptInput" rows="2" maxlength="2000" placeholder="Describe what you want to create…"></textarea>
+          <div class="home-composer-footer">
+            <div class="home-composer-controls">
+              <label class="home-control"><span>MODE</span><select id="homeFlowSelect"><option value="img2img">Image</option><option value="video">Video</option></select></label>
+              <label class="home-control home-model-control"><span>MODEL</span><select id="homeModelSelect"><option value="grok-imagine-image">Grok Imagine Image</option></select></label>
+              <span class="home-output-chip">9:16 <span aria-hidden="true">·</span> 1 output</span>
+            </div>
+            <button class="btn-solid theme-accent home-generate-button" type="submit">Generate <span aria-hidden="true">→</span></button>
+          </div>
+          <p id="homeComposerStatus" class="home-composer-status mb-0 visually-hidden" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+      <section id="homePromo" class="home-promo" aria-label="Featured generations">
+        <div class="home-browse-row">
+          <a href="/catalog/all" data-app-route class="btn-solid theme-accent home-browse-button">Browse catalog <span aria-hidden="true">→</span></a>
+        </div>
+        <div id="homePromoGrid" class="home-promo-grid"></div>
+      </section>
+      <div id="catalogView" class="d-none">
+      <div class="catalog-heading">
+        <div>
+          <div class="eyebrow mb-1">ApiMedia / Workflow library</div>
+          <h2 id="catalogTitle">All workflows</h2>
+          <p class="subtitle mb-0" id="catalogSubtitle">Browse every workflow, with video first.</p>
+        </div>
+        <span class="badge theme-secondary" id="catCount" aria-live="polite"></span>
+      </div>
+      <div class="catalog-toolbar" aria-label="Catalog filters">
+        <div class="catalog-sort" role="group" aria-label="Sort workflows">
+          <button type="button" class="active" data-sort="top" aria-pressed="true">TOP</button>
+          <button type="button" data-sort="rating" aria-pressed="false">Rating</button>
+        </div>
+        <div class="flow-filter">
+          <label for="flowFilter">FLOW</label>
+          <select id="flowFilter" aria-label="Filter by flow">
+            <option value="all">All flows</option>
+            <option value="video">Video</option>
+            <option value="img2img">Photo</option>
+            <option value="dual">2-in-1</option>
+          </select>
+        </div>
+      </div>
+      <div id="catalogSections" aria-live="polite"></div>
+      <div id="feedSentinel" class="feed-status" aria-live="polite">Loading workflows…</div>
+      <button id="loadMoreButton" class="btn-outline theme-secondary d-none mx-auto" type="button">Load more</button>
+      <div id="gridEmpty" class="alert theme-secondary d-none">No workflows match these filters.</div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer py-5 text-center fg-secondary border-top border-subtle mt-5">
+  <div class="container"><small><span class="brand-accent">ApiMedia</span> · AI media workflows</small></div>
+</footer>
+
+<!-- ══ WORKFLOW DETAIL ══ -->
+<dialog class="dialog dialog-xl product-dialog" id="tplDialog" aria-labelledby="tplTitle">
+  <div class="dialog-header">
+    <div><div class="eyebrow">Workflow detail</div><h2 class="dialog-title mb-0" id="tplTitle"></h2></div>
+    <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close"></button>
+  </div>
+  <div class="dialog-body">
+    <div class="row g-4">
+      <div class="lg:col-4">
+        <div class="product-dialog-media" id="tplMedia"></div>
+        <div class="product-dialog-specs mt-3" id="tplMeta"></div>
+      </div>
+      <div class="lg:col-8">
+
+        <form id="genForm" class="vstack gap-3">
+          <div>
+            <label class="form-label fw-semibold" for="photoInput">Source photo</label>
+            <div class="dropzone" id="dz" role="button" tabindex="0" aria-label="Choose a source photo">
+              <div id="dzEmpty">
+                <div class="fw-semibold">Drop a photo or choose a file</div>
+                <div class="flow-note">JPG / PNG · a full-frame portrait works best</div>
+              </div>
+              <img id="dzPreview" class="d-none" alt="Selected source photo" style="max-height:280px;border-radius:.5rem">
+            </div>
+            <input type="file" id="photoInput" accept="image/*" class="d-none">
+            <div id="secondPhotoWrap" class="d-none mt-2">
+              <label class="form-label fw-semibold" for="photoInput2">Second source photo</label>
+              <div class="dropzone py-3" id="dz2" role="button" tabindex="0" aria-label="Choose the second source photo">
+                <div id="dz2Empty"><div class="fw-semibold">Add the second photo</div></div>
+                <img id="dz2Preview" class="d-none" alt="Second selected photo" style="max-height:220px;border-radius:.5rem">
+              </div>
+              <input type="file" id="photoInput2" accept="image/*" class="d-none">
+            </div>
+          </div>
+          <div id="savedWrap" class="d-none">
+            <label class="form-label fw-semibold">Or use a saved photo</label>
+            <div class="d-flex gap-2 flex-wrap" id="savedPhotos"></div>
+          </div>
+          <ul class="nav nav-pills product-tabs" role="tablist" aria-label="Workflow experience">
+            <li class="nav-item"><button class="nav-link active" id="easyTab" data-bs-toggle="pill" data-bs-target="#productEasy" type="button" role="tab" aria-controls="productEasy" aria-selected="true">Fast</button></li>
+            <li class="nav-item"><button class="nav-link" id="proTab" data-bs-toggle="pill" data-bs-target="#productPro" type="button" role="tab" aria-controls="productPro" aria-selected="false">Pro</button></li>
+            <li class="nav-item"><button class="nav-link" id="apiTab" data-bs-toggle="pill" data-bs-target="#productApi" type="button" role="tab" aria-controls="productApi" aria-selected="false">API</button></li>
+          </ul>
+          <div class="tab-content product-tab-content">
+            <section class="tab-pane fade show active" id="productEasy" role="tabpanel" aria-labelledby="easyTab" tabindex="0">
+              <p class="flow-note mb-3">Use the recommended model and workflow settings.</p>
+              <button type="submit" class="btn-solid btn-lg theme-accent" data-gen-mode="easy">Generate</button>
+            </section>
+            <section class="tab-pane fade" id="productPro" role="tabpanel" aria-labelledby="proTab" tabindex="0">
+              <div class="vstack gap-3">
+                <div><label class="form-label fw-semibold" for="proModel">Model</label><select class="form-control" id="proModel"></select></div>
+                <div id="proDurationWrap" class="d-none"><label class="form-label fw-semibold" for="proDuration">Duration</label><select class="form-control" id="proDuration"><option value="6">6 seconds</option><option value="8">8 seconds</option><option value="10">10 seconds</option></select></div>
+                <div><label class="form-label fw-semibold" for="proAspectRatio">Output format</label><select class="form-control" id="proAspectRatio"><option value="9:16">Portrait · 9:16</option><option value="16:9">Landscape · 16:9</option><option value="1:1">Square · 1:1</option></select></div>
+                <button type="submit" class="btn-solid btn-lg theme-accent" data-gen-mode="pro">Generate with settings</button>
+              </div>
+            </section>
+            <section class="tab-pane fade" id="productApi" role="tabpanel" aria-labelledby="apiTab" tabindex="0">
+              <p class="flow-note">Same workflow, called from your application. Add your own account token.</p>
+              <pre class="api-code"><code id="apiSnippet"></code></pre>
+              <button type="button" class="btn-outline theme-secondary" id="copyApiBtn">Copy request</button>
+            </section>
+          </div>
+          <div class="flow-note" id="genStatus" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<!-- ══ API / PRODUCT INFORMATION ══ -->
+<dialog class="dialog dialog-lg info-dialog" id="infoDialog" aria-labelledby="infoTitle">
+  <div class="dialog-header">
+    <div><div class="eyebrow">ApiMedia / Platform</div><h2 class="dialog-title mb-0" id="infoTitle"></h2></div>
+    <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close"></button>
+  </div>
+  <div class="dialog-body" id="infoBody"></div>
+</dialog>
+
+<!-- ══ ACCOUNT DIALOG ══ -->
+<dialog class="dialog account-dialog" id="accountDialog" aria-label="My Account">
+      <div class="dialog-header">
+        <ul class="nav nav-pills" role="tablist">
+          <li class="nav-item"><button class="nav-link active" data-bs-toggle="pill" data-bs-target="#tabLogin" type="button">Sign in</button></li>
+          <li class="nav-item"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#tabReg" type="button">Register</button></li>
+        </ul>
+        <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close"></button>
+      </div>
+      <div class="dialog-body">
+        <div class="tab-content">
+          <div class="tab-pane fade show active" id="tabLogin" role="tabpanel">
+            <form id="loginForm" class="vstack gap-3">
+              <input class="form-control" type="email" name="email" placeholder="Email" required>
+              <input class="form-control" type="password" name="password" placeholder="Password" required>
+              <button class="btn-solid theme-accent">Sign in</button>
+            </form>
+          </div>
+          <div class="tab-pane fade" id="tabReg" role="tabpanel">
+            <form id="regForm" class="vstack gap-3">
+              <input class="form-control" type="text" name="name" placeholder="Name" required>
+              <input class="form-control" type="email" name="email" placeholder="Email" required>
+              <input class="form-control" type="password" name="password" placeholder="Password (min. 6 chars)" minlength="6" required>
+              <button class="btn-solid theme-accent">Create account</button>
+            </form>
+          </div>
+          <div id="cabinetPane" class="d-none vstack gap-3">
+            <div class="d-flex align-items-center gap-2">
+              <span class="avatar-initial" id="uInitial">?</span>
+              <div><div class="fw-bold" id="uName"></div><div class="flow-note" id="uEmail"></div></div>
+            </div>
+            <div class="row g-2 text-center">
+              <div class="col-4"><div class="p-2 border border-subtle rounded-3"><div class="fs-xl fw-bold" id="uPhotos">0</div><div class="flow-note">photos</div></div></div>
+              <div class="col-4"><div class="p-2 border border-subtle rounded-3"><div class="fs-xl fw-bold" id="uJobs">0</div><div class="flow-note">generations</div></div></div>
+              <div class="col-4"><div class="p-2 border border-subtle rounded-3"><div class="fs-xl fw-bold" id="uLikes">0</div><div class="flow-note">likes</div></div></div>
+            </div>
+            <button class="btn-outline theme-danger" id="logoutBtn">Sign out</button>
+          </div>
+        </div>
+      </div>
+</dialog>
+
+<div class="toast-container position-fixed bottom-0 end-0 p-3" id="toasts"></div>
+
+<script type="module">
+import { Dialog, Drawer, Tab, Toast } from 'https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js';
+const API = '/api';
+const $  = s => document.querySelector(s);
+const $$ = s => [...document.querySelectorAll(s)];
+const token = () => localStorage.getItem('mf_token') || '';
+const user  = () => { try { return JSON.parse(localStorage.getItem('mf_user') || 'null'); } catch { return null; } };
+const esc   = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const nm    = v => (typeof v === 'object' && v) ? (v.en || v.ja || Object.values(v).filter(Boolean)[0] || 'Untitled') : String(v || 'Untitled');
+const saved = () => { try { return JSON.parse(localStorage.getItem('mf_photos') || '[]'); } catch { return []; } };
+const jobs  = () => { try { return JSON.parse(localStorage.getItem('mf_jobs') || '[]'); } catch { return []; } };
+
+function toast(msg, type='secondary'){
+  const tone = ['success','danger','warning','info'].includes(type) ? type : 'secondary';
+  const el = document.createElement('div');
+  el.className = `toast mf-toast-${tone}`;
+  el.setAttribute('role','status');
+  el.innerHTML = `<div class="toast-body d-flex align-items-center justify-content-between gap-3">
+    <span>${esc(msg)}</span><button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Dismiss"></button></div>`;
+  $('#toasts').append(el);
+  Toast.getOrCreateInstance(el, {delay: 4000}).show();
+  el.addEventListener('hidden.bs.toast', () => el.remove());
+}
+
+const FLOW_ORDER = ['video','img2img','dual'];
+const FLOW_LABEL = { video:'Video', img2img:'Photo', dual:'2‑in‑1' };
+const FLOW_SUBTITLE = { video:'Image stage → video stage.', img2img:'One source image → one generated image.', dual:'Two source images → one generated image.' };
+const PRODUCT_CONFIG_FALLBACK = {
+  backend:'grok',
+  models:{
+    img2img:[{id:'grok-imagine-image',name:'Grok Imagine Image'},{id:'grok-imagine-image-2.0',name:'Grok Imagine Image 2.0'},{id:'grok-imagine-image-quality',name:'Grok Imagine Image Quality'}],
+    dual:[{id:'grok-imagine-image',name:'Grok Imagine Image (2 images)'},{id:'grok-imagine-image-2.0',name:'Grok Imagine Image 2.0 (2 images)'},{id:'grok-imagine-image-quality',name:'Grok Imagine Image Quality (2 images)'}],
+    video:[{id:'grok-imagine-video',name:'Grok Imagine Video'},{id:'grok-imagine-video-1.5',name:'Grok Imagine Video 1.5'}]
+  },
+  defaults:{img2img:'grok-imagine-image',dual:'grok-imagine-image',video:'grok-imagine-video'},
+  price_estimates:{img2img:{usd_per_output:.02},dual:{usd_per_output:.02},video:{usd_image_stage:.02,usd_per_second:.05,default_duration_seconds:6}}
+};
+let PRODUCT_CONFIG = PRODUCT_CONFIG_FALLBACK;
+let sortMode='top', flowFilter='all', feedDescriptors=[], nextSectionIndex=0, feedObserver=null;
+const ICON_PATH = {
+  video:'<rect x="3" y="5" width="13" height="14" rx="2"/><path d="m16 10 5-3v10l-5-3"/>',
+  img2img:'<rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/>',
+  dual:'<rect x="3" y="4" width="12" height="16" rx="2"/><rect x="9" y="4" width="12" height="16" rx="2"/><path d="M9 7h6M9 17h6"/>',
+  voice:'<path d="M12 3v18M8 7v10M4 10v4M16 7v10M20 10v4"/>',
+  music:'<path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/>',
+  cube:'<path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="M3 8v9l9 5 9-5V8M12 13v9"/>',
+  flows:'<circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8.5 6h7M7.5 8l3 7M16.5 8l-3 7"/>',
+  studio:'<rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/>',
+  imageEdit:'<rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21M15 19l4-4 2 2-4 4-3 1 1-3Z"/>',
+  plugins:'<path d="M4 4h6v4a2 2 0 1 0 4 0V4h6v6h-4a2 2 0 1 0 0 4h4v6h-6v-4a2 2 0 1 0-4 0v4H4v-6h4a2 2 0 1 0 0-4H4V4Z"/>',
+  mcp:'<circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="18" r="2.5"/><circle cx="19" cy="18" r="2.5"/><path d="m10.8 7.3-4.5 8.4m6.9-8.4 4.5 8.4M7.5 18h9"/>',
+  category:'<circle cx="12" cy="12" r="5"/>'
+};
+const icon = name => `<svg class="sidebar-icon" viewBox="0 0 24 24" aria-hidden="true">${ICON_PATH[name]||''}</svg>`;
+let CATALOG = null, currentFlow = null, currentSection = null, currentTpl = null;
+
+async function loadCatalog(){
+  try {
+    const r=await fetch(`${API}/ios/public/catalog`);
+    if(!r.ok) throw new Error(r.status);
+    CATALOG=await r.json();
+    try{
+      const p=await fetch(`${API}/ios/public/product-config`);
+      if(p.ok){const config=await p.json(); PRODUCT_CONFIG={...PRODUCT_CONFIG_FALLBACK,...config,models:config.models||PRODUCT_CONFIG_FALLBACK.models,defaults:config.defaults||PRODUCT_CONFIG_FALLBACK.defaults,price_estimates:config.price_estimates||PRODUCT_CONFIG_FALLBACK.price_estimates};}
+    }catch{}
+  } catch(e){ $('#catalogSections').innerHTML=`<div class="alert theme-danger">Catalog unavailable: ${esc(e.message)}</div>`; $('#feedSentinel').textContent=''; return; }
+  renderHomeModelOptions();renderHeroPreviewStack();
+  renderSidebar();
+  renderAppPath(location.pathname,!!location.search);
+}
+
+function sectionLabel(section){
+  const fromData = nm(section?.name_i18n || section?.name);
+  if (fromData !== 'Untitled') return fromData;
+  return String(section?.id || '').replace(/[_&]+/g,' ').replace(/\b\w/g,c=>c.toUpperCase());
+}
+function flowItems(flow){
+  const seen=new Set(), out=[];
+  for(const section of CATALOG?.tabs?.[flow]?.sections||[]){
+    for(const it of section.items||[]){
+      if(it.hidden||seen.has(it.id)) continue;
+      seen.add(it.id); out.push({...it,_flow:flow,_sectionId:section.id,_sectionLabel:sectionLabel(section)});
+    }
+  }
+  return out;
+}
+function modelList(flow){ return PRODUCT_CONFIG.models?.[flow] || PRODUCT_CONFIG_FALLBACK.models[flow] || []; }
+function defaultModel(flow){ return PRODUCT_CONFIG.defaults?.[flow] || modelList(flow)[0]?.id || ''; }
+function modelRecord(flow,id=defaultModel(flow)){ return modelList(flow).find(m=>m.id===id) || modelList(flow)[0] || {id:'',name:'Model pending'}; }
+function providerEstimate(flow){
+  const p=PRODUCT_CONFIG.price_estimates?.[flow]||PRODUCT_CONFIG_FALLBACK.price_estimates[flow];
+  if(flow==='video'){const sec=Number(p?.default_duration_seconds)||6, amount=(Number(p?.usd_image_stage)||.02)+(Number(p?.usd_per_second)||.05)*sec;return {short:`≈ $${amount.toFixed(2)} / ${sec}s`,detail:`Estimated provider cost: $${amount.toFixed(2)} for ${sec}s`};}
+  const amount=Number(p?.usd_per_output)||.02;return {short:`≈ $${amount.toFixed(2)}`,detail:`Estimated provider cost per output: $${amount.toFixed(2)}`};
+}
+function workflowLabel(flow){ return ({video:'1 image → image + video',img2img:'1 image → 1 image',dual:'2 images → 1 image'})[flow]||'Media workflow'; }
+function renderHomeModelOptions(){
+  const select=$('#homeModelSelect');if(!select)return;
+  const flow=$('#homeFlowSelect').value||'img2img',previous=select.value,list=modelList(flow),preferred=list.some(m=>m.id===previous)?previous:defaultModel(flow);
+  select.innerHTML=list.map(m=>`<option value="${esc(m.id)}" ${m.id===preferred?'selected':''}>${esc(m.name)}</option>`).join('');
+}
+function renderHeroPreviewStack(){
+  const host=$('#heroPreviewStack');if(!host)return;
+  const buckets={};
+  for(const flow of FLOW_ORDER){
+    const seen=new Set();buckets[flow]=[];
+    for(const section of CATALOG?.tabs?.[flow]?.sections||[]){
+      const item=(section.items||[]).find(it=>!it.hidden&&(it.generated_image||it.result_image||it.split_preview||it.source_image||it.image1));
+      if(!item)continue;
+      const src=item.generated_image||item.result_image||item.split_preview||item.source_image||item.image1;
+      if(seen.has(src))continue;seen.add(src);
+      buckets[flow].push({src,name:nm(item.name_i18n)});
+    }
+  }
+  const samples=[];let round=0;
+  while(samples.length<7){
+    let found=false;
+    for(const flow of FLOW_ORDER){
+      const item=buckets[flow]?.[round];if(!item)continue;
+      samples.push(item);found=true;if(samples.length===7)break;
+    }
+    if(!found)break;round++;
+  }
+  host.innerHTML=samples.map(sample=>`<div class="home-art-card" data-image="${esc(sample.src)}" title="${esc(sample.name)}"></div>`).join('');
+  host.querySelectorAll('.home-art-card').forEach(card=>{card.style.backgroundImage=`url(${JSON.stringify(card.dataset.image)})`;});
+}
+function renderHomePromoGrid(){
+  const host=$('#homePromoGrid');if(!host||!CATALOG)return;
+  const seen=new Set(),tiles=[];
+  for(const section of buildFeedDescriptors()){
+    for(const item of section.items){
+      const key=`${section.flow}:${item.id}`;
+      if(!item.id||seen.has(key))continue;seen.add(key);
+      const src=item.generated_image||item.result_image||item.split_preview||item.source_image||item.image1||item.image2||'';
+      tiles.push({flow:section.flow,sectionId:item._sectionId||section.sectionId,item,src});
+    }
+  }
+  for(let i=tiles.length-1;i>0;i--){
+    const j=Math.floor(Math.random()*(i+1));
+    [tiles[i],tiles[j]]=[tiles[j],tiles[i]];
+  }
+  const columns=innerWidth>=1440?20:innerWidth>=1280?14:innerWidth>=1024?10:innerWidth>=768?6:innerWidth>=576?4:2;
+  const eagerCount=columns*2;
+  host.innerHTML=tiles.map(({flow,sectionId,item,src},index)=>`<button class="home-promo-tile" type="button" data-flow="${esc(flow)}" data-sec="${esc(sectionId)}" data-id="${esc(item.id)}" aria-label="Open ${esc(nm(item.name_i18n))} workflow">${src?`<img src="${esc(src)}" alt="" loading="${index<eagerCount?'eager':'lazy'}" fetchpriority="${index<columns?'high':'auto'}" decoding="async">`:''}</button>`).join('');
+  host.querySelectorAll('.home-promo-tile').forEach(tile=>{
+    const image=tile.querySelector('img');
+    if(image){const ready=()=>{tile.style.backgroundImage=`url(${JSON.stringify(image.currentSrc||image.src)})`;tile.classList.add('media-ready');},failed=()=>tile.classList.add('media-error');
+      if(image.complete)image.naturalWidth?ready():failed();
+      else{image.addEventListener('load',ready,{once:true});image.addEventListener('error',failed,{once:true});}
+    }
+    tile.addEventListener('click',()=>openTpl(tile.dataset.flow,tile.dataset.sec,tile.dataset.id));
+  });
+}
+function generationEndpoint(flow){ return flow==='dual'?'/api/dual/generate':'/api/showcase/generate'; }
+function templateIdForFlow(flow){ return flow==='img2img'?'flux2-img2img':'wan22-i2v'; }
+function safeId(v){ return String(v||'').toLowerCase().replace(/[^a-z0-9_-]+/g,'-').replace(/^-|-$/g,''); }
+function closeCatalogDrawer(){
+  const drawer=$('#catalogDrawer');
+  if(innerWidth<768&&drawer.open){Drawer.getOrCreateInstance(drawer).hide();if(drawer.open)drawer.close();}
+}
+function catalogRouteForFlow(flow){return ({video:'/generate/video',img2img:'/generate/image',dual:'/generate/2-in-1'})[flow]||'/';}
+function templateFlow(itemOrId){
+  const item=itemOrId&&typeof itemOrId==='object'?itemOrId:null,id=String(item?item.id:itemOrId||'');
+  const declared=String(item?.flow||item?.type||'').toLowerCase();
+  if(FLOW_ORDER.includes(declared))return declared;
+  if(id.startsWith('sc-'))return 'video';
+  if(id.startsWith('i2i-'))return 'img2img';
+  if(id.startsWith('dual-'))return 'dual';
+  return '';
+}
+function mainOnlySectionsForFlow(flow){
+  if(!FLOW_ORDER.includes(flow))return [];
+  const canonicalIds=new Set((CATALOG?.tabs?.[flow]?.sections||[]).flatMap(section=>(section.items||[]).map(item=>String(item.id))));
+  return (CATALOG?.tabs?.main?.sections||[]).map(section=>{
+    const seen=new Set();
+    const items=(section.items||[]).filter(item=>!item.hidden&&templateFlow(item)===flow&&!canonicalIds.has(String(item.id))&&!seen.has(String(item.id))&&seen.add(String(item.id)))
+      .map(item=>({...item,_flow:flow,_sectionId:section.id,_sectionLabel:sectionLabel(section)}));
+    return items.length?{...section,items}:null;
+  }).filter(Boolean);
+}
+function presetRouteFor(flow,id,sectionId=''){
+  const path=`/presets/${encodeURIComponent(flow)}/${encodeURIComponent(id)}`;
+  return sectionId?`${path}?category=${encodeURIComponent(sectionId)}`:path;
+}
+function findFlowItem(flow,id,sectionId=''){
+  for(const section of CATALOG?.tabs?.[flow]?.sections||[]){
+    if(sectionId&&String(section.id)!==String(sectionId))continue;
+    const item=(section.items||[]).find(it=>!it.hidden&&String(it.id)===String(id));
+    if(item)return {...item,_flow:flow,_sectionId:section.id,_sectionLabel:sectionLabel(section)};
+  }
+  for(const section of CATALOG?.tabs?.main?.sections||[]){
+    if(sectionId&&String(section.id)!==String(sectionId))continue;
+    const item=(section.items||[]).find(it=>!it.hidden&&String(it.id)===String(id)&&templateFlow(it)===flow);
+    if(item)return {...item,_flow:flow,_sectionId:section.id,_sectionLabel:sectionLabel(section)};
+  }
+  return null;
+}
+
+function renderSidebar(){
+  const side=$('#catalogSide');
+  const menuGroups=[
+    {title:'Generate',items:[
+      {label:'Image',route:'/generate/image',flow:'img2img',icon:'img2img'},
+      {label:'Video',route:'/generate/video',flow:'video',icon:'video'},
+      {label:'Voiceover',route:'/generate/voiceover',stub:'voiceover',icon:'voice'},
+      {label:'AI Music',route:'/generate/ai-music',stub:'music',icon:'music'},
+      {label:'3D',route:'/generate/3d',stub:'3d',icon:'cube'}
+    ]},
+    {title:'Tools',items:[
+      {label:'Flows',route:'/tools/flows',stub:'flows',icon:'flows'},
+      {label:'Studio',route:'/tools/studio',stub:'studio',icon:'studio'},
+      {label:'Image Editor',route:'/tools/image-editor',stub:'image-editor',icon:'imageEdit'},
+      {label:'Plugins',route:'/tools/plugins',stub:'plugins',icon:'plugins'},
+      {label:'MCP',route:'/tools/mcp',stub:'mcp',icon:'mcp'}
+    ]}
+  ];
+  const menuMarkup=menuGroups.map(group=>{
+    const items=group.items.map(item=>{
+      if(item.flow){
+        const baseSections=CATALOG.tabs?.[item.flow]?.sections||[];
+        const sections=[...baseSections,...mainOnlySectionsForFlow(item.flow).filter(extra=>!baseSections.some(sec=>String(sec.id)===String(extra.id)))];
+        const categoryLinks=(flow,flowSections)=>flowSections.map(sec=>{
+          return `<button class="side-link" type="button" data-flow="${esc(flow)}" data-sec="${esc(sec.id)}"><span class="side-link-label">${icon('category')}<span class="text-truncate">${esc(sectionLabel(sec))}</span></span></button>`;
+        }).join('');
+        const links=categoryLinks(item.flow,sections);
+        const baseDualSections=item.flow==='img2img'?(CATALOG.tabs?.dual?.sections||[]):[];
+        const dualSections=item.flow==='img2img'?[...baseDualSections,...mainOnlySectionsForFlow('dual').filter(extra=>!baseDualSections.some(sec=>String(sec.id)===String(extra.id)))]:[];
+        const dualLinks=categoryLinks('dual',dualSections);
+        const dualGroup=item.flow==='img2img'?`<div class="side-nested-flow side-subflow-group" data-dual-group><div class="side-subcategory-kicker">2in1</div><div class="side-nested-body vstack side-link-stack">${dualLinks}</div></div>`:'';
+        const kicker=item.flow==='img2img'?'img2img':`${FLOW_LABEL[item.flow]} categories`;
+        return `<details class="side-group side-tool-flow" data-flow-group="${esc(item.flow)}"><summary class="tool-link tool-flow-summary" aria-label="${esc(item.label)} categories" aria-expanded="false">${icon(item.icon)}<span class="side-flow-label">${esc(item.label)}</span></summary><div class="vstack side-link-stack"><div class="side-subcategory-kicker">${esc(kicker)}</div>${links}${dualGroup}</div></details>`;
+      }
+      return `<a class="tool-link" href="${esc(item.route)}" data-app-route aria-label="${esc(item.label)}">${icon(item.icon)}<span>${esc(item.label)}</span></a>`;
+    }).join('');
+    return `<section class="sidebar-section"><div class="sidebar-kicker">${esc(group.title)}</div><nav aria-label="${esc(group.title)}"><div class="vstack menu-item-stack">${items}</div></nav></section>`;
+  }).join('');
+  side.innerHTML=menuMarkup;
+  $$('[data-flow-group] > summary').forEach(summary=>summary.addEventListener('click',event=>{
+    event.preventDefault();
+    const flow=summary.parentElement.dataset.flowGroup;
+    if(currentFlow===flow){summary.parentElement.open=!summary.parentElement.open;summary.setAttribute('aria-expanded',String(summary.parentElement.open));return;}
+    navigateApp(catalogRouteForFlow(flow));closeCatalogDrawer();
+  }));
+  $$('.side-link').forEach(b=>b.addEventListener('click',()=>{
+    const route=`${catalogRouteForFlow(b.dataset.flow)}?category=${encodeURIComponent(b.dataset.sec)}`;
+    navigateApp(route);closeCatalogDrawer();
+  }));
+}
+
+function markSidebarActive(){
+  $$('[data-flow-group]').forEach(d=>{
+    const active=d.dataset.flowGroup===currentFlow||(d.dataset.flowGroup==='img2img'&&currentFlow==='dual');
+    d.open=active;
+    const summary=d.querySelector(':scope > summary');
+    summary?.classList.toggle('active',active);summary?.setAttribute('aria-expanded',String(active));
+  });
+  $$('.side-link').forEach(b=>b.classList.toggle('active',b.dataset.flow===currentFlow&&b.dataset.sec===currentSection));
+}
+
+function sortSectionItems(items){
+  return [...items].sort((a,b)=>{
+    const likes=(Number(b.likes)||0)-(Number(a.likes)||0), ord=(Number(a.sort_order)||999999)-(Number(b.sort_order)||999999);
+    return sortMode==='rating' ? (likes||ord) : (ord||likes);
+  });
+}
+function buildFeedDescriptors(){
+  const out=[];
+  const flows=flowFilter==='all'?(currentFlow?[currentFlow]:FLOW_ORDER):[flowFilter];
+  for(const flow of flows){
+    const sections=CATALOG.tabs?.[flow]?.sections||[];
+    for(const sec of sections){
+      if(currentSection&&currentFlow===flow&&String(sec.id)!==String(currentSection))continue;
+      const seen=new Set();
+      const items=sortSectionItems((sec.items||[]).filter(it=>!it.hidden&&!seen.has(it.id)&&seen.add(it.id)).map(it=>({...it,_flow:flow,_sectionId:sec.id,_sectionLabel:sectionLabel(sec)})));
+      if(items.length)out.push({id:`category-${flow}-${sec.id}`,flow,sectionId:sec.id,title:sectionLabel(sec),caption:FLOW_SUBTITLE[flow],items});
+    }
+    for(const sec of mainOnlySectionsForFlow(flow)){
+      if(currentSection&&currentFlow===flow&&String(sec.id)!==String(currentSection))continue;
+      const items=sortSectionItems((sec.items||[]).map(it=>({...it,_flow:flow,_sectionId:sec.id,_sectionLabel:sectionLabel(sec)})));
+      const existing=out.find(desc=>desc.flow===flow&&String(desc.sectionId)===String(sec.id));
+      if(existing){
+        const seen=new Set(existing.items.map(it=>String(it.id)));
+        existing.items=sortSectionItems([...existing.items,...items.filter(it=>!seen.has(String(it.id))&&seen.add(String(it.id)))]);
+      }else out.push({id:`main-${flow}-${sec.id}`,flow,sectionId:sec.id,title:sectionLabel(sec),caption:FLOW_SUBTITLE[flow],items});
+    }
+  }
+  return out;
+}
+function card(it,flow){
+  const name=nm(it.name_i18n), result=it.generated_image||it.result_image||it.split_preview||'';
+  const video=flow==='video'?(it.video_url||''):'';
+  const model=modelRecord(flow), price=providerEstimate(flow), endpoint=generationEndpoint(flow);
+  const media=result?`<img class="product-output" src="${esc(result)}" alt="${esc(name)} result" loading="lazy" decoding="async">`:'';
+  const movie=video?`<video class="product-video" data-src="${esc(video)}" muted loop playsinline preload="none" aria-label="${esc(name)} video preview"></video>`:'';
+  const inputs=flow==='dual'&&(it.image1||it.image2)?`<div class="dual-inputs" aria-label="Two source images">${it.image1?`<img src="${esc(it.image1)}" alt="First source image" loading="lazy">`:''}<span class="dual-plus" aria-hidden="true">+</span>${it.image2?`<img src="${esc(it.image2)}" alt="Second source image" loading="lazy">`:''}</div>`:'';
+  return `<article class="product-card flow-${esc(flow)}" tabindex="0" role="button" data-id="${esc(it.id)}" data-flow="${esc(flow)}" data-sec="${esc(it._sectionId||'')}" aria-label="Open ${esc(name)} details">
+    <div class="product-visual${result?'':' media-error'}">${media}${movie}${inputs}<span class="flow-chip">${esc(FLOW_LABEL[flow]||flow)}</span></div>
+    <div class="product-content">
+      <div class="product-title">${esc(name)}</div>
+      <div class="product-id-price"><code class="product-id" title="Template ID">ID · ${esc(it.id)}</code><span class="product-price" title="${esc(price.detail)}">${esc(price.short)}</span></div>
+      <div class="product-spec"><span class="product-spec-label">Model</span><span class="product-spec-value" title="${esc(model.id)}">${esc(model.name)}</span></div>
+      <div class="product-spec"><span class="product-spec-label">Workflow</span><span class="product-spec-value" title="${esc(workflowLabel(flow))}">${esc(workflowLabel(flow))}</span></div>
+      <div class="product-pro-detail"><code>${esc(model.id)}</code> · Provider cost estimate, not a retail tariff.</div>
+      <div class="product-api-detail"><code>POST ${esc(endpoint)}</code></div>
+    </div>
+  </article>`;
+}
+function renderFeedSection(desc){
+  const id=`feed-${safeId(desc.id)}`;
+  return `<section class="catalog-section" id="${esc(id)}" data-flow="${esc(desc.flow)}" data-section-id="${esc(desc.sectionId||'')}">
+    <header class="catalog-section-heading"><span class="section-glyph">${icon(desc.flow)}</span><div><h2 class="section-title">${esc(desc.title)}</h2><p class="section-caption">${esc(desc.caption)}</p></div><span class="section-count">${desc.items.length} workflows</span></header>
+    <div class="catalog-section-grid">${desc.items.map(it=>card(it,desc.flow)).join('')}</div>
+  </section>`;
+}
+function wireCards(root){
+  [...root.querySelectorAll('.product-card')].forEach(c=>{
+    const visual=c.querySelector('.product-visual'),image=visual?.querySelector('.product-output');
+    if(image){
+      const ready=()=>{visual.classList.add('media-ready');visual.classList.remove('media-error');};
+      const failed=()=>visual.classList.add('media-error');
+      if(image.complete){image.naturalWidth?ready():failed();}
+      else{
+        image.addEventListener('load',()=>{if(typeof image.decode==='function')image.decode().then(ready,ready);else ready();},{once:true});
+        image.addEventListener('error',failed,{once:true});
+      }
+    }
+    const open=()=>openTpl(c.dataset.flow,c.dataset.sec,c.dataset.id);
+    c.addEventListener('click',open);
+    c.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open();}});
+    const play=()=>{
+      if(c.dataset.flow!=='video'||matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      const v=c.querySelector('.product-video');
+      if(v){if(!v.src){v.src=v.dataset.src;v.load();}v.play().catch(()=>{});}
+    };
+    const stop=()=>{const v=c.querySelector('.product-video');if(v)v.pause();};
+    c.addEventListener('mouseenter',play);c.addEventListener('mouseleave',stop);c.addEventListener('focusin',play);c.addEventListener('focusout',stop);
+  });
+}
+function mountNextSections(count=2){
+  let mounted=0;
+  while(nextSectionIndex<feedDescriptors.length&&mounted<count){
+    const desc=feedDescriptors[nextSectionIndex++];
+    $('#catalogSections').insertAdjacentHTML('beforeend',renderFeedSection(desc));
+    wireCards($('#catalogSections').lastElementChild);mounted++;
+  }
+  const more=nextSectionIndex<feedDescriptors.length;
+  $('#feedSentinel').textContent=more?'Scroll or select Load more to continue':'You have reached the end of this section.';
+  $('#loadMoreButton').classList.toggle('d-none',!more);
+  return mounted;
+}
+function renderFeed(target=null){
+  if(feedObserver){feedObserver.disconnect();feedObserver=null;}
+  feedDescriptors=buildFeedDescriptors();nextSectionIndex=0;$('#catalogSections').innerHTML='';
+  const total=feedDescriptors.reduce((n,s)=>n+s.items.length,0);
+  $('#catCount').textContent=`${total} catalog ${total===1?'entry':'entries'}`;
+  $('#gridEmpty').classList.toggle('d-none',total>0);
+  if(!total){$('#feedSentinel').textContent='';$('#loadMoreButton').classList.add('d-none');return;}
+  mountNextSections(feedDescriptors.length);
+  if(target?.targetFlow&&target?.targetSection){
+    const descriptor=feedDescriptors.find(d=>d.flow===target.targetFlow&&d.sectionId===target.targetSection);
+    if(descriptor){const targetId=`feed-${safeId(descriptor.id)}`;setTimeout(()=>{
+      while(nextSectionIndex<feedDescriptors.indexOf(descriptor)+1&&!document.getElementById(targetId))mountNextSections(2);
+      document.getElementById(targetId)?.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});
+    },120);}
+  }
+}
+function handleFeedScroll(){
+  if(nextSectionIndex>=feedDescriptors.length)return;
+  if($('#feedSentinel').getBoundingClientRect().top<=innerHeight+700)mountNextSections(2);
+}
+function initCatalogControls(){
+  window.addEventListener('scroll',handleFeedScroll,{passive:true});
+  window.addEventListener('resize',handleFeedScroll,{passive:true});
+  $$('[data-sort]').forEach(b=>b.addEventListener('click',()=>{
+    sortMode=b.dataset.sort;
+    $$('[data-sort]').forEach(x=>{const active=x===b;x.classList.toggle('active',active);x.setAttribute('aria-pressed',String(active));});
+    renderFeed();
+  }));
+  $('#flowFilter').addEventListener('change',()=>{
+    const flow=$('#flowFilter').value;
+    navigateApp(flow==='all'?'/':catalogRouteForFlow(flow));
+  });
+  $('#loadMoreButton').addEventListener('click',()=>mountNextSections(2));
+}
+
+let file1=null, file2=null,dialogPreviewUrls=[];
+let pendingHomePrompt='',pendingHomeFlow='img2img',pendingHomeModel='',homeReferenceFile=null,homeReferenceUrl='',pendingPresetPrompt='';
+function apiRequestSnippet(it,flow,model=defaultModel(flow),duration='6',aspectRatio='9:16'){
+  const endpoint=`${location.origin}${generationEndpoint(flow)}`;
+  if(flow==='dual') return `curl -X POST '${endpoint}' \\
+  -H 'Authorization: Bearer YOUR_TOKEN' \\
+  -F 'image1=@photo-1.jpg' \\
+  -F 'image2=@photo-2.jpg' \\
+  -F 'preset_id=${it.id}' \\
+  -F 'provider_model=${model}' \\
+  -F 'aspect_ratio=${aspectRatio}' \\
+  -F 'prompt=YOUR_PROMPT'`;
+  return `curl -X POST '${endpoint}' \\
+  -H 'Authorization: Bearer YOUR_TOKEN' \\
+  -F 'image=@photo.jpg' \\
+  -F 'flow=${flow}' \\
+  -F 'template_id=${templateIdForFlow(flow)}' \\
+  -F 'preset_id=${it.id}' \\
+  -F 'provider_model=${model}' \\
+  -F 'aspect_ratio=${aspectRatio}'${flow==='video'?` \\\n  -F 'duration=${duration}'`:''}`;
+}
+function openTpl(flow,secId,id){
+  const it=findFlowItem(flow,id,secId);if(!it)return;
+  navigateApp(presetRouteFor(flow,it.id,it._sectionId));
+}
+function openTplDialog(flow,secId,id,initialTab='fast',sourceFiles=[],settings={},autoSubmit=false){
+  const it=findFlowItem(flow,id,secId);if(!it)return;
+  currentTpl={it,flow};
+  const carryHome=!!pendingHomePrompt&&pendingHomeFlow===flow;
+  const requestedModel=settings.model||(carryHome?pendingHomeModel:'');
+  const initialModel=modelList(flow).some(m=>m.id===requestedModel)?requestedModel:defaultModel(flow);
+  const duration=String(settings.duration||'6'),aspectRatio=['9:16','16:9','1:1'].includes(settings.aspectRatio)?settings.aspectRatio:'9:16';
+  const activeTab=carryHome?'pro':initialTab;
+  pendingPresetPrompt=carryHome?pendingHomePrompt:'';
+  $('#tplTitle').textContent=nm(it.name_i18n);
+  const result=it.generated_image||it.result_image||it.split_preview||'';
+  const fallback=it.source_image||it.image1||'';
+  const poster=result||fallback;
+  const still=poster?'':`<div class="product-preview-empty"><span>Preview unavailable</span></div>`;
+  const video=flow==='video'&&it.video_url?`<video class="dialog-preview-video d-none" id="dialogPreviewVideo" controls playsinline preload="none" poster="${esc(poster)}" data-src="${esc(it.video_url)}"></video><button class="product-video-toggle" id="detailVideoToggle" type="button">Play video preview</button>`:'';
+  const media=$('#tplMedia');media.innerHTML=still+video;
+  media.setAttribute('role',video?'group':'img');media.setAttribute('aria-label',`${nm(it.name_i18n)} generated result`);
+  media.style.backgroundImage=poster?`url(${JSON.stringify(poster)})`:'none';
+  media.style.backgroundPosition='center';media.style.backgroundRepeat='no-repeat';media.style.backgroundSize='contain';
+  media.classList.toggle('media-ready',!!poster);media.classList.toggle('media-error',!poster&&!video);
+  const model=modelRecord(flow,initialModel),price=providerEstimate(flow);
+  $('#tplMeta').innerHTML=activeTab==='pro'?`<div class="dialog-spec"><span>ID</span><code>${esc(it.id)}</code></div><div class="dialog-spec"><span>PRICE</span><strong title="${esc(price.detail)}">${esc(price.short)}</strong></div><div class="dialog-spec"><span>MODEL</span><span>${esc(model.name)}</span></div><p class="price-disclaimer mb-0">Estimated provider cost only; customer pricing is not configured here.</p>`:'';
+  $('#secondPhotoWrap').classList.toggle('d-none',flow!=='dual');
+  $('#photoInput').value='';$('#photoInput2').value='';file1=null;file2=null;
+  $('#dzPreview').src='';$('#dzPreview').classList.add('d-none');$('#dzEmpty').classList.remove('d-none');
+  $('#dz2Preview').src='';$('#dz2Preview').classList.add('d-none');$('#dz2Empty').classList.remove('d-none');
+  dialogPreviewUrls.forEach(url=>URL.revokeObjectURL(url));dialogPreviewUrls=[];
+  const files=Array.isArray(sourceFiles)?sourceFiles:[];
+  const first=files[0]||(carryHome?homeReferenceFile:null),second=files[1]||null;
+  if(first){file1=first;const url=first===homeReferenceFile&&homeReferenceUrl?homeReferenceUrl:URL.createObjectURL(first);if(url!==homeReferenceUrl)dialogPreviewUrls.push(url);$('#dzPreview').src=url;$('#dzPreview').classList.remove('d-none');$('#dzEmpty').classList.add('d-none');}
+  if(second){file2=second;const url=URL.createObjectURL(second);dialogPreviewUrls.push(url);$('#dz2Preview').src=url;$('#dz2Preview').classList.remove('d-none');$('#dz2Empty').classList.add('d-none');}
+  $('#genStatus').textContent='';
+  $('#proModel').innerHTML=modelList(flow).map(m=>`<option value="${esc(m.id)}" ${m.id===initialModel?'selected':''}>${esc(m.name)}</option>`).join('');
+  $('#proDurationWrap').classList.toggle('d-none',flow!=='video');$('#proDuration').value=['6','8','10'].includes(duration)?duration:'6';
+  $('#proAspectRatio').value=aspectRatio;
+  const updateApi=()=>{$('#apiSnippet').textContent=apiRequestSnippet(it,flow,$('#proModel').value,$('#proDuration').value,$('#proAspectRatio').value);};
+  $('#apiSnippet').textContent=apiRequestSnippet(it,flow,initialModel,duration,aspectRatio);
+  $('#proModel').onchange=updateApi;$('#proDuration').onchange=updateApi;$('#proAspectRatio').onchange=updateApi;
+  $('#detailVideoToggle')?.addEventListener('click',()=>{
+    const v=$('#dialogPreviewVideo');if(!v)return;
+    if(!v.src){v.src=v.dataset.src;v.load();}
+    $('#dialogOutput')?.classList.add('d-none');v.classList.remove('d-none');$('#detailVideoToggle').classList.add('d-none');v.play().catch(()=>{});
+  });
+  $('#copyApiBtn').onclick=async()=>{try{await navigator.clipboard.writeText($('#apiSnippet').textContent);toast('Request copied','success');}catch{toast('Clipboard access is unavailable','warning');}};
+  renderSaved();
+  Dialog.getOrCreateInstance($('#tplDialog')).show();
+  if(carryHome){pendingHomePrompt='';pendingHomeModel='';}
+  setTimeout(()=>{
+    (activeTab==='pro'?$('#proTab'):activeTab==='api'?$('#apiTab'):$('#easyTab')).click();
+    if(autoSubmit){const submitter=$(`[data-gen-mode="${activeTab==='pro'?'pro':'easy'}"]`);if(submitter)$('#genForm').requestSubmit(submitter);}
+  },40);
+}
+function presetMediaCard(label,src,video='',poster=''){
+  const media=video?`<video controls playsinline preload="none" poster="${esc(poster||src||'')}"><source src="${esc(video)}" type="video/mp4"></video>`:src?`<img src="${esc(src)}" alt="${esc(label)}" loading="eager" decoding="async">`:`<div class="preset-media-empty">No source preview saved for this preset.</div>`;
+  return `<div class="preset-media-card"><div class="preset-media-label">${esc(label)}</div><div class="preset-media-frame">${media}</div></div>`;
+}
+function presetFlowSteps(flow){
+  if(flow==='dual')return [
+    {title:'Photo 1',note:'First source image'},
+    {title:'Photo 2',note:'Second source image'},
+    {title:'Nano Banana',note:'Combines both references using the preset settings'},
+    {title:'Result image',note:'One finished output'}
+  ];
+  if(flow==='video')return [
+    {title:'Starting image',note:'Source photo or generated first frame'},
+    {title:'Nano Banana',note:'Creates the opening frame from the source image'},
+    {title:'Grok Video 1.5',note:'Animates the opening frame into a video'},
+    {title:'Voiceover',note:'Optional next stage · coming soon'},
+    {title:'Final video',note:'Rendered result from this preset'}
+  ];
+  return [
+    {title:'Source photo',note:'Upload the image to transform'},
+    {title:'Nano Banana',note:'Applies this preset’s private image settings'},
+    {title:'Result image',note:'One finished output'}
+  ];
+}
+function renderWorkflowPage(flow,item){
+  const name=nm(item.name_i18n),section=item._sectionLabel||sectionLabel({id:item._sectionId});
+  const flowBack=`${catalogRouteForFlow(flow)}?category=${encodeURIComponent(item._sectionId||'')}`;
+  const result=item.generated_image||item.result_image||item.split_preview||'',steps=presetFlowSteps(flow);
+  const stepMarkup=steps.map((step,index)=>`<article class="preset-flow-step"><div class="preset-step-heading"><span class="preset-step-index">STEP ${String(index+1).padStart(2,'0')}</span><span class="preset-step-arrow" aria-hidden="true">${index<steps.length-1?'→':'✓'}</span></div><strong class="preset-step-title">${esc(step.title)}</strong><p class="preset-step-note">${esc(step.note)}</p></article>`).join('');
+  const media=flow==='dual'
+    ?`${presetMediaCard('Photo 1 · before',item.image1||'')}${presetMediaCard('Photo 2 · reference',item.image2||'')}${presetMediaCard('Result · after',result)}`
+    :flow==='video'
+      ?`${presetMediaCard('Before · source image',item.source_image||'')}${presetMediaCard('After · video',item.video_url?'':result,item.video_url||'',item.generated_image||item.source_image||'')}`
+      :`${presetMediaCard('Before · source image',item.source_image||'')}${presetMediaCard('After · generated result',result)}`;
+  const apiSnippet=apiRequestSnippet(item,flow,defaultModel(flow),6,'9:16');
+  const modelOptions=modelList(flow).map(m=>`<option value="${esc(m.id)}" ${m.id===defaultModel(flow)?'selected':''}>${esc(m.name)}</option>`).join('');
+  const sourceInputs=flow==='dual'?`<label class="preset-input-field"><span>Photo 1</span><input class="form-control" type="file" id="presetFastInput1" accept="image/*"></label><label class="preset-input-field"><span>Photo 2</span><input class="form-control" type="file" id="presetFastInput2" accept="image/*"></label>`:`<label class="preset-input-field"><span>Source image</span><input class="form-control" type="file" id="presetFastInput1" accept="image/*"></label>`;
+  const durationControl=flow==='video'?`<label class="preset-pro-control"><span>Duration</span><select class="form-control" id="presetProDuration"><option value="6" selected>6 seconds</option><option value="8">8 seconds</option><option value="10">10 seconds</option></select></label>`:'';
+  const aspectOptions=['9:16','16:9','1:1'].map(value=>`<option value="${value}" ${value==='9:16'?'selected':''}>${value==='9:16'?'Portrait':value==='16:9'?'Landscape':'Square'} · ${value}</option>`).join('');
+  return `<div class="workflow-breadcrumb"><a href="/catalog/all" data-app-route>Catalog</a><span aria-hidden="true">/</span><span>Preset</span><a class="ms-auto" href="${esc(flowBack)}" data-app-route>Back to category</a></div>
+    <header class="workflow-page-header"><div><div class="eyebrow">ApiMedia / Ready preset</div><h1 class="workflow-page-title">${esc(name)}</h1><p class="workflow-page-subtitle">${esc(section)} preset</p></div></header>
+    <nav class="nav nav-pills workflow-tab-list" role="tablist" aria-label="Preset experience">
+      <button class="nav-link active" id="presetFastTab" type="button" role="tab" aria-controls="presetFastPanel" aria-selected="true" tabindex="0" data-preset-tab="fast">Fast</button>
+      <button class="nav-link" id="presetProTab" type="button" role="tab" aria-controls="presetProPanel" aria-selected="false" tabindex="-1" data-preset-tab="pro">Pro</button>
+      <button class="nav-link" id="presetApiTab" type="button" role="tab" aria-controls="presetApiPanel" aria-selected="false" tabindex="-1" data-preset-tab="api">API</button>
+    </nav>
+    <section class="workflow-tab-panel" id="presetFastPanel" role="tabpanel" aria-labelledby="presetFastTab">
+      <div class="preset-fast-layout"><div class="preset-panel-card"><h2>${flow==='dual'?'Photo 1 + Photo 2 = result':'Before → after'}</h2><div class="preset-preview-grid">${media}</div></div>
+        <form id="presetFastForm" class="preset-fast-form"><h2>Generate from your image</h2><div class="vstack gap-2">${sourceInputs}</div><p id="presetFastStatus" class="preset-fast-status visually-hidden" role="status" aria-live="polite"></p><button id="presetFastSubmit" type="submit" class="btn-solid theme-accent preset-generate-button">Generate</button></form>
+      </div>
+    </section>
+    <section class="workflow-tab-panel d-none" id="presetProPanel" role="tabpanel" aria-labelledby="presetProTab">
+      <div class="preset-panel-card"><h2>Pro settings</h2><div class="preset-pro-controls">
+        <div class="preset-pro-control"><span>Flow</span><strong>${esc(workflowLabel(flow))}</strong></div>
+        <label class="preset-pro-control"><span>Model</span><select class="form-control" id="presetProModel">${modelOptions}</select></label>
+        ${durationControl}
+        <label class="preset-pro-control"><span>Output format</span><select class="form-control" id="presetProAspectRatio">${aspectOptions}</select></label>
+      </div></div>
+      <div class="preset-panel-card mt-3"><h2>Flow</h2><div class="preset-flow-steps">${stepMarkup}</div><p class="preset-recipe-note">Preset instructions stay hidden; Pro controls the model, duration and output format.</p></div>
+      <div class="preset-pro-input-mount d-none" id="presetProInputMount"></div>
+    </section>
+    <section class="workflow-tab-panel d-none" id="presetApiPanel" role="tabpanel" aria-labelledby="presetApiTab">
+      <div class="preset-panel-card"><h2>Use this preset through the API</h2><p class="flow-note">The request targets this preset ID. Replace the token placeholder with your own account token.</p><pre class="api-code"><code id="presetApiSnippet">${esc(apiSnippet)}</code></pre><button type="button" class="btn-outline theme-secondary" id="copyPresetApi">Copy request</button></div>
+    </section>`;
+}
+function initWorkflowPage(flow,item){
+  const host=$('#workflowPage');
+  const tabs=[...host.querySelectorAll('[data-preset-tab]')];
+  const fastForm=host.querySelector('#presetFastForm'),fastLayout=host.querySelector('.preset-fast-layout'),proInputMount=host.querySelector('#presetProInputMount');
+  const fastSubmit=host.querySelector('#presetFastSubmit');
+  let activeMode='fast';
+  const placeInputForm=mode=>{
+    activeMode=mode;
+    const status=host.querySelector('#presetFastStatus');status.textContent='';status.classList.add('visually-hidden');
+    if(mode==='fast'){
+      fastLayout.appendChild(fastForm);proInputMount.classList.add('d-none');fastSubmit.textContent='Generate';
+    }else if(mode==='pro'){
+      proInputMount.classList.remove('d-none');proInputMount.appendChild(fastForm);fastSubmit.textContent='Generate with Pro';
+    }else proInputMount.classList.add('d-none');
+  };
+  const selectTab=button=>{
+    const target=button.dataset.presetTab;
+    tabs.forEach(tab=>{const active=tab===button;tab.classList.toggle('active',active);tab.setAttribute('aria-selected',String(active));tab.tabIndex=active?0:-1;});
+    host.querySelectorAll('.workflow-tab-panel').forEach(panel=>panel.classList.toggle('d-none',panel.id!==`preset${target[0].toUpperCase()}${target.slice(1)}Panel`));
+    placeInputForm(target);
+  };
+  tabs.forEach((button,index)=>{
+    button.addEventListener('click',()=>selectTab(button));
+    button.addEventListener('keydown',event=>{
+      if(!['ArrowLeft','ArrowRight','Home','End'].includes(event.key))return;
+      event.preventDefault();
+      const next=event.key==='Home'?0:event.key==='End'?tabs.length-1:(index+(event.key==='ArrowRight'?1:tabs.length-1))%tabs.length;
+      tabs[next].focus();selectTab(tabs[next]);
+    });
+  });
+  fastForm.addEventListener('submit',event=>{
+    event.preventDefault();
+    const first=host.querySelector('#presetFastInput1')?.files?.[0]||(pendingHomeFlow===flow?homeReferenceFile:null);
+    const second=host.querySelector('#presetFastInput2')?.files?.[0]||null;
+    const status=host.querySelector('#presetFastStatus');
+    const showError=message=>{status.textContent=message;status.classList.remove('visually-hidden');};
+    if(!first){showError('Choose an image to continue.');return;}
+    if(flow==='dual'&&!second){showError('Choose the second image too.');return;}
+    status.textContent='';status.classList.add('visually-hidden');
+    const settings=activeMode==='pro'?{
+      model:host.querySelector('#presetProModel').value,
+      duration:host.querySelector('#presetProDuration')?.value||'6',
+      aspectRatio:host.querySelector('#presetProAspectRatio').value
+    }:{model:defaultModel(flow),duration:'6',aspectRatio:'9:16'};
+    openTplDialog(flow,item._sectionId,item.id,activeMode,[first,second],settings,true);
+  });
+  const updateApiSnippet=()=>{
+    const model=host.querySelector('#presetProModel')?.value||defaultModel(flow);
+    const duration=host.querySelector('#presetProDuration')?.value||'6';
+    const aspect=host.querySelector('#presetProAspectRatio')?.value||'9:16';
+    const code=host.querySelector('#presetApiSnippet');
+    if(code)code.textContent=apiRequestSnippet(item,flow,model,duration,aspect);
+  };
+  ['#presetProModel','#presetProDuration','#presetProAspectRatio'].forEach(selector=>host.querySelector(selector)?.addEventListener('change',updateApiSnippet));
+  $('#copyPresetApi')?.addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('#presetApiSnippet').textContent);toast('Request copied','success');}catch{toast('Clipboard access is unavailable','warning');}});
+}
+
+function setHomeComposerStatus(message){
+  const status=$('#homeComposerStatus');status.textContent=message;status.classList.remove('visually-hidden');
+}
+function initHomeComposer(){
+  $('#homeReferenceButton').addEventListener('click',()=>$('#homeReferenceInput').click());
+  $('#homeReferenceInput').addEventListener('change',event=>{
+    const file=event.target.files?.[0];if(!file)return;
+    if(homeReferenceUrl)URL.revokeObjectURL(homeReferenceUrl);
+    homeReferenceFile=file;homeReferenceUrl=URL.createObjectURL(file);
+    $('#homeReferenceName').textContent=file.name;
+    setHomeComposerStatus('Reference attached. Add a prompt and choose Image or Video.');
+  });
+  $('#homeFlowSelect').addEventListener('change',renderHomeModelOptions);
+  $('#homePromptForm').addEventListener('submit',event=>{
+    event.preventDefault();
+    const prompt=$('#homePromptInput').value.trim(),flow=$('#homeFlowSelect').value;
+    if(!prompt){setHomeComposerStatus('Describe what you want to create first.');$('#homePromptInput').focus();return;}
+    if(!homeReferenceFile){setHomeComposerStatus('Attach a reference image first. Image and Video workflows need a source photo.');$('#homeReferenceButton').focus();return;}
+    const item=flowItems(flow)[0];
+    if(!item){setHomeComposerStatus('No workflow is available for this mode yet.');return;}
+    pendingHomePrompt=prompt;pendingHomeFlow=flow;pendingHomeModel=$('#homeModelSelect').value||defaultModel(flow);
+    setHomeComposerStatus('Opening a matching workflow…');
+    setTimeout(()=>{
+      openTpl(flow,item._sectionId,item.id);
+      setHomeComposerStatus('Workflow ready. Review the prompt and reference image, then generate.');
+    },120);
+  });
+}
+
+function renderSaved(){
+  const list = saved();
+  $('#savedWrap').classList.toggle('d-none', list.length === 0);
+  $('#savedPhotos').innerHTML = list.map((p, i) =>
+    `<button type="button" class="btn-outline theme-secondary p-1" data-saved="${i}">
+       <img src="${p}" style="height:56px;border-radius:.4rem" alt="Photo ${i+1}"></button>`).join('');
+  $$('#savedPhotos [data-saved]').forEach(b => b.addEventListener('click', () => {
+    const src = saved()[+b.dataset.saved];
+    $('#dzPreview').src = src; $('#dzPreview').classList.remove('d-none'); $('#dzEmpty').classList.add('d-none');
+    fetch(src).then(r => r.blob()).then(bl => { file1 = new File([bl], 'saved.jpg', {type: bl.type}); });
+  }));
+}
+
+/* ── Dropzone ── */
+function wireDrop(zone, input, preview, empty, cb){
+  const open = () => input.click();
+  zone.addEventListener('click', open);
+  zone.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } });
+  ['dragover','dragenter'].forEach(ev => zone.addEventListener(ev, e => { e.preventDefault(); zone.classList.add('dragover'); }));
+  ['dragleave','drop'].forEach(ev => zone.addEventListener(ev, () => zone.classList.remove('dragover')));
+  zone.addEventListener('drop', e => { e.preventDefault(); if (e.dataTransfer.files[0]) handle(e.dataTransfer.files[0]); });
+  input.addEventListener('change', () => { if (input.files[0]) handle(input.files[0]); });
+  function handle(f){
+    if (!f.type.startsWith('image/')) { toast('Please pick an image file', 'warning'); return; }
+    const url = URL.createObjectURL(f);
+    preview.src = url; preview.classList.remove('d-none'); empty.classList.add('d-none');
+    cb(f, url);
+  }
+}
+wireDrop($('#dz'), $('#photoInput'), $('#dzPreview'), $('#dzEmpty'), (f, url) => { file1 = f; addToSaved(url); });
+wireDrop($('#dz2'), $('#photoInput2'), $('#dz2Preview'), $('#dz2Empty'), f => { file2 = f; });
+
+function addToSaved(url){
+  const list = saved();
+  const img = new Image();
+  img.onload = () => {
+    const c = document.createElement('canvas'); c.width = 512; c.height = Math.round(512 * img.height / img.width);
+    c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
+    list.unshift(c.toDataURL('image/jpeg', .8));
+    localStorage.setItem('mf_photos', JSON.stringify(list.slice(0, 12)));
+    renderSaved(); updateCabinet();
+  };
+  img.src = url;
+}
+
+$('#genForm').addEventListener('submit',async e=>{
+  e.preventDefault();if(!currentTpl)return;
+  const {it,flow}=currentTpl,mode=e.submitter?.dataset.genMode||'easy';
+  if(!file1){toast('Choose a source photo first','warning');return;}
+  if(flow==='dual'&&!file2){toast('This workflow needs a second source photo','warning');return;}
+  const model=mode==='pro'?($('#proModel').value||defaultModel(flow)):defaultModel(flow);
+  const override=pendingPresetPrompt||'';
+  const duration=mode==='pro'?($('#proDuration').value||'6'):'6';
+  const aspectRatio=mode==='pro'?($('#proAspectRatio').value||'9:16'):'9:16';
+  const fd=new FormData();
+  if(flow==='dual'){
+    fd.append('image1',file1,'photo-1.jpg');fd.append('image2',file2,'photo-2.jpg');
+    fd.append('preset_id',it.id);fd.append('provider_model',model);
+    fd.append('prompt',override||it.prompt||it.image_prompt_positive||'');
+    fd.append('aspect_ratio',aspectRatio);
+  }else{
+    fd.append('image',file1,'photo.jpg');fd.append('flow',flow);fd.append('template_id',templateIdForFlow(flow));
+    fd.append('preset_id',it.id);fd.append('provider_model',model);
+    fd.append('aspect_ratio',aspectRatio);
+    if(flow==='video'){
+      fd.append('duration',duration);
+      fd.append('image_prompt_positive',it.image_prompt_positive||it.prompt||'');
+      fd.append('video_prompt_positive',override||it.video_prompt_positive||it.prompt||'');
+    }else fd.append('image_prompt_positive',override||it.image_prompt_positive||it.prompt||'');
+  }
+  const buttons=[...$('#genForm').querySelectorAll('button[type="submit"]')];
+  buttons.forEach(b=>{b.disabled=true;});
+  $('#genStatus').textContent='Submitting for processing…';
+  try{
+    const headers={};if(token())headers.Authorization='Bearer '+token();
+    const r=await fetch(generationEndpoint(flow),{method:'POST',headers,body:fd});
+    const j=await r.json().catch(()=>({}));
+    if(r.status===401){toast('Sign in to generate','warning');$('#genStatus').textContent='Sign in required for generation.';}
+    else if(!r.ok){toast(j.error||('Error '+r.status),'danger');$('#genStatus').textContent=j.error||'';}
+    else{
+      toast('Job accepted. Results are available in My Account.','success');
+      const list=jobs();list.unshift({id:j.job_id||Date.now(),tpl:nm(it.name_i18n),ts:Date.now(),status:'queued'});
+      localStorage.setItem('mf_jobs',JSON.stringify(list.slice(0,50)));
+      Dialog.getInstance($('#tplDialog'))?.close();updateCabinet();
+    }
+  }catch(err){toast('Network error: '+err.message,'danger');$('#genStatus').textContent='';}
+  buttons.forEach(b=>{b.disabled=false;});
+});
+
+/* ── Auth ── */
+async function authSubmit(url, body){
+  const r = await fetch(`${API}${url}`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok) { toast(j.error || 'Error', 'danger'); return false; }
+  localStorage.setItem('mf_token', j.token);
+  localStorage.setItem('mf_user', JSON.stringify(j.user));
+  await refreshMe(); Dialog.getInstance($('#accountDialog'))?.close();
+  toast('Welcome, ' + (j.user?.name || 'friend') + '!', 'success');
+  return true;
+}
+$('#loginForm').addEventListener('submit', e => { e.preventDefault();
+  const f = new FormData(e.target); authSubmit('/auth/login', { email: f.get('email'), password: f.get('password') }); });
+$('#regForm').addEventListener('submit', e => { e.preventDefault();
+  const f = new FormData(e.target); authSubmit('/auth/register', { name: f.get('name'), email: f.get('email'), password: f.get('password') }); });
+$('#logoutBtn').addEventListener('click', () => { localStorage.removeItem('mf_token'); localStorage.removeItem('mf_user'); renderAuthState(); toast('Signed out', 'secondary'); });
+
+async function refreshMe(){
+  if (!token()) return renderAuthState();
+  try {
+    const r = await fetch(`${API}/auth/me`, { headers: { Authorization: 'Bearer ' + token() } });
+    if (!r.ok) throw 0;
+    const j = await r.json(); localStorage.setItem('mf_user', JSON.stringify(j.user));
+  } catch { localStorage.removeItem('mf_token'); localStorage.removeItem('mf_user'); }
+  renderAuthState();
+}
+
+const INFO_TITLES={api:'API',mcp:'MCP',agents:'Agents',price:'Price',model:'Model'};
+function modelListHtml(flow){
+  const list=modelList(flow),def=defaultModel(flow);
+  return `<ul class="mb-0 ps-3">${list.map(m=>`<li>${esc(m.name)} <code>${esc(m.id)}</code>${m.id===def?' · default':''}</li>`).join('')}</ul>`;
+}
+function platformInfoHtml(key){
+  if(key==='api') return `<div class="info-grid"><section class="info-block"><h3>Catalog</h3><p>Browse workflows and their flow types from the public catalog.</p><code>GET /api/ios/public/catalog</code><br><code>GET /api/ios/public/product-config</code></section><section class="info-block"><h3>Generation</h3><p>Generation requests use multipart form data and require an account token.</p><code>POST /api/showcase/generate</code><br><code>POST /api/dual/generate</code></section><section class="info-block"><h3>Async jobs</h3><p>Submit a job, then poll its status and output references.</p><code>GET /api/jobs/{id}</code></section><section class="info-block"><h3>Auth</h3><p>Pass your user token in the Authorization header:</p><code>Authorization: Bearer YOUR_TOKEN</code></section></div>`;
+  if(key==='mcp') return `<div class="info-note mb-3">A public MCP server endpoint is not configured on this service yet.</div><p class="flow-note">The REST API is available for direct integrations. This navigation item is ready for the MCP connector once an endpoint is published.</p>`;
+  if(key==='agents') return `<div class="info-grid"><section class="info-block"><h3>Agent workflow</h3><ol class="mb-0 ps-3"><li>Read the public catalog and product config.</li><li>Select a template and its flow.</li><li>Submit an authenticated generation request.</li><li>Poll the job until it completes, then retrieve output references.</li></ol></section><section class="info-block"><h3>Async endpoints</h3><p>Single-image workflows use the showcase generation route; dual workflows use the dedicated route.</p><code>POST /api/showcase/generate</code><br><code>POST /api/dual/generate</code><br><code>GET /api/jobs/{id}</code></section></div>`;
+  if(key==='price') return `<div class="info-grid"><section class="info-block"><h3>Photo · img2img</h3><p>${esc(providerEstimate('img2img').short)} per output</p></section><section class="info-block"><h3>2-in-1 · dual</h3><p>${esc(providerEstimate('dual').short)} per output</p></section><section class="info-block"><h3>Video</h3><p>${esc(providerEstimate('video').short)} (default duration)</p></section></div><p class="info-note mt-3 mb-0">These are estimated provider costs from the active workflow configuration, not customer-facing prices. Retail pricing is not configured in the catalog/API yet.</p>`;
+  if(key==='model') return `<div class="info-grid"><section class="info-block"><h3>Image · default ${esc(defaultModel('img2img'))}</h3>${modelListHtml('img2img')}</section><section class="info-block"><h3>Dual · default ${esc(defaultModel('dual'))}</h3>${modelListHtml('dual')}</section><section class="info-block"><h3>Video · default ${esc(defaultModel('video'))}</h3>${modelListHtml('video')}</section><section class="info-block"><h3>Workflow mapping</h3><p>Photo and 2-in-1 use an image model. Video runs an image stage followed by a video stage.</p></section></div>`;
+  return '';
+}
+const FLOW_PAGES={
+  '/generate/image':{flow:'img2img',title:'Image'},
+  '/generate/video':{flow:'video',title:'Video'},
+  '/generate/2-in-1':{flow:'dual',title:'2-in-1'}
+};
+const TOOL_STUBS={
+  voiceover:{route:'/generate/voiceover',group:'Generate',title:'Voiceover',icon:'voice',message:'Voiceover generation is being prepared for this ApiMedia portal.'},
+  music:{route:'/generate/ai-music',group:'Generate',title:'AI Music',icon:'music',message:'AI Music generation is being prepared for this ApiMedia portal.'},
+  '3d':{route:'/generate/3d',group:'Generate',title:'3D',icon:'cube',message:'3D creation is being prepared for this ApiMedia portal.'},
+  flows:{route:'/tools/flows',group:'Tools',title:'Flows',icon:'flows',message:'The Flows workspace is being prepared for ApiMedia.'},
+  studio:{route:'/tools/studio',group:'Tools',title:'Studio',icon:'studio',message:'The Studio workspace is being prepared for ApiMedia.'},
+  'image-editor':{route:'/tools/image-editor',group:'Tools',title:'Image Editor',icon:'imageEdit',message:'The Image Editor is being prepared for ApiMedia.'},
+  plugins:{route:'/tools/plugins',group:'Tools',title:'Plugins',icon:'plugins',message:'Plugins will be available here when the ApiMedia workspace is ready.'},
+  mcp:{route:'/tools/mcp',group:'Tools',title:'MCP',icon:'mcp',message:'The ApiMedia MCP endpoint is not published yet.'}
+};
+function normalizedPath(path){return String(path||'/').replace(/\/+$/,'')||'/';}
+function renderAppPath(path=location.pathname,scroll=true){
+  const route=normalizedPath(path), flowPage=FLOW_PAGES[route], stub=Object.values(TOOL_STUBS).find(item=>item.route===route);
+  const presetMatch=route.match(/^\/presets\/(video|img2img|dual)\/([^/]+)$/),isPreset=!!presetMatch,isHome=route==='/';
+  $$('[data-app-route]').forEach(a=>{
+    const active=normalizedPath(a.getAttribute('href'))===route;
+    a.classList.toggle('active',active);
+    if(active)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');
+  });
+  $('#homeHero').classList.toggle('d-none',!isHome);
+  $('#homePromo').classList.toggle('d-none',!isHome);
+  $('#catalogView').classList.toggle('d-none',isHome||!!stub||isPreset);
+  $('#workflowPage').classList.toggle('d-none',!isPreset||!!stub);
+  $('#toolPage').classList.toggle('d-none',!stub);
+  $('#catalog').classList.toggle('d-none',!!stub||isPreset);
+  $('#catalogMobileControl').classList.toggle('d-none',!!stub);
+  if(stub){
+    currentFlow=null;currentSection=null;flowFilter='all';$('#flowFilter').value='all';markSidebarActive();
+    $('#toolPage').innerHTML=`<div class="tool-page-card"><div class="tool-stub-glyph">${icon(stub.icon)}</div><div class="eyebrow">ApiMedia / ${esc(stub.group)}</div><h1>${esc(stub.title)}</h1><span class="badge theme-secondary">Coming soon</span><p>${esc(stub.message)}</p><div class="tool-page-actions"><a href="/catalog/all" data-app-route class="btn-outline theme-secondary">Back to catalog</a></div></div>`;
+    document.title=`${stub.title} — ApiMedia`;
+    if(scroll)window.scrollTo({top:0,behavior:'auto'});
+    return;
+  }
+  if(isPreset){
+    let templateId;try{templateId=decodeURIComponent(presetMatch[2]);}catch{templateId=presetMatch[2];}
+    const requestedCategory=new URLSearchParams(location.search).get('category')||'';
+    const item=findFlowItem(presetMatch[1],templateId,requestedCategory)||findFlowItem(presetMatch[1],templateId);
+    if(!item){
+      $('#workflowPage').innerHTML=`<div class="tool-page-card"><div class="eyebrow">ApiMedia / Preset</div><h1>Preset not found</h1><p>This preset may have been removed from the catalog.</p><div class="tool-page-actions"><a href="/catalog/all" data-app-route class="btn-outline theme-secondary">Back to catalog</a></div></div>`;
+      document.title='Preset not found — ApiMedia';if(scroll)window.scrollTo({top:0,behavior:'auto'});return;
+    }
+    currentFlow=presetMatch[1];currentSection=item._sectionId;flowFilter=currentFlow;$('#flowFilter').value=flowFilter;markSidebarActive();
+    $('#workflowPage').innerHTML=renderWorkflowPage(currentFlow,item);initWorkflowPage(currentFlow,item);
+    document.title=`${nm(item.name_i18n)} — ApiMedia Preset`;
+    if(scroll)window.scrollTo({top:0,behavior:'auto'});
+    return;
+  }
+  if(isHome){
+    currentFlow=null;currentSection=null;flowFilter='all';$('#flowFilter').value='all';markSidebarActive();
+    pendingHomePrompt='';pendingHomeFlow='img2img';pendingHomeModel='';
+    $('#homeComposerStatus').textContent='';$('#homeComposerStatus').classList.add('visually-hidden');renderHomePromoGrid();
+    document.title='ApiMedia — AI Media APIs';
+    if(scroll)window.scrollTo({top:0,behavior:'auto'});
+    return;
+  }
+  const requestedCategory=flowPage?new URLSearchParams(location.search).get('category'):null;
+  const flowSections=flowPage?(CATALOG.tabs?.[flowPage.flow]?.sections||[]):[];
+  const mainExtraSections=flowPage?mainOnlySectionsForFlow(flowPage.flow):[];
+  const categoryExists=!!requestedCategory&&(flowSections.some(section=>String(section.id)===requestedCategory)||mainExtraSections.some(section=>String(section.id)===requestedCategory));
+  currentFlow=flowPage?.flow||null;currentSection=categoryExists?requestedCategory:null;flowFilter=flowPage?.flow||'all';$('#flowFilter').value=flowFilter;
+  const selectedCategory=currentSection?(flowSections.find(section=>String(section.id)===currentSection)||mainExtraSections.find(section=>String(section.id)===currentSection)):null;
+  $('#catalogTitle').textContent=selectedCategory?sectionLabel(selectedCategory):flowPage?`${flowPage.title} workflows`:'All workflows';
+  $('#catalogSubtitle').textContent=flowPage?FLOW_SUBTITLE[flowPage.flow]:'Browse every workflow, with video first.';
+  markSidebarActive();renderFeed(currentSection?{targetFlow:currentFlow,targetSection:currentSection}:null);
+  document.title=flowPage?`${flowPage.title} — ApiMedia`:'ApiMedia — AI Media APIs';
+  if(scroll&&currentSection){
+    const selectedFlow=currentFlow,selectedSection=currentSection;
+    setTimeout(()=>{
+      const target=[...document.querySelectorAll('.catalog-section')].find(section=>section.dataset.flow===selectedFlow&&section.dataset.sectionId===selectedSection);
+      (target||$('#catalog')).scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});
+    },300);
+  }else if(scroll)$('#catalog').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});
+}
+function navigateApp(path){
+  const url=new URL(path,location.origin);if(url.origin!==location.origin)return;
+  const route=normalizedPath(url.pathname);
+  const next=route+url.search,current=normalizedPath(location.pathname)+location.search;
+  if(next!==current)history.pushState({},'',next);
+  renderAppPath(route,true);
+}
+async function closeMobileNav(){
+  const drawer=$('#siteDrawer');
+  if(innerWidth<768&&drawer.open){await Drawer.getOrCreateInstance(drawer).hide();if(drawer.open)drawer.close();}
+}
+async function openPlatformInfo(key){
+  await closeMobileNav();$('#infoTitle').textContent=INFO_TITLES[key]||'ApiMedia';$('#infoBody').innerHTML=platformInfoHtml(key);
+  Dialog.getOrCreateInstance($('#infoDialog')).show();
+}
+async function openAccount(){await closeMobileNav();Dialog.getOrCreateInstance($('#accountDialog')).show();}
+function initNavigation(){
+  $$('[data-bs-toggle="pill"]').forEach(trigger=>{
+    const tab=Tab.getOrCreateInstance(trigger);
+    trigger.addEventListener('click',event=>{
+      event.preventDefault();
+      trigger.closest('[role="tablist"]')?.querySelectorAll('[role="tab"]').forEach(peer=>peer.setAttribute('aria-selected',String(peer===trigger)));
+      tab.show();
+    });
+  });
+  $$('[data-info]').forEach(b=>b.addEventListener('click',()=>openPlatformInfo(b.dataset.info)));
+  $$('[data-nav-link]').forEach(a=>a.addEventListener('click',()=>{closeMobileNav();}));
+  document.addEventListener('click',async e=>{
+    const link=e.target.closest('a[data-app-route]');if(!link)return;
+    const url=new URL(link.getAttribute('href'),location.origin);if(url.origin!==location.origin)return;
+    e.preventDefault();closeCatalogDrawer();await closeMobileNav();navigateApp(url.pathname+url.search);
+  });
+  window.addEventListener('popstate',()=>renderAppPath(location.pathname,true));
+  document.addEventListener('click',e=>{if(e.target.closest('[data-account-open]'))openAccount();});
+  $('#tplDialog').addEventListener('close',()=>$('#dialogPreviewVideo')?.pause());
+}
+
+function renderAuthState(){
+  const u=user();
+  if(u){
+    $('#navAuth').innerHTML=`<button type="button" class="btn-outline theme-secondary btn-sm d-flex gap-2 align-items-center" data-account-open><span class="avatar-initial">${esc((u.name||'U')[0].toUpperCase())}</span>${esc(u.name||'Account')}</button>`;
+    $('#tabLogin').classList.add('d-none');$('#tabReg').classList.add('d-none');$('#cabinetPane').classList.remove('d-none');
+    $('#uName').textContent=u.name||'';$('#uEmail').textContent=u.email||'';$('#uInitial').textContent=(u.name||'U')[0].toUpperCase();
+  }else{
+    $('#navAuth').innerHTML='<button type="button" class="btn-solid theme-accent btn-sm" data-account-open>Sign in</button>';
+    $('#tabLogin').classList.remove('d-none');$('#tabReg').classList.remove('d-none');$('#cabinetPane').classList.add('d-none');
+  }
+  updateCabinet();
+}
+
+function updateCabinet(){
+  $('#uPhotos').textContent = saved().length;
+  $('#uJobs').textContent = jobs().length;
+  const totalLikes = Object.values(CATALOG?.tabs || {}).flatMap(t => t.sections||[]).flatMap(s => s.items||[]).reduce((a, i) => a + (i.likes||0), 0);
+  $('#uLikes').textContent = totalLikes;
+}
+
+/* ── init ── */
+initCatalogControls();
+initHomeComposer();
+initNavigation();
+loadCatalog().then(refreshMe);
+</script>
+</body>
+</html>

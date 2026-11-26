@@ -1,0 +1,35 @@
+{
+  "id": 1065,
+  "title": "Без названия",
+  "model": "kling-3.0/motion-control",
+  "model_name": "kling-3.0/motion-control",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "humor"
+  ],
+  "video_url": "https://apimedia.live/media/results/ua_640f3493ead88357955d0d9f/0.mp4",
+  "download_video": "https://apimedia.live/media/results/ua_640f3493ead88357955d0d9f/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/ua_640f3493ead88357955d0d9f/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1065.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/ua_640f3493ead88357955d0d9f/0_thumb.webp",
+  "script": "",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1065.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1065.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1065-img-0.webp",
+    "https://cdn.neuralbox.io/images/1512/7689b98b7d03670b2399302cb8ead686.jpeg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1065-0.webp",
+    "https://cdn.neuralbox.io/videos/1512/9fb595f10b1ebb0e39108450de76b12d.mov"
+  ],
+  "params": {
+    "input": {
+      "video_urls": [
+        "https://cdn.neuralbox.io/videos/1512/9fb595f10b1ebb0e39108450de76b12d.mov"
+      ]
+    },
+    "aspect_ratio": "1:1"
+  },
+  "created_at": "2026-10-17 20:09:11.726964Z",
+  "like_count": 305
+}

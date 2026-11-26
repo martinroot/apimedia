@@ -1,0 +1,9 @@
+Replace two people in @video1 with the characters from the reference images. The girl in the white dress becomes the character from @image1. The man in black clothes dancing right next to her (black tank top and black pants, on her right side) becomes the character from @image2.
+
+Transfer each character's appearance completely and exactly from their reference image: face and facial features, skin tone, makeup, hairstyle and hair color, body type and build, height and body proportions, clothing, colors, fabrics, textures, shoes, accessories and all small details. Do not keep anything from the original people in @video1: no white ruffled dress, white boots, black tank top or black pants unless they are present in the reference images. Do not mix up the characters: @image1 is always the girl in the center, @image2 is always the man next to her.
+
+Do not change anyone else in @video1: the backup dancers in leopard outfits, the other dancers and musicians in black, the audience in the background stay exactly as they are.
+
+Keep everything else from @video1 unchanged: the dance choreography, every movement, pose, gesture, spin and step, head turns, facial expressions, lip movement, camera movement, framing, the cuts between wide shots and close-ups, the concert stage, the decorations with greenery, the screens and the purple, pink and red stage lighting, timing.
+
+Each character must look identical in every frame and in every shot, without flickering or drifting back to the original people, including in fast dance moves and wide shots where they are small. Match the concert lighting, colored light on the bodies and shadows so the characters blend naturally into the footage. Clothi

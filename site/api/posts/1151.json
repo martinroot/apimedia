@@ -1,0 +1,39 @@
+{
+  "id": 1151,
+  "title": "Replace the two men in the source video using the attached reference photos.",
+  "model": "wan/3-0-video-prime",
+  "model_name": "wan/3-0-video-prime",
+  "media_type": "video",
+  "topics": [
+    "face"
+  ],
+  "video_url": "https://apimedia.live/media/results/c5206735-2f05-45bd-b638-661d3361eb43/0.mp4",
+  "download_video": "https://apimedia.live/media/results/c5206735-2f05-45bd-b638-661d3361eb43/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/c5206735-2f05-45bd-b638-661d3361eb43/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1151.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/c5206735-2f05-45bd-b638-661d3361eb43/0_thumb.webp",
+  "script": "Replace the two men in the source video using the attached reference photos.\n\nIdentity mapping:\n— The first man to appear in the video must match the man in Photo 1.\n— The second man to appear in the video must match the man in Photo 2.\nKeep this mapping consistent throughout every shot. Never swap or blend their identities.\n\nChange only each man's identity and appearance: facial features, hair, facial hair, and skin tone, matching his assigned reference photo. Preserve the original clothing, body positions, movements, gestures, expressions, gaze direction, and lip movements.\n\nKeep the original scene, background, lighting, camera movement, framing, timing, and audio unchanged. Match the replacement faces naturally to the scene's lighting, shadows, perspective, and motion blur.\n\nMaintain photorealistic, temporally consistent faces, including during head turns, profile views, and partial occlusion. No flickering, face morphing, distorted features, or changes to other people.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1151.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1151.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1151-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1151-img-1.webp",
+    "https://cdn.neuralbox.io/images/1/2c9c37030f31f8a00c211fbe68b327d3.jpg",
+    "https://cdn.neuralbox.io/images/1/0ed03584cac03540e865cd60448f27fc.jpg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1151-0.webp",
+    "https://cdn.neuralbox.io/videos/1/dffa452059c2e2d0ea529b1c129db7f6.mp4"
+  ],
+  "params": {
+    "input": {
+      "duration": 10,
+      "resolution": "1080P",
+      "reference_video_urls": [
+        "https://cdn.neuralbox.io/videos/1/dffa452059c2e2d0ea529b1c129db7f6.mp4"
+      ]
+    },
+    "aspect_ratio": "adaptive",
+    "generate_audio": true
+  },
+  "created_at": "2026-10-25 20:43:45.314555Z",
+  "like_count": 105
+}

@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ru" data-bs-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Image-to-Image Generation — GPU Portal</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<style>
+:root{--bg:#0a0e17;--card:#111827;--border:#1e293b;--primary:#10b981;--primary-glow:rgba(16,185,129,.2)}
+*{box-sizing:border-box}
+body{background:var(--bg);color:#e2e8f0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;min-height:100vh}
+.top-bar{position:sticky;top:0;z-index:100;background:rgba(10,14,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:14px 20px;display:flex;align-items:center;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff}
+.logo-icon{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,var(--primary),#6366f1);display:flex;align-items:center;justify-content:center;font-size:16px}
+.back-link{margin-left:auto;color:#64748b;text-decoration:none;font-size:14px;display:flex;align-items:center;gap:6px}
+.back-link:hover{color:#fff}
+.container-narrow{max-width:680px;margin:0 auto;padding:32px 20px 80px}
+h2{font-size:26px;font-weight:800;margin-bottom:6px}
+.subtitle{color:#64748b;font-size:14px;margin-bottom:32px}
+.steps{display:flex;gap:0;margin-bottom:32px}
+.step{flex:1;text-align:center;position:relative}
+.step:not(:last-child)::after{content:'';position:absolute;top:16px;left:50%;width:100%;height:2px;background:var(--border);z-index:0}
+.step.done::after{background:var(--primary)}
+.step-circle{width:32px;height:32px;border-radius:50%;border:2px solid var(--border);background:var(--bg);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;margin:0 auto 6px;position:relative;z-index:1;color:#475569;transition:all .3s}
+.step.active .step-circle{border-color:var(--primary);background:var(--primary-glow);color:var(--primary)}
+.step.done .step-circle{border-color:var(--primary);background:var(--primary);color:#fff}
+.step-label{font-size:11px;color:#475569}
+.step.active .step-label{color:#6ee7b7}
+.step.done .step-label{color:var(--primary)}
+.section-card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:24px;margin-bottom:20px}
+.section-title{font-size:15px;font-weight:700;margin-bottom:16px;display:flex;align-items:center;gap:8px;color:#fff}
+.section-title i{color:var(--primary)}
+.upload-zone{border:2px dashed var(--border);border-radius:12px;padding:40px 20px;text-align:center;cursor:pointer;transition:all .2s;position:relative}
+.upload-zone:hover,.upload-zone.drag{border-color:var(--primary);background:var(--primary-glow)}
+.upload-zone input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%}
+.upload-zone .icon{font-size:36px;margin-bottom:10px;color:#475569}
+.upload-zone .hint{font-size:12px;color:#475569;margin-top:6px}
+.preview-img{width:160px;height:160px;object-fit:cover;border-radius:10px;border:2px solid var(--primary)}
+.prompt-label{font-size:13px;font-weight:600;color:#94a3b8;margin-bottom:6px}
+.prompt-area{width:100%;background:#0d1421;border:1px solid var(--border);border-radius:8px;padding:12px;color:#e2e8f0;font-size:14px;resize:vertical;min-height:80px}
+.prompt-area:focus{outline:none;border-color:var(--primary)}
+.grok-btn{background:#1e293b;border:1px solid var(--border);border-radius:6px;padding:4px 12px;font-size:12px;color:#94a3b8;cursor:pointer;transition:all .15s;display:flex;align-items:center;gap:4px}
+.grok-btn:hover{border-color:var(--primary);color:#fff}
+.submit-btn{width:100%;background:var(--primary);border:none;border-radius:12px;padding:16px;font-size:16px;font-weight:700;color:#fff;cursor:pointer;transition:opacity .15s;display:flex;align-items:center;justify-content:center;gap:8px}
+.submit-btn:hover{opacity:.85}
+.submit-btn:disabled{opacity:.3;cursor:not-allowed}
+.err-box{background:rgba(239,68,68,.1);border:1px solid rgba(239,68,68,.3);border-radius:8px;padding:10px 16px;margin-bottom:16px;font-size:13px;color:#fca5a5;display:flex;align-items:center;gap:8px}
+.progress-card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:40px 24px;text-align:center}
+.progress-icon{font-size:42px;display:block;margin-bottom:16px}
+.progress-title{font-size:18px;font-weight:700;margin-bottom:6px}
+.progress-sub{font-size:13px;color:#64748b;margin-bottom:20px}
+.progress-bar-wrap{height:6px;background:#1e293b;border-radius:3px;overflow:hidden;margin-bottom:12px}
+.progress-fill{height:100%;background:var(--primary);border-radius:3px;transition:width .5s}
+.progress-status{font-size:12px;color:#475569}
+.result-card{background:var(--card);border:1px solid var(--border);border-radius:14px;overflow:hidden}
+.result-compare{display:flex;gap:2px}
+.result-compare img{flex:1;max-width:50%;object-fit:cover}
+.result-img{width:100%;display:block}
+.result-body{padding:24px}
+.result-title{font-size:18px;font-weight:700;margin-bottom:8px}
+.result-meta{font-size:13px;color:#64748b;margin-bottom:16px}
+.result-actions{display:flex;gap:10px;margin-bottom:16px}
+.btn-save,.btn-dl-r{flex:1;border-radius:8px;padding:10px;font-size:14px;font-weight:600;cursor:pointer;border:1px solid var(--border);display:flex;align-items:center;justify-content:center;gap:6px;transition:all .15s;text-decoration:none}
+.btn-save{background:var(--primary);color:#fff;border-color:var(--primary)}
+.btn-save:hover{opacity:.85}
+.btn-dl-r{background:var(--card);color:#94a3b8}
+.btn-dl-r:hover{color:#fff;border-color:var(--primary)}
+.btn-new{background:none;border:1px solid var(--border);border-radius:8px;padding:10px;font-size:13px;color:#64748b;cursor:pointer;width:100%;transition:all .15s}
+.btn-new:hover{border-color:var(--primary);color:#fff}
+</style>
+</head>
+<body>
+<div class="top-bar">
+  <a href="/img2img" class="logo">
+    <div class="logo-icon"><i class="bi bi-image"></i></div>
+    <div>
+      <div style="font-size:16px;font-weight:700">GPU Portal</div>
+      <div style="font-size:10px;color:#64748b">Image-to-Image</div>
+    </div>
+  </a>
+  <a href="/img2img" class="back-link"><i class="bi bi-arrow-left"></i> Каталог</a>
+</div>
+<div class="container-narrow">
+  <h2><i class="bi bi-image" style="color:var(--primary)"></i> Image-to-Image</h2>
+  <div class="subtitle">Загрузи фото и опиши трансформацию — Flux 2 перерисует</div>
+
+  <div class="steps">
+    <div class="step active" id="step1"><div class="step-circle">1</div><div class="step-label">Фото</div></div>
+    <div class="step" id="step2"><div class="step-circle">2</div><div class="step-label">Промпт</div></div>
+    <div class="step" id="step3"><div class="step-circle">3</div><div class="step-label">Результат</div></div>
+  </div>
+
+  <div id="formPhase">
+    <div class="section-card">
+      <div class="section-title"><i class="bi bi-camera"></i> Шаг 1: Загрузи фото</div>
+      <div class="upload-zone" id="uploadZone">
+        <input type="file" accept="image/*" id="fileInput" onchange="handleFile(this.files[0])">
+        <div id="uploadContent">
+          <div class="icon"><i class="bi bi-image"></i></div>
+          <div>Перетащи фото или нажми для выбора</div>
+          <div class="hint">JPG, PNG до 20MB</div>
+        </div>
+        <div id="previewContent" style="display:none;pointer-events:none">
+          <img id="previewImg" class="preview-img" src="" alt="">
+          <div style="margin-top:10px;font-size:13px;color:#94a3b8" id="previewName"></div>
+          <div style="margin-top:6px;font-size:11px;color:#475569">Нажми чтобы сменить</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-card">
+      <div class="section-title"><i class="bi bi-chat-text"></i> Шаг 2: Промпт</div>
+      <div>
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
+          <label class="prompt-label" style="margin:0">Промпт изображения <span style="color:#ef4444">*</span></label>
+          <button class="grok-btn" id="grokBtn" onclick="grokPrompt()"><i class="bi bi-stars"></i> Grok AI</button>
+        </div>
+        <textarea class="prompt-area" id="imgPromptPos" placeholder="identical person same face, evening dress, night city with neon lights"></textarea>
+      </div>
+      <div style="margin-top:14px">
+        <label class="prompt-label">Негативный промпт (необязательно)</label>
+        <textarea class="prompt-area" id="imgPromptNeg" placeholder="blurry, distorted face, extra fingers, ugly" style="min-height:50px"></textarea>
+      </div>
+    </div>
+
+    <div id="errBox" class="err-box" style="display:none"><i class="bi bi-exclamation-triangle"></i><span id="errMsg"></span></div>
+    <button class="submit-btn" id="submitBtn" onclick="startGeneration()" disabled>
+      <i class="bi bi-play-fill"></i> Сгенерировать изображение
+    </button>
+  </div>
+
+  <div id="generatingPhase" style="display:none">
+    <div class="progress-card">
+      <span class="progress-icon" id="progressIcon">⚙️</span>
+      <div class="progress-title" id="progressTitle">Запускаем</div>
+      <div class="progress-sub" id="progressSub">Ищем GPU...</div>
+      <div class="progress-bar-wrap"><div class="progress-fill" id="progressFill" style="width:0%"></div></div>
+      <div class="progress-status" id="progressStatus">Статус: queued</div>
+    </div>
+  </div>
+
+  <div id="resultPhase" style="display:none">
+    <div class="result-card">
+      <div class="result-compare" id="resultCompare"></div>
+      <img id="resultImg" class="result-img" src="" alt="" style="display:none">
+      <div class="result-body">
+        <div class="result-title">Готово!</div>
+        <div class="result-meta" id="resultMeta"></div>
+        <div class="result-actions">
+          <button class="btn-save" onclick="saveToShowcase()"><i class="bi bi-collection"></i> В каталог</button>
+          <a class="btn-dl-r" id="dlBtn" download><i class="bi bi-download"></i> Скачать</a>
+        </div>
+        <button class="btn-new" onclick="newGeneration()"><i class="bi bi-arrow-left"></i> Создать ещё</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+const API='';
+let G={file:null,jobId:null,jobResult:null,pollTimer:null};
+
+function handleFile(f){
+  if(!f||!f.type.startsWith('image/'))return;
+  G.file=f;
+  document.getElementById('previewImg').src=URL.createObjectURL(f);
+  document.getElementById('previewName').textContent=f.name;
+  document.getElementById('uploadContent').style.display='none';
+  document.getElementById('previewContent').style.display='block';
+  setStep(1);checkReady();
+}
+
+function checkReady(){
+  const ok=G.file&&document.getElementById('imgPromptPos').value.trim();
+  document.getElementById('submitBtn').disabled=!ok;
+}
+document.getElementById('imgPromptPos').addEventListener('input',checkReady);
+
+const zone=document.getElementById('uploadZone');
+zone.addEventListener('dragover',e=>{e.preventDefault();zone.classList.add('drag')});
+zone.addEventListener('dragleave',()=>zone.classList.remove('drag'));
+zone.addEventListener('drop',e=>{e.preventDefault();zone.classList.remove('drag');if(e.dataTransfer.files[0])handleFile(e.dataTransfer.files[0])});
+
+async function grokPrompt(){
+  const btn=document.getElementById('grokBtn');
+  btn.classList.add('loading');btn.innerHTML='<div class="spinner-border spinner-border-sm"></div> ...';
+  try{
+    const r=await fetch(API+'/api/grok/prompt',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({type:'image',template_id:'flux2-img2img'})});
+    if(r.ok){const d=await r.json();document.getElementById('imgPromptPos').value=d.prompt||d.text||'';checkReady()}
+  }catch(e){}
+  btn.innerHTML='<i class="bi bi-stars"></i> Grok AI';
+}
+
+function showPhase(p){
+  document.getElementById('formPhase').style.display=p==='form'?'block':'none';
+  document.getElementById('generatingPhase').style.display=p==='generating'?'block':'none';
+  document.getElementById('resultPhase').style.display=p==='result'?'block':'none';
+}
+function setStep(n,state){
+  for(let i=1;i<=3;i++){
+    const el=document.getElementById('step'+i);
+    el.classList.remove('active','done');
+    if(i<n||(i===n&&state==='done'))el.classList.add('done');
+    else if(i===n)el.classList.add('active');
+  }
+}
+function showErr(msg){document.getElementById('errBox').style.display='flex';document.getElementById('errMsg').textContent=msg}
+function clearErr(){document.getElementById('errBox').style.display='none'}
+
+async function startGeneration(){
+  clearErr();
+  const prompt=document.getElementById('imgPromptPos').value.trim();
+  if(!prompt){showErr('Введи промпт');return}
+  if(!G.file){showErr('Загрузи фото');return}
+  showPhase('generating');setStep(2);
+
+  const fd=new FormData();
+  fd.append('image',G.file);
+  fd.append('template_id','flux2-img2img');
+  fd.append('image_prompt_positive',prompt);
+  fd.append('image_prompt_negative',document.getElementById('imgPromptNeg').value.trim());
+
+  try{
+    const r=await fetch(API+'/api/showcase/generate',{method:'POST',body:fd});
+    if(!r.ok){const e=await r.json();showPhase('form');showErr(e.error||'Ошибка');return}
+    const d=await r.json();
+    G.jobId=d.job_id;pollJob();
+  }catch(e){showPhase('form');showErr('Ошибка: '+e.message)}
+}
+
+let pollAttempt=0;
+function pollJob(){
+  pollAttempt=0;
+  G.pollTimer=setInterval(async()=>{
+    pollAttempt++;
+    try{
+      const r=await fetch(API+'/api/jobs/'+G.jobId);if(!r.ok)return;
+      const d=await r.json();
+      updateProgress(d);
+      if(d.status==='done'){clearInterval(G.pollTimer);showResult(d)}
+      else if(d.status==='failed'||d.status==='error'){clearInterval(G.pollTimer);showPhase('form');showErr(d.error||'Ошибка генерации')}
+    }catch(e){}
+    if(pollAttempt>180){clearInterval(G.pollTimer);showPhase('form');showErr('Тайм-аут')}
+  },3000);
+}
+
+function updateProgress(d){
+  const m={queued:{i:'⏳',t:'В очереди',s:'Ожидание...',p:5},starting:{i:'🚀',t:'Запуск GPU',s:'Аренда H200...',p:20},booting:{i:'⚙️',t:'Загрузка',s:'Flux 2 загружается...',p:40},uploading:{i:'📤',t:'Отправка фото',s:'Загружаем...',p:60},generating:{i:'✨',t:'Генерация',s:'Flux 2 работает...',p:75},downloading:{i:'📥',t:'Скачивание',s:'Почти готово...',p:90},done:{i:'🎉',t:'Готово!',s:'',p:100}};
+  const s=m[d.status]||{i:'⚙️',t:d.status,s:'',p:40};
+  document.getElementById('progressIcon').textContent=s.i;
+  document.getElementById('progressTitle').textContent=s.t;
+  document.getElementById('progressSub').textContent=s.s;
+  document.getElementById('progressFill').style.width=s.p+'%';
+  document.getElementById('progressStatus').textContent='Статус: '+d.status+(d.generation_sec?` · ${d.generation_sec.toFixed(0)}с`:'');
+}
+
+function showResult(d){
+  G.jobResult=d;
+  const outputs=d.result?.outputs||[];
+  const imgUrl=outputs.find(u=>u.match(/\.(png|jpg|jpeg|webp)$/i))||'';
+  const srcUrl=d.source_image||'';
+
+  if(srcUrl&&imgUrl){
+    document.getElementById('resultCompare').innerHTML=`<img src="${srcUrl}" alt="Before"><img src="${imgUrl}" alt="After">`;
+    document.getElementById('resultCompare').style.display='flex';
+    document.getElementById('resultImg').style.display='none';
+  } else {
+    document.getElementById('resultImg').src=imgUrl;
+    document.getElementById('resultImg').style.display='block';
+    document.getElementById('resultCompare').style.display='none';
+  }
+  document.getElementById('dlBtn').href=imgUrl;
+  let meta='';
+  if(d.generation_sec)meta+=`Генерация: ${d.generation_sec.toFixed(1)}с`;
+  if(d.total_sec)meta+=` · Всего: ${d.total_sec.toFixed(0)}с`;
+  if(d.cost_usd)meta+=` · $${d.cost_usd.toFixed(4)}`;
+  document.getElementById('resultMeta').textContent=meta;
+  setStep(3,'done');showPhase('result');
+}
+
+function saveToShowcase(){if(G.jobId)window.location.href='/img2img'}
+
+function newGeneration(){
+  clearInterval(G.pollTimer);
+  G={file:null,jobId:null,jobResult:null,pollTimer:null};
+  document.getElementById('fileInput').value='';
+  document.getElementById('uploadContent').style.display='block';
+  document.getElementById('previewContent').style.display='none';
+  document.getElementById('imgPromptPos').value='';
+  document.getElementById('imgPromptNeg').value='';
+  showPhase('form');setStep(1);checkReady();
+}
+</script>
+</body>
+</html>

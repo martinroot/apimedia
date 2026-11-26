@@ -1,0 +1,39 @@
+{
+  "id": 1156,
+  "title": "STRICT IDENTITY LOCK — PHOTO IDENTITY ONLY Use the uploaded PHOTO as the ONLY and…",
+  "model": "wan/3-0-video",
+  "model_name": "wan/3-0-video",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "fashion",
+    "portrait"
+  ],
+  "video_url": "https://apimedia.live/media/results/522c0c43-12e1-4664-86ba-d7b68ac2ab61/0.mp4",
+  "download_video": "https://apimedia.live/media/results/522c0c43-12e1-4664-86ba-d7b68ac2ab61/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/522c0c43-12e1-4664-86ba-d7b68ac2ab61/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1156.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/522c0c43-12e1-4664-86ba-d7b68ac2ab61/0_thumb.webp",
+  "script": "STRICT IDENTITY LOCK — PHOTO IDENTITY ONLY\n\nUse the uploaded PHOTO as the ONLY and EXACT source of the woman’s identity, face, hairstyle, hair color, eye color, body appearance, and clothing.\n\nUse the uploaded VIDEO ONLY as the source of motion, gestures, body movements, facial expressions in motion, timing, and camera movement.\n\n1. WOMAN FROM THE PHOTO — ABSOLUTE PRIORITY\n\nThe woman visible in the final video MUST be the exact same woman from the reference PHOTO.\n\nPreserve her identity with maximum accuracy:\n\n* EXACT same face and facial structure as the photo.\n* EXACT same eyes and eye color.\n* EXACT same eyebrows, nose, lips, jawline, cheeks, and chin.\n* EXACT same skin tone and natural skin texture.\n* EXACT same hairstyle, haircut, hair length, hair color, and hair styling as the photo.\n* EXACT same body appearance and natural proportions.\n* EXACT same clothing, including the precise outfit, colors, cut, fabric, and visible details from the photo.\n\nThe reference photo is the absolute authority for the woman’s appearance.\n\n2. VIDEO — MOTION ONLY\n\nUse the source video exclusively to reproduce:\n\n* Body movements and gestures.\n* Arm and hand movements.\n* Head movements and turns.\n* Walking, sitting, standing, or other actions shown in the video.\n* Movement timing and sequence.\n* Natural movement dynamics.\n* Camera movement and framing, if present.\n\nReproduce the movements as closely as possible while keeping the woman from the reference photo.\n\nDo NOT use the woman in the source video as an identity reference.\n\nDo not copy the source video’s woman’s face, facial features, hairstyle, hair color, eye color, body appearance, or clothing.\n\nThe original video provides movement only. It must NEVER determine what the woman looks like.\n\n3. STRICT SOURCE SEPARATION\n\nPHOTO = WOMAN’S IDENTITY + FACE + HAIR + HAIRSTYLE + HAIR COLOR + EYES + BODY APPEARANCE + CLOTHING.\n\nVIDEO = MOVEMENTS + GESTURES + ACTIONS + MOVEMENT TIMING + CAMERA MOVEMENT.\n\nNever exchange, blend, average, combine, or mix the woman’s appearance from the photo with the woman’s appearance from the video.\n\nDo not generate a new woman. Do not reinterpret the reference woman’s face. Do not replace her with a similar-looking person.\n\n4. CLOTHING AND HAIR PRESERVATION\n\nThe woman must wear EXACTLY the same outfit shown in the reference photo throughout the entire video.\n\nHer hair must remain EXACTLY as shown in the reference photo, including the haircut, length, color, and styling.\n\nDo not copy the outfit or hairstyle from the source video.\n\nDo not invent new clothes, accessories, hairstyles, or appearance details.\n\n5. FINAL VIDEO REQUIREMENTS\n\nCreate a photorealistic video in which the woman from the reference photo performs the actions from the source video.\n\nMaintain consistent facial identity during every frame, including head turns, changes in expression, and body movements.\n\nPreserve realistic human anatomy, natural skin texture, consistent hair, and accurate clothing.\n\nNo identity swapping. No face morphing. No facial blending. No identity drift. No appearance changes between frames.\n\nABSOLUTE FINAL RULE\n\nTHE WOMAN IN THE FINAL VIDEO MUST BE THE WOMAN FROM THE PHOTO — NOT THE WOMAN FROM THE VIDEO.\n\nHer face, hair, hairstyle, hair color, eyes, body appearance, and clothing must come from the PHOTO.\n\nOnly her movements and actions must come from the VIDEO.\n\nIf any conflict occurs between the photo and the video, ALWAYS prioritize the PHOTO for the woman’s appearance and the VIDEO for movement only.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1156.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1156.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1156-img-0.webp",
+    "https://cdn.neuralbox.io/images/104646/a7da193f66e6dfe7a21f9855edd60b55.jpg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1156-0.webp",
+    "https://cdn.neuralbox.io/videos/104646/bf4402504c62f96ea77ed00f8c52b50d.mp4"
+  ],
+  "params": {
+    "input": {
+      "duration": 14,
+      "resolution": "720P",
+      "reference_video_urls": [
+        "https://cdn.neuralbox.io/videos/104646/bf4402504c62f96ea77ed00f8c52b50d.mp4"
+      ]
+    },
+    "aspect_ratio": "9:16",
+    "generate_audio": true
+  },
+  "created_at": "2026-10-26 09:27:55.145826Z",
+  "like_count": 0
+}

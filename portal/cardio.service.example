@@ -1,0 +1,14 @@
+[Unit]
+Description=Cardio OpenRouter API
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/cardio
+EnvironmentFile=/opt/cardio/cardio.env
+ExecStart=/usr/bin/python3 /opt/cardio/cardio_api.py
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

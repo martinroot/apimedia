@@ -1,0 +1,707 @@
+@image1 defines the character's exact facial identity, gender presentation, age, facial structure, skin tone, skin texture, hair color, hair length, and recognizable physical features.
+
+@image1 defines the character's exact outfit, clothing layers, footwear, accessories, colors, materials, silhouette, fit, and overall wardrobe styling.
+
+REFERENCE PRIORITY
+
+@image1 controls the PERSON only.
+
+@image1 controls the COMPLETE OUTFIT only.
+
+The character may be male or female.
+
+Preserve the exact recognizable identity and natural gender presentation from @image1 throughout the entire video.
+
+Reproduce the complete outfit from @image1 exactly as shown.
+
+Do not copy clothing, accessories, pose, background, or environment from @image1.
+
+Do not copy the person, mannequin, pose, body, background, furniture, or environment from @image1.
+
+Never redesign, replace, reinterpret, feminize, masculinize, or supplement the outfit from @image1.
+
+If @image1 contains masculine clothing, the character must wear exactly that masculine clothing.
+
+If @image1 contains feminine clothing, the character must wear exactly that feminine clothing.
+
+Do not add dresses, skirts, high heels, jewelry, handbags, ties, hats, jackets, boots, sneakers, or any other wardrobe element unless that item is clearly visible in @image1.
+
+Footwear must come from @image1 only.
+
+If footwear is not visible or clearly defined in @image1, do not invent distinctive or gender-specific footwear. Keep the feet outside the camera framing whenever possible.
+
+CHARACTER APPEARANCE
+
+Preserve the character's natural gender presentation from @image1.
+
+Preserve the character's natural hair color, hair length, hairline, facial hair, and general hair characteristics.
+
+Do not give a short-haired or bald character long hair.
+
+Do not remove facial hair if it is part of the identity from @image1.
+
+Do not add facial hair if it is not present in @image1.
+
+Hair may be lightly groomed for an evening appearance, but its length, color, and fundamental style must remain consistent with @image1.
+
+Do not automatically add makeup.
+
+Do not automatically add earrings, necklaces, bracelets, rings, or other jewelry.
+
+Makeup, jewelry, and wearable accessories are allowed only if they are clearly visible in @image1 or naturally present in @image1 and essential to identity.
+
+Do not feminize a male character.
+
+Do not masculinize a female character.
+
+Do not alter the character's face, age, body type, or recognizable identity.
+
+CHAMPAGNE BOTTLE STATE
+
+The champagne bottle is a standard dark green sealed champagne bottle.
+
+The bottle MUST be closed and sealed at all times before the hammer strike.
+
+A normal champagne cork is fully and firmly inserted in the bottle neck and remains clearly visible.
+
+The factory foil wrapping around the neck remains intact.
+
+The wire cage (muselet) over the cork remains intact and fastened.
+
+The bottle is completely full of champagne.
+
+The bottle must never appear opened, uncorked, half-empty, or already popped.
+
+The cork must never move, rise, loosen, or fly out at any point before the hammer strike.
+
+No champagne may spill, foam, or leak from the bottle before the hammer strike.
+
+The sealed state of the bottle must remain visually consistent in every frame until the hammer impact.
+
+HAMMER STATE
+
+The hammer is an ordinary everyday claw hammer with a steel head and a plain wooden handle.
+
+The hammer is a simple household tool, slightly used and realistic.
+
+The hammer must never change into any other object.
+
+The hammer must never appear as a sledgehammer, mallet, axe, or any weapon.
+
+Only one hammer exists in the entire video.
+
+STYLE
+
+smartphone video.
+
+Raw handheld mobile footage at night.
+
+Shot by another person standing nearby.
+
+Natural slight 3/4 angle.
+
+Realistic handheld camera shake.
+
+Minor imperfect framing.
+
+Natural motion blur.
+
+Realistic low-light smartphone noise.
+
+Illumination comes primarily from warm park streetlamps.
+
+Maximum photorealism.
+
+The footage must look spontaneous and casually recorded by a friend.
+
+Not cinematic.
+
+Not a fashion commercial.
+
+No dramatic movie lighting.
+
+No artificial camera moves.
+
+SETTING
+
+An ordinary city park at night.
+
+Dark night sky.
+
+Autumn trees.
+
+Warm streetlamps.
+
+Dry ground.
+
+Scattered fallen leaves.
+
+One old wooden bench positioned clearly in the center of the action.
+
+The environment remains physically and visually consistent throughout the entire video.
+
+CAMERA
+
+Handheld smartphone.
+
+Mostly medium framing from approximately waist to head.
+
+The character remains clearly visible.
+
+The bench and champagne bottle must remain visible whenever they are important to the action.
+
+The camera operator naturally follows the character with small handheld movements.
+
+Do not suddenly change camera angle.
+
+Do not cut to a completely different location.
+
+Do not use cinematic tracking shots, crane shots, dolly shots, or artificial stabilization.
+
+AUDIO
+
+Use fully realistic synchronized production audio.
+
+No music.
+
+No dialogue.
+
+No speech.
+
+No voiceover.
+
+No off-camera voices.
+
+The complete audio environment must sound like a real smartphone recording in a city park at night.
+
+CONTINUOUS BACKGROUND AUDIO
+
+Throughout the entire video:
+
+soft nighttime park ambience,
+
+light wind moving through tree branches,
+
+subtle leaf rustling,
+
+distant city traffic,
+
+occasional faint environmental sounds far in the background,
+
+natural clothing rustle when the character moves,
+
+realistic footsteps and body movement sounds.
+
+The ambient sound must remain continuous and consistent between actions.
+
+Do not replace the background atmosphere with cinematic silence.
+
+Do not add dramatic music or trailer sound effects.
+
+ACTION AND SOUND TIMELINE
+
+0.0-1.5 seconds
+
+The video begins with the wooden bench clearly visible in the nighttime park.
+
+The character from @image1 enters the frame naturally from the right side.
+
+The character is wearing exactly the complete outfit from @image1.
+
+The outfit must match @image1 precisely.
+
+The character has a subtle, relaxed expression.
+
+The character holds a dark green champagne bottle upright in the right hand.
+
+The bottle is SEALED and UNOPENED.
+
+A normal champagne cork is fully and firmly inserted in the neck of the bottle and is clearly visible.
+
+The factory foil around the neck is intact.
+
+The wire cage (muselet) over the cork is intact and fastened.
+
+The bottle is completely full.
+
+The left hand is empty.
+
+The character walks naturally toward the bench.
+
+AUDIO:
+
+continuous night park ambience,
+
+soft wind,
+
+distant traffic,
+
+natural footsteps,
+
+dry leaves lightly crunching underfoot,
+
+subtle clothing movement,
+
+small realistic glass handling sounds from the bottle.
+
+1.5-3.0 seconds
+
+The character sits down on the bench while facing generally toward the camera.
+
+The character still holds the sealed champagne bottle.
+
+The character sharply strikes the flat bottom of the bottle vertically against the wooden bench once.
+
+Nothing happens.
+
+The bottle remains completely intact.
+
+The bottle remains fully sealed.
+
+The cork does not move.
+
+The cork does not rise even slightly.
+
+The cork does not pop.
+
+The foil and wire cage remain intact and unchanged.
+
+No champagne spills or foams.
+
+The character looks at the bottle with a mildly annoyed or disappointed expression.
+
+AUDIO:
+
+natural clothing rustle while sitting,
+
+one solid dull wooden THUD as the bottle bottom hits the bench,
+
+small secondary glass vibration sound,
+
+then a short natural pause with only the surrounding park ambience.
+
+3.0-4.5 seconds
+
+The character tries again.
+
+The character strikes the flat bottom of the bottle against the bench a second time.
+
+Nothing happens again.
+
+The bottle remains intact.
+
+The bottle remains fully sealed and closed.
+
+The cork remains fully inserted and does not shift.
+
+The foil and wire cage remain intact.
+
+No champagne escapes from the bottle.
+
+The character becomes visibly more frustrated.
+
+AUDIO:
+
+a second distinct dull wooden THUD,
+
+minor bottle vibration,
+
+small hand movement sounds,
+
+brief pause,
+
+continuous distant traffic and wind.
+
+4.5-5.5 seconds
+
+The character stands up.
+
+The character places the still sealed champagne bottle upright on the wooden bench.
+
+The bottle must remain clearly visible and stable.
+
+The cork, foil, and wire cage are clearly visible and intact on the neck of the bottle.
+
+The bottle is still full and closed.
+
+The character turns the head and gaze slightly toward one side of the frame as if waiting for something.
+
+AUDIO:
+
+clothing rustle,
+
+natural body movement,
+
+small contact sound as the bottle is placed upright on the wooden surface,
+
+continuous nighttime ambience.
+
+5.5-6.0 seconds
+
+An unseen person located outside the frame tosses an ordinary claw hammer toward the character.
+
+Only the hammer enters the frame.
+
+The second person must never be visible.
+
+The character catches the hammer naturally and securely by the wooden handle.
+
+AUDIO:
+
+short fast whoosh of the object moving through the air,
+
+clear realistic hand-catching sound against a wooden handle,
+
+minor clothing movement.
+
+6.0-6.5 seconds
+
+The character adjusts the grip on the hammer handle exactly once with a short firm hand movement.
+
+The movement is controlled and physically realistic.
+
+The character briefly weighs the hammer in the hand.
+
+AUDIO:
+
+one dry sound of a palm sliding and settling on a wooden handle,
+
+a subtle light metallic ring from the hammer head,
+
+no additional mechanical sounds.
+
+6.5-7.5 seconds
+
+The character steps toward the bench and raises the hammer.
+
+The character turns the body and arms toward the champagne bottle standing upright on the bench.
+
+The champagne bottle is still completely sealed, corked, and full at this moment.
+
+The character lifts the hammer up and back, clearly preparing to swing DOWN onto the champagne bottle.
+
+This must be visually unmistakable.
+
+The hammer head is clearly oriented toward the bottle.
+
+The character's eyes are fixed directly on the bottle.
+
+The character does not look at the camera.
+
+The hammer is not swung toward the camera.
+
+The hammer is not swung toward the bench alone.
+
+The hammer is not swung toward the ground.
+
+The hammer is not swung toward another person.
+
+The exact line of the swing must visibly connect:
+
+HAMMER HEAD -> CHAMPAGNE BOTTLE.
+
+The bottle remains clearly visible directly under the raised hammer.
+
+The character holds the raised position for a short moment before striking.
+
+AUDIO:
+
+quiet natural hand movement,
+
+minor clothing rustle,
+
+short air movement as the hammer is raised,
+
+continuous park ambience,
+
+a brief natural pause immediately before the strike.
+
+7.5-9.0 seconds
+
+The character swings the hammer down and delivers EXACTLY ONE STRIKE DIRECTLY ONTO THE CHAMPAGNE BOTTLE.
+
+The swing trajectory must clearly correspond to the position of the bottle.
+
+The hammer head hits the champagne bottle directly.
+
+The character must NOT miss.
+
+The bottle must NOT break anywhere other than from the hammer impact.
+
+The bottle was sealed and pressurized up to this exact moment.
+
+The strike and the bottle impact happen as one continuous cause-and-effect action:
+
+character swings hammer at bottle -> hammer head hits bottle -> bottle immediately shatters.
+
+At the exact impact moment, the bottle explodes into realistic glass fragments, champagne foam, liquid droplets, and spray.
+
+The internal pressure of the sealed bottle makes the burst more forceful and realistic.
+
+The bottle shattering transitions into dramatic but physically realistic slow motion.
+
+The glass breaks from the exact hammer impact point.
+
+Champagne bursts outward due to the impact.
+
+Glass fragments and liquid move according to realistic physics.
+
+The character slightly squints and instinctively reacts to the splash.
+
+The hammer remains in the character's hand.
+
+The character develops a very subtle satisfied smirk.
+
+The character's facial identity remains perfectly stable.
+
+AUDIO:
+
+short whoosh of the hammer swinging down,
+
+exactly one heavy sharp impact of steel against glass,
+
+instant loud glass shattering,
+
+champagne pressure burst,
+
+wet liquid spray,
+
+liquid hitting the wooden bench,
+
+glass fragments striking wood,
+
+glass fragments falling onto the ground,
+
+small secondary glass tinkles.
+
+The hammer impact must clearly occur BEFORE and CAUSE the bottle shattering.
+
+No second strike.
+
+No delayed unrelated bottle explosion.
+
+9.0-10.0 seconds
+
+Hold on the most visually striking moment immediately after the bottle has shattered.
+
+Glass fragments, champagne foam, droplets, and splashes remain visible.
+
+The shot may briefly transition into very slow motion or freeze on the peak impact moment.
+
+The character remains visible and recognizable.
+
+NO TEXT appears on screen.
+
+NO TITLE.
+
+NO CAPTION.
+
+NO LOGO.
+
+NO BIRTHDAY MESSAGE.
+
+NO LETTERS.
+
+NO NUMBERS.
+
+NO GRAPHICS.
+
+The video ends only on the visual impact of the shattered bottle.
+
+AUDIO:
+
+trailing small glass tinkles,
+
+champagne dripping onto the bench and ground,
+
+soft remaining liquid splash sounds,
+
+continuous distant nighttime park ambience.
+
+No music.
+
+No voice.
+
+No artificial end sound.
+
+CRITICAL REQUIREMENTS
+
+The character may be male or female.
+
+@image1 is the only source for the character's identity and gender presentation.
+
+@image1 is the only source for clothing, footwear, and wearable accessories.
+
+Never substitute the outfit from @image1 with another outfit.
+
+Never infer a dress simply because the character is female.
+
+Never infer a suit simply because the character is male.
+
+Never add high heels unless high heels are clearly shown in @image1.
+
+Never add jewelry unless jewelry is clearly shown in @image1.
+
+Preserve the character from @image1 exactly.
+
+Preserve the outfit from @image1 exactly.
+
+The champagne bottle MUST be sealed with a cork for the entire video before the hammer strike.
+
+The cork must remain fully inserted and visible in the bottle neck at all times before the hammer strike.
+
+The foil and wire cage on the bottle neck must remain intact before the hammer strike.
+
+The bottle must never be shown open, uncorked, or partially empty.
+
+The character strikes the champagne bottle directly with the hammer.
+
+The hammer head must visibly move toward the champagne bottle before the impact.
+
+The character's gaze must be fixed on the champagne bottle.
+
+The hammer must hit the champagne bottle.
+
+The bottle must visibly shatter because of that exact hammer strike.
+
+Only one hammer strike occurs on the bottle.
+
+The bottle stays intact and sealed before the hammer strike.
+
+No firearms, no pistol, no gun, and no gunshot appear anywhere in the video.
+
+The second person remains completely off-screen.
+
+No text appears anywhere in the video.
+
+No dialogue.
+
+No speech.
+
+No voiceover.
+
+No music.
+
+NEGATIVE PROMPT
+
+different person,
+identity drift,
+gender change,
+altered gender presentation,
+feminized male character,
+masculinized female character,
+changed facial structure,
+changed age,
+changed skin tone,
+changed hair color,
+changed hair length,
+invented long hair,
+removed facial hair,
+invented facial hair,
+plastic skin,
+beauty filter,
+face morphing,
+facial distortion,
+excessive makeup,
+invented makeup,
+wrong clothing,
+different outfit,
+clothing from @image1,
+outfit redesign,
+outfit substitution,
+outfit color change,
+outfit material change,
+dress unless shown in @image1,
+skirt unless shown in @image1,
+suit unless shown in @image1,
+high heels unless shown in @image1,
+invented footwear,
+invented jewelry,
+invented earrings,
+invented necklace,
+invented accessories,
+extra clothing,
+disappearing clothing,
+visible second person,
+extra characters,
+duplicate character,
+extra limbs,
+missing limbs,
+malformed hands,
+incorrect fingers,
+unnatural body proportions,
+morphing,
+flickering,
+unstable identity,
+unstable clothing,
+bench disappearing,
+bench moving,
+bottle disappearing,
+bottle changing shape,
+bottle breaking before the hammer strike,
+open bottle,
+uncorked bottle,
+unsealed bottle,
+missing cork,
+cork removed,
+cork loosened,
+cork rising,
+cork flying out,
+cork popping during bench strikes,
+foil removed,
+wire cage removed,
+muselet removed,
+already opened champagne,
+half-empty bottle,
+empty bottle,
+champagne spilling before the hammer strike,
+champagne foaming before the hammer strike,
+character opening the bottle,
+gun,
+pistol,
+firearm,
+gunshot,
+muzzle flash,
+shooting,
+bullet,
+sledgehammer,
+mallet,
+axe,
+hammer changing shape,
+hammer disappearing,
+hammer swung away from bottle,
+hammer swung toward camera,
+hammer aimed at a person,
+character looking away from the bottle while striking,
+missed strike,
+hammer missing the bottle,
+bottle exploding without impact,
+delayed bottle explosion,
+multiple hammer strikes,
+extra weapons,
+extra tools,
+unrealistic glass physics,
+unrealistic liquid physics,
+magic,
+cinematic lighting,
+studio lighting,
+cinematic camera movement,
+camera teleportation,
+location change,
+background disappearing,
+blurred background,
+background detail loss,
+music,
+speech,
+dialogue,
+voiceover,
+off-camera dialogue,
+subtitles,
+captions,
+logo,
+birthday text,
+letters,
+numbers,
+any on-screen text,
+any graphic overlay.
+@image2

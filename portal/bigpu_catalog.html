@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en" data-bs-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BigPU — Custom GPU Images. Your API, ready in 10 minutes.</title>
+<meta name="description" content="Vast.ai GPU + BigPU = your own API for any custom GPU task. Preloaded images: Wan 3.0 no-policy, vMLL, custom quantization, domain RAG. Cold start in under 10 minutes.">
+<style>
+  :root{
+    --bg:#0a0a10; --bg2:#101018; --card:#15151f; --card2:#1a1a28;
+    --accent:#ffb020; --accent2:#7c5cff; --text:#e8e8f0; --muted:#8a8a9a;
+    --border:#26263a;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--bg);color:var(--text);font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;line-height:1.6}
+  a{color:var(--accent);text-decoration:none}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+  nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0}
+  .logo{font-size:26px;font-weight:800;letter-spacing:-0.5px;display:flex;align-items:center;gap:10px}
+  .logo .bi{color:var(--text)}
+  .logo .gpu{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .logo .mark{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:900;color:#0a0a10;box-shadow:0 4px 18px rgba(255,176,32,.35)}
+  .nav-links{display:flex;gap:26px;align-items:center;font-size:15px}
+  .nav-links a{color:var(--muted);transition:color .2s}
+  .nav-links a:hover{color:var(--text)}
+  .btn{display:inline-block;padding:13px 30px;border-radius:12px;font-weight:700;font-size:16px;transition:transform .15s,box-shadow .15s}
+  .btn-primary{background:linear-gradient(135deg,var(--accent),#ff8a3d);color:#0a0a10;box-shadow:0 8px 30px rgba(255,176,32,.35)}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 40px rgba(255,176,32,.5)}
+  .btn-ghost{border:1px solid var(--border);color:var(--text);padding:12px 26px}
+  .btn-ghost:hover{border-color:var(--accent2)}
+  .hero{position:relative;padding:80px 0 60px;text-align:center;overflow:hidden}
+  .hero::before{content:'';position:absolute;inset:0;background:
+    radial-gradient(ellipse 60% 50% at 50% -10%,rgba(124,92,255,.22),transparent 70%),
+    radial-gradient(ellipse 40% 40% at 80% 10%,rgba(255,176,32,.12),transparent 70%)}
+  .hero h1{position:relative;font-size:clamp(36px,5.4vw,64px);font-weight:900;letter-spacing:-2px;line-height:1.1}
+  .hero h1 .grad{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero p{position:relative;font-size:clamp(17px,2.2vw,21px);color:var(--muted);max-width:720px;margin:24px auto 0}
+  .hero-cta{position:relative;margin-top:36px;display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+  .badge{position:relative;display:inline-flex;align-items:center;gap:8px;padding:7px 16px;border-radius:999px;border:1px solid rgba(255,176,32,.3);background:rgba(255,176,32,.08);color:var(--accent);font-size:13px;font-weight:600;margin-bottom:26px}
+  .badge .dot{width:7px;height:7px;border-radius:50%;background:var(--accent);animation:pulse 1.6s infinite}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+  .formula{position:relative;display:flex;align-items:center;justify-content:center;gap:18px;margin:48px auto 0;flex-wrap:wrap;font-size:clamp(16px,2.4vw,24px);font-weight:800}
+  .formula .box{padding:16px 28px;border-radius:14px;background:var(--card);border:1px solid var(--border)}
+  .formula .op{color:var(--accent);font-size:28px}
+  .formula .res{background:linear-gradient(135deg,rgba(255,176,32,.15),rgba(124,92,255,.15));border-color:rgba(255,176,32,.4);color:var(--accent)}
+  section{padding:80px 0}
+  .sec-title{font-size:clamp(28px,3.6vw,42px);font-weight:800;letter-spacing:-1px;text-align:center;margin-bottom:14px}
+  .sec-sub{text-align:center;color:var(--muted);max-width:680px;margin:0 auto 50px;font-size:17px}
+  .problem{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+  .pcard{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:28px}
+  .pcard h3{font-size:18px;margin-bottom:10px;color:#ff6b6b}
+  .pcard p{color:var(--muted);font-size:15px}
+  .solution{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+  .scard{background:linear-gradient(180deg,var(--card),var(--card2));border:1px solid rgba(255,176,32,.25);border-radius:18px;padding:28px}
+  .scard h3{font-size:18px;margin-bottom:10px;color:#5ee6a0}
+  .scard p{color:var(--muted);font-size:15px}
+  .flow{display:flex;gap:0;justify-content:center;flex-wrap:wrap;margin-top:40px}
+  .flow-step{flex:1;min-width:220px;max-width:280px;text-align:center;padding:0 18px;position:relative}
+  .flow-step .num{width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#0a0a10;font-weight:900;font-size:22px;display:flex;align-items:center;justify-content:center;margin:0 auto 18px}
+  .flow-step h4{font-size:17px;margin-bottom:8px}
+  .flow-step p{color:var(--muted);font-size:14px}
+  .flow-step .time{font-size:12px;color:var(--accent);font-weight:700;margin-top:6px}
+  .catalog{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:18px}
+  .img-card{background:var(--card2);border:1px solid var(--border);border-radius:16px;padding:26px;position:relative;overflow:hidden}
+  .img-card:hover{border-color:rgba(124,92,255,.5)}
+  .img-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--accent),var(--accent2))}
+  .img-card h3{font-size:19px;margin-bottom:6px}
+  .img-card .desc{color:var(--muted);font-size:14px;min-height:66px}
+  .img-meta{display:flex;justify-content:space-between;align-items:center;margin-top:16px;font-size:13px;color:var(--muted)}
+  .img-meta b{color:var(--text)}
+  .gpu{font-size:12px;padding:3px 10px;border-radius:6px;background:rgba(255,255,255,.06);border:1px solid var(--border)}
+  .tag{display:inline-block;padding:3px 11px;border-radius:999px;font-size:11px;font-weight:700;margin-top:12px;margin-right:6px}
+  .tag-hot{background:rgba(255,80,80,.15);color:#ff6b6b;border:1px solid rgba(255,80,80,.3)}
+  .tag-new{background:rgba(124,92,255,.15);color:#a99cff;border:1px solid rgba(124,92,255,.35)}
+  .tag-stable{background:rgba(80,255,160,.1);color:#5ee6a0;border:1px solid rgba(80,255,160,.25)}
+  .case{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:20px}
+  .case-card{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:28px}
+  .case-card .who{font-size:12px;color:var(--accent2);font-weight:700;text-transform:uppercase;letter-spacing:1px;margin-bottom:10px}
+  .case-card h3{font-size:18px;margin-bottom:8px}
+  .case-card p{color:var(--muted);font-size:14px}
+  .case-card .res{margin-top:14px;font-size:14px;font-weight:700;color:#5ee6a0}
+  .cta-band{background:linear-gradient(135deg,rgba(255,176,32,.12),rgba(124,92,255,.12));border:1px solid var(--border);border-radius:24px;padding:60px 40px;text-align:center;margin:40px auto}
+  .cta-band h2{font-size:clamp(26px,4vw,40px);font-weight:800;letter-spacing:-1px;margin-bottom:16px}
+  .cta-band p{color:var(--muted);margin-bottom:28px}
+  footer{border-top:1px solid var(--border);padding:40px 0;color:var(--muted);font-size:14px}
+  .foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px}
+  @media(max-width:700px){.nav-links{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <div class="logo"><span class="mark">GPU</span><span class="bi">BIG</span><span class="gpu">GPU</span></div>
+    <div class="nav-links">
+      <a href="#why">Why</a>
+      <a href="#catalog">Images</a>
+      <a href="#how">How it works</a>
+      <a href="#cases">Who needs it</a>
+      <a href="#cta" class="btn btn-ghost" style="padding:9px 20px">Get Early Access</a>
+    </div>
+  </nav>
+</div>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="badge"><span class="dot"></span> Vast.ai GPU + BigPU = your own API, ready in 10 minutes</div>
+    <h1>Your task. Your image.<br><span class="grad">Your API in 10 minutes.</span></h1>
+    <p>Every serious GPU task needs a custom stack: the right model, the right quantization, no policy filters, a domain-specific RAG. We ship it as a preloaded image. Rent a bare GPU on Vast.ai, boot our image, and your endpoint is live — before your coffee cools.</p>
+    <div class="hero-cta">
+      <a href="#catalog" class="btn btn-primary">Browse the Image Catalog</a>
+      <a href="#cta" class="btn btn-ghost">Request a Custom Image</a>
+    </div>
+    <div class="formula">
+      <div class="box">Vast.ai GPU</div>
+      <div class="op">+</div>
+      <div class="box">BigPU image</div>
+      <div class="op">=</div>
+      <div class="box res">Your API, live</div>
+    </div>
+  </div>
+</header>
+
+<section id="why" style="background:var(--bg2)">
+  <div class="wrap">
+    <h2 class="sec-title">The market ships GPUs. We ship the stack.</h2>
+    <p class="sec-sub">Renting a GPU is easy. Making it useful is not — every real workload needs a custom setup that takes days to build from scratch.</p>
+    <div class="problem">
+      <div class="pcard"><h3>✗ Days of setup</h3><p>Install drivers, CUDA, weights, quantization tooling, inference server, auth — every new task starts from zero. That's days, not minutes.</p></div>
+      <div class="pcard"><h3>✗ Wrong defaults</h3><p>Public image registries ship generic builds. No exotic quantization, no domain data, no custom sampler presets — and the ones you need are never there.</p></div>
+      <div class="pcard"><h3>✗ Policy filters</h3><p>Stock model builds come with guardrails baked in. For production workloads and research, you need the full model without the policy layer.</p></div>
+      <div class="pcard"><h3>✗ Warm-up waste</h3><p>Downloading weights and loading models on a cold GPU burns 20–40 minutes of paid GPU time. Every single boot.</p></div>
+    </div>
+    <div style="height:30px"></div>
+    <div class="solution">
+      <div class="scard"><h3>✓ Weights inside the image</h3><p>Model weights, quantization, toolchain, drivers — preloaded. Pull from a fast cache, boot in seconds, no warm-up pass.</p></div>
+      <div class="scard"><h3>✓ Built by us, tuned for production</h3><p>We take the base model, strip the filters, add the toolchain and package it as a one-click image. Tested on real hardware.</p></div>
+      <div class="scard"><h3>✓ Any custom config</h3><p>Wan 3.0 without policy, vMLL, AWQ/GPTQ/GGUF at 2–4 bit, domain RAG with your corpus. If it's not in the catalog, we build it.</p></div>
+      <div class="scard"><h3>✓ Own API endpoint</h3><p>Boot the image and you have a working endpoint. OpenAI-compatible or custom — your API, your GPU, your rules.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <h2 class="sec-title">From bare GPU to working API in 10 minutes</h2>
+    <p class="sec-sub">Pick an image, rent a GPU, boot. Everything is already inside — weights, CUDA, drivers, toolchain.</p>
+    <div class="flow">
+      <div class="flow-step"><div class="num">1</div><h4>Pick an image</h4><p>Choose from the catalog — model, quantization, toolchain, all preconfigured.</p><div class="time">2 min</div></div>
+      <div class="flow-step"><div class="num">2</div><h4>Rent a GPU</h4><p>Vast.ai bare metal. RTX 4090, A100, H100 — whatever fits your budget and task.</p><div class="time">3 min</div></div>
+      <div class="flow-step"><div class="num">3</div><h4>Boot & go</h4><p>Image pulls in seconds, endpoint is live. No warm-up pass, no setup.</p><div class="time">5 min</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="catalog" style="background:var(--bg2)">
+  <div class="wrap">
+    <h2 class="sec-title">The image catalog</h2>
+    <p class="sec-sub">Every image is a full production stack. Weights are inside the image or pulled from a fast cache on first boot. Tested on real hardware.</p>
+    <div class="catalog">
+      <div class="img-card"><h3>Wan 3.0 NoPolicy</h3><div class="desc">Full video generation stack, no content filters, no guardrails. Custom sampler presets, LoRA-ready, multi-shot workflows.</div><span class="tag tag-hot">UNFILTERED</span><span class="tag tag-stable">STABLE</span><div class="img-meta"><span><b>GPU</b> 48GB+</span><span class="gpu">H100</span></div></div>
+      <div class="img-card"><h3>Wan 3.0 Lite</h3><div class="desc">720p video gen, quantized, single-GPU friendly. Fast iteration for prototyping.</div><span class="tag tag-stable">STABLE</span><div class="img-meta"><span><b>GPU</b> 24GB+</span><span class="gpu">4090</span></div></div>
+      <div class="img-card"><h3>vMLL Router</h3><div class="desc">Multi-LLM serving stack with routing, load balancing and KV-cache sharing. Any open model behind a single endpoint.</div><span class="tag tag-new">BETA</span><div class="img-meta"><span><b>GPU</b> 2×24GB+</span><span class="gpu">A100</span></div></div>
+      <div class="img-card"><h3>LLM 4-bit Fleet</h3><div class="desc">AWQ 4-bit quantized fleet, 8×70B per node. Custom quantization schemes on request.</div><span class="tag tag-stable">STABLE</span><div class="img-meta"><span><b>GPU</b> 8×80GB</span><span class="gpu">H100</span></div></div>
+      <div class="img-card"><h3>RAG-Domain Pack</h3><div class="desc">Domain-tuned retrieval: hybrid search, rerankers, custom embeddings. Preloaded with your corpus or build your own.</div><span class="tag tag-new">NEW</span><div class="img-meta"><span><b>GPU</b> 24GB+</span><span class="gpu">4090</span></div></div>
+      <div class="img-card"><h3>SDXL Turbo</h3><div class="desc">Image generation, unfiltered, batched, LoRA-ready.</div><span class="tag tag-stable">STABLE</span><div class="img-meta"><span><b>GPU</b> 24GB+</span><span class="gpu">4090</span></div></div>
+      <div class="img-card"><h3>Flux Dev</h3><div class="desc">Full pipeline, 2-bit quant, 3GB VRAM. Runs on cheap GPUs.</div><span class="tag tag-new">NEW</span><div class="img-meta"><span><b>GPU</b> 16GB+</span><span class="gpu">4090</span></div></div>
+      <div class="img-card"><h3>Whisper XL</h3><div class="desc">Transcription, 50 languages, real-time streaming.</div><span class="tag tag-stable">STABLE</span><div class="img-meta"><span><b>GPU</b> 16GB+</span><span class="gpu">4090</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="cases">
+  <div class="wrap">
+    <h2 class="sec-title">Who needs this</h2>
+    <p class="sec-sub">Companies and teams that need a working custom GPU stack, not a bare GPU.</p>
+    <div class="case">
+      <div class="case-card"><div class="who">Video production</div><h3>Unfiltered video generation</h3><p>Need a custom Wan 3.0 build without policy filters for production content. No setup, boot and generate.</p><div class="res">→ Wan 3.0 NoPolicy</div></div>
+      <div class="case-card"><div class="who">R&D / ML teams</div><h3>Exotic quantization</h3><p>Need 2-bit or 3-bit quantization to fit a big model on available hardware. We pre-quantize and ship.</p><div class="res">→ LLM 4-bit Fleet / Custom quant</div></div>
+      <div class="case-card"><div class="who">Enterprise</div><h3>Domain-specific RAG</h3><p>Legal, medical, finance — retrieval needs a custom corpus and a tuned reranker. We ship it preloaded.</p><div class="res">→ RAG-Domain Pack</div></div>
+      <div class="case-card"><div class="who">API businesses</div><h3>Own inference endpoint</h3><p>Serve a custom model to your own customers. Boot the image, get an OpenAI-compatible endpoint, scale on Vast.ai.</p><div class="res">→ vMLL Router</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="cta">
+  <div class="wrap">
+    <div class="cta-band">
+      <h2>Need a custom image?</h2>
+      <p>If it's not in the catalog, we build it: your model, your quantization, your corpus, your filters. Get in touch.</p>
+      <a href="mailto:launch@bigpu.site" class="btn btn-primary">Request a Custom Image</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <div>© 2026 BigGPU — Custom GPU Images</div>
+    <div><a href="mailto:launch@bigpu.site">launch@bigpu.site</a></div>
+  </div>
+</footer>
+</body>
+</html>

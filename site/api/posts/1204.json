@@ -1,0 +1,34 @@
+{
+  "id": 1204,
+  "title": "AGE NUMBER: 27 The woman from is the main character.",
+  "model": "bytedance/seedance-2-5",
+  "model_name": "bytedance/seedance-2-5",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "cinema",
+    "holiday"
+  ],
+  "video_url": "https://apimedia.live/media/results/ea5a3a9b9c322d5ac6eadec338555062/0.mp4",
+  "download_video": "https://apimedia.live/media/results/ea5a3a9b9c322d5ac6eadec338555062/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/ea5a3a9b9c322d5ac6eadec338555062/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1204.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/ea5a3a9b9c322d5ac6eadec338555062/0_thumb.webp",
+  "script": "AGE NUMBER: 27\n\nThe woman from @image1 is the main character. Keep her face, features and hair exactly as in @image1.\n\nScene 1: Night on a mountain peak above a sea of clouds, the Milky Way glowing across a dark blue starry sky. She stands like a celestial goddess archer in a flowing ivory silk gown with a long train and cape, a gold filigree corset, golden arm cuffs and tall golden lace-up sandals. She holds an ornate golden bow. Slow cinematic push-in as she raises the bow and draws the string.\n\nScene 2: Close-up on her focused face as the arrow tip bursts into golden flame. She releases the arrow, fire and sparks trailing from the bow.\n\nScene 3: The camera follows the blazing arrow as it streaks upward into the Milky Way, leaving a glowing golden trail of sparks over the mountains.\n\nScene 4: The arrow explodes high in the sky into a huge golden firework burst, warm light flooding the clouds and mountain valley below.\n\nScene 5: The falling golden sparks swirl together and form the AGE NUMBER in large elegant glowing gold calligraphy in the center of the sky, edges burning with soft fire. The flames slowly fade, leaving the shining gold AGE NUMBER floating among the stars of the Milky Way. The number is the only text on screen, no other words or letters.\n\nStyle: cinematic, magical, warm gold and deep navy palette, soft glow, floating sparkles, smooth camera movement, photorealistic, high detail.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1204.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1204.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1204-img-0.webp",
+    "https://cdn.neuralbox.io/seedance/1512/65ef6e66924be696d341f06bf7b5b7f9.jpg"
+  ],
+  "params": {
+    "input": {
+      "duration": "10",
+      "resolution": "720p"
+    },
+    "aspect_ratio": "9:16",
+    "generate_audio": true
+  },
+  "created_at": "2026-11-01 13:35:15.268058Z",
+  "like_count": 222
+}

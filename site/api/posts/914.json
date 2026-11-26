@@ -1,0 +1,35 @@
+{
+  "id": 914,
+  "title": "Чумной доктор",
+  "model": "higgsfield-genjutsu",
+  "model_name": "higgsfield-genjutsu",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "humor"
+  ],
+  "video_url": "https://apimedia.live/media/results/51847d8c-7975-44da-9f5e-d77cc0e89297/0.mp4",
+  "download_video": "https://apimedia.live/media/results/51847d8c-7975-44da-9f5e-d77cc0e89297/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/51847d8c-7975-44da-9f5e-d77cc0e89297/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/914.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/51847d8c-7975-44da-9f5e-d77cc0e89297/0_thumb.webp",
+  "script": "Оставь видео @video1 полностью без изменений: сюжет, сцены, фон, освещение, ракурсы, движение камеры, монтаж, все предметы и второстепенных людей на заднем плане. Замени только двух главных героев на людей с референсов, строго по порядку: главный герой (мужчина) - человек с @image1, героиня (девушка) - человек с @image2. Не путай их местами.\n\nЛица: точная копия лиц с референсов - форма лица, черты, глаза, брови, нос, губы, линия челюсти, цвет кожи и мелкие детали. Лица должны быть узнаваемыми в каждом кадре до самого конца видео: на крупных и дальних планах, в профиль, при поворотах головы, в движении и при смене локаций.\n\nПрическа: строго 1 в 1 как на референсах - длина, цвет, текстура, объем, пробор, челка, укладка и расположение прядей. Прическа не меняется от кадра к кадру и естественно двигается вместе с головой.\n\nОдежда и аксессуары: точно как на референсах - фасон, цвет, ткань, принты, детали и посадка. Внешность каждого героя одинаковая во всех сценах.\n\nДвижения и эмоции: полностью как в оригинальном видео - позы, жесты, походка, повороты головы, взгляды, мимика и смена эмоций в тех же моментах.\n\nНе смешивай внешность героев из оригинала с внешностью с референсов и не добавляй ничего от себя. Герои должны выглядеть так, будто изначально снимались в этом видео.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/914.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/914.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/914-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/914-img-1.webp",
+    "https://cdn.neuralbox.io/images/1512/a8ce42343dae59214367b9c3aca0b35d.jpeg",
+    "https://cdn.neuralbox.io/images/1512/1a8d582e460111fa23cd8d4deb001493.jpeg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/914-0.webp",
+    "https://cdn.neuralbox.io/videos/1512/fd75ba12d5001eefeed1712bd5e977a1.mp4"
+  ],
+  "params": {
+    "input": {
+      "video_url": "https://cdn.neuralbox.io/videos/1512/fd75ba12d5001eefeed1712bd5e977a1.mp4",
+      "resolution": "720p"
+    }
+  },
+  "created_at": "2026-10-04 18:16:22.341237Z",
+  "like_count": 483
+}

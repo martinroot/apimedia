@@ -1,0 +1,7 @@
+Replace both people in the video with the characters from the reference images. The woman (on the right in wide shots, and the woman in the close-up interview shots) becomes the character from image1. The man (on the left in wide shots) becomes the character from image2.
+
+Transfer each character's appearance completely and exactly from their reference image: face and facial features, skin tone, hairstyle and hair color, body type and build, height and body proportions, clothing, colors, fabrics, textures, shoes, accessories and all small details. Do not keep any features of the original people. Do not mix up the characters: image1 is always the woman, image2 is always the man.
+
+Keep everything else from the original video unchanged: movements, poses, gestures, facial expressions, lip movement, head turns, camera movement, framing, cuts between wide and close-up shots, the wooden terrace, the sea and the greenery in the background, timing. The small lapel microphone on the woman's clothing can stay in the same place.
+
+Each character must look identical in every frame and in every shot, without flickering or drifting back to the original people. Match the daylight lighting and shadows of the scene so the characters blend naturally into the footage. Photorealistic, high detail, sharp faces, no distortions, no extra limbs or fingers.

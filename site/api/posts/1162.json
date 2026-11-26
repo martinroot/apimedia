@@ -1,0 +1,30 @@
+{
+  "id": 1162,
+  "title": "Use the uploaded photo as the strict identity reference for the woman: keep her f…",
+  "model": "bytedance/seedance-2-5",
+  "model_name": "bytedance/seedance-2-5",
+  "media_type": "video",
+  "topics": [],
+  "video_url": "https://apimedia.live/media/results/76576f29bff51f1a62f57655d81d0512/0.mp4",
+  "download_video": "https://apimedia.live/media/results/76576f29bff51f1a62f57655d81d0512/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/76576f29bff51f1a62f57655d81d0512/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1162.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/76576f29bff51f1a62f57655d81d0512/0_thumb.webp",
+  "script": "Use the uploaded photo as the strict identity reference for the woman: keep her face exactly as in the reference - same facial features, face shape, eyes, nose, lips, skin tone, makeup. Hair must match the reference exactly - same color, length, texture, parting and styling. No changes to her appearance, consistent identity in every frame.\n\nNight scene on a dark empty asphalt lot, wet ground with glossy reflections. In the background a dark sports car stands facing the camera with bright white headlights on, light reflecting on the wet asphalt. In the foreground, a large scorpion shape is drawn on the ground with a thin line of flammable liquid.\n\nThe woman wears a black leather belted trench coat, black flared trousers and black boots. She walks into frame, crouches down near the scorpion shape and calmly brings a lighter to it. The liquid ignites with a blue flame that quickly turns orange, fire runs along the lines until the whole scorpion is burning brightly on the asphalt.\n\nShe stands up, turns toward the camera and without looking casually tosses the lit lighter back over her shoulder. The lighter flies through the air in an arc, its small flame visible, and lands on the car behind her. The moment it hits, the car explodes into a massive rolling orange fireball, sparks and debris flying, the whole frame flooded with warm orange light.\n\nShe keeps walking forward toward the camera with a confident, slow stride, never looking back, her figure becoming a dark silhouette against the wall of fire, hair moving slightly from the blast wave, her face still visible and recognizable, lit by the fire. The burning scorpion stays in the foreground.\n\nStatic low camera at ground level, slight slow push-in. Cinematic, high contrast, realistic fire and smoke physics, film grain, music video aesthetic, photorealistic.\n@image2 @image1",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1162.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1162.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1162-img-0.webp",
+    "https://cdn.neuralbox.io/seedance/83810/d394730d0b0148575b4967815a1f7fea.jpg"
+  ],
+  "params": {
+    "input": {
+      "duration": "10",
+      "resolution": "720p"
+    },
+    "aspect_ratio": "9:16",
+    "generate_audio": true
+  },
+  "created_at": "2026-10-26 17:11:52.358072Z",
+  "like_count": 0
+}

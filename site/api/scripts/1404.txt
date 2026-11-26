@@ -1,0 +1,183 @@
+GENJUTSU - FULL CHARACTER REPLACEMENT
+
+TASK: Replace both people in the reference video with two completely new people using the uploaded reference images.
+
+@Image1 - MALE CHARACTER
+
+Replace the original man sitting on the RIGHT side of the video with the person from @Image1.
+
+@Image2 - FEMALE CHARACTER
+
+Replace the original woman sitting on the LEFT side of the video with the person from @Image2.
+
+CRITICAL IDENTITY INSTRUCTIONS
+
+Both characters must look EXACTLY like the people in their respective reference photos.
+
+Transfer their complete physical appearance, including:
+
+* Exact facial structure, face shape and proportions
+* Eye color, eye shape, eyelids and eyebrow shape
+* Nose shape, lips, jawline and cheekbones
+* Natural skin tone and skin texture
+* Exact hairstyle, hair length, hair color, hairline and hair texture
+* Facial hair, beard and mustache, if present
+* Body proportions, neck, shoulders and visible hands
+* Clothing, accessories and jewelry from the reference photos
+
+IMPORTANT: Use the complete appearance and clothing from @Image1 and @Image2. Do not preserve the original actors’ faces, hairstyles, facial hair or outfits.
+
+Do not blend the identities of the original actors with the reference people.
+
+The final characters must remain recognizable as the exact individuals from the uploaded photographs in every single frame.
+
+SCENE AND MOTION PRESERVATION
+
+Preserve the original video composition, nighttime car interior, camera position, black-and-white aesthetic, lighting, pacing and all existing movements.
+
+Both replacement characters must perform the exact same actions as their corresponding original actors.
+
+0:00-0:03
+
+The woman from @Image2 sits on the LEFT, close to the camera. The man from @Image1 sits on the RIGHT.
+
+Both look toward the camera, moving their lips expressively as if singing along to music.
+
+The man leans slightly forward and gestures with his hands.
+
+The woman smiles, moves her head naturally and briefly turns toward the man.
+
+Preserve their exact head positions, gestures, facial expressions and timing.
+
+0:03-0:06
+
+Both characters become more expressive.
+
+The man opens his mouth wider while singing, moves his head and gestures energetically.
+
+The woman turns toward him, smiling and singing.
+
+Maintain natural eye movements, realistic facial muscles and accurate mouth movements.
+
+0:06-0:09
+
+Both continue singing enthusiastically.
+
+The man turns his head slightly toward the windshield and looks upward while singing.
+
+The woman alternates between looking at him and looking directly into the camera.
+
+Preserve their natural interaction and synchronized expressions.
+
+0:09-0:12
+
+The man moves his arm behind or around the woman’s shoulders, matching the original footage.
+
+Both continue singing.
+
+The woman faces the camera, showing expressive lip movements and subtle head movements.
+
+The man turns his head between the camera and the front of the car.
+
+Preserve the exact hand positions, physical contact and gestures.
+
+0:12-0:15
+
+The woman remains close to the camera, singing with an expressive face.
+
+The man continues singing while looking slightly toward the front and side of the car.
+
+Both maintain natural body movements until the final frame.
+
+Preserve the original ending without adding any new movements or transitions.
+
+FACIAL CONSISTENCY
+
+Maintain perfect identity consistency throughout the entire video.
+
+The faces must remain identical to their reference photographs during:
+
+* Front-facing camera angles
+* Three-quarter views
+* Side profiles
+* Smiling and laughing
+* Wide-open mouth movements
+* Rapid head turns
+* Partial facial occlusions
+* Changes in facial expressions
+
+Preserve each person’s unique facial anatomy.
+
+Do not distort the nose, jawline, eyes, teeth or lips during singing.
+
+Maintain realistic teeth and mouth anatomy.
+
+CLOTHING AND HAIR
+
+The man must wear the exact outfit shown in @Image1.
+
+The woman must wear the exact outfit shown in @Image2.
+
+Preserve the original clothing colors, textures, patterns, necklines and accessories from the reference images, adapted to the black-and-white visual style of the video.
+
+Hair must move naturally with head movements.
+
+Do not change hairstyles or clothing between frames.
+
+VIDEO STYLE
+
+Preserve the original:
+
+* Black-and-white color grading
+* Nighttime atmosphere
+* Car interior and background
+* Camera framing and perspective
+* Natural smartphone-video aesthetic
+* Original facial expression timing
+* Original body language
+* Original camera movement
+* Original scene duration
+
+The replacement must look like the two people from @Image1 and @Image2 were genuinely filmed together inside the car.
+
+STRICT NEGATIVE INSTRUCTIONS
+
+No face blending.
+
+No identity swapping between characters.
+
+No original actor facial features.
+
+No changes to the background.
+
+No artificial beauty filters.
+
+No facial smoothing.
+
+No distorted facial anatomy.
+
+No extra fingers or hands.
+
+No changes to body movements.
+
+No unnatural mouth movements.
+
+No flickering or morphing between frames.
+
+No changing clothing or hairstyles.
+
+No additional characters.
+
+No camera angle changes.
+
+No scene reconstruction.
+
+FINAL PRIORITY:
+
+1. Exact identity and complete appearance from @Image1 and @Image2.
+2. Exact original movements and facial expressions.
+3. Perfect facial consistency throughout all 15 seconds.
+4. Photorealistic integration into the original video.
+5. Preserve the original scene, timing and black-and-white aesthetic.
+
+This is a full-character identity replacement task, not a simple face swap.

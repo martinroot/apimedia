@@ -1,0 +1,39 @@
+{
+  "id": 1140,
+  "title": "Use the reference photo as the exact identity and outfit reference.",
+  "model": "wan/3-0-video",
+  "model_name": "wan/3-0-video",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "fashion",
+    "portrait"
+  ],
+  "video_url": "https://apimedia.live/media/results/4ac167b8-1168-4816-a8c6-f80b79cacce4/0.mp4",
+  "download_video": "https://apimedia.live/media/results/4ac167b8-1168-4816-a8c6-f80b79cacce4/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/4ac167b8-1168-4816-a8c6-f80b79cacce4/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1140.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/4ac167b8-1168-4816-a8c6-f80b79cacce4/0_thumb.webp",
+  "script": "Use the reference photo as the exact identity and outfit reference. Replace the original woman in the source video with the blonde woman from the reference photo. Preserve her facial identity, face shape, brown eyes, eyebrows, lips, skin texture, and exact blonde shoulder-length layered bob haircut with a center part. Her face and hairstyle must remain consistent in every frame.\n\nOUTFIT LOCK: The woman must wear exactly the outfit from the reference photo: a sheer beige-and-black corset top with intricate black floral embroidery and thin black straps, high-waisted black tailored trousers with a lace-up waistband, ornate gold dangling earrings, gold bracelet, and gold ring. Preserve the original clothing design, colors, embroidery, fit, and accessories throughout the entire video. Do not copy the original video’s brunette hairstyle or outfit.\n\nMOTION TRANSFER: Reproduce all movements from the source video precisely, in the original order and at the original speed. Preserve the woman’s body movements, head turns, gaze direction, facial expressions, blinking, hand gestures, posture, interactions with the mirror, and transitions between poses. Transfer the original performance naturally to the blonde woman without inventing new actions or removing existing movements. Maintain realistic body proportions and natural movement.\n\nSCENE AND CAMERA LOCK: Preserve the exact original location, mirror, furniture, background, lighting direction, shadows, camera angle, framing, camera movement, perspective, and depth of field from the source video. Do not replace or redesign the environment. Match the original composition in every frame.\n\nQUALITY LOCK: Preserve the original video’s exact visual style and quality. Photorealistic live-action footage, natural skin pores and texture, realistic hair movement, authentic fabric physics, accurate reflections in the mirror, natural anatomy, realistic hands and fingers, consistent facial features, stable identity across frames. Preserve the original exposure, color grading, sharpness, contrast, and natural lighting. No artificial beauty filters, no plastic skin, no CGI appearance, no flickering, no face morphing, no identity drift, no distorted hands, no extra fingers, no outfit changes, no background alterations.\n\nThe final result must look like the same original video, featuring the blonde woman from the reference photo wearing her exact black embroidered corset outfit. Only the woman’s identity, hairstyle, and clothing are transferred; all original movements, scene details, camera behavior, and video quality remain unchanged.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1140.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1140.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1140-img-0.webp",
+    "https://cdn.neuralbox.io/images/104646/c17200de51959ff26da5a5613662b843.jpg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1140-0.webp",
+    "https://cdn.neuralbox.io/videos/104646/978049e25e76f004bba0ab4fd0d897ab.mp4"
+  ],
+  "params": {
+    "input": {
+      "duration": 8,
+      "resolution": "1080P",
+      "reference_video_urls": [
+        "https://cdn.neuralbox.io/videos/104646/978049e25e76f004bba0ab4fd0d897ab.mp4"
+      ]
+    },
+    "aspect_ratio": "9:16",
+    "generate_audio": true
+  },
+  "created_at": "2026-10-25 12:38:27.742805Z",
+  "like_count": 1
+}

@@ -1,0 +1,32 @@
+{
+  "id": 1227,
+  "title": "Сгенерирует видео форматом девять на 16 съемка с дрона из первых кадров старой ре…",
+  "model": "bytedance/seedance-2-5",
+  "model_name": "bytedance/seedance-2-5",
+  "media_type": "video",
+  "topics": [],
+  "video_url": "https://apimedia.live/media/results/a543a5b6e157b28ae9c89edfaf874221/0.mp4",
+  "download_video": "https://apimedia.live/media/results/a543a5b6e157b28ae9c89edfaf874221/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/a543a5b6e157b28ae9c89edfaf874221/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1227.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/a543a5b6e157b28ae9c89edfaf874221/0_thumb.webp",
+  "script": "Сгенерирует видео форматом девять на 16 съемка с дрона из первых кадров старой реальности переходящие в новую реальность плавная съемка с Дронов всей территории @image1 @image2",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1227.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1227.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1227-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1227-img-1.webp",
+    "https://cdn.neuralbox.io/seedance/225379/43d173336b668889d631c318defb689c.jpg",
+    "https://cdn.neuralbox.io/seedance/225379/f204e1e069f8658246917a71074c0555.jpg"
+  ],
+  "params": {
+    "input": {
+      "duration": "5",
+      "resolution": "720p"
+    },
+    "aspect_ratio": "9:16",
+    "generate_audio": false
+  },
+  "created_at": "2026-11-03 14:02:28.420908Z",
+  "like_count": 0
+}

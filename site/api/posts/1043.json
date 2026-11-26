@@ -1,0 +1,36 @@
+{
+  "id": 1043,
+  "title": "Replace the girl in with the person from and dress her in the outfit from Her fac…",
+  "model": "higgsfield-genjutsu",
+  "model_name": "higgsfield-genjutsu",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "fashion",
+    "portrait"
+  ],
+  "video_url": "https://apimedia.live/media/results/119d91e5-e74e-46e2-8445-71451ae37412/0.mp4",
+  "download_video": "https://apimedia.live/media/results/119d91e5-e74e-46e2-8445-71451ae37412/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/119d91e5-e74e-46e2-8445-71451ae37412/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1043.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/119d91e5-e74e-46e2-8445-71451ae37412/0_thumb.webp",
+  "script": "Replace the girl in @video1 with the person from @image1 and dress her in the outfit from @image2.\n\nHer face must look exactly like in @image1: same facial features, face shape, nose, lips, eyebrows, skin tone, eye color and hair color, so she is clearly recognizable. Keep the same long hair length and the way the hair moves in the wind and as she walks in @video1.\n\nReplace all of her clothing and shoes with the outfit from @image2, matching the colors, fabric, fit, length and details as closely as possible. Apply the outfit consistently in every shot of @video1, including the close-ups of the legs and shoes, the close-up of the face and the shots where she walks away from the camera.\n\nKeep everything else from @video1: her walk, poses, hand movements, the moment she puts in the wired earphones, head turns and facial expressions. Keep the autumn park with orange trees, fallen leaves and the path unchanged, along with the warm sunlight, colors, camera angles, camera movement and editing from @video1.\n\nThe new face, hair and clothing must match the lighting of each scene and stay consistent from frame to frame, with no flickering, warping or visible seams.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1043.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1043.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1043-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1043-img-1.webp",
+    "https://cdn.neuralbox.io/images/1512/154b5bc278f791e8edb61c1b26a8e93d.jpg",
+    "https://cdn.neuralbox.io/images/1512/fb2986d704da9306dfd087f9c97510a1.jpeg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1043-0.webp",
+    "https://cdn.neuralbox.io/videos/1512/abcae10b8967215cd4f956ccd8140c62.mov"
+  ],
+  "params": {
+    "input": {
+      "video_url": "https://cdn.neuralbox.io/videos/1512/abcae10b8967215cd4f956ccd8140c62.mov",
+      "resolution": "720p"
+    }
+  },
+  "created_at": "2026-10-14 15:47:06.1485Z",
+  "like_count": 302
+}

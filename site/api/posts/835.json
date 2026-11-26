@@ -1,0 +1,37 @@
+{
+  "id": 835,
+  "title": "все видео, поменяй только лицо с эталонного изображения",
+  "model": "bytedance/seedance-2-5",
+  "model_name": "bytedance/seedance-2-5",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "humor"
+  ],
+  "video_url": "https://apimedia.live/media/results/6afe3190de3c9532d00e74bd8b3ec244/0.mp4",
+  "download_video": "https://apimedia.live/media/results/6afe3190de3c9532d00e74bd8b3ec244/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/6afe3190de3c9532d00e74bd8b3ec244/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/835.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/6afe3190de3c9532d00e74bd8b3ec244/0_thumb.webp",
+  "script": "@image1 @video1Сохрани все видео, поменяй только лицо с эталонного изображения",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/835.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/835.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/835-img-0.webp",
+    "https://cdn.neuralbox.io/seedance/1512/2a74d7420b8fe2ddfc0671f06659eb71.jpg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/835-0.webp",
+    "https://cdn.neuralbox.io/videos/1512/731f8d9b2c3812e658dd88ac8cf63272.mov"
+  ],
+  "params": {
+    "input": {
+      "duration": "-1",
+      "resolution": "720p",
+      "reference_video_urls": [
+        "https://cdn.neuralbox.io/videos/1512/731f8d9b2c3812e658dd88ac8cf63272.mov"
+      ]
+    },
+    "aspect_ratio": "9:16"
+  },
+  "created_at": "2026-09-26 18:47:12.310434Z",
+  "like_count": 229
+}

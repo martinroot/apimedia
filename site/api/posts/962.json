@@ -1,0 +1,34 @@
+{
+  "id": 962,
+  "title": "Cinematic disaster movie scene, photorealistic, dramatic lighting, film grain, sh…",
+  "model": "bytedance/seedance-2-5",
+  "model_name": "bytedance/seedance-2-5",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "cinema"
+  ],
+  "video_url": "https://apimedia.live/media/results/a777902b5ab69153cdf8be6043f093bf/0.mp4",
+  "download_video": "https://apimedia.live/media/results/a777902b5ab69153cdf8be6043f093bf/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/a777902b5ab69153cdf8be6043f093bf/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/962.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/a777902b5ab69153cdf8be6043f093bf/0_thumb.webp",
+  "script": "Cinematic disaster movie scene, photorealistic, dramatic lighting, film grain, shot on anamorphic lens.\n\nCharacters: the man from @image1 and the woman from @image2. Keep their faces, hairstyles and body types exactly as in the reference photos. The man wears a faded blue t-shirt, beige trousers and a long pendant necklace. The woman wears a flowing peach-pink one-shoulder dress with ruffles.\n\nLocation: a rocky cliff by the sea at dusk, a large suspension bridge across a wide strait in the background, city silhouette with domes on the far shore, heavy dark storm clouds, wind, waves crashing against the rocks.\n\nShot 1: medium shot, the couple stands face to face and argues heatedly, emotional faces, hair blowing in the wind, slow camera push-in.\n\nShot 2: the sky behind them suddenly glows orange, a huge burning meteor with a fiery trail breaks through the clouds and falls toward the sea. Warm light floods their faces, they freeze and turn toward the light.\n\nShot 3: the meteor hits the water near the bridge, a massive explosion with a giant column of water and smoke. The couple flinches, runs a few steps toward the camera in panic, scared faces, handheld camera shake.\n\nShot 4: wide shot from the cliff, the sea is pulled back and a gigantic tsunami wave rises along the whole strait, swallowing the horizon under the storm sky.\n\nShot 5: close-up, the couple forgets the argument, the woman grabs the man, they hug tightly, he holds her head and presses her to his chest, eyes closed. The huge wave towers right behind them. Slow orbiting camera, emotional climax.\n\nSound: wind, roaring waves, a deep meteor rumble, a powerful explosion, epic orchestral music building to a peak.\n\nStyle: Hollywood blockbuster, realistic VFX, cold blue-teal palette with warm orange fire light, high detail, smooth motion, consistent faces in every shot. @image1 @image2",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/962.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/962.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/962-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/962-img-1.webp",
+    "https://cdn.neuralbox.io/seedance/1512/c84030284e73578ae809180f6a35139a.jpg",
+    "https://cdn.neuralbox.io/seedance/1512/ad4e283347a004e0c3d2d3f6a47cdc99.jpg"
+  ],
+  "params": {
+    "input": {
+      "duration": "15",
+      "resolution": "480p"
+    },
+    "aspect_ratio": "16:9"
+  },
+  "created_at": "2026-10-07 20:23:53.482019Z",
+  "like_count": 381
+}

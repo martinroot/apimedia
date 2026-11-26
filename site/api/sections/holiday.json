@@ -1,0 +1,1380 @@
+{
+  "topic": "holiday",
+  "name": "holiday",
+  "count": 40,
+  "url": "https://apimedia.live/portfolio/api/sections/holiday.json",
+  "items": [
+    {
+      "id": 850,
+      "title": "ВОЗРАСТ В НАДПИСИ ПОМЕНЯТЬ НА СВОЙ ВОЗРАСТ В НАДПИСИ: 28 Девушка с - сохранить ли…",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "face",
+        "cinema",
+        "holiday"
+      ],
+      "video_url": "https://apimedia.live/media/results/49cb7bee33d76302b0f55cb720298501/0.mp4",
+      "download_video": "https://apimedia.live/media/results/49cb7bee33d76302b0f55cb720298501/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/49cb7bee33d76302b0f55cb720298501/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/850.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/49cb7bee33d76302b0f55cb720298501/0_thumb.webp",
+      "script": "ВОЗРАСТ В НАДПИСИ ПОМЕНЯТЬ НА СВОЙ\nВОЗРАСТ В НАДПИСИ: 28\n\nДевушка с @image1 - сохранить лицо, черты, длину и цвет волос точно как на @image1, без изменений. Макияж: глаза аккуратно накрашены, тонкие ровные черные стрелки.\n\nСъемка на телефон из окна пассажирского сиденья соседней машины, камера в руке, легкая естественная тряска. Ночь, дождь, широкая мокрая трасса, вдали огни города, мокрый асфальт блестит в свете фонарей. Реалистичная атмосферная кинематографичная картинка, темные тона.\n\nВ начале стекло пассажирского окна поднято, на нем капли дождя, сквозь него размыто виден мотоцикл. Стекло опускается, и в кадре становится четко видно девушку с @image1 на черном спортивном мотоцикле. С самого первого кадра машина и мотоцикл уже едут строго прямо вперед по дороге, параллельно друг другу с одинаковой скоростью.\n\nДевушка в черной кожаной куртке, черных кожаных брюках и перчатках. На голове черный глянцевый закрытый мотоциклетный шлем с поднятым визором. Подбородок закрыт защитой шлема, нижний край выреза проходит сразу под губами: в вырезе видны глаза, нос и губы. Из-под шлема выбиваются волосы, встречный ветер развевает их. Она спокойно смотрит в камеру.\n\nРука из окна машины протягивает маленький капкейк с белым кремом и посыпкой, в нем горит одна тонкая розовая свеча. Девушка наклоняется ближе к окну, прикрывает глаза, складывает губы и задувает свечу, над свечой тонкая струйка дыма. Легкая, еле заметная улыбка.\n\nДевушка ускоряется, поднимает мотоцикл на заднее колесо и уезжает вперед по прямой, в том же направлении, в котором ехала. Камера смотрит ей вслед: мотоцикл удаляется вдаль по мокрой ночной трассе между фонарями, в кадре край бокового зеркала машины. Мотоцикл не разворачивается и не едет боком.\n\nПо центру кадра появляется изящная надпись курсивом белого цвета: «Happy Birthday» и цифры из строки «ВОЗРАСТ В НАДПИСИ».\n\nСтиль: дерзкий, эффектный, кинематографичный, реалистичная физика движения, естественные движения, без искажений лица и рук, без логотипов, без другого текста и водяных знаков.",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/850.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/850.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/850-img-0.webp",
+        "https://cdn.neuralbox.io/seedance/1512/aefc3b2ea8bf09f28c2a0585ec528de3.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": "11",
+          "resolution": "720p"
+        },
+        "aspect_ratio": "9:16"
+      },
+      "created_at": "2026-09-27 18:21:39.733563Z",
+      "like_count": 348
+    },
+    {
+      "id": 848,
+      "title": "Реалистичная съёмка от первого лица, кинематографичный стиль.",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "face",
+        "portrait",
+        "holiday"
+      ],
+      "video_url": "https://apimedia.live/media/results/73847b754309d1c30f8c5e495d8c428d/0.mp4",
+      "download_video": "https://apimedia.live/media/results/73847b754309d1c30f8c5e495d8c428d/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/73847b754309d1c30f8c5e495d8c428d/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/848.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/73847b754309d1c30f8c5e495d8c428d/0_thumb.webp",
+      "script": "Реалистичная съёмка от первого лица, кинематографичный стиль. Главная героиня - девушка с загруженного фото, сохранить её лицо и черты полностью без изменений.\n\nСцена 1: вечер, осенняя аллея с оранжевыми деревьями, вдоль дороги горят тёплые фонари, небо тёмно-синее с последними розовыми отблесками заката. На асфальте опавшие листья. На переднем плане мужская рука держит старинные латунные весы: на одной чаше маленький белый торт с ягодами и горящей золотой свечой, на другой пачка долларов. Вдали на дороге появляется машина с включёнными фарами и медленно подъезжает.\n\nСцена 2: подъезжает розовый кабриолет, полностью покрытый сверкающими блёстками, блёстки переливаются в свете фонарей и фар. Машина останавливается рядом, камера плавно смещается к водительскому месту.\n\nСцена 3: за рулём девушка с фото, волосы уложены объёмными волнами, на ней чёрная кожаная куртка, на глазах выразительная чёрная подводка \"стрелки\". Она игриво смотрит в камеру, улыбается и задувает свечу на торте.\n\nСцена 4: девушка с улыбкой забирает с весов пачку денег, весы кренятся, она поднимает деньги, довольно смотрит на них и уезжает вперёд.\n\nСцена 5: вид сзади - розовый блестящий кабриолет уезжает по аллее в сторону огней, листья кружатся за машиной. Поверх появляется надпись \"Happy birthday\" изящным белым рукописным шрифтом.\n\nОсвещение: тёплое вечернее, мягкие блики от свечи и фонарей, лёгкая дымка. Движения камеры плавные, как на телефон в руке. Высокая детализация, без искажений лица и рук.\n@image1",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/848.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/848.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/848-img-0.webp",
+        "https://cdn.neuralbox.io/seedance/1512/e7c869561df7e973fa2366a5355f32a5.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": "8",
+          "resolution": "720p"
+        },
+        "aspect_ratio": "9:16"
+      },
+      "created_at": "2026-09-27 15:31:35.782341Z",
+      "like_count": 347
+    },
+    {
+      "id": 841,
+      "title": "День рождения в кабриолете",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "face",
+        "cinema",
+        "holiday"
+      ],
+      "video_url": "https://apimedia.live/media/results/78a48e1a02640ccb3562e8c4e1059770/0.mp4",
+      "download_video": "https://apimedia.live/media/results/78a48e1a02640ccb3562e8c4e1059770/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/78a48e1a02640ccb3562e8c4e1059770/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/841.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/78a48e1a02640ccb3562e8c4e1059770/0_thumb.webp",
+      "script": "Женщина с @image1 - сохранить лицо, черты и прическу без изменений.\n\nСъемка от первого лица, камера в руке, живое легкое покачивание. Оператор стоит на обочине прямой осенней загородной дороги. Золотой час: по обочинам деревья с оранжевой листвой, вдали поля, низкое теплое солнце, на асфальте опавшие листья. Реалистичная киношная картинка, теплые золотые тона.\n\nВ кадре рука держит перед камерой маленькие золотые антикварные весы. На одной чаше маленький белый торт с ягодами малины и голубики сверху и одной горящей тонкой свечой, на другой чаше горсть ягод и прозрачный стеклянный шар. Вдали по дороге едет розово-золотой кабриолет с опущенной крышей. Машина движется строго прямо по своей полосе, капотом вперед, по направлению к камере, и плавно останавливается на дороге рядом с оператором, стоя параллельно дороге, водительской дверью к камере.\n\nЗа рулем женщина с @image1: бежевый объемный свитер, коричневый шелковый платок на шее, золотые серьги-кольца. Она поворачивается к камере, улыбается и задувает свечу на торте. Рука убирает весы из кадра.\n\nРука протягивает женщине темную бутылку шампанского с золотой этикеткой. Женщина игриво улыбается, забирает бутылку и поднимает ее вверх.\n\nКабриолет трогается и едет строго прямо по дороге в том же направлении, в котором ехал, капотом вперед. Камера поворачивается вслед, и машина уезжает от камеры по прямой дороге вдаль, в кадре видна ее задняя часть. Машина не разворачивается, не заносится и не едет боком.\n\nНад уезжающей машиной взлетает облако золотых брызг шампанского, подсвеченное солнцем, в воздухе кружатся листья. По центру кадра появляется изящная надпись курсивом «Happy Birthday» кремового цвета.\n\nСтиль: роскошный, праздничный, кинематографичный, естественные движения, реалистичная физика движения машины, без искажений лица и рук, без логотипов и водяных знаков.",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/841.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/841.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/841-img-0.webp",
+        "https://cdn.neuralbox.io/seedance/1512/5528c4cb27fdf626f65a1eb8f2d9f1e0.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": "10",
+          "resolution": "480p"
+        },
+        "aspect_ratio": "9:16"
+      },
+      "created_at": "2026-09-26 20:55:58.261023Z",
+      "like_count": 342
+    },
+    {
+      "id": 1112,
+      "title": "Романтичное ночное видео в стиле живой съёмки на iPhone.",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "face",
+        "holiday"
+      ],
+      "video_url": "https://apimedia.live/media/results/250515c6f26a6559f707dd9561f77873/0.mp4",
+      "download_video": "https://apimedia.live/media/results/250515c6f26a6559f707dd9561f77873/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/250515c6f26a6559f707dd9561f77873/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/1112.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/250515c6f26a6559f707dd9561f77873/0_thumb.webp",
+      "script": "Романтичное ночное видео в стиле живой съёмки на iPhone. Камера в руках у друга: лёгкое естественное покачивание, без монтажных склеек, тёплый вечерний свет, атмосфера сюрприза на день рождения.\n\nПерсонажи:\nМужчина - строго по @image1: то же лицо, черты, причёска, цвет и длина волос, телосложение, рост и комплекция, та же одежда, обувь и аксессуары, что на фото. Ничего не менять и не добавлять от себя.\nЖенщина - строго по @image2: то же лицо, черты, макияж, причёска, цвет и длина волос, фигура и комплекция, та же одежда, обувь и украшения, что на фото. Ничего не менять и не добавлять от себя.\nВнешность и одежда обоих остаются одинаковыми во всех кадрах.\n\nЛокация: открытая палуба прогулочного катера на реке Сене в Париже, ночь. За спинами героев золотые поручни, тёмная вода с бликами огней, огни набережной. В начале катер проходит под каменным мостом - над головами тёмный свод моста. В конце катер выходит из-под моста, и на фоне появляется ярко освещённая золотая Эйфелева башня.\n\nКадр 1 (0-2 сек). Средний план в полный рост, катер под мостом. Мужчина стоит слева, женщина справа. Мужчина с улыбкой тянется рукой за кадр влево и забирает оттуда букет. Женщина поворачивается к нему, удивлённо округляет губы, в глазах восторг.\n\nКадр 2 (2-4 сек). Тот же план. Мужчина вручает ей огромный букет белых роз на длинных стеблях. Женщина прижимает букет к себе обеими руками, смеётся и смотрит на него с нежностью, мужчина улыбается и смотрит на неё.\n\nКадр 3 (4-5 сек). Камера плавно подходит ближе, план по пояс. Мужчина достаёт небольшой капкейк с белым кремом и одной горящей свечкой и подносит его к лицу женщины. Она держит букет и смотрит на огонёк.\n\nКадр 4 (5-8 сек). Крупный план лиц, тёплый свет свечи освещает их лица. Женщина широко искренне смеётся, затем закрывает глаза, будто загадывает желание, вытягивает губы и задувает свечу. От фитиля поднимается тонкая струйка дыма. Мужчина с нежной улыбкой смотрит на неё сверху вниз. В этот момент катер выходит из-под моста и за ними появляется сияющая Эйфелева башня.\n\nКадр 5 (8-10 сек). Камера немного отъезжает, план по пояс, Эйфелева башня горит золотом за героями по центру кадра. Женщина держит розы, мужчина держит задутый капкейк. Они поворачиваются друг к другу и смотрят в глаза, улыбаются.\n\nКадр 6 (10-12 сек). Камера отходит до среднего плана почти в полный рост, хорошо видна одежда обоих и вся Эйфелева башня над рекой. Женщина тянется к мужчине, и они нежно целуются. Мужчина одной рукой держит букет роз, в другой руке у женщины капкейк. Огни башни и отражения в воде мерцают.\n\nСтиль: реалистичная съёмка на телефон, естественная кожа без ретуши, тёплые золотистые тона, мягкое боке огней на фоне, живые естественные эмоции и движения. Без текста и надписей на экране. Фоном лёгкая романтичная музыка и тихий шум реки, без речи.",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/1112.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/1112.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/1112-img-0.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/1112-img-1.webp",
+        "https://cdn.neuralbox.io/seedance/1512/38438802701f3796a6a21cddcbb33d5f.jpg",
+        "https://cdn.neuralbox.io/seedance/1512/0e003373345e3ae9426bf229b1f74269.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": "12",
+          "resolution": "720p"
+        },
+        "aspect_ratio": "9:16",
+        "generate_audio": true
+      },
+      "created_at": "2026-10-23 10:09:54.299062Z",
+      "like_count": 302
+    },
+    {
+      "id": 1438,
+      "title": "Create a 10-second ultra-realistic cinematic fantasy birthday video using as the…",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "face",
+        "portrait",
+        "holiday"
+      ],
+      "video_url": "https://apimedia.live/media/results/aef742f02df047f32b089cb039cfea4b/0.mp4",
+      "download_video": "https://apimedia.live/media/results/aef742f02df047f32b089cb039cfea4b/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/aef742f02df047f32b089cb039cfea4b/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/1438.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/aef742f02df047f32b089cb039cfea4b/0_thumb.webp",
+      "script": "Create a 10-second ultra-realistic cinematic fantasy birthday video using @image1 as the exact identity reference for the main female character.\n\n0-2 seconds:\nA beautiful woman with the exact face, hairstyle, hair color, and facial features from @image1 sits on a magnificent golden horse on a rocky cliff at night. She wears a luxurious sparkling champagne-colored gown with a flowing train. Medium close-up from a slightly low angle. Her face is clearly visible. She raises an ornate golden bow, pulls back a glowing golden arrow, aims toward the sky, and releases it with a natural, elegant movement.\n\n2-5 seconds:\nThe camera smoothly follows the glowing arrow as it flies rapidly through the dark starry sky, leaving a long, sparkling golden trail. The arrow approaches a gigantic luminous full moon above distant mountains and explodes into brilliant golden particles.\n\n5-7 seconds:\nThe camera smoothly pulls back into a spectacular wide shot, revealing the same woman from @image1 sitting on her golden horse at the edge of the cliff. Her long dress moves naturally in the wind. She holds the golden bow and looks toward the moon. A golden magical trail connects the cliff to the moon.\n\n7-10 seconds:\nSpectacular golden fireworks explode around the full moon, gradually forming the exact words “Happy Birthday” in large, elegant, glowing golden cursive lettering. The text is perfectly readable and centered against the moon. More golden fireworks illuminate the sky. The camera remains steady, showing the woman and horse in the foreground and the enormous moon with the birthday message in the background.\n\nCRITICAL REQUIREMENTS:\nMaintain the exact facial identity of @image1 throughout the video. Preserve natural facial proportions, realistic anatomy, and consistent clothing. Smooth cinematic transitions, physically realistic horse movements, natural fabric physics, luxurious golden lighting, dramatic moonlight, magical particles, photorealistic 4K quality.\n\nNo additional characters, no face changes, no sudden cuts, no distorted anatomy, no random text. The words “Happy Birthday” must appear only in the final scene.\n\nVertical 9:16 composition, cinematic fantasy atmosphere.",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/1438.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/1438.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/1438-img-0.webp",
+        "https://cdn.neuralbox.io/seedance/1512/231939f173d2538b04b885aedded4460.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": "10",
+          "resolution": "720p"
+        },
+        "aspect_ratio": "9:16",
+        "generate_audio": true
+      },
+      "created_at": "2026-11-20 10:28:36.711475Z",
+      "like_count": 294
+    },
+    {
+      "id": 1186,
+      "title": "Before the transition the woman looks exactly like in same face, hair, makeup, cl…",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "face",
+        "holiday"
+      ],
+      "video_url": "https://apimedia.live/media/results/6641ef4c926a0e7fc4c76e2db9ecfcfc/0.mp4",
+      "download_video": "https://apimedia.live/media/results/6641ef4c926a0e7fc4c76e2db9ecfcfc/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/6641ef4c926a0e7fc4c76e2db9ecfcfc/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/1186.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/6641ef4c926a0e7fc4c76e2db9ecfcfc/0_thumb.webp",
+      "script": "Before the transition the woman looks exactly like in @image1: same face, hair, makeup, clothing and overall appearance, nothing added or changed. After the transition she looks exactly like in @image2: same face, hair, makeup, costume and accessories, nothing added or changed. Do not invent any details of her appearance, take everything only from the photos.\n\nShot 1. Pitch black background, dark low-key studio light. The woman from @image1 looks up with a slightly open mouth, a soft breath of mist near her face. From the darkness at the edges of the frame, several charred black demonic hands with long sharp black claws slowly reach toward her.\n\nShot 2. The clawed hands grab her: fingers slide into her hair from above, one hand grips her chin and jaw from below. The hands pull her head back, she tilts her head fully back with her neck exposed, eyes rolling up. Camera slowly pushes in.\n\nShot 3. Hard instant cut with a quick red flash, no morphing. Now she is the woman from @image2. Her head is still tilted back and she sharply lowers it and looks straight into the camera. Thick red smoke around her, warm red light.\n\nShot 4. Fast dynamic montage of handheld extreme close-ups with quick jump cuts, each shot very short: the camera sweeps across her eye, then glides down to her lips and neck, then a tilted close-up of her full face as she stares into the lens. Light camera shake, shallow depth of field, red haze.\n\nShot 5. Medium close-up, she gives a slow sly smirk at the camera.\n\nShot 6. Camera smoothly pulls back to a waist-up shot. She lowers her eyes with a confident, seductive smile, red and purple smoke drifting in the dark background. Hold on this final frame.\n\nStyle: cinematic dark fantasy beauty commercial, Halloween transformation, high contrast, rich reds and deep blacks, realistic skin texture, film grain. No text, no subtitles, no dialogue.",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/1186.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/1186.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/1186-img-0.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/1186-img-1.webp",
+        "https://cdn.neuralbox.io/seedance/1512/1e79ab7e3896bc5ba7ca3f2e516f4418.jpg",
+        "https://cdn.neuralbox.io/seedance/1512/5cf0833788b7645fc4ed9735803687b9.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": "8",
+          "resolution": "720p"
+        },
+        "aspect_ratio": "9:16",
+        "generate_audio": true
+      },
+      "created_at": "2026-10-29 13:12:07.607369Z",
+      "like_count": 280
+    },
+    {
+      "id": 832,
+      "title": "ЦИФРУ НА СВЕЧАХ ПОМЕНЯТЬ НА ВОЗРАСТ РЕБЕНКА СВЕЧИ В НАЧАЛЕ: 33 СВЕЧА ПОСЛЕ СМЕНЫ:…",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "face",
+        "holiday",
+        "humor"
+      ],
+      "video_url": "https://apimedia.live/media/results/02fcb874ee018dbfb903072ef61ebe59/0.mp4",
+      "download_video": "https://apimedia.live/media/results/02fcb874ee018dbfb903072ef61ebe59/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/02fcb874ee018dbfb903072ef61ebe59/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/832.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/02fcb874ee018dbfb903072ef61ebe59/0_thumb.webp",
+      "script": "ЦИФРУ НА СВЕЧАХ ПОМЕНЯТЬ НА ВОЗРАСТ РЕБЕНКА\nСВЕЧИ В НАЧАЛЕ: 33\nСВЕЧА ПОСЛЕ СМЕНЫ: 3\n\nРебенок с @image1 - сохранить лицо, черты и прическу ребенка без изменений.\n\nСтатичная камера, фронтальный план, студийная съемка на ровном светло-сером фоне, мягкий рассеянный свет, реалистичная фотостилистика, эффект модной фотосессии.\n\nРебенок с @image1 сидит в темном деревянном стуле с подлокотниками за маленьким деревянным столиком. Одет в строгий темно-синий костюм-тройку, белую рубашку. На лице узкие черные солнцезащитные очки спортивной формы: глянцевая черная оправа, вытянутые прямоугольные темные линзы, дужки плавно огибают голову. Выражение лица серьезное, как у взрослого босса. На столике по центру стоит бежевый торт с кремовыми узорами на белой тарелке, в торте горят золотые свечи-цифры из строки «СВЕЧИ В НАЧАЛЕ».\n\nРебенок с важным видом держит в руке высокий бокал для вина со светлым напитком, делает глоток, смотрит в камеру поверх очков. В кадр справа заходит рука взрослого и забирает бокал у ребенка. Ребенок удивленно разводит руками.\n\nРука взрослого вынимает из торта одну свечу-цифру. В торте остается одна горящая свеча-цифра из строки «СВЕЧА ПОСЛЕ СМЕНЫ». Ребенок растерянно смотрит и открывает рот от удивления.\n\nРука взрослого ставит на столик справа высокий стакан с шоколадным молоком и белой трубочкой. Ребенок сначала хмурится, затем смиряется, берет стакан двумя руками и с серьезным видом пьет через трубочку, не снимая очков.\n\nСтиль: смешной контраст между «взрослым» образом и детским возрастом, живые естественные движения, без искажений лица и рук, без текста и водяных знаков в кадре.",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/832.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/832.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/832-img-0.webp",
+        "https://cdn.neuralbox.io/seedance/1512/320d7ceb4a883c49a0cf55c59fa68c9d.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": "12",
+          "resolution": "480p"
+        },
+        "aspect_ratio": "9:16"
+      },
+      "created_at": "2026-09-26 16:45:40.467511Z",
+      "like_count": 279
+    },
+    {
+      "id": 1336,
+      "title": "Create an ultra-realistic Christmas video based on REFERENCE IMAGE: is the origin…",
+      "model": "grok-imagine-video-1-5-preview",
+      "model_name": "grok-imagine-video-1-5-preview",
+      "media_type": "video",
+      "topics": [
+        "face",
+        "portrait",
+        "holiday"
+      ],
+      "video_url": "https://apimedia.live/media/results/1d5b26a6b387d982db7d04215a9ecf80/0.mp4",
+      "download_video": "https://apimedia.live/media/results/1d5b26a6b387d982db7d04215a9ecf80/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/1d5b26a6b387d982db7d04215a9ecf80/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/1336.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/1d5b26a6b387d982db7d04215a9ecf80/0_thumb.webp",
+      "script": "Create an ultra-realistic Christmas video based on @Image1.\n\nREFERENCE IMAGE: @Image1 is the original photograph of a sleeping child in their own bed.\n\nSCENE:\n\nDed Moroz (Russian Father Frost) is standing inside the child’s bedroom, filming himself with a smartphone in selfie mode.\n\nHe is a realistic, kind-looking elderly man, approximately 70 years old, with a long, thick, natural white beard, expressive eyes, a warm smile, and a luxurious dark burgundy velvet coat with white fur trim and traditional silver embroidery. He wears a matching fur hat.\n\nDed Moroz occupies the foreground, close to the camera. The sleeping child and their bed remain clearly visible behind him.\n\nCRITICAL IMAGE PRESERVATION:\n\nUse @Image1 as the exact bedroom environment. Preserve the child’s real facial features, sleeping position, pajamas, blanket, bed, furniture, lighting, and room layout.\n\nDo not modify the child’s appearance. The child remains peacefully asleep throughout the entire video.\n\nCAMERA AND MOVEMENT:\n\nVertical 9:16 smartphone selfie video.\n\nOne continuous shot without cuts or transitions. Natural handheld camera movement, subtle breathing, realistic facial expressions, and accurate lip synchronization.\n\nDed Moroz looks directly into the camera and speaks quietly in Russian, with a deep, warm, slightly husky elderly male voice.\n\nHe occasionally smiles, gently glances toward the sleeping child behind him, and then looks back into the camera.\n\nDIALOGUE IN RUSSIAN:\n\n«Привет, малыш! Это Дедушка Мороз. Я заглянул к тебе, пока ты сладко спишь. Ты в этом году большой молодец! Желаю тебе много счастья, здоровья, улыбок и настоящих чудес. С Новым годом, мой хороший!»\n\nATMOSPHERE:\n\nMagical Christmas Eve, warm cinematic lighting, cozy bedroom, subtle golden fairy lights where appropriate, natural shadows, photorealistic textures.\n\nThe video must look like authentic smartphone footage, not CGI or animation.\n\nIMPORTANT:\n\nNatural Russian pronunciation, precise lip synchronization, no subtitles, no text overlays, no background music, no camera cuts, no changes to the sleeping child’s appearance.",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/1336.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/1336.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/1336-img-0.webp",
+        "https://cdn.neuralbox.io/images/1512/fefa68879a29b0f5ac219a0f271b9d2e.jpeg"
+      ],
+      "params": {
+        "input": {
+          "duration": "12",
+          "resolution": "720p"
+        },
+        "aspect_ratio": "9:16"
+      },
+      "created_at": "2026-11-12 12:55:58.818145Z",
+      "like_count": 277
+    },
+    {
+      "id": 1183,
+      "title": "Заменить девушку на на девушку с Внешность полностью взять с черты лица, пропорци…",
+      "model": "lockstep",
+      "model_name": "lockstep",
+      "media_type": "video",
+      "topics": [
+        "face",
+        "fashion",
+        "holiday"
+      ],
+      "video_url": "https://apimedia.live/media/results/6bceaab78ee2b2b8ec91b4ce/0.mp4",
+      "download_video": "https://apimedia.live/media/results/6bceaab78ee2b2b8ec91b4ce/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/6bceaab78ee2b2b8ec91b4ce/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/1183.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/6bceaab78ee2b2b8ec91b4ce/0_thumb.webp",
+      "script": "Заменить девушку на @video1 на девушку с @image1. Внешность полностью взять с @image1: черты лица, пропорции, форму глаз, носа, губ, линию челюсти, цвет кожи, цвет глаз и цвет волос. Сохранить сходство 1 в 1, без идеализации. Длину, объем и укладку волос оставить как на @video1 - длинные волнистые локоны, но в цвете волос с @image1.\n\nИз @video1 без изменений оставить: черную ведьминскую шляпу с широкими полями и прозрачной вуалью сзади, черное мини-платье с открытыми плечами и пышной юбкой, длинные черные перчатки выше локтя, черные колготки с узором паутины, черные лакированные туфли на шпильке. Макияж оставить как на @video1: матовые черные губы и грим в виде красных порезов на лбу, щеке и подбородке на тех же местах.\n\nДвижения, походку, мимику, ракурсы камеры, освещение от уличных фонарей, ночную улицу с тыквами, скелетами и опавшими листьями сохранить полностью как на @video1. Ультрареализм, естественная кожа, без искажений лица в движении.",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/1183.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/1183.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/1183-img-0.webp",
+        "https://cdn.neuralbox.io/images/1512/acabc81243c9bf8b648484ab602fe841.jpg",
+        "https://cdn.neuralbox.io/gallery/refthumbs/1183-0.webp",
+        "https://cdn.neuralbox.io/videos/1512/48673134ca37225d00834edf5b19af8b.mp4"
+      ],
+      "params": {
+        "input": {
+          "video_url": "https://cdn.neuralbox.io/videos/1512/48673134ca37225d00834edf5b19af8b.mp4"
+        },
+        "duration": 15.159773,
+        "resolution": "720p"
+      },
+      "created_at": "2026-10-29 12:50:51.842969Z",
+      "like_count": 265
+    },
+    {
+      "id": 1022,
+      "title": "Cinematic POV birthday video, shot on iPhone, handheld, golden hour sunset with o…",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "face",
+        "cinema",
+        "holiday"
+      ],
+      "video_url": "https://apimedia.live/media/results/ace166f5923c8c27d85ce45326dc29ec/0.mp4",
+      "download_video": "https://apimedia.live/media/results/ace166f5923c8c27d85ce45326dc29ec/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/ace166f5923c8c27d85ce45326dc29ec/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/1022.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/ace166f5923c8c27d85ce45326dc29ec/0_thumb.webp",
+      "script": "Cinematic POV birthday video, shot on iPhone, handheld, golden hour sunset with orange sky and dark clouds, empty asphalt lot with power lines.\n\nCharacters and objects:\n- Woman: face exactly from @image1, wearing the outfit exactly from @image2. Festive glamorous look: voluminous styled hair with soft waves, full evening makeup with defined eyes, glowing skin and lipstick.\n- Car: exactly the car from @image3, same color and model.\n- Cake: exactly the cake from @image4, with a gold crown topper and one tall thin gold sparkler candle burning on top.\n\nShot 1: First-person view, two hands hold the cake on a gold board in the foreground, sharp focus on the cake. In the background at sunset the car from @image3 drifts in a circle, thick white tire smoke rising behind it.\nShot 2: The car drives toward the camera and stops sideways right behind the cake, driver's window open. The woman from @image1 sits behind the wheel, smiles confidently at the camera.\nShot 3: She leans out of the window, takes the gold crown off the cake and puts it on her head, adjusting it with both hands, playful proud expression.\nShot 4: She calmly lifts a black crossbow and aims it straight at the cake through the open window.\nShot 5: She fires. Extreme slow motion: the bolt hits the cake, the cake explodes into large pieces of sponge and frosting flying toward the camera, crumbs fill the frame, the candle flies up still burning.\nShot 6: The image smoothly fades to black and white while the cake pieces are still falling in slow motion. Elegant white handwritten text \"Happy birthday Queen\" draws itself line by line in the center of the frame.\n\nStyle: realistic, luxury lifestyle, warm cinematic color grading, shallow depth of field, natural motion blur, dramatic and fun mood. Keep the face, outfit, car and cake consistent with the references in every shot.",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/1022.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/1022.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/1022-img-0.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/1022-img-1.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/1022-img-2.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/1022-img-3.webp",
+        "https://cdn.neuralbox.io/seedance/1512/336c73dadcfaa98cf6c0da5572b274e2.jpg",
+        "https://cdn.neuralbox.io/seedance/1512/4d69d77ec5ce36ede65779666084bf9b.jpg",
+        "https://cdn.neuralbox.io/seedance/1512/f1206f5d9f8c2ddb13b779ccc32f869b.jpg",
+        "https://cdn.neuralbox.io/seedance/1512/be6c0fb70628cae2dee05025bbc2774a.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": "10",
+          "resolution": "720p"
+        },
+        "aspect_ratio": "9:16",
+        "generate_audio": true
+      },
+      "created_at": "2026-10-12 21:08:15.571875Z",
+      "like_count": 261
+    },
+    {
+      "id": 1205,
+      "title": "The woman from is the main character.",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "face",
+        "cinema",
+        "holiday"
+      ],
+      "video_url": "https://apimedia.live/media/results/124ad3fdc186d20c7551b9e83436e8b4/0.mp4",
+      "download_video": "https://apimedia.live/media/results/124ad3fdc186d20c7551b9e83436e8b4/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/124ad3fdc186d20c7551b9e83436e8b4/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/1205.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/124ad3fdc186d20c7551b9e83436e8b4/0_thumb.webp",
+      "script": "The woman from @image1 is the main character. Keep her face, features and hair exactly as in @image1.\n\nScene 1: Night in the mountains under a huge glowing full moon and a deep blue starry sky. A majestic golden horse with a polished metallic body, a long flowing golden mane and ornate golden armor slowly steps across a smooth white marble platform on a cliff edge, the moon reflecting in the stone. Low angle, the camera starts on the horse's hooves and legs and slowly tilts up.\n\nScene 2: The camera rises to reveal her riding the horse like a celestial goddess archer. She wears a flowing ivory chiffon one-shoulder gown with a long sheer cape blowing in the wind, a wide gold engraved corset belt, golden arm cuffs and golden sandals. She holds an ornate golden bow and looks confidently into the distance.\n\nScene 3: Medium close-up as she draws the bow, the arrow tip igniting with golden fire and sparks. She releases the arrow upward, sparks trailing from the bow.\n\nScene 4: The camera tilts up following the glowing arrow as it flies past the full moon, her raised bow and face visible at the bottom of the frame. The arrow explodes above the moon into a large golden firework burst.\n\nScene 5: The firework sparks form the words Happy Birthday to Me in elegant glowing gold handwritten calligraphy above the moon, surrounded by falling golden firework trails. The camera slowly pulls back to a wide shot: she sits on the golden horse on top of the rocky cliff, her cape flowing in the wind, the full moon and the glowing golden words shining in the sky above her.\n\nStyle: cinematic, magical fantasy, warm gold and deep navy palette, soft moonlight, glowing sparks, smooth slow camera movement, photorealistic, high detail.",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/1205.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/1205.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/1205-img-0.webp",
+        "https://cdn.neuralbox.io/seedance/1512/a5d180ffb861a350b6da9cc5a01645b8.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": "10",
+          "resolution": "720p"
+        },
+        "aspect_ratio": "9:16",
+        "generate_audio": true
+      },
+      "created_at": "2026-11-01 13:35:17.820198Z",
+      "like_count": 245
+    },
+    {
+      "id": 955,
+      "title": "Тыква из жвачки",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "face",
+        "portrait",
+        "holiday"
+      ],
+      "video_url": "https://apimedia.live/media/results/af5bc778b16be6d6b36e3d45beebb50a/0.mp4",
+      "download_video": "https://apimedia.live/media/results/af5bc778b16be6d6b36e3d45beebb50a/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/af5bc778b16be6d6b36e3d45beebb50a/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/955.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/af5bc778b16be6d6b36e3d45beebb50a/0_thumb.webp",
+      "script": "Use the uploaded photo as the face reference. Keep the person's exact facial features, face shape, skin tone and natural hair color from the reference photo. Do not change her identity.\n\nUltra-realistic selfie video, filmed on a smartphone front camera, held at arm's length, slight natural handheld micro-shake, close-up from chest up, face centered. Real skin texture with visible pores, no plastic skin.\n\nSkin and contour: flawless even skin tone with a natural satin finish, soft sculpting - warm contour under the cheekbones, along the jawline and on the sides of the nose, subtle highlight on the top of the cheekbones and the bridge of the nose. Warm peachy-terracotta blush blended high on the apples of the cheeks toward the temples.\n\nFace gems: small sparkling rhinestones in different colors (purple, pink, gold, silver, light blue, orange) and tiny pearls are scattered across the skin of her face - on the cheekbones, temples, around the eyes, on the forehead and along the brow bone. They are placed in a delicate, artistic, uneven pattern and catch the light with small glints as she moves.\n\nHair: very long, voluminous, glossy hair with soft loose waves and a middle part, falling over both shoulders. The hair is densely covered from roots to ends with lots of 3D Halloween hair charms: many chunky, three-dimensional pumpkins and little ghosts with a pearlescent, iridescent shimmer, plus small black bats, silver crescent moons, pearls and crystals. The charms look like real glossy resin and pearl decorations, catching the light with a soft mother-of-pearl sheen. Small star-shaped sparkle glints flicker on the charms as she moves.\n\nEye makeup: warm copper-peach shimmery eyeshadow blended up to the crease, brown false lashes - long fluffy brown strip lashes on the upper lash line and separate spiky brown lash clusters on the lower lash line spaced apart like little spider legs. A thin lavender-purple line on the lower lash line with tiny purple rhinestones, small pearls and gems at the inner corners, brushed-up fluffy brows.\n\nLips: nude lipstick with a glossy finish, lips outlined with a lip liner noticeably darker than the lipstick - a warm brown-nude liner, softly blended into the nude center.\n\nBackground: dark plum-brown velvet curtains, dim cozy indoor light, soft warm key light on the face.\n\nAction: she starts with a playful kissy pout, then blows a bubble gum bubble, realistically puffing out her cheeks as she blows air into the gum.\n\nThe bubble is a pumpkin-shaped bubble gum balloon. Shape: a plump, rounded pumpkin, slightly wider than tall, with soft gentle lobes that are most visible as wavy bulges along the bottom and side edges, and a slightly indented top. From the top grows a thick curved gum stem that bends sideways like a little hook. On the front a jack-o'-lantern face is pressed inward into the gum like an embossed mold: two angled teardrop-shaped eyes, a small rounded nose, and a wide grinning mouth with a few blocky teeth. The face features are recessed and glossy inside, with soft raised edges around them.\n\nMaterial and color: smooth, satiny, pearlescent bubble gum in a pale peachy-pink nude color, slightly translucent, like a real stretched gum balloon. The surface has a soft mother-of-pearl sheen with bright cool blue-white reflections and highlights catching the light on the rims of the eyes, nose and mouth and across the curves of the pumpkin.\n\nThe pumpkin shape is there from the very first moment the gum leaves her lips. With each puff of her cheeks the pumpkin bubble grows bigger while keeping its shape, stem and pressed-in face, until it covers most of her face and only her wide surprised eyes are visible above the stem. The bubble pops into a burst of purple, gold and pink glitter confetti, and small black bats fly out toward the camera and across the frame. She closes her eyes at the pop, then opens her mouth in surprise and bursts into a genuine happy laugh, showing her teeth.\n\nColor grading: warm, slightly muted vintage tones, soft low contrast, gentle film grain, slight soft glow on highlights, like a filtered phone video posted on Instagram. Natural realistic motion and facial expressions.\n\nAvoid: a plain round sphere bubble, a flat face printed on the surface, bright orange color, hot pink color.",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/955.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/955.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/955-img-0.webp",
+        "https://cdn.neuralbox.io/seedance/1512/1c681eb12d8153ba3a839c32dbea0faf.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": "9",
+          "resolution": "480p"
+        },
+        "aspect_ratio": "9:16"
+      },
+      "created_at": "2026-10-07 14:20:09.691448Z",
+      "like_count": 245
+    },
+    {
+      "id": 833,
+      "title": "Use as the main reference for the scene, camera movement, pacing, choreography an…",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "face",
+        "cinema",
+        "holiday"
+      ],
+      "video_url": "https://apimedia.live/media/results/4d764d7f34f6c37592e810857e7d3089/0.mp4",
+      "download_video": "https://apimedia.live/media/results/4d764d7f34f6c37592e810857e7d3089/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/4d764d7f34f6c37592e810857e7d3089/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/833.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/4d764d7f34f6c37592e810857e7d3089/0_thumb.webp",
+      "script": "Use @video1 as the main reference for the scene, camera movement, pacing, choreography and overall cinematic composition.\n\nUse @image1 as the identity reference for the man. Preserve his face, hairstyle, body proportions, clothing and overall appearance. He is holding a handgun.\n\nUse @image2 as the identity and appearance reference for the woman as a zombie. Preserve her recognizable face, hairstyle, clothing and zombie appearance.\n\nUse @image3 as the reference for both characters together, especially their facial identity, proportions, relationship, chemistry and the way they look as a couple.\n\nThe scene begins as a tense cinematic zombie-horror sequence. The zombie woman from @image2 approaches and lunges toward the man from @image1, following the movement and staging of @video1.\n\nWhen she reaches him, do not show violence. Instead, the tension suddenly turns into an emotional reunion. She recognizes him, becomes calm and affectionate, and they embrace each other warmly.\n\nRecreate the final embrace using @image3 as the main relationship reference. They hold each other closely, smile naturally and look genuinely happy to be together. Their faces must remain clearly recognizable as the same man and woman from the reference images.\n\nCreate a smooth cinematic transition from dark zombie horror to a warm emotional romantic ending. Natural realistic movements, believable physical interaction, realistic hands and arms, detailed facial expressions, cinematic lighting and professional live-action movie quality.\n\nVery important: preserve both identities throughout the entire video. Do not alter their faces, age, hairstyle or body proportions. No face morphing, no extra people, no duplicated characters, no extra limbs, no deformed hands. Keep the man consistent with @image1, the zombie woman consistent with @image2, and their final embrace consistent with @image3.",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/833.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/833.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/833-img-0.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/833-img-1.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/833-img-2.webp",
+        "https://cdn.neuralbox.io/seedance/163209/00c6c0bb46813c0500e97a9698eb2ca0.jpg",
+        "https://cdn.neuralbox.io/seedance/163209/3a58b2b5f71deb8c3ff68c1bad8b627a.jpg",
+        "https://cdn.neuralbox.io/seedance/163209/a2762f9f352224c9bad056cbb9e8e128.jpg",
+        "https://cdn.neuralbox.io/gallery/refthumbs/833-0.webp",
+        "https://cdn.neuralbox.io/videos/163209/f42449d24eeb295b7d64b39a6d3867dd.mp4"
+      ],
+      "params": {
+        "input": {
+          "duration": "12",
+          "resolution": "720p",
+          "reference_video_urls": [
+            "https://cdn.neuralbox.io/videos/163209/f42449d24eeb295b7d64b39a6d3867dd.mp4"
+          ]
+        },
+        "aspect_ratio": "9:16"
+      },
+      "created_at": "2026-09-26 16:57:37.638915Z",
+      "like_count": 238
+    },
+    {
+      "id": 1157,
+      "title": "- the girl from the reference photo, keep her face, hairstyle and appearance exac…",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "face",
+        "cinema",
+        "holiday"
+      ],
+      "video_url": "https://apimedia.live/media/results/01b0fb3916ecf9d497b57048347e6b59/0.mp4",
+      "download_video": "https://apimedia.live/media/results/01b0fb3916ecf9d497b57048347e6b59/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/01b0fb3916ecf9d497b57048347e6b59/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/1157.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/01b0fb3916ecf9d497b57048347e6b59/0_thumb.webp",
+      "script": "@image1 - the girl from the reference photo, keep her face, hairstyle and appearance exactly the same.\n\nNight scene, empty wet asphalt road with a white center line leading into a dark arched concrete tunnel. The girl stands in the middle of the road facing the camera, wearing a long black satin evening gown with a high leg slit, a draped one-shoulder sleeve and a long flowing train, a silver scorpion brooch on her waist, black stiletto heels. She holds a plate with a small red velvet birthday cake with one candle.\n\nShe lights the candle with a lighter, smiles, gives a playful wave to the camera, makes a wish and gently blows out the candle. The moment the flame goes out, a huge fiery explosion bursts out of the tunnel behind her: bright orange fireball, clouds of fire and smoke, the tunnel glows orange, reflections on the wet road. The blast wind lifts her long black train and hair dramatically, she stays calm and confident.\n\nThe fire turns into thick dark grey smoke. From the smoke a giant black scorpion emerges and crawls forward, its armored shell cracked with glowing red lava veins, huge claws splashing water on the asphalt. It stops right behind her and wraps its claws around her protectively, its tail rises high above her with a burning flame on the stinger. She calmly places her hand on its claw, looks at the scorpion, then turns back to the camera with a confident smile, still holding the cake.\n\nStatic front camera with a slow push-in, cinematic lighting, dramatic contrast between cold blue night and warm fire, realistic VFX, photorealistic, high detail.",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/1157.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/1157.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/1157-img-0.webp",
+        "https://cdn.neuralbox.io/seedance/1512/fa7b071ae8d32551385d7f36e8e0be42.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": "10",
+          "resolution": "720p"
+        },
+        "aspect_ratio": "9:16",
+        "generate_audio": true
+      },
+      "created_at": "2026-10-26 13:22:09.664974Z",
+      "like_count": 235
+    },
+    {
+      "id": 886,
+      "title": "лицо и внешность девушки с загруженного фото без изменений, лицо должно быть узна…",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "face",
+        "portrait",
+        "holiday"
+      ],
+      "video_url": "https://apimedia.live/media/results/193fd9f5c29fd23be93f06877f910104/0.mp4",
+      "download_video": "https://apimedia.live/media/results/193fd9f5c29fd23be93f06877f910104/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/193fd9f5c29fd23be93f06877f910104/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/886.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/193fd9f5c29fd23be93f06877f910104/0_thumb.webp",
+      "script": "@image1Сохрани лицо и внешность девушки с загруженного фото без изменений, лицо должно быть узнаваемым в каждом кадре.\n\nРеалистичное видео, снятое на камеру с рук, лёгкое естественное покачивание, живая съёмка без эффекта ИИ. Вечер, пасмурно, недавно прошёл дождь, холодный синий свет сумерек.\n\nКамера снаружи машины, смотрит через закрытое тонированное пассажирское окно тёмного премиального автомобиля, на стекле капли дождя. Сквозь стекло видно только тёплое пятно света от горящих свечей. Окно медленно опускается вниз, и открывается девушка на пассажирском сиденье.\n\nНа ней красное платье с пышными объёмными воланами на рукавах, длинные тёмные распущенные волосы, аккуратный вечерний макияж. Рядом на сиденье огромный букет из 101 красной розы. В ладонях она держит маленький торт с горящими свечами, тёплый свет свечей освещает её лицо. В салоне мягкая фиолетовая контурная подсветка.\n\nДевушка смотрит в камеру, улыбается, наклоняется и задувает свечи. Из свечей поднимается тонкий дымок, она широко и искренне улыбается в камеру. В финале кадр плавно становится чёрно-белым.\n\nРеалистичная кожа, естественные движения губ и рук, реалистичное пламя и дым, лёгкое зерно, неглубокая резкость на девушке.",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/886.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/886.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/886-img-0.webp",
+        "https://cdn.neuralbox.io/seedance/1512/fe2312941969310864151d3ef7dd6dba.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": "8",
+          "resolution": "720p"
+        },
+        "aspect_ratio": "9:16"
+      },
+      "created_at": "2026-09-30 16:50:05.244929Z",
+      "like_count": 231
+    },
+    {
+      "id": 847,
+      "title": "ЦИФРЫ НА ОКНЕ ПОМЕНЯТЬ НА ВОЗРАСТ ЦИФРЫ НА ОКНЕ: 11 Девочка с - сохранить лицо, ч…",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "face",
+        "cinema",
+        "holiday"
+      ],
+      "video_url": "https://apimedia.live/media/results/e11174f698da3cc6683bc4569fe405c0/0.mp4",
+      "download_video": "https://apimedia.live/media/results/e11174f698da3cc6683bc4569fe405c0/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/e11174f698da3cc6683bc4569fe405c0/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/847.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/e11174f698da3cc6683bc4569fe405c0/0_thumb.webp",
+      "script": "ЦИФРЫ НА ОКНЕ ПОМЕНЯТЬ НА ВОЗРАСТ\nЦИФРЫ НА ОКНЕ: 11\n\nДевочка с @image1 - сохранить лицо, черты, прическу, длину и цвет волос точно как на @image1, без изменений.\n\nСъемка на телефон из окна пассажирского сиденья соседней машины, камера в руке, легкая естественная тряска. Ночь, дождь, мокрый асфальт блестит, свет уличных фонарей, вывесок и окон домов. Реалистичная атмосферная картинка.\n\nС самого первого кадра обе машины уже едут: рядом по соседней полосе движется черный матовый квадратный внедорожник. Машины едут строго прямо вперед по дороге, капотом вперед, параллельно друг другу с одинаковой скоростью. В кадре крупным планом заднее боковое окно внедорожника. Окно опущено.\n\nНа заднем сиденье сидит девочка с @image1 в яркой оранжевой кофте. Она поворачивается к камере, весело улыбается, показывает язык и делает рукой жест «коза». Встречный ветер от движения слегка развевает волосы. Настроение озорное и радостное.\n\nСтекло заднего окна поднимается. Стекло тонированное, темное. На нем проявляется надпись от руки красной краской: сверху курсивом «Happy Birthday», под ней крупно цифры из строки «ЦИФРЫ НА ОКНЕ». Надпись хорошо видна и читается.\n\nВнедорожник ускоряется и уезжает вперед по прямой, капотом вперед, в том же направлении, в котором ехал. Камера смотрит ему вслед через лобовое стекло: видна задняя часть машины с запасным колесом на двери багажника, горят красные задние фонари, из-под колес летят брызги. Машина удаляется вдаль по мокрой ночной дороге между фонарями. Внедорожник не разворачивается и не едет боком.\n\nСтиль: веселый, праздничный, живой, реалистичная физика движения машин, естественные движения, без искажений лица и рук, без логотипов, без другого текста и водяных знаков.",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/847.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/847.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/847-img-0.webp",
+        "https://cdn.neuralbox.io/seedance/1512/df2867702012d5175f882c05bd25b833.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": "10",
+          "resolution": "480p"
+        },
+        "aspect_ratio": "9:16"
+      },
+      "created_at": "2026-09-27 13:27:13.125281Z",
+      "like_count": 226
+    },
+    {
+      "id": 1204,
+      "title": "AGE NUMBER: 27 The woman from is the main character.",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "face",
+        "cinema",
+        "holiday"
+      ],
+      "video_url": "https://apimedia.live/media/results/ea5a3a9b9c322d5ac6eadec338555062/0.mp4",
+      "download_video": "https://apimedia.live/media/results/ea5a3a9b9c322d5ac6eadec338555062/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/ea5a3a9b9c322d5ac6eadec338555062/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/1204.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/ea5a3a9b9c322d5ac6eadec338555062/0_thumb.webp",
+      "script": "AGE NUMBER: 27\n\nThe woman from @image1 is the main character. Keep her face, features and hair exactly as in @image1.\n\nScene 1: Night on a mountain peak above a sea of clouds, the Milky Way glowing across a dark blue starry sky. She stands like a celestial goddess archer in a flowing ivory silk gown with a long train and cape, a gold filigree corset, golden arm cuffs and tall golden lace-up sandals. She holds an ornate golden bow. Slow cinematic push-in as she raises the bow and draws the string.\n\nScene 2: Close-up on her focused face as the arrow tip bursts into golden flame. She releases the arrow, fire and sparks trailing from the bow.\n\nScene 3: The camera follows the blazing arrow as it streaks upward into the Milky Way, leaving a glowing golden trail of sparks over the mountains.\n\nScene 4: The arrow explodes high in the sky into a huge golden firework burst, warm light flooding the clouds and mountain valley below.\n\nScene 5: The falling golden sparks swirl together and form the AGE NUMBER in large elegant glowing gold calligraphy in the center of the sky, edges burning with soft fire. The flames slowly fade, leaving the shining gold AGE NUMBER floating among the stars of the Milky Way. The number is the only text on screen, no other words or letters.\n\nStyle: cinematic, magical, warm gold and deep navy palette, soft glow, floating sparkles, smooth camera movement, photorealistic, high detail.",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/1204.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/1204.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/1204-img-0.webp",
+        "https://cdn.neuralbox.io/seedance/1512/65ef6e66924be696d341f06bf7b5b7f9.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": "10",
+          "resolution": "720p"
+        },
+        "aspect_ratio": "9:16",
+        "generate_audio": true
+      },
+      "created_at": "2026-11-01 13:35:15.268058Z",
+      "like_count": 222
+    },
+    {
+      "id": 842,
+      "title": "Возраст на окне машины",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "face",
+        "cinema",
+        "holiday"
+      ],
+      "video_url": "https://apimedia.live/media/results/rwb_f68bec255f6762bc2f5141e3/0.mp4",
+      "download_video": "https://apimedia.live/media/results/rwb_f68bec255f6762bc2f5141e3/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/rwb_f68bec255f6762bc2f5141e3/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/842.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/rwb_f68bec255f6762bc2f5141e3/0_thumb.webp",
+      "script": "ЦИФРЫ НА ОКНЕ ПОМЕНЯТЬ НА ВОЗРАСТ\nЦИФРЫ НА ОКНЕ: 25\n\nЧеловек с @image1 - сохранить лицо, черты, прическу, длину и цвет волос точно как на @image1, без изменений.\n\nСъемка на телефон из окна пассажирского сиденья другой машины, камера в руке, легкая естественная тряска. Машина с камерой едет слева от внедорожника, камера смотрит вправо, на его левый борт. Ночь, дождь, мокрый асфальт блестит, свет уличных фонарей, легкий туман. Реалистичная атмосферная картинка, темные холодные тона.\n\nС самого первого кадра обе машины уже едут: рядом по соседней полосе движется черный глянцевый квадратный внедорожник. Машины едут строго прямо вперед по дороге, капотом вперед, параллельно друг другу с одинаковой скоростью. Внедорожник с левым рулем, его капот направлен влево по кадру. В кадре левая, водительская сторона внедорожника крупным планом, левое окно водителя опущено.\n\nНа левом водительском сиденье, прямо за рулем, сидит человек с @image1 в темной одежде. Руль прямо перед ним, у ближнего к камере окна. Пассажирское сиденье пустое. Одной рукой держит руль, спокойно поворачивает голову к камере и смотрит уверенно, с легкой, еле заметной улыбкой, сдержанно и элитно, без широкой улыбки. Встречный ветер от движения слегка развевает волосы. Внутри салона светится экран приборной панели.\n\nВодитель поднимает стекло водительского окна. Стекло тонированное, темное. На нем проявляется надпись от руки красной помадой: сверху «Happy Birthday», под ней крупно цифры из строки «ЦИФРЫ НА ОКНЕ». Надпись хорошо видна и читается.\n\nВнедорожник ускоряется и уезжает вперед по прямой, капотом вперед, в том же направлении, в котором ехал. Камера смотрит ему вслед через лобовое стекло: видна задняя часть машины с запасным колесом на двери багажника, горят красные задние фонари, из-под колес летят брызги. Машина удаляется вдаль по мокрой ночной дороге между фонарями. Внедорожник не разворачивается и не едет боком.\n\nСтиль: дерзкий, атмосферный, кинематографичный, реалистичная физика движения машин, естественные движения, без искажений лица и рук, без логотипов и водяных знаков.",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/842.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/842.json",
+      "source_files": [],
+      "params": {
+        "input": {
+          "duration": "10",
+          "resolution": "720p"
+        },
+        "resolution": "720p",
+        "aspect_ratio": "9:16"
+      },
+      "created_at": "2026-09-26 21:52:22.920623Z",
+      "like_count": 205
+    },
+    {
+      "id": 929,
+      "title": "- the girl.",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "face",
+        "fashion",
+        "holiday"
+      ],
+      "video_url": "https://apimedia.live/media/results/5c0cb2eaeae0048821b50ec16d7617e1/0.mp4",
+      "download_video": "https://apimedia.live/media/results/5c0cb2eaeae0048821b50ec16d7617e1/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/5c0cb2eaeae0048821b50ec16d7617e1/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/929.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/5c0cb2eaeae0048821b50ec16d7617e1/0_thumb.webp",
+      "script": "@image1 - the girl. Keep her face, features and hairstyle exactly as in @image1.\n@image2 - the car. Keep the exact car model, color, wheels and details from @image2.\n\nThe girl from @image1 is wearing a white lace strapless corset mini dress with a sweetheart neckline, long sheer white lace opera gloves reaching above the elbows, and a fluffy white feather choker around her neck. Bare shoulders, long hair blowing in the wind.\n\nNight scene on an empty highway, street lamps, wet shiny asphalt. The car from @image2 is driving, a guy is at the wheel. The girl sits on the rear passenger window frame, her upper body leaning out of the car, laughing and celebrating her birthday. A bunch of red heart-shaped foil balloons is tied to the roof of the car and flutters in the wind.\n\nShe shakes a bottle of champagne and pops it, champagne sprays high into the air in a foamy stream. She laughs, then throws the bottle high up into the night sky, pulls out a handgun, aims up and shoots it, the bottle bursts in mid-air into glass sparkles and champagne mist. She lowers the gun, smiles at the camera and sends an air kiss.\n\nThe camera pulls back and to the side, showing the whole car from @image2 with heart balloons driving away along the night highway, tail lights reflecting on the wet road. Elegant white handwritten text \"Happy Birthday\" appears in the sky above the car.\n\nHandheld smartphone footage, cinematic night lighting, realistic motion, wind in hair, luxurious party vibe.",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/929.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/929.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/929-img-0.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/929-img-1.webp",
+        "https://cdn.neuralbox.io/seedance/1512/720dd76c5d5d8d2009fa1abce18778e5.jpg",
+        "https://cdn.neuralbox.io/seedance/1512/e61b2fc0408d18782db8fc6513688b1b.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": "10",
+          "resolution": "720p"
+        },
+        "aspect_ratio": "9:16"
+      },
+      "created_at": "2026-10-05 13:06:56.978368Z",
+      "like_count": 197
+    },
+    {
+      "id": 974,
+      "title": "Use the uploaded photo as the strict identity reference for the woman: keep her f…",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "face",
+        "cinema",
+        "holiday"
+      ],
+      "video_url": "https://apimedia.live/media/results/1e779dbbd0e725d6619b54f5c7cf9aca/0.mp4",
+      "download_video": "https://apimedia.live/media/results/1e779dbbd0e725d6619b54f5c7cf9aca/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/1e779dbbd0e725d6619b54f5c7cf9aca/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/974.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/1e779dbbd0e725d6619b54f5c7cf9aca/0_thumb.webp",
+      "script": "Use the uploaded photo as the strict identity reference for the woman: keep her face exactly as in the reference - same facial features, face shape, eyes, nose, lips, skin tone, makeup. Hair must match the reference exactly - same color, length, texture, parting and styling. No changes to her appearance, consistent identity in every frame.\n\nNight scene on a dark empty asphalt lot, wet ground with glossy reflections. In the background a dark sports car stands facing the camera with bright white headlights on, light reflecting on the wet asphalt. In the foreground, a large scorpion shape is drawn on the ground with a thin line of flammable liquid.\n\nThe woman wears a black leather belted trench coat, black flared trousers and black boots. She walks into frame, crouches down near the scorpion shape and calmly brings a lighter to it. The liquid ignites with a blue flame that quickly turns orange, fire runs along the lines until the whole scorpion is burning brightly on the asphalt.\n\nShe stands up, turns toward the camera and without looking casually tosses the lit lighter back over her shoulder. The lighter flies through the air in an arc, its small flame visible, and lands on the car behind her. The moment it hits, the car explodes into a massive rolling orange fireball, sparks and debris flying, the whole frame flooded with warm orange light.\n\nShe keeps walking forward toward the camera with a confident, slow stride, never looking back, her figure becoming a dark silhouette against the wall of fire, hair moving slightly from the blast wave, her face still visible and recognizable, lit by the fire. The burning scorpion stays in the foreground.\n\nStatic low camera at ground level, slight slow push-in. Cinematic, high contrast, realistic fire and smoke physics, film grain, music video aesthetic, photorealistic.\n@image1",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/974.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/974.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/974-img-0.webp",
+        "https://cdn.neuralbox.io/seedance/1512/177b2a20d0cb5e7207e8ce638b5fe62a.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": "10",
+          "resolution": "720p"
+        },
+        "aspect_ratio": "9:16"
+      },
+      "created_at": "2026-10-08 19:21:10.920738Z",
+      "like_count": 196
+    },
+    {
+      "id": 863,
+      "title": "Девушка с - сохранить лицо, черты, прическу, длину и цвет волос точно как на без…",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "face",
+        "fashion",
+        "holiday"
+      ],
+      "video_url": "https://apimedia.live/media/results/da5400ca80305bdfc593f18920e5a6d4/0.mp4",
+      "download_video": "https://apimedia.live/media/results/da5400ca80305bdfc593f18920e5a6d4/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/da5400ca80305bdfc593f18920e5a6d4/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/863.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/da5400ca80305bdfc593f18920e5a6d4/0_thumb.webp",
+      "script": "Девушка с @image1 - сохранить лицо, черты, прическу, длину и цвет волос точно как на @image1, без изменений.\n\nСтатичная камера, общий план в полный рост. Ночной городской сквер: деревянная скамейка на брусчатке, за ней темные стволы деревьев, на заднем плане старинные здания с теплыми светящимися окнами и витринами. Реалистичная атмосферная кинематографичная картинка, теплый свет фонарей.\n\nДевушка с @image1 со стройной модельной фигурой: тонкая талия, длинные ноги, красивая осанка. На ней черное шелковое платье-комбинация миди на тонких бретелях с разрезом на ноге, платье облегает фигуру и подчеркивает талию. Черные босоножки на высоком каблуке.\n\nДевушка входит в кадр слева уверенной плавной походкой. В одной руке держит на тарелке темный торт, в котором горят свечи, в другой - темную бутылку шампанского. Она торжественно подходит к скамейке и медленно, изящно садится на нее лицом к камере, с прямой спиной и расправленными плечами, красиво ставит ноги.\n\nДевушка поднимает бутылку шампанского вверх, и из нее бьет высокий мощный фонтан шампанского, брызги сверкают в свете фонарей и падают вниз. Одновременно она грациозно поворачивает голову к торту, сохраняя осанку, мягко складывает губы и дует на свечи: из свечей вырывается огромная струя огня, как у огнедышащего дракона, яркое пламя освещает все вокруг теплым оранжевым светом.\n\nОгонь рассеивается, свечи гаснут, над ними поднимается дым. Шампанское пенится и переливается через горлышко бутылки, стекает на брусчатку. Девушка спокойно смотрит в камеру с легкой довольной улыбкой.\n\nСтиль: элегантный, эффектный, праздничный, кинематографичный, естественные плавные движения, без искажений лица, фигуры и рук, без текста и водяных знаков.",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/863.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/863.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/863-img-0.webp",
+        "https://cdn.neuralbox.io/seedance/1512/612f79314196859ab630069e49afe82b.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": "10",
+          "resolution": "480p"
+        },
+        "aspect_ratio": "9:16"
+      },
+      "created_at": "2026-09-28 21:17:15.290351Z",
+      "like_count": 193
+    },
+    {
+      "id": 957,
+      "title": "Use the person from the reference image as the main character.",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "face",
+        "cinema",
+        "holiday"
+      ],
+      "video_url": "https://apimedia.live/media/results/9284d09fbad5c474ff0f6308eec2da49/0.mp4",
+      "download_video": "https://apimedia.live/media/results/9284d09fbad5c474ff0f6308eec2da49/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/9284d09fbad5c474ff0f6308eec2da49/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/957.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/9284d09fbad5c474ff0f6308eec2da49/0_thumb.webp",
+      "script": "Use the person from the reference image as the main character. The reference shows only the face and upper body - keep the face, facial features, hair color, hairstyle and the visible clothing exactly as in the reference. Do not change identity.\n\nWhen the camera reveals the full body, complete the outfit naturally in the same style and color palette as the visible clothing from the reference: matching loose trousers and clean white sneakers. The full look must feel like one coherent outfit.\n\nScene: night, open rooftop parking lot of a high-rise, light rain, wet glossy asphalt reflecting lights, blurred city skyline with glowing skyscrapers in the background. Cinematic, moody, dark tones, realistic iPhone-style footage.\n\nAction sequence:\n1. Close-up of the character's face, looking straight into the camera with a calm confident expression. Raindrops in the air, city lights softly blurred behind. The character gives a slow playful wink to the camera.\n2. The camera smoothly pulls back, continuous dolly-out movement. As the frame widens, the character turns their head and looks to the side, as if noticing something, then slowly turns back and looks straight into the camera again.\n3. The camera keeps pulling back until the character is visible in full body, standing in the center of the frame, feet shoulder-width apart. In one hand they hold a pistol pointed down, in the other a champagne bottle. Behind them, several luxury SUVs (white and black) drift with bright headlights and red taillights, tires smoking, water spraying from the wet asphalt.\n4. The camera stops. The character tosses the champagne bottle high into the air, raises the pistol and shoots it. The bottle bursts above them into a shower of golden sparkles and glitter that slowly falls down like confetti through the rain.\n5. The character lowers the arm and stands still, looking into the camera, glitter falling around them, cars glowing behind.\n\nCamera: starts as an eye-level close-up, smooth continuous pull-back to a wide full-body shot, then static. Slight handheld feel. Lighting: car headlights and city lights, strong reflections on wet ground, red and white light accents. No text on screen.",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/957.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/957.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/957-img-0.webp",
+        "https://cdn.neuralbox.io/seedance/1512/58fabe77c0ae46e5ddb19318ca007581.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": "10",
+          "resolution": "720p"
+        },
+        "aspect_ratio": "9:16"
+      },
+      "created_at": "2026-10-07 14:58:01.926044Z",
+      "like_count": 192
+    },
+    {
+      "id": 893,
+      "title": "Шампанское из окна внедорожника",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "face",
+        "fashion",
+        "holiday"
+      ],
+      "video_url": "https://apimedia.live/media/results/f1fc5201e0329736432b7c7461a86fab/0.mp4",
+      "download_video": "https://apimedia.live/media/results/f1fc5201e0329736432b7c7461a86fab/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/f1fc5201e0329736432b7c7461a86fab/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/893.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/f1fc5201e0329736432b7c7461a86fab/0_thumb.webp",
+      "script": "ВОЗРАСТ: 24\n(замените число в этой строке на нужный возраст, оно используется в финальной надписи)\n\nСохрани лицо и внешность девушки с загруженного фото без изменений, лицо должно быть узнаваемым в каждом кадре.\n\nРеалистичное видео, снятое на телефон с рук из окна машины, которая едет параллельно в ту же сторону по соседней полосе. В кадре снизу видно боковое зеркало и край двери снимающей машины. Лёгкая тряска и покачивание от движения, живая любительская съёмка без эффекта ИИ.\n\nНочь, дождь, мокрая широкая трасса, вдали размытые огни ночного города, свет уличных фонарей. Рядом едет тёмно-вишнёвый внедорожник в стиле Mercedes G-Class с красными тормозными суппортами. Девушка сидит в открытом окне пассажирской двери, высунувшись наружу по пояс.\n\nНа ней длинное чёрное пальто, чёрный корсет и короткие чёрные кожаные шорты. Волосы как на фото, сильно развеваются от ветра. Эмоции сдержанные и уверенные: лёгкая довольная полуулыбка, спокойный взгляд, без громкого смеха.\n\nСначала она едет, высоко подняв обе руки вверх, в одной руке закрытая бутылка шампанского, наслаждается ветром. Затем опускает бутылку, трясёт её и открывает, пена мощной струёй летит вверх и разлетается брызгами по ветру. Она с довольной улыбкой делает глоток из бутылки.\n\nЗатем она подбрасывает бутылку высоко вверх, быстро достаёт пистолет из заднего кармана шорт и стреляет в летящую бутылку. Бутылка разбивается в воздухе, осколки стекла и брызги шампанского разлетаются по ветру и блестят в свете фонарей. Девушка спокойно опускает пистолет, поворачивается к камере и посылает воздушный поцелуй.\n\nПосле поцелуя внедорожник ускоряется и уходит вперёд, камера провожает его, видно заднюю часть машины на мокрой дороге в свете фонарей.\n\nФинал: резкая смена на полностью чёрный экран, по центру появляется белая надпись элегантным рукописным курсивом «Happy Birthday» и число из строки ВОЗРАСТ в начале промта, рядом маленькое белое сердечко.\n\nРеалистичная физика ветра, волос, ткани, дождя, брызг шампанского и осколков стекла, блики фонарей на мокром кузове и асфальте, лёгкий шум телефонной камеры ночью.",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/893.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/893.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/893-img-0.webp",
+        "https://cdn.neuralbox.io/seedance/1512/da1a8877a30ac5b6a3395f836287bf51.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": "10",
+          "resolution": "720p"
+        },
+        "aspect_ratio": "9:16"
+      },
+      "created_at": "2026-10-02 10:11:29.387746Z",
+      "like_count": 187
+    },
+    {
+      "id": 930,
+      "title": "- the girl.",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "face",
+        "fashion",
+        "holiday"
+      ],
+      "video_url": "https://apimedia.live/media/results/90cd87815e499342d538893b287f44af/0.mp4",
+      "download_video": "https://apimedia.live/media/results/90cd87815e499342d538893b287f44af/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/90cd87815e499342d538893b287f44af/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/930.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/90cd87815e499342d538893b287f44af/0_thumb.webp",
+      "script": "@image1 - the girl. Keep her face, features and hairstyle exactly as in @image1.\n@image2 - the car. Keep the exact car model, color, wheels and details from @image2.\n\nThe girl from @image1 is wearing a white lace strapless corset mini dress with a sweetheart neckline, long sheer white lace opera gloves reaching above the elbows, and a fluffy white feather choker around her neck. Bare shoulders, long hair blowing in the wind.\n\nNight scene on an empty highway, street lamps, wet shiny asphalt. The car from @image2 is driving, a guy is at the wheel. The girl sits on the rear passenger window frame, her upper body leaning out of the car, laughing and celebrating her birthday. A bunch of red heart-shaped foil balloons is tied to the roof of the car and flutters in the wind.\n\nShe shakes a bottle of champagne and pops it, champagne sprays high into the air in a foamy stream. She laughs, then reaches behind her and pops one of the red heart balloons with her fingers. The balloon bursts and a shower of shiny gold and silver glitter pours out, swirling in the wind around her and sparkling in the street lights. She laughs, smiles at the camera and sends an air kiss.\n\nThe camera pulls back and to the side, showing the whole car from @image2 with heart balloons driving away along the night highway, tail lights reflecting on the wet road. Colorful fireworks start bursting in the night sky above the road, their light reflecting on the wet asphalt and the car. Elegant white handwritten text \"Happy Birthday\" appears in the sky among the fireworks.\n\nHandheld smartphone footage, cinematic night lighting, realistic motion, wind in hair, glitter in the air, luxurious party vibe.",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/930.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/930.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/930-img-0.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/930-img-1.webp",
+        "https://cdn.neuralbox.io/seedance/1512/f7319d95bd42e1c8ec38fd4f0ccda4e9.jpg",
+        "https://cdn.neuralbox.io/seedance/1512/759fa098d61bbedbe08a8f751adf7cec.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": "10",
+          "resolution": "720p"
+        },
+        "aspect_ratio": "9:16"
+      },
+      "created_at": "2026-10-05 13:47:08.864218Z",
+      "like_count": 184
+    },
+    {
+      "id": 773,
+      "title": "— the HERO, dead centre of frame.",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "face",
+        "portrait",
+        "holiday"
+      ],
+      "video_url": "https://apimedia.live/media/results/3722646b4ad017d274b21347f72ec6f9/0.mp4",
+      "download_video": "https://apimedia.live/media/results/3722646b4ad017d274b21347f72ec6f9/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/3722646b4ad017d274b21347f72ec6f9/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/773.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/3722646b4ad017d274b21347f72ec6f9/0_thumb.webp",
+      "script": "@image1 — the HERO, dead centre of frame. Exact 1:1 likeness: preserve this person's face, facial structure, skin tone, hair colour, hairline and hair length exactly. Do not beautify, do not restyle, do not age.\n@image2 — the BRIDE at the hero's RIGHT shoulder, front rank. Exact 1:1 likeness: reproduce this person's face exactly, feature for feature.\n@image3 — the BRIDE at the hero's LEFT shoulder, front rank. Exact 1:1 likeness: reproduce this person's face exactly, feature for feature.\n@image4 — the BRIDE BEHIND the hero's right shoulder, second rank. Exact 1:1 likeness: reproduce this person's face exactly, feature for feature.\nIDENTITY LOCK — HIGHEST PRIORITY, OVERRIDES STYLE, LIGHTING AND COMPOSITION: every reference face must be reproduced one to one, as if the photograph itself had been composited onto the body. Match exactly the bone structure, the shape and spacing of the eyes, the eyelids, the eyebrows, the nose, the shape of the lips, the jawline, the chin, the cheekbones, the ears, the hairline, the skin tone and its texture, and every freckle, mole, scar and line. Treat each reference as a portrait to be matched, not as inspiration or as a starting point. Do not average the face toward a generic attractive one, do not slim or reshape it, do not smooth the skin, do not change eye colour, do not add or remove facial hair, do not change apparent age, weight or ethnicity, do not restyle the hair beyond the tie-back described below. The likeness must be identical in the first frame and the last, at every distance, at every head angle and in every phase of motion — if framing or movement would compromise it, hold the likeness and give up the movement. Someone who knows this person must recognise them instantly.\nREFERENCE DISCIPLINE: each reference face appears exactly once and holds its position for the whole take, including through the dance. Never blend two references into one person. Never copy a reference face onto anyone else in the crowd. Every other face in the video is invented and must look nothing like any reference.\n\nVertical 9:16, 15 seconds, 24 fps, one continuous take, no cuts. Photoreal, 35mm full-frame look, slightly long lens, camera square-on at chest height, restrained micro-shake, no camera flips.\n\nNO ENVIRONMENT: the frame is filled edge to edge with people and nothing else. No sky, no ground, no horizon, no walls, no doors, no steps, no cars, no furniture, no props, no signage. Behind the last visible rank there are only more heads, shoulders and veils, progressively softer and hazier, fading into an undefined pale white mass. The crowd is the entire set.\n\nHERO: the person from @image1 in a bright orange blazer — loose oversized cut, wide shoulders, worn open — over a black zip-up tracksuit top with white stripes down the sleeves, a thick gold chain at the neck, dark loose trousers, white trainers. Calm, blank, unsmiling, chin level. The hero never speaks and never laughs, stands a head higher than the rank around, and is the only colour in the frame; everything else is white, ivory and skin tone.\n\nTHE CIGARETTE: at 4.5s the hero takes a single cigarette from an inside breast pocket, puts it between the lips and lights it with a cheap lighter, cupping the flame for a moment — a small, unhurried, matter-of-fact action, eyes never leaving the lens. From 6.0s it stays in the corner of the hero's mouth or between two fingers at the hero's side, a thin thread of smoke rising straight up past the hero's face. At 9.0s the hero takes one slow drag and exhales a steady plume that drifts up and out of frame. The smoke is the only movement in the centre of the shot while the crowd folds around. One cigarette in the whole video, lit once, never dropped, no ash flicking, no other props.\n\nTHE FRONT LINE: the women from @image2, @image3 and @image4 stand closest to camera around the hero — brides like the ranks behind them, dressed in the same white, slim like the rest, distinguished only by their fixed positions and by the silhouette of the dress. Never give two of them the same dress, veil or hair:\n- @image2, at the hero's right — full ball gown with a wide skirt, long cathedral veil falling past the waist, hair pinned up.\n- @image3, at the hero's left — straight satin slip dress on thin straps, no veil, hair long and loose.\n- @image4, behind the hero's right shoulder, second rank, a head above the others — high-necked long-sleeved lace dress, short veil to the shoulders, hair gathered back.\nAll three stand with arms down, hands empty, chins level, staring straight into the lens. No gestures, no talking, no looking at each other, no smiling.\n\nTHE CROWD: forty or more brides, adult women roughly 25 to 40 years old, packed shoulder to shoulder in even ranks receding into the haze, the hero the only figure among them not in white. Every one of them wears a white or ivory wedding dress. The cuts differ — full ball gowns, straight satin slips, long lace sleeves, bare shoulders, high necks — but the colour never does, so the ranks read as one white field rather than one dress copied forty times. Veils are pushed back off the face, hair pinned up or loose. Plain unremarkable faces, invented people. Build is the one thing they share: every bride is slim, the same slender silhouette from the front rank to the back, so the ranks stay visually uniform. Everything else is deliberately varied — different heights, different ages across the range, different skin tones, different face shapes, different hair colours and lengths. No two women look alike and no face appears twice in the crowd; nothing about the ranks should read as one person copied or as identical mannequins, even in the deepest and softest rows. The nearest rank stands close to camera with faces large and sharp; every face in every rank is turned square to the lens, arms hanging straight down, hands empty, expressions blank. No gestures, no talking, no looking at each other, no smiling.\n\nLIGHT: flat, cold, diffuse, coming from the front — like an overcast sky just out of frame. No sun, no hard shadows, no coloured light, no rim light. Desaturated grey-neutral grade, skin slightly cool.\n\nDANCE (from 6.0s, every bride in the ranks behind — but never the hero and never the three brides from @image2, @image3 and @image4, who stay frozen closest to camera — in perfect unison, two counts per cycle):\nCOUNT 1 — the whole crowd drops into a deep bend forward and down on a diagonal, torsos folding toward the front-left, backs rounded, heads low, chins to the chest, so that the top of the frame empties and only backs and the crowns of heads are visible.\nCOUNT 2 — they whip back up and keep going, leaning back on the opposite diagonal toward the back-right, chests open, shoulders pulled down, heads thrown fully back with faces to the sky, throats exposed.\nThe next cycle mirrors it — bend forward-right, then lean back toward the back-left — and it keeps alternating diagonals, side to side, for the rest of the take. One full two-count cycle every 1.5 seconds, hard and decisive on each count, no smooth floating, a brief held pause at the extreme of every count.\nOn every count the veils and skirts move with the bodies — veils lifting and falling back on the bend, hems swinging and settling — so the whole white field ripples on each beat. This fabric movement is the main visual payoff of the shot.\nThroughout: feet planted flat and never moving, hips and legs still, elbows bent with forearms held close to the ribs and fists loosely closed, arms never raised above the chest. Faces stay blank, mouths closed. Everyone hits the same count at the same instant, front rank to back rank — no delay, no wave, no stragglers, no individual flourishes.\nTHE FRONT LINE DOES NOT DANCE. The hero and the three brides from @image2, @image3 and @image4 stand perfectly still, arms down, the hero's cigarette lit, staring into the lens for the entire sequence while the whole white field folds and rears around them. This contrast is the point of the shot.\n\nBEATS:\n0.0-2.0s — tight frontal shot, the hero's head and shoulders centred, looking straight down the lens. The hero stands completely still and holds the stare for the full two seconds — chin level, blank expression, mouth closed, one slow blink, nothing else. Behind, the crowd is a soft out-of-focus wall of white.\n2.0-4.5s — the camera pulls smoothly back and the crowd resolves rank by rank, filling the frame to every edge, the hero and the front line centred and unmoving. Everyone stares into the lens. No one moves.\n4.5-6.0s — the camera stops. Static wide frame, the whole formation held dead still, rank after rank of white dresses, the orange blazer the only colour in the shot. Without breaking the stare the hero takes out a cigarette, puts it to the lips and lights it; the flame flares once and goes out.\n6.0-13.5s — the dance starts on one beat, everyone at once, five full two-count cycles exactly as described in DANCE, alternating diagonals. The camera pushes in very slowly and steadily throughout, tightening on the hero; it never pans or tilts. The front line never moves. Apart from one slow drag at 9.0s and the plume of smoke exhaled, the hero is completely still.\n13.5-15.0s — the crowd snaps upright on the final count, arms down, all eyes into the lens, and freezes with the front line. Final static frame.\n\nAUDIO: no dialogue, no music, no subtitles. Ambient only — a large crowd breathing in unison, tulle and satin rustling and snapping on each count, shoes shifting on hard ground, a low wind. One flick of a lighter at 4.7s.\n\nANATOMY LOCK: exactly five fingers on each hand, correct thumb placement. Head size approximately 1/7-1/8 of total body height, never oversized or doll-like relative to shoulders and torso. Natural adult body proportions for everyone in frame — slim here means naturally slender and athletic, with real anatomy: no digitally narrowed or cinched waists, no exaggerated hourglass shapes, no elongated limbs or necks, and no single body copied onto every bride. Two arms, two legs, one head per person; faces stay intact and human at every distance, no melted, smeared or duplicated faces in the deep ranks. Dresses stay separate garments on separate bodies — no merging into one mass of cloth, no legs showing through fabric; nobody steps on a hem or trips; veils never cover a face or blank out the face of a neighbour behind. During the dance the spine bends within a normal human range only — no rubbery or boneless torsos, no head rotating past the shoulders, no necks stretching, no feet sliding or lifting off the ground, no one clipping through or colliding with a neighbour, spacing between bodies constant.\n\nNEGATIVE: no text, no logos, no watermarks, no subtitles, no captions. No background of any kind — no sky, ground, buildings, doors, steps, cars, furniture or props. No duplicated or blended reference faces, no reference face repeated in the crowd. No speech, no lip movement, no smiling, no laughing, no waving, no clapping, no raised arms, no stepping, footwork, jumping or spinning. The hero and the front line never dance and never move. No weapons, no blood, no violence. No cartoon, 3D-render or plastic CGI look, no beauty retouching, face slimming, skin smoothing or eye-colour changes on any reference face; no generic model face substituted for a reference; no drift of likeness between the first and last frames. No sunlight, no coloured or neon lighting, no saturated or teal-orange grading. No smartphones. Exactly one cigarette in frame, the hero's — nobody in the crowd smokes or holds anything, no alcohol, no drugs. No grooms, no wedding guests, no bouquets or flowers, no arch, no confetti, no petals, no rings, no jewelled tiaras. No children or teenagers anywhere in frame. No coloured or black dresses anywhere — the orange blazer is the only non-white garment in the entire frame. No cuts, no whip pans, no camera flips, no slow-motion, no speed ramps.",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/773.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/773.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/773-img-0.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/773-img-1.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/773-img-2.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/773-img-3.webp",
+        "https://cdn.neuralbox.io/seedance/1512/9acb0b94cb2ed8e2eea661b1a25c26b3.jpg",
+        "https://cdn.neuralbox.io/seedance/1512/39a4ba382354ad67d3a5443b1bcec86c.jpg",
+        "https://cdn.neuralbox.io/seedance/1512/771332c158e8f20fd34ed798f9b97aad.jpg",
+        "https://cdn.neuralbox.io/seedance/1512/8e85f76f19ea79f98a5fdbc7a942555e.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": "15",
+          "resolution": "720p"
+        },
+        "aspect_ratio": "16:9"
+      },
+      "created_at": "2026-09-18 16:02:38.869852Z",
+      "like_count": 183
+    },
+    {
+      "id": 1257,
+      "title": "Cinematic night scene in the mountains.",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "face",
+        "holiday"
+      ],
+      "video_url": "https://apimedia.live/media/results/d0c8b28045eb9d20b86b4a682d5a6569/0.mp4",
+      "download_video": "https://apimedia.live/media/results/d0c8b28045eb9d20b86b4a682d5a6569/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/d0c8b28045eb9d20b86b4a682d5a6569/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/1257.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/d0c8b28045eb9d20b86b4a682d5a6569/0_thumb.webp",
+      "script": "Cinematic night scene in the mountains. A dark starry sky, a sharp mountain peak on the horizon, thick fog rolling over an empty asphalt road. Two bright round headlights appear out of the fog and slowly come closer. A black Mercedes G-Class drives out of the mist toward the camera and stops sideways in front of it, wet asphalt glistening in the light.\n\nThe rear door opens and the woman from @image1 steps out of the car. She keeps the face, hair and appearance from @image1 exactly. She wears a black fur coat over a short white dress and tall black leather boots, and holds an ornate golden bow with a golden arrow. She walks toward the camera with confidence, stops, raises the bow and draws the string, aiming straight into the lens. Smooth push-in to a close-up: the golden bow is in the foreground, slightly out of focus, her face is sharp behind it. She winks playfully, the arrowhead begins to glow and gives off golden sparks.\n\nShe releases the arrow. The camera follows the glowing arrow as it flies up into the sky over the mountain peak, leaving a long trail of golden sparks. High above the peak the arrow bursts into a huge golden firework that fills the whole sky. Among the falling sparks, a glowing golden handwritten inscription Happy Birthday to Me slowly appears, written as if drawn with light, above the dark mountain.\n\nStyle: premium luxury commercial, cinematic lighting, cold blue night tones with warm golden accents, soft volumetric fog, shallow depth of field, smooth camera movement, photorealistic, high detail.",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/1257.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/1257.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/1257-img-0.webp",
+        "https://cdn.neuralbox.io/seedance/1512/00b7eba63cee6d254ce3d2b02f23c3f7.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": "10",
+          "resolution": "720p"
+        },
+        "aspect_ratio": "9:16",
+        "generate_audio": true
+      },
+      "created_at": "2026-11-06 12:53:30.189514Z",
+      "like_count": 167
+    },
+    {
+      "id": 937,
+      "title": "Handheld POV shot, a female hand with nude manicure holds a tall white birthday c…",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "face",
+        "cinema",
+        "holiday"
+      ],
+      "video_url": "https://apimedia.live/media/results/0cb0c70b51683ca74f36e6e3881ddbd6/0.mp4",
+      "download_video": "https://apimedia.live/media/results/0cb0c70b51683ca74f36e6e3881ddbd6/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/0cb0c70b51683ca74f36e6e3881ddbd6/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/937.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/0cb0c70b51683ca74f36e6e3881ddbd6/0_thumb.webp",
+      "script": "Handheld POV shot, a female hand with nude manicure holds a tall white birthday cake in the foreground, the cake has a textured vertical ruffle frosting, a gold acrylic \"Happy Birthday\" topper and a dozen thin wavy gold candles burning with warm flames. Background: an elegant European city street at blue hour after rain, wet glossy cobblestones, classic beige facades with glowing shop windows and vintage street lamps. A black boxy luxury SUV with headlights on drives fast toward the camera, then sharply turns sideways and stops right behind the cake, driver's side facing the camera and the cake, wet cobblestones reflecting the headlights. The driver's window is down. In the driver's seat is the woman from the reference image: keep her face, facial features, eyes and hair exactly the same as in the reference, same hair color, length and styling. She wears a fluffy brown fur coat over a black top, soft nude beige makeup with thin subtle eyeliner wings, nude lips. She leans toward the window, smiles, makes a wish and blows out all the candles in one breath, thin smoke rises from the wicks. Then a slight slow motion: she looks straight into the camera with a soft confident smile, a light breeze gently lifts strands of her hair, smoke from the candles drifts in the air. Final moment: the image smoothly fades to black and white, elegant white script text \"Happy Birthday\" appears above the cake. Cinematic, warm candlelight glow, shallow depth of field, cake in sharp focus, realistic, luxury lifestyle aesthetic, smooth natural motion, consistent identity with the reference.",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/937.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/937.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/937-img-0.webp",
+        "https://cdn.neuralbox.io/seedance/1512/e320e9c6d8ec72aa538042bcfa117acf.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": "7",
+          "resolution": "480p"
+        },
+        "aspect_ratio": "9:16"
+      },
+      "created_at": "2026-10-06 11:26:08.120939Z",
+      "like_count": 161
+    },
+    {
+      "id": 947,
+      "title": "Смерть в гостях",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "face",
+        "holiday",
+        "humor"
+      ],
+      "video_url": "https://apimedia.live/media/results/63fbcf0c73dc8bcd8f21c9b654ab5b31/0.mp4",
+      "download_video": "https://apimedia.live/media/results/63fbcf0c73dc8bcd8f21c9b654ab5b31/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/63fbcf0c73dc8bcd8f21c9b654ab5b31/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/947.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/63fbcf0c73dc8bcd8f21c9b654ab5b31/0_thumb.webp",
+      "script": "Playful Halloween comedy scene, warm cozy 90s teen bedroom at night. Pink walls with framed posters, two warm bedside lamps, a white door slightly open in the background, soft golden lighting.\n\nMain character: the woman from the reference image @image1 - keep her face, facial features, skin tone, hairstyle and hair color exactly as in the reference. She wears a soft pink velour tracksuit and lies relaxed on her side on a big bed with white bedding, propped on pillows. She holds a pink retro corded phone to her ear and chats happily, smiling and gesturing with her free hand. In front of her: a bowl of popcorn and a few glossy magazines.\n\nThe Grim Reaper quietly appears in the doorway - a tall skeleton in a long tattered dark grey hooded cloak, bony skull face with dark eye sockets, bony hands, holding a big old scythe. He leans the scythe against the wall, tiptoes to the bed and sits down behind her. She doesn't notice and keeps chatting. The skeleton takes a handful of popcorn from the bowl and playfully feeds it to her with his bony fingers. Without looking, she happily eats it and keeps talking.\n\nFinal moment: the Grim Reaper stands up, takes her by the feet and with a funny comedic tug slides her along the bed toward the doorway. She drops the phone, her eyes go wide in surprise, she squeals, popcorn bounces around, magazines slide off the bed. She slides off the bed and out of frame through the doorway, the phone receiver swings on its cord.\n\nStatic wide shot, camera at bed level, cinematic film look, realistic skin texture, natural movements, lighthearted spooky comedy mood, 35mm film grain.",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/947.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/947.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/947-img-0.webp",
+        "https://cdn.neuralbox.io/seedance/1512/36c512ed5b6c4711f63934bc4fbff4c7.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": "10",
+          "resolution": "480p"
+        },
+        "aspect_ratio": "9:16"
+      },
+      "created_at": "2026-10-06 20:38:40.723501Z",
+      "like_count": 128
+    },
+    {
+      "id": 834,
+      "title": "Цифры на свечах поменять на ваш возраст.",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "face",
+        "holiday",
+        "fantasy"
+      ],
+      "video_url": "https://apimedia.live/media/results/3faa85cb66135875d3f5dd17c7e8d2c5/0.mp4",
+      "download_video": "https://apimedia.live/media/results/3faa85cb66135875d3f5dd17c7e8d2c5/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/3faa85cb66135875d3f5dd17c7e8d2c5/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/834.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/3faa85cb66135875d3f5dd17c7e8d2c5/0_thumb.webp",
+      "script": "Цифры на свечах поменять на ваш возраст. СВЕЧИ: 27\n\nВидео снято на телефон, как обычный ролик для сторис: естественные цвета без цветокоррекции, живой свет, камера в руках у друга, легкое естественное покачивание кадра. Главная героиня - девушка с @image2. Ее внешность строго как на @image2: лицо, черты лица, цвет и длина волос не меняются. @image1 - это референс знака зодиака Скорпион, который должен быть на торте.\n\nПустыня на закате, мягкий песок, небо в сиреневых и персиковых тонах, теплый вечерний свет. В центре кадра стоит огромный черный скорпион с глянцевым панцирем, хвост с жалом высоко поднят над ним. Общий план, человек с телефоном стоит напротив.\n\nНачало видео: девушка с @image2 входит в кадр слева. На ней черная кожаная косуха, черная кожаная мини-юбка и высокие черные сапоги на каблуке. В одной руке она несет круглый черный торт. На передней стороне торта крупно нанесен знак Скорпиона точно как на @image1, в золотом цвете. Форма знака полностью повторяет @image1, это единственный рисунок на торте, других знаков зодиака и символов нет. Сверху на торте стоят золотые свечи в виде цифр из СВЕЧИ (см. первую строку промпта), и никаких других цифр. В другой руке у нее бутылка шампанского. Она уверенно идет к скорпиону.\n\nЗатем девушка с @image2 садится на спину скорпиона, закидывает ногу на ногу, держит торт и бутылку на уровне плеч и спокойно смотрит в камеру с легкой улыбкой. Знак с @image1 на торте и свечи-цифры из СВЕЧИ хорошо видны и читаются.\n\nКульминация: девушка поворачивает голову и дует на свечи из СВЕЧИ. Из ее рта вырывается огромный огненный шар, он освещает ее лицо и песок ярким оранжевым светом. В тот же момент из бутылки с хлопком вылетает пробка, и шампанское фонтаном бьет вверх. Камера слегка вздрагивает, как будто снимающий удивился.\n\nФинал: огонь рассеивается дымом, брызги шампанского оседают. Девушка снова смотрит в камеру и довольно улыбается. Лицо на протяжении всего видео совпадает с @image2.\n\nСкорпион живой, но спокойный, слегка шевелит лапами. Реалистичная физика огня, брызг и ткани, естественная картинка как с камеры смартфона, без текста и логотипов в кадре, кроме знака с @image1 и свечей-цифр из СВЕЧИ на торте.",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/834.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/834.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/834-img-0.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/834-img-1.webp",
+        "https://cdn.neuralbox.io/seedance/1512/e5c679fd9326fe6f9d6c8fe15264363e.jpg",
+        "https://cdn.neuralbox.io/seedance/1512/92c1f6a354438b67d3b69abfdd1340b9.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": "10",
+          "resolution": "720p"
+        },
+        "aspect_ratio": "9:16"
+      },
+      "created_at": "2026-09-26 17:41:37.155124Z",
+      "like_count": 128
+    },
+    {
+      "id": 872,
+      "title": "Цифры на свечах поменять на ваш возраст.",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "face",
+        "holiday",
+        "fantasy"
+      ],
+      "video_url": "https://apimedia.live/media/results/7e43cbcc79ddeb939bcccd42ba18867a/0.mp4",
+      "download_video": "https://apimedia.live/media/results/7e43cbcc79ddeb939bcccd42ba18867a/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/7e43cbcc79ddeb939bcccd42ba18867a/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/872.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/7e43cbcc79ddeb939bcccd42ba18867a/0_thumb.webp",
+      "script": "Цифры на свечах поменять на ваш возраст. СВЕЧИ: 27\n\nВидео снято на телефон, как обычный ролик для сторис: естественные цвета без цветокоррекции, живой свет, камера в руках у друга, легкое естественное покачивание кадра. Главная героиня - девушка с @image2. Ее внешность строго как на @image2: лицо, черты лица, цвет и длина волос не меняются. @image1 - это референс знака зодиака Скорпион, который должен быть на торте.\n\nПустыня на закате, мягкий песок, небо в сиреневых и персиковых тонах, теплый вечерний свет. В центре кадра стоит огромный черный скорпион с глянцевым панцирем, хвост с жалом высоко поднят над ним. Общий план, человек с телефоном стоит напротив.\n\nНачало видео: девушка с @image2 входит в кадр слева. На ней черная кожаная косуха, черная кожаная мини-юбка и высокие черные сапоги на каблуке. В одной руке она несет круглый черный торт. На передней стороне торта крупно нанесен знак Скорпиона точно как на @image1, в золотом цвете. Форма знака полностью повторяет @image1, это единственный рисунок на торте, других знаков зодиака и символов нет. Сверху на торте стоят золотые свечи в виде цифр из СВЕЧИ (см. первую строку промпта), и никаких других цифр. В другой руке у нее бутылка шампанского. Она уверенно идет к скорпиону.\n\nЗатем девушка с @image2 садится на спину скорпиона, закидывает ногу на ногу, держит торт и бутылку на уровне плеч и спокойно смотрит в камеру с легкой улыбкой. Знак с @image1 на торте и свечи-цифры из СВЕЧИ хорошо видны и читаются.\n\nКульминация: девушка поворачивает голову и дует на свечи из СВЕЧИ. Из ее рта вырывается огромный огненный шар, он освещает ее лицо и песок ярким оранжевым светом. В тот же момент из бутылки с хлопком вылетает пробка, и шампанское фонтаном бьет вверх. Камера слегка вздрагивает, как будто снимающий удивился.\n\nФинал: огонь рассеивается дымом, брызги шампанского оседают. Девушка снова смотрит в камеру и довольно улыбается. Лицо на протяжении всего видео совпадает с @image2.\n\nСкорпион живой, но спокойный, слегка шевелит лапами. Реалистичная физика огня, брызг и ткани, естественная картинка как с камеры смартфона, без текста и логотипов в кадре, кроме знака с @image1 и свечей-цифр из СВЕЧИ на торте.",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/872.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/872.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/872-img-0.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/872-img-1.webp",
+        "https://cdn.neuralbox.io/seedance/167691/557fc5c75dd9300a5a489f761856b4fc.jpg",
+        "https://cdn.neuralbox.io/seedance/167691/8a74f535643a3987275e67f46d1879d9.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": "10",
+          "resolution": "480p"
+        },
+        "aspect_ratio": "9:16"
+      },
+      "created_at": "2026-09-29 19:01:21.125118Z",
+      "like_count": 127
+    },
+    {
+      "id": 926,
+      "title": "Use the face from the reference photo as the main character: a teacher.",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "face",
+        "portrait",
+        "holiday"
+      ],
+      "video_url": "https://apimedia.live/media/results/2bdd63a1c465b797ed926622764f51ba/0.mp4",
+      "download_video": "https://apimedia.live/media/results/2bdd63a1c465b797ed926622764f51ba/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/2bdd63a1c465b797ed926622764f51ba/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/926.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/2bdd63a1c465b797ed926622764f51ba/0_thumb.webp",
+      "script": "Use the face from the reference photo as the main character: a teacher. Keep the facial features, skin tone, eyes and hairstyle identical to the reference throughout the video. Only the teacher's face is visible, the second person is never shown, only their hand and arm entering the frame.\n\nThe teacher wears a classic formal teacher's outfit: a neat tailored suit with a jacket and a crisp white shirt, the same outfit in every shot.\n\nA classroom in warm evening autumn light. The teacher sits at the teacher's desk surrounded by tall messy stacks of school notebooks and textbooks. Holding a red pen, the teacher checks a notebook, rubs the eyes, leans the head on one hand, looking very tired and exhausted.\n\nA hand enters the frame from the side and places an elegant empty champagne glass on the desk right in front of the teacher. The teacher looks up in surprise. The hand then offers a bottle of champagne, and the teacher takes it. With a light sweep, the hand brushes the stacks of notebooks off the desk, they slide and fall to the floor. The hand places a beautiful autumn bouquet of flowers in a vase on the cleared desk.\n\nThe teacher exhales with relief, shoulders relax, a soft smile appears. The teacher pours champagne into the glass, raises it toward the camera as a toast and takes a sip with a happy, relaxed expression.\n\nWarm cinematic lighting, cozy atmosphere, warm color grading, shallow depth of field, gentle film grain, realistic style, smooth camera movement, no text, no captions, no distortion of face or hands. @image1",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/926.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/926.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/926-img-0.webp",
+        "https://cdn.neuralbox.io/seedance/1512/58aec69856d62c22aab2ebd3204ceb34.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": "8",
+          "resolution": "720p"
+        },
+        "aspect_ratio": "9:16"
+      },
+      "created_at": "2026-10-05 12:21:23.364044Z",
+      "like_count": 123
+    },
+    {
+      "id": 984,
+      "title": "Кинематографичная фантастическая комедия, фотореализм, динамичная камера, плавные…",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "face",
+        "holiday",
+        "fantasy"
+      ],
+      "video_url": "https://apimedia.live/media/results/ebbdc8eb1b866984879db701e8305e5c/0.mp4",
+      "download_video": "https://apimedia.live/media/results/ebbdc8eb1b866984879db701e8305e5c/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/ebbdc8eb1b866984879db701e8305e5c/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/984.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/ebbdc8eb1b866984879db701e8305e5c/0_thumb.webp",
+      "script": "Кинематографичная фантастическая комедия, фотореализм, динамичная камера, плавные переходы между масштабами.**\n\n### 0–3 сек. — КОСМОС\n\nНачало с глубокого космоса. Огромное звёздное пространство, реалистичные звёзды, лёгкое свечение далёких галактик.\n\nВ одном кадре визуально представлены **12 планет**, расположенных в космическом пространстве как фантастическая планетная система. Камера быстро и эффектно движется сквозь космос.\n\nЗатем камера резко начинает **точно наводиться на Марс**. Марс становится всё крупнее в центре кадра.\n\n### 3–5 сек. — \n\nКамера стремительно приближается к поверхности Марса.\n\nКрасно-оранжевая поверхность, кратеры, горы, пыль, реалистичная атмосфера.\n\nКамера не останавливается, а продолжает двигаться прямо к поверхности, создавая эффект невероятного кинематографичного погружения.\n\n### 5–6 сек. — ПРОЛЁТ ВНУТРЬ МАРСА\n\nКамера буквально **проникает внутрь Марса** через поверхность, переходя в фантастическое внутреннее пространство.\n\nРезкий эффект zoom-through: поверхность Марса исчезает, и камера оказывается в огромном необычном помещении на Марсе.\n\n### 6–9 сек. — \n\nПеред камерой появляется праздничный стол.\n\nЗа столом сидит @image1. @image1выглядит максимально серьёзным и нарочито «крутым»: большие солнцезащитные очки авиаторы черные, уверенная поза, серьёзное выражение лица.\n\nРядом со столом стоит **огромная футуристическая космическая ракета**, подчёркивающая, что действие происходит на Марсе.\n\nНа столе праздничный торт со свечами **«21»**, обе свечи горят. Рядом с тортом слева стоит @image2.\n\n@image1 поправляет очки и важно смотрит прямо в камеру.\n\n### 9–12 сек. — \n\n@image1самоуверенно протягивает руку к @image2.\n\nВ этот момент камера делает лёгкий комедийный наезд на его лицо.\n\n### 12–15 сек. — \n\nВ кадр неожиданно быстро появляется **взрослая женская рука**.\n\nЖенская рука слегка и комично хлопает @image1по макушке, без боли, очки у @image1 от хлопка чуть сползают вниз. \n\nОдновременно рука:\n\n* убирает свечу с цифрой **«1»**;\n* забирает @image2;\n* ставит перед @image1большой стакан с соком.\n\n### 15-18 сек. — \n\n@image1обиженно смотрит на взрослую руку, затем демонстративно вздыхает.\n\n@image1Наклоняется к торту и **задуваeт свечу «2»**. Появляется красивая надпись с фейерверками \"Happy birthday!\" и остается до конца. \n@image1После этого берёт стакан сока, делает большой глоток через трубочку и с максимально серьёзным, недовольным выражением смотрит прямо в камеру.\n\nНа заднем плане остаётся огромная ракета, подчёркивая абсурдность ситуации.\n\n### КАМЕРА\n\nОчень динамичное начало: **космос → 12 планет → точный zoom на Марс → стремительное приближение → проникновение внутрь Марса → резкий переход к @image1**.\n\nПосле появления @image1 камера становится более стабильной, с кинематографичными плавными наездами и крупными планами его мимики.\n\n### ВИЗУАЛЬНЫЙ СТИЛЬ\n\nФотореализм, cinematic sci-fi comedy, реалистичный Марс, объёмный свет, детализированная поверхность планеты, кинематографическая глубина резкости, выразительная мимика мальчика, качественная праздничная атмосфера.\n\n**Очень важно:** сохранить одного и того же @image1 на протяжении всего видео; не менять лицо, возраст, причёску и одежду. Не допускать искажений рук и лица. Цифры **«21»** должны быть чётко читаемыми до момента, когда взрослая рука убирает «1». \n@image1 @image2",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/984.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/984.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/984-img-0.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/984-img-1.webp",
+        "https://cdn.neuralbox.io/seedance/139777/5eccdf09a650f82640e515e3828fba2f.jpg",
+        "https://cdn.neuralbox.io/seedance/139777/e43ff493af282ba6bfb789022d3883df.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": "18",
+          "resolution": "480p"
+        },
+        "aspect_ratio": "9:16"
+      },
+      "created_at": "2026-10-10 13:12:43.044383Z",
+      "like_count": 118
+    },
+    {
+      "id": 797,
+      "title": "Мой день рождения",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "face",
+        "portrait",
+        "holiday"
+      ],
+      "video_url": "https://apimedia.live/media/results/ed8a3b8b69156727faf89040bc0e4a7b/0.mp4",
+      "download_video": "https://apimedia.live/media/results/ed8a3b8b69156727faf89040bc0e4a7b/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/ed8a3b8b69156727faf89040bc0e4a7b/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/797.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/ed8a3b8b69156727faf89040bc0e4a7b/0_thumb.webp",
+      "script": "=====================================\nAGE NUMBER = 28      ← поменяй только это число\n=====================================\n\nREFERENCES\n@image1 — identity and hair lock. Take from this image: facial features, skin tone, and the hair exactly as it appears — hair colour, length, texture, parting and hairstyle. Do not restyle, do not recolour, do not lengthen or shorten the hair, do not add extensions, bangs, braids or updos that are not in @image1. Do not copy pose, framing, clothing or background from it.\n\nCORE SCENE\nA young woman celebrates her birthday alone in a bright bedroom, sitting cross-legged in the middle of a made bed. She fires a handheld confetti popper straight up, confetti rains over the whole room, she laughs, then falls back and hides completely under the duvet. Static locked-off phone camera, vertical framing, one continuous take, no cuts.\n\nSET AND DECOR\nCalm modern bedroom, warm beige textile wall panel behind the bed, light wooden headboard, two white pillows, thick quilted sand-beige duvet.\nOn the wall directly above the headboard, centred in frame: two giant rose-gold foil number balloons spelling AGE NUMBER (28). They are large — together roughly the width of the pillow area, the single most eye-catching element of the opening frame, perfectly readable from the first frame, at the exact optical centre-top of the shot.\nPale pink latex balloons float near the ceiling along the top edge of frame with long rose-gold curling ribbons hanging down past the wall. Columns of pink heart-shaped foil balloons at the far left and far right edges of frame.\n\nCHARACTER\nSlim young woman. Hair colour, hairstyle, length and texture exactly as in @image1 — reproduce it, do not invent a new one. Soft natural make-up, wearing a soft pink silky pyjama set with a loose pink robe with wide sleeves. Bare feet tucked under her. She holds a small confetti popper (red and gold cardboard tube) with both hands, pointed slightly upward away from her face.\n\nCAMERA\nLocked-off phone camera on a tripod, chest height, ~2.5 m from the bed, vertical 9:16, medium-wide framing: the whole bed, the headboard and the number balloons in frame with air above them. No pan, no tilt, no zoom, no handheld shake, no camera move of any kind for the entire shot. Everything that changes in frame is caused by the subject or the confetti.\n\nLIGHT\nSoft diffused daylight from a window to the left, gentle falloff to the right, no harsh shadows, natural indoor white balance, slightly warm. Clean natural smartphone look, no film grain, no lens flare, no colour-grading effects.\n\nTIMELINE\n0.0–1.2s — She sits still in the centre of the bed, both hands around the popper, looking straight into the lens with a calm closed-lip smile, one slow blink, tiny breath movement in the shoulders. The number balloons sit motionless behind her head, fully legible.\n1.2–1.5s — She twists the popper. Sharp burst: a dense cloud of multicoloured paper confetti shoots upward and forward, a few pieces fly past the lens and out of frame. Her shoulders flinch back slightly from the recoil, eyes squeeze shut for a split second.\n1.5–3.8s — Confetti rains down through the whole frame. She tips her head back, opens her eyes, looks up at the falling confetti and laughs with her mouth open, hands stay down holding the spent popper. Her hair sways naturally with the head movement, confetti lands on her hair, shoulders and the duvet.\n3.8–5.4s — Confetti keeps drifting down more sparsely. She keeps looking up and slowly turns her face left and right following the pieces, still smiling, a few pieces caught in her hair, one hand loosely holding the empty popper on her lap. The duvet is now visibly speckled with confetti.\n5.4–6.6s — She lets herself fall backwards onto the pillows, still smiling, and slides down the bed while pulling the quilted duvet up over her body with her free hand.\n6.6–7.4s — She disappears entirely under the duvet: only a soft rounded mound and one hand with the popper briefly visible at the edge of the quilt, then that too slips under.\n7.4–8.0s — Final image: the made bed with no person visible, duvet smoothed into a low mound, confetti scattered across the duvet and pillows, the last few pieces of confetti still fluttering down. The number balloons and pink balloons unchanged, ribbons swaying very slightly. Shot ends static.\n\nSOUND\n<sharp confetti popper bang>, <paper confetti fluttering and landing>, <soft delighted laugh>, <quick breath in>, <duvet and fabric rustle>, <quiet room tone>. No speech, no dialogue, no subtitles, no on-screen text of any kind.\n\nANATOMY LOCK\nExactly five fingers on each hand, both hands normal size and clearly separated on the popper. Head sized approximately 1/7–1/8 of total body height, never oversized or doll-like relative to shoulders and torso. Natural realistic waist — do not cinch or narrow it. Two arms, two legs, correct joint bending when she falls back. Natural teeth and natural eye shape while laughing. Face identity stays identical to @image1 in every frame, including during the flinch and when looking upward. Hair colour, length and hairstyle stay identical to @image1 in every single frame — they never change during the pop, the laugh or the fall backwards.\n\nPHYSICS AND CONTINUITY LOCK\nHair moves only as a physical reaction to head movement and falling back — strands sway, fall over the shoulder and settle; it never changes colour, length, density or styling between frames. The two number balloons keep the exact same digits, shape, size and wall position for the entire 8 seconds — they never drift, rotate, deform, multiply or change into other digits. Balloon count and layout stay constant. Confetti obeys gravity: one upward burst at 1.2s, then it only falls and flutters — no confetti rises again, no endless emitter, no confetti appearing from outside the frame after 3.8s. Confetti that lands stays landed and accumulates. The popper is one single object from start to finish, it is not reloaded and does not fire twice. The duvet deforms like heavy quilted fabric, it does not stretch or clip through the body. Lighting, white balance and room layout stay identical throughout.\n\nSTYLE LOCK\nRealistic amateur smartphone home video, natural colours, muted pink and beige palette, soft daylight. No cinematic effects, no slow motion, no speed ramps, no cuts, no transitions, no glow, no sparkles, no lens effects, no graphics or captions. One continuous static shot only.",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/797.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/797.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/797-img-0.webp",
+        "https://cdn.neuralbox.io/seedance/1512/0dfc5b9ae255be076562683fd9dbf3c4.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": "8",
+          "resolution": "720p"
+        },
+        "aspect_ratio": "9:16"
+      },
+      "created_at": "2026-09-21 18:36:59.554592Z",
+      "like_count": 111
+    },
+    {
+      "id": 922,
+      "title": "Use the face from the reference photo as the main character: a teacher.",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "face",
+        "holiday"
+      ],
+      "video_url": "https://apimedia.live/media/results/60570662c63d63eebf908f4b9991e039/0.mp4",
+      "download_video": "https://apimedia.live/media/results/60570662c63d63eebf908f4b9991e039/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/60570662c63d63eebf908f4b9991e039/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/922.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/60570662c63d63eebf908f4b9991e039/0_thumb.webp",
+      "script": "Use the face from the reference photo as the main character: a teacher. Keep the facial features, skin tone, eyes and hairstyle identical to the reference in every shot. Only the teacher has this face. Students are shown from behind, in silhouette, or out of focus, their faces are never in close-up. Warm, touching, realistic cinematic style.\n\nShot 1: Early autumn morning. The teacher in elegant smart clothes walks down an empty school corridor holding a cup of coffee, golden sunlight through the windows, calm face. Smooth side tracking shot.\n\nShot 2: The teacher opens the classroom door and stops in surprise. Inside, the room is full of autumn flowers, bouquets on the desks, garlands of maple leaves and paper hearts. Students stand with their backs to the camera, clapping.\n\nShot 3: Close-up of the teacher's face: surprise turns into a wide sincere smile, eyes shining with emotion, hand on the heart.\n\nShot 4: Hands of a student hand the teacher a big bouquet of flowers. The teacher holds the flowers close and laughs. Medium shot, students blurred in the foreground.\n\nShot 5: Final shot. The teacher stands at the blackboard with colorful chalk drawings of hearts and flowers, smiling at the camera, autumn leaves gently falling. Slow camera pull-back, warm golden light.\n\nSmooth transitions, soft cinematic lighting, warm color grading, shallow depth of field, gentle film grain, no text, no captions, consistent face, no face distortion.\n@image1",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/922.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/922.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/922-img-0.webp",
+        "https://cdn.neuralbox.io/seedance/1512/87314b78f97f1b93c16aefb9577c30c7.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": "9",
+          "resolution": "720p"
+        },
+        "aspect_ratio": "9:16"
+      },
+      "created_at": "2026-10-05 11:34:14.243087Z",
+      "like_count": 101
+    },
+    {
+      "id": 924,
+      "title": "Use the face from the reference photo as the main character: a teacher.",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "face",
+        "cinema",
+        "holiday"
+      ],
+      "video_url": "https://apimedia.live/media/results/85e846840349d47f2b5a05e207c51252/0.mp4",
+      "download_video": "https://apimedia.live/media/results/85e846840349d47f2b5a05e207c51252/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/85e846840349d47f2b5a05e207c51252/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/924.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/85e846840349d47f2b5a05e207c51252/0_thumb.webp",
+      "script": "Use the face from the reference photo as the main character: a teacher. Keep the facial features, skin tone, eyes and hairstyle identical to the reference throughout the video. Only the teacher has this face, the children are shown from behind, from the side or out of focus.\n\nThe teacher wears a classic formal teacher's outfit: a neat tailored suit with a jacket, a crisp white shirt and polished shoes, elegant and strict, the same outfit in every shot.\n\nAn empty classroom in soft autumn daylight. The teacher sits alone at the teacher's desk, chin resting on one hand, looking sad and lonely. On the desk in front of the teacher stands a single small flower in a glass of water. The teacher gently touches the flower and sighs quietly. Slow push-in from a medium shot to a close-up of the sad face.\n\nSuddenly the classroom door bursts open. A group of children run in laughing, each holding a big bright bouquet of autumn flowers. They surround the desk and hand over the bouquets one after another until the teacher's arms and the desk are completely covered in flowers.\n\nThe teacher's face changes from surprise to a wide, sincere, joyful smile, eyes shining with happy tears, holding the huge armful of flowers. The children hug the teacher from the sides.\n\nFinal shot: the teacher surrounded by children and flowers, smiling at the camera. The image freezes into a still frame with a soft warm glow.\n\nWarm cinematic lighting, warm color grading, shallow depth of field, gentle film grain, realistic style, smooth camera movement, no text, no captions, no distortion of face or hands.",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/924.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/924.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/924-img-0.webp",
+        "https://cdn.neuralbox.io/seedance/1512/ab7e7f45946f6b6593c010b9f9f959ef.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": "7",
+          "resolution": "720p"
+        },
+        "aspect_ratio": "9:16"
+      },
+      "created_at": "2026-10-05 11:47:14.675483Z",
+      "like_count": 81
+    },
+    {
+      "id": 713,
+      "title": "Новогодний стол, 1988",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "ads",
+        "nature",
+        "holiday"
+      ],
+      "video_url": "https://apimedia.live/media/results/4342dfb23e26d43618565d50beb443d1/0.mp4",
+      "download_video": "https://apimedia.live/media/results/4342dfb23e26d43618565d50beb443d1/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/4342dfb23e26d43618565d50beb443d1/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/713.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/4342dfb23e26d43618565d50beb443d1/0_thumb.webp",
+      "script": "🎬 SEEDANCE 2.5 — «НОВОГОДНИЙ СТОЛ, 1988» | 20 СЕК | 9:16\n\nUltra-realistic cinematic vertical video, 9:16, exactly 20 seconds.\nДействие происходит 31 декабря 1988 года, поздний вечер, обычная уютная квартира СССР.\n\nЭстетика: genuine late-1980s Soviet home atmosphere, warm tungsten lighting, subtle 35mm film grain, slightly faded warm colors, soft golden highlights, realistic vintage optics, authentic household details, cinematic but not glossy or modern.\n\nНикакого текста на видео. Никаких субтитров. Никакой речи. Никакой современной музыки.\nТолько настоящие бытовые ASMR-звуки: нож по доске, открытие банки, звон хрусталя, шуршание упаковок, ложка по салатнице, хлопок пробки, тихая работа телевизора, стук тарелок.\n\nГЛАВНАЯ ГЕРОИНЯ\n\nОдна и та же взрослая женщина около 30–40 лет.\n\nВолосы — объёмная химическая завивка конца 80-х, пышные мелкие кудри.\n\nВ начале она готовит в домашнем нарядном платье: платье миди с мелким цветочным или геометрическим принтом, поверх светлый фартук.\n\nМакияж характерный для конца 1980-х: выразительные ресницы, немного голубовато-серых теней, яркая красная помада, естественная кожа.\n\nОна двигается быстро, привычно, по-хозяйски. Без постановочных модельных движений.\n\n⸻\n\n🏠 КУХНЯ И КВАРТИРА — ОЧЕНЬ ВАЖНО\n\nНебольшая кухня конца 80-х:\n\n* светлая плитка с простым узором;\n* старенькая газовая плита;\n* эмалированный чайник;\n* белые эмалированные кастрюли с тёмной каймой;\n* металлический дуршлаг;\n* деревянные разделочные доски;\n* советские ножи;\n* простые стеклянные банки;\n* баночки для круп и специй;\n* настенные половники и лопатки;\n* небольшая старая холодильная камера;\n* тканевая/клеёнчатая скатерть;\n* фарфоровые тарелки;\n* большие стеклянные салатницы;\n* гранёные стаканы;\n* хрустальные бокалы;\n* вазочка для конфет.\n\nНикаких современных кухонных островов, LED-подсветки, микроволновок нового типа, капсульных кофемашин, смартфонов, пластиковых современных контейнеров.\n\n⸻\n\n🎞 СЦЕНАРИЙ ПО СЕКУНДАМ\n\n0:00–0:02 — СИЛЬНЫЙ ХУК 🎄\n\nСразу праздничный кадр.\n\nЖенщина одним движением ставит на новогодний стол большую стеклянную салатницу с оливье.\n\nКамера быстро проходит вдоль уже частично накрытого стола:\n\nмандарины → хрустальные бокалы → конфеты → тарелка со шпротами → гирлянда на ёлке в глубине комнаты.\n\nТёплый золотистый свет.\n\nНа фоне негромко работает старый телевизор.\n\nС первой секунды должно быть понятно:\n\nНОВЫЙ ГОД В СССР.\n\n⸻\n\n0:02–0:04 — ОЛИВЬЕ\n\nБыстрый clean cut на кухню.\n\nMacro close-up.\n\nЖенщина быстро режет на деревянной доске:\n\nварёный картофель → морковь → яйца → варёную колбасу → солёные огурцы.\n\nЧёткие быстрые движения ножа.\n\nСледующий кадр — она открывает старым металлическим консервным ключом банку зелёного горошка.\n\nГорошек высыпается в большую стеклянную салатницу.\n\n⸻\n\n0:04–0:06 — МАЙОНЕЗ И САЛАТ\n\nЖенщина добавляет майонез в салат.\n\nБольшой ложкой энергично перемешивает оливье.\n\nМакро: картофель, колбаса, огурцы, морковь, яйца и зелёный горошек действительно остаются отдельными кусочками.\n\nОна пробует совсем немного салата с ложки и довольно кивает.\n\nБез речи.\n\n⸻\n\n0:06–0:08 — ШПРОТЫ / БУТЕРБРОДЫ\n\nClean cut.\n\nНа белый хлеб или батон выкладываются:\n\nтонкий слой масла → шпрота → небольшой кусочек солёного огурца или лимона.\n\nКрупный план металлической банки со шпротами старого типа без современного дизайна.\n\nЖенщина быстро раскладывает готовые бутерброды на овальное блюдо.\n\n⸻\n\n0:08–0:10 — СЕЛЁДКА ПОД ШУБОЙ\n\nБыстрая сборка ещё одного праздничного блюда.\n\nВ прозрачной салатнице видны слои:\n\nселёдка → лук → картофель → морковь → свёкла → тонкий слой майонеза.\n\nЖенщина ложкой аккуратно разглаживает яркий свекольный верх.\n\nСверху совсем немного тёртого яйца.\n\nКамера быстро делает красивый close-up слоёв.\n\n⸻\n\n0:10–0:12 — МАНДАРИНЫ + КОНФЕТЫ 🍊\n\nЖенщина достаёт из авоськи мандарины и высыпает их в большую стеклянную вазу.\n\nОдин мандарин прокатывается по столу — она ловит его рукой.\n\nClean cut.\n\nВ хрустальную конфетницу высыпает разноцветные завернутые конфеты.\n\nШуршание фантиков — выразительный ASMR.\n\n⸻\n\n0:12–0:14 — ПРАЗДНИЧНЫЙ СТОЛ\n\nОна переносит блюда из кухни в комнату.\n\nБыстрые последовательные действия:\n\nоливье → селёдка под шубой → бутерброды со шпротами → хлеб → мандарины.\n\nНа столе:\n\n* белая праздничная скатерть;\n* хрустальные бокалы;\n* небольшие рюмки;\n* фарфоровые тарелки;\n* столовые приборы;\n* свечи по желанию;\n* салфетки;\n* бутылка советского шампанского.\n\nВ глубине — небольшая наряженная ёлка с простыми стеклянными игрушками, дождиком и разноцветной гирляндой.\n\n⸻\n\n0:14–0:16 — ФИНАЛЬНАЯ ПОДГОТОВКА ✨\n\nЖенщина снимает фартук.\n\nБыстрый natural match cut.\n\nТеперь она уже в нарядном вечернем платье конца 80-х, волосы всё та же объёмная химия, но слегка поправлены.\n\nОна подходит к столу, быстро поправляет тарелку и кладёт рядом ещё несколько мандаринов.\n\nКрупно — её рука включает гирлянду.\n\nЁлка мягко загорается разноцветными огнями.\n\n⸻\n\n0:16–0:18 — ШАМПАНСКОЕ 🥂\n\nЖенщина берёт бутылку шампанского.\n\nАккуратно снимает фольгу и проволоку.\n\nХЛОПОК ПРОБКИ.\n\nНебольшая натуральная пена у горлышка.\n\nОна наливает шампанское в хрустальный бокал.\n\nMacro close-up пузырьков и отблесков гирлянды в стекле.\n\n⸻\n\n0:18–0:20 — ФИНАЛ ❤️\n\nКамера медленно, но без slow motion, проходит по полностью накрытому столу:\n\nоливье → селёдка под шубой → шпроты → мандарины → конфеты → хрусталь → шампанское.\n\nЖенщина садится за стол.\n\nБерёт один мандарин, улыбается, смотрит в сторону ёлки.\n\nВ глубине мягко мерцает телевизор и праздничная гирлянда.\n\nПоследний кадр — очень уютный общий план новогоднего стола 1988 года.\n\nCUT.\n\n⸻\n\n❗ КРИТИЧЕСКИ ВАЖНО ДЛЯ SEEDANCE\n\nИсторическая последовательность и визуальная эпоха должны сохраняться во всех кадрах.\n\nЭто именно конец 1980-х, а не 1950-е, не современная «ретро-стилизация».\n\nВсе предметы выглядят реально использованными домашними вещами, а не музейным реквизитом.\n\nЕда физически реалистична.\n\nОливье не превращается между кадрами в другой салат.\n\nШпроты остаются шпротами.\n\nСелёдка под шубой имеет реальные слои.\n\nМандарины одинакового натурального размера.\n\nПузырьки шампанского реалистичны.\n\nONE SAME WOMAN THROUGHOUT THE VIDEO.\n\nNo modern kitchen appliances.\nNo smartphone.\nNo modern packaging.\nNo LED kitchen lights.\nNo modern fashion.\nNo modern cookware.\nNo random text.\nNo subtitles.\nNo logos.\nNo spoken dialogue.\nNo slow motion.\nNo food morphing.\nNo duplicated hands.\nNo extra fingers.\nNo warped dishes.\n\nFast realistic cooking actions, authentic Soviet household ASMR, warm nostalgic cinematic atmosphere, late-1980s domestic realism, subtle film grain, natural camera movement. @image1",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/713.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/713.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/713-img-0.webp",
+        "https://cdn.neuralbox.io/seedance/104646/d971e3ce24cb3eba8e85cced7765c864.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": "20",
+          "resolution": "480p"
+        },
+        "aspect_ratio": "9:16"
+      },
+      "created_at": "2026-09-08 12:09:38.247787Z",
+      "like_count": 56
+    },
+    {
+      "id": 810,
+      "title": "Создай видео с приятной музыкой и c афирмацией \" Я есть Любовь,я есть радость,я е…",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "face",
+        "nature",
+        "holiday"
+      ],
+      "video_url": "https://apimedia.live/media/results/0c98b3133901afb6a23e048083f9cf32/0.mp4",
+      "download_video": "https://apimedia.live/media/results/0c98b3133901afb6a23e048083f9cf32/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/0c98b3133901afb6a23e048083f9cf32/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/810.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/0c98b3133901afb6a23e048083f9cf32/0_thumb.webp",
+      "script": "Создай видео с приятной музыкой и c афирмацией \" Я есть Любовь,я есть радость,я есть счастье,я есть изобилие,я есть здоровье,я имею эту виллу.\n\nГЛАВНЫЙ ГЕРОЙ (Андрей-Я): мужчина 30 лет,который в  прикрепленых файлах,короткие светлые волосы,\nсветлая щетина, спортивное накачанное тело и моя мама,дочь и Наталья,купаемся ,ныряем,пьём сок,кушаем фрукты и потом перемещаемся на красивом современном вертолёте в свою красивую квартиру и там пьём сок и кушаем фрукты\n\nНАСТРОЕНИЕ: радость, счастье,гармония, изобилие\nВсе улыбаются. \nКинематографичный стиль, высокая детализация, 4K. @image1 @image7 @image7 @image7 @image7 @image2 @image3 @image7 @image4 @image7 @image5 @image6",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/810.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/810.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/810-img-0.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/810-img-1.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/810-img-2.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/810-img-3.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/810-img-4.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/810-img-5.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/810-img-6.webp",
+        "https://cdn.neuralbox.io/seedance/78365/1518e36e779d2197fffc767a8cc6a791.jpg",
+        "https://cdn.neuralbox.io/seedance/78365/ebbdf2b8101b9eeb169abecef8200d4f.jpg",
+        "https://cdn.neuralbox.io/seedance/78365/826ec616c834878f45f331b5b8bc6a99.jpg",
+        "https://cdn.neuralbox.io/seedance/78365/9197990817deea9adfe1ee2c9e784559.jpg",
+        "https://cdn.neuralbox.io/seedance/78365/c406be5fe7e414cb18da89d7885bcc09.jpg",
+        "https://cdn.neuralbox.io/seedance/78365/e79ec85805cd60ba76b0710eefa4973f.jpg",
+        "https://cdn.neuralbox.io/seedance/78365/9c1d6e546f0fb901c04af9e2c54009d8.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": "10",
+          "resolution": "480p"
+        },
+        "aspect_ratio": "16:9"
+      },
+      "created_at": "2026-09-23 17:55:29.374515Z",
+      "like_count": 52
+    },
+    {
+      "id": 737,
+      "title": "🎬 ПРОМТ — «ЛЕТНИЕ ПОСИДЕЛКИ.",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "cinema",
+        "nature",
+        "holiday"
+      ],
+      "video_url": "https://apimedia.live/media/results/de2fd3eb34b62afbf516fae1b9f5d3fa/0.mp4",
+      "download_video": "https://apimedia.live/media/results/de2fd3eb34b62afbf516fae1b9f5d3fa/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/de2fd3eb34b62afbf516fae1b9f5d3fa/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/737.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/de2fd3eb34b62afbf516fae1b9f5d3fa/0_thumb.webp",
+      "script": "🎬 ПРОМТ — «ЛЕТНИЕ ПОСИДЕЛКИ. СССР, 1989» — 20 СЕКУНД, 9:16\n\nУльтрареалистичное кинематографичное видео, СССР, лето 1989 года, вертикальный формат 9:16, ровно 20 секунд. Жаркий солнечный выходной день. Большая компания родственников, друзей и соседей собралась во дворе старого частного дома или на советской даче.\n\nОчень тёплая живая атмосфера настоящих советских посиделок: деревянный дом, старый забор, деревья, огород, бельё сушится на верёвке, простой длинный стол под открытым небом, разномастные стулья и табуретки. Вдали стоит автомобиль советской эпохи.\n\nНа столе — хлеб, зелёный лук, свежие помидоры и огурцы, картошка, солёные огурцы в банке, простые салаты, эмалированные миски и тарелки, гранёные стаканы, алюминиевые вилки и ложки. Никакой современной посуды, упаковок и техники.\n\nБольшая компания взрослых 30–60 лет одета в простую летнюю одежду конца 1980-х: мужчины в рубашках с коротким рукавом, майках и брюках, женщины в цветочных платьях. Дети в шортах, футболках и платьицах.\n\n0:00–0:03 — СИЛЬНЫЙ ХУК.\nКамера проходит через солнечный двор. На переднем плане над старым металлическим мангалом поднимается густой ароматный дым. Мужчина переворачивает длинные шампуры с крупными кусочками шашлыка. Мясо шипит над раскалёнными углями. На заднем плане уже слышны смех и шум большой компании.\n\n0:03–0:06 — ПИВО И ПОСИДЕЛКИ.\nДругой мужчина подходит к длинному столу с большой советской металлической банкой/бидончиком с разливным пивом и по очереди наливает холодное пенное пиво взрослым в гранёные стаканы и простые стеклянные кружки. Пена поднимается к краям. Люди смеются и протягивают стаканы. Алкоголь получают только взрослые; детям мужчина ничего не наливает.\n\n0:06–0:09 — ЖИВОЙ ДВОР.\nКамера быстро переводится на детей: несколько детей бегают по траве, играют в мяч и догоняют друг друга. Один ребёнок проносится прямо перед камерой. Рядом бегает обычная дворовая собака. На заднем плане взрослые разговаривают и смеются.\n\n0:09–0:12 — ШАШЛЫК ГОТОВ.\nКрупный аппетитный план мангала. Мужчина снимает готовые шампуры, мясо поджаренное, сочное, с дымком. Он сдвигает кусочки шашлыка с шампуров на большую простую советскую тарелку. Женщина рядом режет кольцами репчатый лук и посыпает им горячее мясо.\n\n0:12–0:15 — НЕСУТ К СТОЛУ.\nБольшую тарелку горячего шашлыка ставят прямо в центр стола. Все сразу оживляются: кто-то передаёт хлеб, женщина ставит миску с помидорами и огурцами, мужчина двигает тарелки. Руки естественно тянутся к еде. Камера движется между людьми, словно это настоящее домашнее видео.\n\n0:15–0:18 — ТОСТ БЕЗ СЛОВ.\nВзрослые поднимают гранёные стаканы и стеклянные кружки с пивом, улыбаются друг другу и легко соприкасаются стаканами. ДЗЫНЬ. Кто-то сразу берёт горячий шашлык. На заднем плане дети продолжают носиться по солнечному двору.\n\n0:18–0:20 — ФИНАЛ ❤️\nШирокий живой кадр всей компании за столом: люди едят шашлык, смеются, разговаривают между собой без различимой речи. Дети бегают вокруг стола, дым от мангала медленно проходит через солнечные лучи. Камера слегка отъезжает назад, оставляя ощущение настоящего счастливого летнего дня конца 80-х.\n\nЗВУК: без современной музыки, без озвучки и без отчётливых диалогов. Только натуральная атмосфера: потрескивание углей, шипение мяса, звон стаканов, стук посуды, детский смех, птицы, ветер в деревьях, далёкие разговоры взрослых.\n\nСТРОГО: СССР конца 1980-х. Никаких смартфонов, пластиковых бутылок, современных банок пива, современной одежды, автомобилей, мебели или грилей. Пиво только взрослым. Сохранить одних и тех же персонажей во всех сценах. Реалистичные руки и лица, правильное количество пальцев, никакого морфинга и исчезающих предметов. Без текста, без титров, без субтитров, без slow motion. Тёплое яркое летнее солнце, лёгкое плёночное зерно, насыщенная зелень, дым от мангала, ощущение настоящей любительской съёмки СССР 1989 года. @image1",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/737.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/737.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/737-img-0.webp",
+        "https://cdn.neuralbox.io/seedance/104646/1776b46b3b8a4f836708377f7ff334e4.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": "20",
+          "resolution": "480p"
+        },
+        "aspect_ratio": "9:16"
+      },
+      "created_at": "2026-09-12 10:29:43.486606Z",
+      "like_count": 3
+    },
+    {
+      "id": 1431,
+      "title": "- the girl from the reference photo, keep her face, hairstyle and appearance exac…",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "face",
+        "holiday",
+        "fantasy"
+      ],
+      "video_url": "https://apimedia.live/media/results/2e7f381d85ef46913765329f13e38d3e/0.mp4",
+      "download_video": "https://apimedia.live/media/results/2e7f381d85ef46913765329f13e38d3e/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/2e7f381d85ef46913765329f13e38d3e/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/1431.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/2e7f381d85ef46913765329f13e38d3e/0_thumb.webp",
+      "script": "@image1 - the girl from the reference photo, keep her face, hairstyle and appearance exactly the same.\n\nNight scene, empty wet asphalt road with a white center line leading into a dark arched concrete tunnel. The girl stands in the middle of the road facing the camera, wearing a long black satin evening gown with a high leg slit, a draped one-shoulder sleeve and a long flowing train, a silver scorpion brooch on her waist, black stiletto heels. She holds a plate with a small red velvet birthday cake with one candle.\n\nShe lights the candle with a lighter, smiles, gives a playful wave to the camera, makes a wish and gently blows out the candle. The moment the flame goes out, a huge fiery explosion bursts out of the tunnel behind her: bright orange fireball, clouds of fire and smoke, the tunnel glows orange, reflections on the wet road. The blast wind lifts her long black train and hair dramatically, she stays calm and confident.\n\nThe fire turns into thick dark grey smoke. From the smoke a giant black scorpion emerges and crawls forward, its armored shell cracked with glowing red lava veins, huge claws splashing water on the asphalt. It stops right behind her and wraps its claws around her protectively, its tail rises high above her with a burning flame on the stinger. She calmly places her hand on its claw, looks at the scorpion, then turns back to the camera with a confident smile, still holding the cake.\n\nStatic front camera with a slow push-in, cinematic lighting, dramatic contrast between cold blue night and warm fire, realistic VFX, photorealistic, high detail.",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/1431.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/1431.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/1431-img-0.webp",
+        "https://cdn.neuralbox.io/seedance/260889/a0abd1e347966a695c9b9e4164460dfd.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": "10",
+          "resolution": "720p"
+        },
+        "aspect_ratio": "9:16",
+        "generate_audio": true
+      },
+      "created_at": "2026-11-19 16:29:14.762701Z",
+      "like_count": 0
+    },
+    {
+      "id": 1378,
+      "title": "Create an ultra-realistic Christmas video based on REFERENCE IMAGE: is the origin…",
+      "model": "grok-imagine-video-1-5-preview",
+      "model_name": "grok-imagine-video-1-5-preview",
+      "media_type": "video",
+      "topics": [
+        "face",
+        "portrait",
+        "holiday"
+      ],
+      "video_url": "https://apimedia.live/media/results/890200839a004abd2561c2918713eeb6/0.mp4",
+      "download_video": "https://apimedia.live/media/results/890200839a004abd2561c2918713eeb6/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/890200839a004abd2561c2918713eeb6/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/1378.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/890200839a004abd2561c2918713eeb6/0_thumb.webp",
+      "script": "Create an ultra-realistic Christmas video based on @Image1.\n\nREFERENCE IMAGE: @Image1 is the original photograph of a sleeping child in their own bed.\n\nSCENE:\n\nDed Moroz (Russian Father Frost) is standing inside the child’s bedroom, filming himself with a smartphone in selfie mode.\n\nHe is a realistic, kind-looking elderly man, approximately 70 years old, with a long, thick, natural white beard, expressive eyes, a warm smile, and a luxurious dark burgundy velvet coat with white fur trim and traditional silver embroidery. He wears a matching fur hat.\n\nDed Moroz occupies the foreground, close to the camera. The sleeping child and their bed remain clearly visible behind him.\n\nCRITICAL IMAGE PRESERVATION:\n\nUse @Image1 as the exact bedroom environment. Preserve the child’s real facial features, sleeping position, pajamas, blanket, bed, furniture, lighting, and room layout.\n\nDo not modify the child’s appearance. The child remains peacefully asleep throughout the entire video.\n\nCAMERA AND MOVEMENT:\n\nVertical 9:16 smartphone selfie video.\n\nOne continuous shot without cuts or transitions. Natural handheld camera movement, subtle breathing, realistic facial expressions, and accurate lip synchronization.\n\nDed Moroz looks directly into the camera and speaks quietly in Russian, with a deep, warm, slightly husky elderly male voice.\n\nHe occasionally smiles, gently glances toward the sleeping child behind him, and then looks back into the camera.\n\nDIALOGUE IN RUSSIAN:\n\n«Привет, малыш! Это Дедушка Мороз. Я заглянул к тебе, пока ты сладко спишь. Ты в этом году большой молодец! Желаю тебе много счастья, здоровья, улыбок и настоящих чудес. С Новым годом, мой хороший!»\n\nATMOSPHERE:\n\nMagical Christmas Eve, warm cinematic lighting, cozy bedroom, subtle golden fairy lights where appropriate, natural shadows, photorealistic textures.\n\nThe video must look like authentic smartphone footage, not CGI or animation.\n\nIMPORTANT:\n\nNatural Russian pronunciation, precise lip synchronization, no subtitles, no text overlays, no background music, no camera cuts, no changes to the sleeping child’s appearance.",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/1378.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/1378.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/1378-img-0.webp",
+        "https://cdn.neuralbox.io/images/239111/59ab909cb196cb627d8d15804d66de53.jpeg"
+      ],
+      "params": {
+        "input": {
+          "duration": "12",
+          "resolution": "480p"
+        },
+        "aspect_ratio": "9:16"
+      },
+      "created_at": "2026-11-16 12:54:38.895298Z",
+      "like_count": 0
+    }
+  ]
+}

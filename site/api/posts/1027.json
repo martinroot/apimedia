@@ -1,0 +1,36 @@
+{
+  "id": 1027,
+  "title": "Replace both dancers in the video with the characters from the reference images.",
+  "model": "higgsfield-genjutsu",
+  "model_name": "higgsfield-genjutsu",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "cinema",
+    "fashion"
+  ],
+  "video_url": "https://apimedia.live/media/results/ea012516-a763-4a61-9e58-2fcd35fcef3b/0.mp4",
+  "download_video": "https://apimedia.live/media/results/ea012516-a763-4a61-9e58-2fcd35fcef3b/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/ea012516-a763-4a61-9e58-2fcd35fcef3b/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1027.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/ea012516-a763-4a61-9e58-2fcd35fcef3b/0_thumb.webp",
+  "script": "Replace both dancers in the video with the characters from the reference images. The person on the left becomes the character from image1. The person on the right becomes the character from image2.\n\nTransfer each character's appearance completely and exactly from their reference image: face and facial features, skin tone, hairstyle and hair color, body type and build, height and body proportions, clothing, colors, fabrics, textures, shoes, accessories and all small details. Do not keep anything from the original dancers: no military uniforms, no peaked caps, no sunglasses, unless they are present in the reference images. Do not mix up the characters: image1 is always on the left, image2 is always on the right.\n\nKeep everything else from the original video unchanged: the synchronized dance choreography, every movement, pose, gesture and arm position, head turns, facial expressions, the low camera angle, camera movement and framing, the concert stage, the crowd with raised hands in the foreground, stage smoke, laser beams, spotlights, timing.\n\nEach character must look identical in every frame, without flickering or drifting back to the original dancers. Match the concert lighting: strong red stage light on the bodies, purple and blue lasers, bright backlight through the smoke, deep shadows, so the characters blend naturally into the scene. Clothing must move naturally with the dance. Photorealistic, high detail, sharp faces, no distortions, no extra limbs or fingers.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1027.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1027.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1027-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1027-img-1.webp",
+    "https://cdn.neuralbox.io/images/136476/d7ab2171caf0d4b62e6d22ce4e3f12b3.jpg",
+    "https://cdn.neuralbox.io/images/136476/11f28f66be8fc421a2b243d57246ba4a.jpg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1027-0.webp",
+    "https://cdn.neuralbox.io/videos/1512/fc9069de8de97967ca885e3e335c81b0.mp4"
+  ],
+  "params": {
+    "input": {
+      "video_url": "https://cdn.neuralbox.io/videos/1512/fc9069de8de97967ca885e3e335c81b0.mp4",
+      "resolution": "720p"
+    }
+  },
+  "created_at": "2026-10-13 18:43:22.780604Z",
+  "like_count": 12
+}

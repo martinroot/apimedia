@@ -1,0 +1,35 @@
+{
+  "id": 1186,
+  "title": "Before the transition the woman looks exactly like in same face, hair, makeup, cl…",
+  "model": "bytedance/seedance-2-5",
+  "model_name": "bytedance/seedance-2-5",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "holiday"
+  ],
+  "video_url": "https://apimedia.live/media/results/6641ef4c926a0e7fc4c76e2db9ecfcfc/0.mp4",
+  "download_video": "https://apimedia.live/media/results/6641ef4c926a0e7fc4c76e2db9ecfcfc/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/6641ef4c926a0e7fc4c76e2db9ecfcfc/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1186.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/6641ef4c926a0e7fc4c76e2db9ecfcfc/0_thumb.webp",
+  "script": "Before the transition the woman looks exactly like in @image1: same face, hair, makeup, clothing and overall appearance, nothing added or changed. After the transition she looks exactly like in @image2: same face, hair, makeup, costume and accessories, nothing added or changed. Do not invent any details of her appearance, take everything only from the photos.\n\nShot 1. Pitch black background, dark low-key studio light. The woman from @image1 looks up with a slightly open mouth, a soft breath of mist near her face. From the darkness at the edges of the frame, several charred black demonic hands with long sharp black claws slowly reach toward her.\n\nShot 2. The clawed hands grab her: fingers slide into her hair from above, one hand grips her chin and jaw from below. The hands pull her head back, she tilts her head fully back with her neck exposed, eyes rolling up. Camera slowly pushes in.\n\nShot 3. Hard instant cut with a quick red flash, no morphing. Now she is the woman from @image2. Her head is still tilted back and she sharply lowers it and looks straight into the camera. Thick red smoke around her, warm red light.\n\nShot 4. Fast dynamic montage of handheld extreme close-ups with quick jump cuts, each shot very short: the camera sweeps across her eye, then glides down to her lips and neck, then a tilted close-up of her full face as she stares into the lens. Light camera shake, shallow depth of field, red haze.\n\nShot 5. Medium close-up, she gives a slow sly smirk at the camera.\n\nShot 6. Camera smoothly pulls back to a waist-up shot. She lowers her eyes with a confident, seductive smile, red and purple smoke drifting in the dark background. Hold on this final frame.\n\nStyle: cinematic dark fantasy beauty commercial, Halloween transformation, high contrast, rich reds and deep blacks, realistic skin texture, film grain. No text, no subtitles, no dialogue.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1186.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1186.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1186-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1186-img-1.webp",
+    "https://cdn.neuralbox.io/seedance/1512/1e79ab7e3896bc5ba7ca3f2e516f4418.jpg",
+    "https://cdn.neuralbox.io/seedance/1512/5cf0833788b7645fc4ed9735803687b9.jpg"
+  ],
+  "params": {
+    "input": {
+      "duration": "8",
+      "resolution": "720p"
+    },
+    "aspect_ratio": "9:16",
+    "generate_audio": true
+  },
+  "created_at": "2026-10-29 13:12:07.607369Z",
+  "like_count": 280
+}

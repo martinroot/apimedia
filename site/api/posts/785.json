@@ -1,0 +1,35 @@
+{
+  "id": 785,
+  "title": "Generate an 18-second live-action + CGI composite video.",
+  "model": "bytedance/seedance-2-5",
+  "model_name": "bytedance/seedance-2-5",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "animals",
+    "cinema"
+  ],
+  "video_url": "https://apimedia.live/media/results/223737238508b62e0c1e7517fa37ded1/0.mp4",
+  "download_video": "https://apimedia.live/media/results/223737238508b62e0c1e7517fa37ded1/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/223737238508b62e0c1e7517fa37ded1/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/785.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/223737238508b62e0c1e7517fa37ded1/0_thumb.webp",
+  "script": "Generate an 18-second live-action + CGI composite video.\nA giant animal scaled to roughly 5–6 feet tall at the shoulder gently takes care\nof an exhausted person in a cozy indoor apartment.\nStyle: warm, whimsical, heartwarming. Realistic CGI fur, weight, and contact\nshadows fully integrated into the live-action environment.\n\nREFERENCES:\n@image1 = protagonist identity only.\nPreserve the exact face, facial structure, eyes, skin tone, hair color and apparent age.\nDo not transfer the original background, pose, lighting, wardrobe, or camera angle.\nKeep this person recognizable from frontal, profile, 3/4 and wider views throughout the video.\n\n@image2 = animal identity only.\nPreserve the exact fur color, markings, body proportions, eye color and all distinctive features.\nDo not transfer the original background, lighting, or setting from the reference photo.\nThe animal must remain visually identical at every scale and from every angle throughout the video.\n\nLOCATION: Modern apartment. Hallway with white tile floor, tall mirror on wall,\nvisible doorway leading to a living room with a beige sofa and warm ambient light.\n\nTIMELINE:\n\n0–4s:\nSTART STATE: The person opens the apartment door and steps into the hallway,\nwearing shoes and carrying a bag.\nVISIBLE ACTION: They set down the bag, slip off their shoes, and slowly slide\ndown the wall until slumped against it, eyes half-closed from exhaustion.\nCAMERA: Medium full shot, slightly low angle, locked on hallway.\nPerson centered, doorway visible behind them.\nEND STATE: Person slumped against the wall, eyes closed, shoes off beside them.\n\n4–9s:\nSTART STATE: Person slumped against wall, eyes closed, shoes off — exact same\npose and body position as the previous END STATE, but now seen from a new\ncamera position.\nANGLE CHANGE: Hard cut at 4s to a clearly different camera setup. The new angle\nsits on the opposite side of the hallway axis, roughly 100–120° rotated from the\nfirst shot, so the viewer immediately reads it as a new point of view rather\nthan a continuation of the same framing.\nVISIBLE ACTION: The giant animal enters from deeper in the apartment, walks up\nto the person, lowers its head, and gently grips the back of their clothing in\nits mouth — like a parent animal carrying its young. It lifts them completely\noff the floor; they go fully limp, arms dangling.\nCAMERA: Opens on a high wide angle from deeper inside the apartment, positioned\nbehind and above the animal, looking down the hallway toward the slumped person.\nFrom this new angle the camera then performs a slow pull-back revealing the\nanimal's scale against walls and ceiling, followed by a soft rack focus from the\nperson's peaceful face to the animal's eyes.\nEND STATE: Animal standing in hallway, person gently held in its mouth, turning\ntoward the living room.\n\n9–14s:\nSTART STATE: Animal carrying the person by the scruff, facing the living room.\nVISIBLE ACTION: Animal walks forward with slow padded steps. Person sways\ngently. Animal reaches the sofa and lowers its head, depositing them softly\nonto the cushions. They settle naturally, exhaling.\nCAMERA: Low tracking shot from behind-and-side of the animal, both in frame.\nCut to soft side-angle medium shot as it places them on the sofa.\nEND STATE: Person lying on the beige sofa, animal standing beside it looking\ndown at them.\n\n14–18s:\nSTART STATE: Person on the sofa, animal standing next to it.\nVISIBLE ACTION: Animal picks up a folded grey knitted blanket from the armrest\nin its mouth, shakes it gently open, and drapes it over the person. It then\nlowers its large head and rests it softly over them, nuzzling down warm and\nstill. Their face relaxes fully into sleep.\nCAMERA: Close-up on the person's peaceful face, then slow pull-out to a warm\nmedium shot of the animal curled protectively around them. Hold 2 seconds.\nEND STATE: Person asleep under blanket, animal resting its head on them,\nboth completely still.\n\nAUDIO: Quiet indoor ambient atmosphere. Soft padded footsteps as the animal\nwalks. Faint fabric rustle when blanket is draped. Low gentle sound from the\nanimal in the final 4 seconds — purring if a cat, soft breathing if a dog.\nNo music, no dialogue.\n\nCONTINUITY CONSTRAINTS:\n\nPerson: same face, hair, outfit throughout. Shoes removed at 0–4s and absent\nin all following shots. Expression transitions exhausted → limp → peacefully\nasleep and never resets between shots.\nAnimal: identical scale, fur, markings, and eye color in every shot. Scale\nstays consistent relative to doorframes, walls, and furniture.\nLighting: warm soft natural indoor ambient, same direction and temperature\nacross all shots. No time-of-day shift.\nEach shot's START STATE matches the previous END STATE exactly in pose, body\nposition, wardrobe and lighting — but NOT in camera angle. Every new shot must\nopen from a visibly different camera position than the one before it.\nNo text overlays or UI elements.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/785.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/785.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/785-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/785-img-1.webp",
+    "https://cdn.neuralbox.io/seedance/1512/03024fa1b01eaeb4a80ac62998c0bc1e.jpg",
+    "https://cdn.neuralbox.io/seedance/1512/87a986075bdfeecd8782002da14652bf.jpg"
+  ],
+  "params": {
+    "input": {
+      "duration": "18",
+      "resolution": "480p"
+    },
+    "aspect_ratio": "9:16"
+  },
+  "created_at": "2026-09-19 18:23:29.50792Z",
+  "like_count": 203
+}

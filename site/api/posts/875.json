@@ -1,0 +1,35 @@
+{
+  "id": 875,
+  "title": "Оставь видео полностью без изменений: сюжет, сцены, фон, освещение, ракурсы, движ…",
+  "model": "higgsfield-genjutsu",
+  "model_name": "higgsfield-genjutsu",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "cinema"
+  ],
+  "video_url": "https://apimedia.live/media/results/9eea4058-f69c-4e1c-91f1-c1549efd9f4d/0.mp4",
+  "download_video": "https://apimedia.live/media/results/9eea4058-f69c-4e1c-91f1-c1549efd9f4d/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/9eea4058-f69c-4e1c-91f1-c1549efd9f4d/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/875.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/9eea4058-f69c-4e1c-91f1-c1549efd9f4d/0_thumb.webp",
+  "script": "Оставь видео @video1 полностью без изменений: сюжет, сцены, фон, освещение, ракурсы, движение камеры, монтаж, все предметы и второстепенных людей на заднем плане. Замени только двух главных героев на людей с референсов, строго по порядку: главный герой (мужчина) - человек с @image1, героиня (девушка) - человек с @image2. Не путай их местами.\n\nЛица: точная копия лиц с референсов - форма лица, черты, глаза, брови, нос, губы, линия челюсти, цвет кожи и мелкие детали. Лица должны быть узнаваемыми в каждом кадре до самого конца видео: на крупных и дальних планах, в профиль, при поворотах головы, в движении и при смене локаций.\n\nПрическа: строго 1 в 1 как на референсах - длина, цвет, текстура, объем, пробор, челка, укладка и расположение прядей. Прическа не меняется от кадра к кадру и естественно двигается вместе с головой.\n\nОдежда и аксессуары: точно как на референсах - фасон, цвет, ткань, принты, детали и посадка. Внешность каждого героя одинаковая во всех сценах.\n\nДвижения и эмоции: полностью как в оригинальном видео - позы, жесты, походка, повороты головы, взгляды, мимика и смена эмоций в тех же моментах.\n\nНе смешивай внешность героев из оригинала с внешностью с референсов и не добавляй ничего от себя. Герои должны выглядеть так, будто изначально снимались в этом видео.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/875.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/875.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/875-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/875-img-1.webp",
+    "https://cdn.neuralbox.io/images/1512/e2b1f9df68484bc79bdd74f2e6fc1dae.jpg",
+    "https://cdn.neuralbox.io/images/1512/624708c1caf682b50c09bc9cb717b676.jpg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/875-0.webp",
+    "https://cdn.neuralbox.io/videos/1512/498cfc103e7026147b578ece86290cf4.mp4"
+  ],
+  "params": {
+    "input": {
+      "video_url": "https://cdn.neuralbox.io/videos/1512/498cfc103e7026147b578ece86290cf4.mp4",
+      "resolution": "720p"
+    }
+  },
+  "created_at": "2026-09-30 12:01:04.970835Z",
+  "like_count": 506
+}

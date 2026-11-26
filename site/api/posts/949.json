@@ -1,0 +1,35 @@
+{
+  "id": 949,
+  "title": "Танец в коридоре",
+  "model": "higgsfield-genjutsu",
+  "model_name": "higgsfield-genjutsu",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "humor"
+  ],
+  "video_url": "https://apimedia.live/media/results/3cc25e3c-d3aa-4757-8135-981797b2ee15/0.mp4",
+  "download_video": "https://apimedia.live/media/results/3cc25e3c-d3aa-4757-8135-981797b2ee15/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/3cc25e3c-d3aa-4757-8135-981797b2ee15/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/949.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/3cc25e3c-d3aa-4757-8135-981797b2ee15/0_thumb.webp",
+  "script": "The character from image 1 performs all movements of the person filming with the phone in the reference video, the character from image 2 performs all movements of the dancing man. Each character fully keeps their appearance from their image: face, hairstyle, body proportions, outfit and accessories. Each character stays in their own position, never swap characters. Follow the original motion, dance moves, poses, gestures and camera movement exactly.\n\nThe video is one continuous shot in a home hallway with a wooden floor, no cuts. The character from image 2 dances in the middle of the hallway in the background, facing the camera. The character from image 1 is in the right foreground, crouching with his back half-turned to the camera, holding a phone vertically with both hands and filming the character from image 2.\n\n0:00-0:02 - the character from image 2 starts dancing with arms spread wide, then bounces with hands at chest level. The character from image 1 crouches low on the right and films.\n0:02-0:04 - the character from image 2 does quick dance steps and kicks. The character from image 1 copies the moves while filming, lifting one knee, then moves closer to the character from image 2.\n0:04-0:09 - the character from image 2 keeps dancing with swinging arms and footwork. The character from image 1 squats deep right next to him, holding the phone close and bouncing in rhythm.\n0:09-0:12 - the character from image 2 raises both hands up and dances energetically. The character from image 1 moves back a little to the right and keeps filming in a squat.\n0:12-end - the character from image 2 finishes the dance with leg swings and raised open palms. The character from image 1 stays in a squat on the right, filming.\n\nSame hallway, wall lamps, warm light and reflections on the floor as in the video, realistic and smooth.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/949.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/949.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/949-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/949-img-1.webp",
+    "https://cdn.neuralbox.io/images/1512/4f7b15cad40aef152d7e830159fcf3e5.jpg",
+    "https://cdn.neuralbox.io/images/1512/f8063f6a49cfcd47923b3f21ed0fc621.jpg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/949-0.webp",
+    "https://cdn.neuralbox.io/videos/1512/04e3af82cdad82c640d90bd7650e8b6e.mp4"
+  ],
+  "params": {
+    "input": {
+      "video_url": "https://cdn.neuralbox.io/videos/1512/04e3af82cdad82c640d90bd7650e8b6e.mp4",
+      "resolution": "720p"
+    }
+  },
+  "created_at": "2026-10-06 22:41:37.477363Z",
+  "like_count": 316
+}

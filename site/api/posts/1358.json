@@ -1,0 +1,44 @@
+{
+  "id": 1358,
+  "title": "Premium cinematic 3D CGI animated feature-film scene.",
+  "model": "wan/3-0-video-prime",
+  "model_name": "wan/3-0-video-prime",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "art",
+    "fantasy"
+  ],
+  "video_url": "https://apimedia.live/media/results/01a1cb10-4afb-79a0-9d69-ca7dd401c1b0/0.mp4",
+  "download_video": "https://apimedia.live/media/results/01a1cb10-4afb-79a0-9d69-ca7dd401c1b0/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/01a1cb10-4afb-79a0-9d69-ca7dd401c1b0/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1358.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/01a1cb10-4afb-79a0-9d69-ca7dd401c1b0/0_thumb.webp",
+  "script": "Premium cinematic 3D CGI animated feature-film scene. A magnificent heavenly administrative office above the clouds. Two elegant young female angels sit behind a beautiful ivory desk with golden ornaments. They wear refined white outfits with delicate gold embroidery and elegant glasses. Preserve their exact facial features, hairstyles, outfits and wings from the reference image.\n\nAngel 1 carefully studies an elegant document, then confidently stamps it with an ornate golden approval stamp.\n\nANGEL 1 speaks in Russian, clearly and naturally:\n«Так, чудо согласовано.»\n\nAngel 2 looks at another document, smiles slightly and stamps it.\n\nANGEL 2 speaks in Russian:\n«Ещё одно согласовано.»\n\nAccurate Russian lip synchronization. Natural hand movements. Subtle paper rustling and a soft metallic stamp sound. Gentle camera movement, warm golden sunlight, majestic white marble columns, soft curtains moving slightly in the breeze.\n\nNo music. No subtitles. No additional dialogue. Vertical 9:16. Duration 8 seconds.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1358.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1358.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1358-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1358-img-1.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1358-img-2.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1358-img-3.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1358-img-4.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1358-img-5.webp",
+    "https://cdn.neuralbox.io/images/41139/5b6aa864fec493f88ca0de009ff66a18.jpg",
+    "https://cdn.neuralbox.io/images/41139/4c9b7bc1b0123ee244a9df7cab0f80f3.jpg",
+    "https://cdn.neuralbox.io/images/41139/a85920f15d9087122a90645e33501571.jpg",
+    "https://cdn.neuralbox.io/images/41139/dd1f262a4e8a393e765693cd7be4e74f.jpg",
+    "https://cdn.neuralbox.io/images/41139/1964d1b24ae6f911bf83192a86458306.jpg",
+    "https://cdn.neuralbox.io/images/41139/588183885ebae661649df75347fb3e45.jpg"
+  ],
+  "params": {
+    "input": {
+      "duration": 8,
+      "resolution": "720P"
+    },
+    "aspect_ratio": "adaptive",
+    "generate_audio": true
+  },
+  "created_at": "2026-11-13 14:13:15.657394Z",
+  "like_count": 0
+}

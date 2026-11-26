@@ -1,0 +1,35 @@
+{
+  "id": 904,
+  "title": "Малыш в главной роли",
+  "model": "kling-3.0/motion-control",
+  "model_name": "kling-3.0/motion-control",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "humor"
+  ],
+  "video_url": "https://apimedia.live/media/results/ua_1d4ac8c0d9930c15e38c24d3/0.mp4",
+  "download_video": "https://apimedia.live/media/results/ua_1d4ac8c0d9930c15e38c24d3/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/ua_1d4ac8c0d9930c15e38c24d3/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/904.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/ua_1d4ac8c0d9930c15e38c24d3/0_thumb.webp",
+  "script": "",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/904.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/904.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/904-img-0.webp",
+    "https://cdn.neuralbox.io/images/1512/d36ff341f7fcbee75075095491213619.jpeg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/904-0.webp",
+    "https://cdn.neuralbox.io/videos/1512/5e1bdf515fca89468f41441f83c109ea.mov"
+  ],
+  "params": {
+    "input": {
+      "video_urls": [
+        "https://cdn.neuralbox.io/videos/1512/5e1bdf515fca89468f41441f83c109ea.mov"
+      ]
+    },
+    "aspect_ratio": "1:1"
+  },
+  "created_at": "2026-10-03 21:09:52.231851Z",
+  "like_count": 202
+}

@@ -1,0 +1,35 @@
+{
+  "id": 1028,
+  "title": "Танцы на табуретке",
+  "model": "higgsfield-genjutsu",
+  "model_name": "higgsfield-genjutsu",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "humor"
+  ],
+  "video_url": "https://apimedia.live/media/results/2143cbd7-a835-4714-bfcd-fd4cc174946f/0.mp4",
+  "download_video": "https://apimedia.live/media/results/2143cbd7-a835-4714-bfcd-fd4cc174946f/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/2143cbd7-a835-4714-bfcd-fd4cc174946f/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1028.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/2143cbd7-a835-4714-bfcd-fd4cc174946f/0_thumb.webp",
+  "script": "Replace both people in the video with the characters from the reference images. The girl standing on the stool behind the table who falls down becomes the character from image1. The woman standing on the right side of the frame becomes the character from image2. Later in the video, when the woman from the right walks over and bends down to the fallen girl, she stays the character from image2, and the girl on the floor stays the character from image1.\n\nTransfer each character's appearance completely and exactly from their reference image: face and facial features, skin tone, makeup, hairstyle and hair color, body type and build, height and body proportions, clothing, colors, fabrics, textures, shoes, accessories and all small details. Do not keep anything from the original people: no black tracksuits or hoodies unless they are present in the reference images. Do not mix up the characters: image1 is always the girl who falls from the stool, image2 is always the woman from the right.\n\nKeep everything else from the original video unchanged: the dance on the stool, the fall backwards behind the table, the reaction and laughter of the woman on the right, her walk to the fallen girl and bending down to help, all movements, poses, gestures, facial expressions, lip movement, handheld camera movement and shaking, framing, the table with food, plates, glasses, the blue bottle and the juice carton, the light patterned wallpaper, timing.\n\nEach character must look identical in every frame, without flickering or drifting back to the original people, including during the fast fall and the blurry moments. Match the warm indoor home lighting and shadows so the characters blend naturally into the footage. Photorealistic, high detail, sharp faces, no distortions, no extra limbs or fingers.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1028.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1028.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1028-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1028-img-1.webp",
+    "https://cdn.neuralbox.io/images/1512/7a584ff5e01e7299d773d8f5f4ca6542.jpg",
+    "https://cdn.neuralbox.io/images/1512/7888b311e02c69b732bce7ec92147ae3.jpg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1028-0.webp",
+    "https://cdn.neuralbox.io/videos/1512/0b7d870ba2101d638d2af9982820ddaa.mp4"
+  ],
+  "params": {
+    "input": {
+      "video_url": "https://cdn.neuralbox.io/videos/1512/0b7d870ba2101d638d2af9982820ddaa.mp4",
+      "resolution": "720p"
+    }
+  },
+  "created_at": "2026-10-13 22:50:41.678735Z",
+  "like_count": 327
+}

@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Motionfy · Баинг</title>
+<style>
+  :root{
+    --plane:#f4f6fb; --surface:#ffffff; --ink:#0b0b0b; --ink2:#52514e; --muted:#898781;
+    --grid:#e8eaf0; --border:rgba(11,11,11,.08); --blue:#2a78d6; --violet:#4a3aa7;
+    --good:#0ca30c; --crit:#d03b3b; --warn:#eda100;
+    --grad:linear-gradient(100deg,#2a78d6,#4a3aa7);
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--plane);color:var(--ink);
+       font:14px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100vh}
+  header{padding:20px 24px 8px}
+  header h1{margin:0;font-size:24px;letter-spacing:-.02em}
+  .grad-txt{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  header .sub{color:var(--muted);font-size:12px;margin-top:4px}
+  .bar{display:flex;gap:12px;flex-wrap:wrap;align-items:end;margin:12px 24px;padding:14px 16px;
+       background:var(--surface);border:1px solid var(--border);border-radius:12px}
+  .bar label{display:block;font-size:11px;color:var(--muted);margin-bottom:4px;text-transform:uppercase;
+             letter-spacing:.04em}
+  select,input{font:14px system-ui;padding:7px 10px;border:1px solid var(--grid);border-radius:8px;
+               background:#fff;color:var(--ink)}
+  button{font:600 14px system-ui;padding:8px 16px;border:0;border-radius:8px;background:var(--grad);
+         color:#fff;cursor:pointer}
+  button.ghost{background:#fff;color:var(--ink2);border:1px solid var(--grid)}
+  button:disabled{opacity:.5;cursor:default}
+  .wrap{margin:12px 24px 40px;background:var(--surface);border:1px solid var(--border);border-radius:12px;
+        overflow:hidden}
+  table{width:100%;border-collapse:collapse}
+  th{font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);text-align:left;
+     padding:12px 14px;border-bottom:1px solid var(--grid);white-space:nowrap}
+  td{padding:10px 14px;border-bottom:1px solid var(--grid);vertical-align:middle}
+  tr:last-child td{border-bottom:0}
+  tr.mapped td{background:#f6fbf6}
+  .id{font:12px/1.3 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--muted)}
+  .name{font-weight:600}
+  .num{text-align:right;font-variant-numeric:tabular-nums}
+  .dim{color:var(--muted);font-size:12px}
+  .pill{display:inline-block;padding:2px 8px;border-radius:999px;font-size:11px;background:var(--grid);
+        color:var(--ink2)}
+  .note{margin:0 24px 12px;padding:12px 14px;background:#fff8e6;border:1px solid #f0dca8;border-radius:10px;
+        font-size:13px;color:#6b5615}
+  .err{margin:0 24px 12px;padding:12px 14px;background:#fdeaea;border:1px solid #f3c2c2;border-radius:10px;
+       font-size:13px;color:#8a2020}
+  .saved{color:var(--good);font-size:12px;opacity:0;transition:opacity .2s}
+  .saved.on{opacity:1}
+  code{background:var(--grid);padding:1px 6px;border-radius:5px;font-size:12px}
+  .onb-picker{display:flex;gap:8px;flex-wrap:wrap;margin-top:7px}
+  .onb-card{display:flex;align-items:center;gap:8px;width:190px;padding:7px;background:#fff;border:1px solid var(--grid);border-radius:9px;text-align:left;cursor:pointer;color:var(--ink)}
+  .onb-card:hover,.onb-card.selected{border-color:var(--blue);box-shadow:0 0 0 2px #2a78d622}
+  .onb-card img{width:32px;height:48px;object-fit:cover;border-radius:5px;background:var(--grid)}
+  .onb-card b{display:block;font-size:12px;line-height:1.2}.onb-card small{display:block;color:var(--muted);margin-top:3px}
+  .onb-choice{display:flex;align-items:center;gap:7px;min-width:170px;padding:5px 8px;border:1px solid var(--grid);border-radius:8px;background:#fff;cursor:pointer;text-align:left}
+  .onb-choice img{width:24px;height:34px;object-fit:cover;border-radius:4px;background:var(--grid)}
+  .onb-choice span{font-size:12px}.onb-choice small{display:block;color:var(--muted)}
+  .onb-modal{position:fixed;inset:0;background:#0b0b0b88;display:none;align-items:center;justify-content:center;z-index:20;padding:20px}
+  .onb-modal.open{display:flex}.onb-modal-box{max-width:760px;width:100%;max-height:85vh;overflow:auto;background:#fff;border-radius:14px;padding:18px}
+  .onb-modal-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.onb-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px}
+</style>
+</head>
+<body>
+<header>
+  <h1 class="grad-txt">Баинг · привязка адсетов</h1>
+  <div class="sub">Откуда пришёл юзер → какой онбординг ему показать и какую секцию поднять наверх главного экрана.
+    Приложение спрашивает это по <code>adset_id</code> из SDK Adjust.</div>
+</header>
+
+<div class="bar">
+  <div>
+    <label>Окно отчёта</label>
+    <select id="days">
+      <option value="today">Сегодня</option>
+      <option value="yesterday">Вчера</option>
+      <option value="7">Последние 7 дней</option>
+      <option value="30" selected>Последние 30 дней</option>
+      <option value="90">Последние 90 дней</option>
+    </select>
+  </div>
+  <div>
+    <label>Онбординг по умолчанию</label>
+    <select id="defOnb" hidden></select>
+    <div id="defOnbCards" class="onb-picker"></div>
+  </div>
+  <div>
+    <label>Буст по умолчанию</label>
+    <select id="defBoost"></select>
+  </div>
+  <button id="saveDef">Сохранить дефолты</button>
+  <button class="ghost" id="reload">Обновить</button>
+  <span class="saved" id="defSaved">сохранено</span>
+</div>
+
+<div id="msg"></div>
+<div id="onbModal" class="onb-modal" onclick="if(event.target===this) closeOnbPicker()">
+  <div class="onb-modal-box"><div class="onb-modal-head"><b>Выберите Onboarding Set</b><button class="ghost" onclick="closeOnbPicker()">Закрыть</button></div><div id="onbModalGrid" class="onb-grid"></div></div>
+</div>
+
+<div class="wrap">
+  <table>
+    <thead>
+      <tr>
+        <th>Адсет</th>
+        <th>Кампания</th>
+        <th class="num">Инсталлы</th>
+        <th>Онбординг Set ID</th>
+        <th>Boost cat id</th>
+        <th></th>
+      </tr>
+    </thead>
+    <tbody id="rows"><tr><td colspan="6" class="dim">Загружаю…</td></tr></tbody>
+  </table>
+</div>
+
+<header style="padding-top:26px">
+  <h1 class="grad-txt" style="font-size:19px">Сырой лог из приложения</h1>
+  <div class="sub">Что приложение реально прислало в <code>/api/ios/public/ad-config</code> — все параметры целиком,
+    включая незнакомые. На период отладки: видно, кладёт SDK в <code>adgroup</code> имя или id.</div>
+</header>
+
+<div class="bar">
+  <div>
+    <label>Показать</label>
+    <select id="logLimit">
+      <option value="50">50 последних</option>
+      <option value="200">200 последних</option>
+      <option value="1000">1000 последних</option>
+    </select>
+  </div>
+  <button class="ghost" id="logReload">Обновить лог</button>
+  <label style="display:flex;align-items:center;gap:6px;font-size:13px;color:var(--ink2);margin-bottom:2px">
+    <input type="checkbox" id="logAuto"> автообновление, 10 сек
+  </label>
+  <span class="dim" id="logTotal"></span>
+</div>
+
+<div class="wrap">
+  <table>
+    <thead>
+      <tr><th>Время</th><th>Параметры запроса</th><th>Сопоставили по</th><th>Что ответили</th><th>Клиент</th></tr>
+    </thead>
+    <tbody id="logRows"><tr><td colspan="5" class="dim">Загружаю…</td></tr></tbody>
+  </table>
+</div>
+
+<script>
+let OPTIONS = {onboarding_sets: [], boost_sections: []};
+
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+function optionsHtml(list, selected, emptyLabel){
+  let h = `<option value="">${emptyLabel}</option>`;
+  for (const o of list){
+    h += `<option value="${esc(o.id)}"${o.id === selected ? ' selected' : ''}>${esc(o.name)}</option>`;
+  }
+  return h;
+}
+
+async function load(){
+  const days = document.getElementById('days').value;
+  const r = await fetch(`/api/admin/ad-targeting?period=${encodeURIComponent(days)}`, {credentials:'same-origin'});
+  if (!r.ok){ document.getElementById('msg').innerHTML =
+      `<div class="err">Не отдаёт данные: HTTP ${r.status}. Скорее всего слетела сессия — залогинься заново.</div>`; return; }
+  const d = await r.json();
+  OPTIONS = d.options;
+
+  document.getElementById('msg').innerHTML = d.adjust_error
+    ? `<div class="err">Adjust не ответил: ${esc(d.adjust_error)}. Список адсетов может быть неполным — привязки при этом целы.</div>`
+    : (d.adsets.length ? '' : `<div class="note">За выбранное окно Adjust не отдал ни одного адсета.</div>`);
+
+  document.getElementById('defOnb').innerHTML =
+    optionsHtml(OPTIONS.onboarding_sets, d.defaults.onboarding_set_id, '— не задан —');
+  renderDefaultOnbCards(d.defaults.onboarding_set_id);
+  document.getElementById('defBoost').innerHTML =
+    optionsHtml(OPTIONS.boost_sections, d.defaults.boost_section_id, '— без буста —');
+
+  const tb = document.getElementById('rows');
+  tb.innerHTML = d.adsets.map(a => `
+    <tr data-id="${esc(a.adset_id)}" class="${a.onboarding_set_id || a.boost_section_id ? 'mapped' : ''}">
+      <td>
+        <div class="name">${esc(a.adset_name) || '<span class="dim">без имени</span>'}</div>
+        <div class="id">${esc(a.adset_id)}</div>
+      </td>
+      <td class="dim">${esc(a.campaign)}<br><span class="pill">${esc(a.partner)}</span></td>
+      <td class="num">${a.installs}</td>
+      <td><select class="onb" hidden>${optionsHtml(OPTIONS.onboarding_sets, a.onboarding_set_id, '— по умолчанию —')}</select><button class="onb-choice" onclick="openOnbPicker(this)"></button></td>
+      <td><select class="boost">${optionsHtml(OPTIONS.boost_sections, a.boost_section_id, '— по умолчанию —')}</select></td>
+      <td><span class="saved">сохранено</span></td>
+    </tr>`).join('');
+
+  tb.querySelectorAll('select').forEach(sel => { sel.addEventListener('change', onRowChange); syncOnbButton(sel); });
+}
+
+function onbById(id){ return OPTIONS.onboarding_sets.find(x => x.id === id); }
+function onbCard(o, selected, handler){
+  const img = o.preview_url ? `<img src="${esc(o.preview_url)}" alt="">` : '<img alt="">';
+  return `<button class="onb-card ${selected ? 'selected' : ''}" data-id="${esc(o.id)}" onclick="${handler}">${img}<span><b>${esc(o.name)}</b><small>${o.screen_count || 0} экранов</small></span></button>`;
+}
+function renderDefaultOnbCards(selected){
+  document.getElementById('defOnbCards').innerHTML = OPTIONS.onboarding_sets.map(o => onbCard(o, o.id===selected, `chooseDefaultOnb('${esc(o.id)}')`)).join('');
+}
+function chooseDefaultOnb(id){
+  document.getElementById('defOnb').value = id; renderDefaultOnbCards(id);
+}
+let pickerTarget = null;
+function openOnbPicker(button){ pickerTarget = button.closest('td').querySelector('.onb'); document.getElementById('onbModalGrid').innerHTML = OPTIONS.onboarding_sets.map(o => onbCard(o, o.id===pickerTarget.value, `chooseRowOnb('${esc(o.id)}')`)).join(''); document.getElementById('onbModal').classList.add('open'); }
+function chooseRowOnb(id){ if(!pickerTarget) return; pickerTarget.value=id; syncOnbButton(pickerTarget); closeOnbPicker(); pickerTarget.dispatchEvent(new Event('change')); }
+function syncOnbButton(sel){ const o=onbById(sel.value); const b=sel.parentElement.querySelector('.onb-choice'); if(!b) return; b.innerHTML=o ? `${o.preview_url ? `<img src="${esc(o.preview_url)}" alt="">` : ''}<span>${esc(o.name)}<small>${o.screen_count||0} экранов</small></span>` : '— по умолчанию —'; }
+function closeOnbPicker(){ document.getElementById('onbModal').classList.remove('open'); pickerTarget=null; }
+
+async function onRowChange(e){
+  const tr = e.target.closest('tr');
+  const body = {
+    adset_id: tr.dataset.id,
+    adset_name: tr.querySelector('.name').textContent.trim(),
+    campaign: tr.children[1].textContent.trim(),
+    onboarding_set_id: tr.querySelector('.onb').value,
+    boost_section_id: tr.querySelector('.boost').value,
+  };
+  const r = await fetch('/api/admin/ad-targeting',
+    {method:'POST', credentials:'same-origin', headers:{'Content-Type':'application/json'},
+     body: JSON.stringify(body)});
+  if (!r.ok){ alert('Не сохранилось: HTTP ' + r.status); return; }
+  tr.classList.toggle('mapped', !!(body.onboarding_set_id || body.boost_section_id));
+  const tag = tr.querySelector('.saved');
+  tag.classList.add('on');
+  setTimeout(() => tag.classList.remove('on'), 1200);
+}
+
+document.getElementById('saveDef').addEventListener('click', async () => {
+  const body = {defaults: {
+    onboarding_set_id: document.getElementById('defOnb').value,
+    boost_section_id: document.getElementById('defBoost').value}};
+  const r = await fetch('/api/admin/ad-targeting',
+    {method:'POST', credentials:'same-origin', headers:{'Content-Type':'application/json'},
+     body: JSON.stringify(body)});
+  if (!r.ok){ alert('Не сохранилось: HTTP ' + r.status); return; }
+  const tag = document.getElementById('defSaved');
+  tag.classList.add('on');
+  setTimeout(() => tag.classList.remove('on'), 1200);
+});
+
+const MATCH_LABEL = {adset_id:'id адсета', adset_name:'имени адсета', defaults:'ничему — дефолты'};
+
+async function loadLog(){
+  const limit = document.getElementById('logLimit').value;
+  const r = await fetch(`/api/admin/ad-config-log?limit=${limit}`, {credentials:'same-origin'});
+  if (!r.ok){ document.getElementById('logRows').innerHTML =
+      `<tr><td colspan="5" class="dim">Лог не отдаётся: HTTP ${r.status}</td></tr>`; return; }
+  const d = await r.json();
+  document.getElementById('logTotal').textContent = `всего записей: ${d.total}`;
+  document.getElementById('logRows').innerHTML = d.rows.length ? d.rows.map(row => {
+    const q = Object.entries(row.query || {})
+      .map(([k,v]) => `<span class="pill">${esc(k)} = ${esc(v) || '<i>пусто</i>'}</span>`).join(' ') ||
+      '<span class="dim">без параметров</span>';
+    const a = row.answer || {};
+    return `<tr class="${a.matched ? 'mapped' : ''}">
+      <td class="id">${esc(row.ts_str)}</td>
+      <td>${q}</td>
+      <td class="dim">${esc(MATCH_LABEL[row.matched_by] || row.matched_by || '—')}</td>
+      <td class="dim">онбординг <b>${esc(a.onboarding_set_id) || '—'}</b><br>буст <b>${esc(a.boost_section_id) || '—'}</b></td>
+      <td class="dim">${esc((row.ua || '').slice(0, 32))}<br><span class="id">${esc(row.ip)}</span></td>
+    </tr>`;
+  }).join('') : `<tr><td colspan="5" class="dim">Приложение сюда ещё не приходило.</td></tr>`;
+}
+
+let logTimer = null;
+document.getElementById('logReload').addEventListener('click', loadLog);
+document.getElementById('logLimit').addEventListener('change', loadLog);
+document.getElementById('logAuto').addEventListener('change', e => {
+  clearInterval(logTimer);
+  if (e.target.checked) logTimer = setInterval(loadLog, 10000);
+});
+
+document.getElementById('reload').addEventListener('click', () => { load(); loadLog(); });
+document.getElementById('days').addEventListener('change', load);
+load();
+loadLog();
+</script>
+</body>
+</html>

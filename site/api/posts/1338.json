@@ -1,0 +1,37 @@
+{
+  "id": 1338,
+  "title": "Replace both people in the video with the characters from the reference images.",
+  "model": "higgsfield-genjutsu",
+  "model_name": "higgsfield-genjutsu",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "portrait"
+  ],
+  "video_url": "https://apimedia.live/media/results/69bd5cec-a404-4f91-b82c-efcf66aaf75a/0.mp4",
+  "download_video": "https://apimedia.live/media/results/69bd5cec-a404-4f91-b82c-efcf66aaf75a/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/69bd5cec-a404-4f91-b82c-efcf66aaf75a/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1338.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/69bd5cec-a404-4f91-b82c-efcf66aaf75a/0_thumb.webp",
+  "script": "Replace both people in the video with the characters from the reference images. The man on the right becomes the character from image 1. The man on the left becomes the character from image 2.\n\nTransfer the man's appearance completely and exactly from image 1: face and facial features, skin tone, hairstyle and hair color, body type and build, height and body proportions, clothing, colors, fabrics, textures, accessories, and all small details. Do not retain any features of the original man.\n\nTransfer the woman's appearance completely and exactly from image 2: face and facial features, skin tone, hairstyle and hair color, body type and build, height and body proportions, clothing, colors, fabrics, textures, shoes, accessories, and all small details.\n\nDo not mix up the characters: image 1 must always correspond to the man, and image 2 must always correspond to the woman.\n\nKeep everything else in the original video unchanged: movements, dance, poses, gestures, facial expressions, lip movements, head turns, camera movement, framing, and timing.\n\nChange the background to a barn with haystacks, as shown in reference image 3.\n\nEach character must look identical in every frame and every shot, without flickering, shrinking, or reverting to the original people. Match the scene's daylight lighting and shadows so that both characters blend naturally into the footage. Photorealistic, high detail, sharp faces, no distortions, no extra limbs or fingers.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1338.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1338.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1338-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1338-img-1.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1338-img-2.webp",
+    "https://cdn.neuralbox.io/images/169524/19a9f918c35135c4d9805d9b7faf4a7a.jpg",
+    "https://cdn.neuralbox.io/images/169524/a6235185b57a2c477c66a72291680738.jpg",
+    "https://cdn.neuralbox.io/images/169524/71184d942ba8f57d362cc2741d8963cd.jpg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1338-0.webp",
+    "https://cdn.neuralbox.io/videos/169524/05fcf4931e7f3d78ab4511be495314fd.mp4"
+  ],
+  "params": {
+    "input": {
+      "video_url": "https://cdn.neuralbox.io/videos/169524/05fcf4931e7f3d78ab4511be495314fd.mp4",
+      "resolution": "480p"
+    }
+  },
+  "created_at": "2026-11-12 15:07:30.690282Z",
+  "like_count": 78
+}

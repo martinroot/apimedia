@@ -1,0 +1,34 @@
+{
+  "id": 1071,
+  "title": "Create a 60-second vertical 3D animated cartoon in a high-quality Disney-Pixar-in…",
+  "model": "kling-4.0/video",
+  "model_name": "kling-4.0/video",
+  "media_type": "video",
+  "topics": [
+    "art",
+    "fantasy",
+    "humor"
+  ],
+  "video_url": "https://apimedia.live/media/results/ua_5daa7d87ee5d58b403960b00/0.mp4",
+  "download_video": "https://apimedia.live/media/results/ua_5daa7d87ee5d58b403960b00/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/ua_5daa7d87ee5d58b403960b00/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1071.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/ua_5daa7d87ee5d58b403960b00/0_thumb.webp",
+  "script": "Create a 60-second vertical 3D animated cartoon in a high-quality Disney-Pixar-inspired family animation style. Two adorable twin girls, Mia and Lia, live in a colorful magical bedroom.\n\nMia has pink hair, big blue eyes, a pink bow, a beautiful pink dress, and white shoes. Lia has blue hair, big blue eyes, a blue bow, a beautiful blue dress, and white shoes. Keep their faces, hairstyles, clothes, and body proportions consistent throughout the entire video.\n\n**Scene 1:** The twins stand in front of a large magical mirror. Mia smiles and says in Russian: «Сегодня я буду самой послушной девочкой!» Lia laughs and replies: «А я буду самой озорной!» Suddenly, the mirror glows with pink and blue magical sparkles.\n\n**Scene 2:** Mia jumps and magically floats toward the ceiling. Lia looks surprised. When Lia laughs, Mia suddenly grows adorable bunny ears. The girls look at each other and burst into laughter. Colorful magical particles float around them.\n\n**Scene 3:** The twins hold hands and say a magical spell together. Two tiny miniature copies of the girls emerge from the mirror. The miniature twins stick out their tongues, jump on the bed, and dance hilariously. The original girls stare in amazement.\n\n**Scene 4:** Mia says in Russian: «Всё, больше никакой магии!» Lia smiles mischievously and snaps her fingers. A flash of blue light appears, and both girls magically transform into two fluffy kittens, one pink and one blue. The kittens look directly into the camera and meow together. End with a magical sparkle effect.\n\n**Visual style:** Beautiful cinematic 3D animation, adorable characters, expressive facial animations, soft lighting, vibrant pastel colors, smooth camera movements, magical atmosphere, detailed textures, funny reactions, polished professional cartoon quality.\n\n**Technical requirements:** Vertical 9:16 aspect ratio, 1080x1920 resolution, Russian children's voice acting, synchronized lip movements, cheerful magical background music, cute sound effects, consistent character design, smooth transitions, engaging first 2 seconds, surprising ending, suitable for TikTok, YouTube Shorts, and Instagram Reels.\n\n**Negative prompt:** blurry image, distorted faces, extra fingers, deformed bodies, inconsistent character appearance, changing clothes, flickering, poor animation, scary elements, low quality, unreadable text, unnatural movements.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1071.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1071.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1071-img-0.webp",
+    "https://cdn.neuralbox.io/images/161663/261867e3cf073e2bb461d5d278c4053d.jpg"
+  ],
+  "params": {
+    "input": {
+      "duration": 8
+    },
+    "duration": 8,
+    "klingMode": "std",
+    "aspect_ratio": "16:9"
+  },
+  "created_at": "2026-10-18 08:31:05.261211Z",
+  "like_count": 0
+}

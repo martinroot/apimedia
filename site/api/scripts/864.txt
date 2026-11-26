@@ -1,0 +1,7 @@
+Replace the people in the video with the people from the attached photos. Keep everything else exactly the same as in the original video: camera movement, fisheye lens, angles, cuts, poses, gestures, lip movement, clothing, locations, lighting, color grade and the retro TV frame.
+
+@image1 replaces the main character who appears first: the guy sitting on the steps at the foot of the tall tower block, wearing a white bucket hat, white tank top and chain, rapping into the camera. Use @image1 for him in every shot where he appears, including the group shots where he stands in the center of the crew.
+
+The other photos replace the remaining people in the video in any order: the close-ups inside the round teal spotlight, the person on the balcony, the crew members, the person leaning out of the car window and the three dancers.
+
+Keep each face consistent across all shots, preserve natural skin texture and expressions, match the lighting and fisheye distortion of each shot.

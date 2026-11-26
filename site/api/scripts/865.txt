@@ -1,0 +1,7 @@
+Replace the two people in the video with the people from the attached photos. Take the full appearance of each person from their reference photo: face, hairstyle, hair color, facial hair, body type and clothing. Keep everything else exactly the same as in the original video: camera angles, cuts, poses, head turns, lip movement, facial expressions, the dog, the car, night city lights in the background, lighting and color grade.
+
+@image1 replaces the driver: the man sitting behind the steering wheel. Use @image1 for him in every shot, including the wide shot of the car and all his close-ups.
+
+@image2 replaces the passenger: the woman sitting next to the driver with a small fluffy dog. Use @image2 for her in every shot, including the wide shot of the car and all her close-ups.
+
+Keep each person's appearance consistent across all shots, preserve natural skin texture, match the night lighting of each shot.

@@ -1,0 +1,33 @@
+{
+  "id": 1083,
+  "title": "Визуал: Средний план.",
+  "model": "grok-imagine-video-1-5-preview",
+  "model_name": "grok-imagine-video-1-5-preview",
+  "media_type": "video",
+  "topics": [
+    "portrait"
+  ],
+  "video_url": "https://apimedia.live/media/results/a64dc70c0637d002b76718c03f16f179/0.mp4",
+  "download_video": "https://apimedia.live/media/results/a64dc70c0637d002b76718c03f16f179/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/a64dc70c0637d002b76718c03f16f179/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1083.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/a64dc70c0637d002b76718c03f16f179/0_thumb.webp",
+  "script": "Визуал: Средний план. Девушка примерно 14 лет, длинные русые волосы, желтая футболка, микрофон с желтым поролоном в руках Слева сидит Герман Титов (молодой, в оранжевом скафандре, шлем открыт, улыбается). Мягкий студийный свет, размытый фон. Камера медленно наезжает на девочку.\nРеплика (девочка): «Герман Степанович, вы легендарный космонавт. И я знаю секрет: ваш полёт был сложнее, чем у Гагарина!»",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1083.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1083.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1083-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1083-img-1.webp",
+    "https://cdn.neuralbox.io/images/195963/428f0fe6ca9d5c47720dc6b88063a45c.jpg",
+    "https://cdn.neuralbox.io/images/195963/721af666d925478b5ec3d0b217b17c67.jpg"
+  ],
+  "params": {
+    "input": {
+      "duration": "6",
+      "resolution": "720p"
+    },
+    "aspect_ratio": "16:9"
+  },
+  "created_at": "2026-10-20 04:24:18.330537Z",
+  "like_count": 0
+}

@@ -1,0 +1,36 @@
+{
+  "id": 1003,
+  "title": "Арест в пригороде",
+  "model": "bytedance/seedance-2-5",
+  "model_name": "bytedance/seedance-2-5",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "cinema",
+    "fashion",
+    "ads"
+  ],
+  "video_url": "https://apimedia.live/media/results/d3247daf4149bc71f15f8c4fdcb78dcc/0.mp4",
+  "download_video": "https://apimedia.live/media/results/d3247daf4149bc71f15f8c4fdcb78dcc/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/d3247daf4149bc71f15f8c4fdcb78dcc/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1003.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/d3247daf4149bc71f15f8c4fdcb78dcc/0_thumb.webp",
+  "script": "The main character's face and hair are taken from @image1, keep the facial features and hairstyle exactly the same. The outfit is taken from @image2, keep the clothing identical.\n\nNight scene in a quiet American suburb. The character walks out of a house with a lit porch, down a concrete path toward the camera. Two uniformed police officers in dark navy uniforms walk on both sides, holding the character by the arms like an arrested suspect. The character's hands are behind the back, as if handcuffed. The officers look serious and focused.\n\nHandheld smartphone footage, slight natural shake. At first the camera moves backward in front of them, filming from the front at chest height as they walk toward it. Then the camera smoothly arcs to the left and ends up in a close side-angle shot, showing the character's face and shoulders from a three-quarter side view, with one officer visible behind the shoulder.\n\nIn the side shot, the character turns the head toward the camera, looks straight into the lens with a calm confident smirk and slowly winks, acting like a cool, unbothered criminal.\n\nBackground: police cars parked on the street with flashing red and blue lights reflecting on faces and clothes, dark sky, street lamps, neighboring houses. Realistic cinematic look, natural night lighting, warm porch light at the start, red and blue police light at the end. Photorealistic, no text, no subtitles.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1003.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1003.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1003-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1003-img-1.webp",
+    "https://cdn.neuralbox.io/seedance/1512/005881524ed102698977817e633ce68c.jpg",
+    "https://cdn.neuralbox.io/seedance/1512/dfcf55f11191c6ed836300ab5c8e9105.jpg"
+  ],
+  "params": {
+    "input": {
+      "duration": "10",
+      "resolution": "720p"
+    },
+    "aspect_ratio": "9:16"
+  },
+  "created_at": "2026-10-12 15:54:09.263617Z",
+  "like_count": 242
+}

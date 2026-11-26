@@ -1,0 +1,37 @@
+[
+  {
+    "id": "family",
+    "name": "Family",
+    "icon": "bi-stars"
+  },
+  {
+    "id": "style",
+    "name": "Style",
+    "icon": "bi-stars"
+  },
+  {
+    "id": "art",
+    "name": "Art",
+    "icon": "bi-phone"
+  },
+  {
+    "id": "before_after",
+    "name": "Before & After",
+    "icon": "bi-globe"
+  },
+  {
+    "id": "try_on",
+    "name": "Try On",
+    "icon": "bi-stars"
+  },
+  {
+    "id": "halloween_costumes",
+    "name": "Halloween Costumes",
+    "icon": "bi-folder"
+  },
+  {
+    "id": "halloween_background",
+    "name": "Halloween Background",
+    "icon": "bi-folder"
+  }
+]

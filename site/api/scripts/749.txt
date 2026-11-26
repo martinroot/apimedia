@@ -1,0 +1,23 @@
+@image1 — the rider. Identity lock: preserve this person's face, facial structure, skin tone, hair colour and hair length exactly.
+@image2 — the mount. Identity lock: preserve this animal's breed, head shape, muzzle, ear shape, eye colour, fur colour, markings and body proportions exactly.
+
+Vertical 9:16, 10 seconds, 24 fps, one continuous take, no cuts. Cinematic fantasy, photoreal, 35mm full-frame look, shallow depth of field, handheld micro-shake, low camera height at knee level.
+
+MOUNT: the animal from @image2, scaled up to horse size, its real head and fur unchanged. Fantasy additions only: long curved matte-black ridged horns behind the ears, a row of dark bony spines down the spine, large leathery bat-like dragon wings with rust-amber translucent membrane, a long scaled dragon tail. The face stays fully animal — natural animal eyes, no human expression, no anthropomorphising. Four legs, one tail, one pair of wings.
+
+RIDER: the person from @image1 in dark weathered steel plate armour — layered pauldrons, articulated bracers, gauntlets, a segmented skirt over dark trousers, knee-high buckled armoured boots. Hair worn loose. Calm, resolute, not smiling. No weapons.
+
+ENVIRONMENT: bleak Icelandic moorland — wet black volcanic rock, dark moss and tussock grass, shallow rain puddles reflecting the sky, low drifting fog, distant fogged hills. Heavy grey storm clouds fill the upper two thirds of frame. Overcast diffuse light, no sun, no hard shadows. Cold desaturated grey-green palette; the animal's fur is the only warm accent.
+
+BEATS:
+0.0–1.8s — the mount lies asleep, curled, eyes closed, tail coiled around it. The rider walks away from camera toward it, seen from behind, low angle, boots splashing through puddles. Camera dollies forward behind her.
+1.8–2.8s — the mount lifts its head and opens its eyes. Camera arcs left, revealing both in profile.
+2.8–5.0s — the mount rises and crouches low. The rider grips the spinal ridge and swings one leg over its back, settling into the seat.
+5.0–7.0s — the mount walks toward camera while the camera continues its arc to the front, revealing the rider's face for the first time. The wings begin to unfurl.
+7.0–8.3s — front hero shot, slight low angle: the mount fills the frame, wings fully spread, rider upright, hair moving in the wind.
+8.3–9.0s — the mount crouches and launches upward with one heavy wingbeat, motion blur, spray off the wet ground.
+9.0–10.0s — camera stays low and tilts up. The pair climb into the storm clouds and shrink to a small silhouette in the grey sky.
+
+AUDIO: no dialogue, no music. Ambient only — wind over open moorland, distant thunder, boots in wet ground, one heavy wingbeat at takeoff.
+
+NEGATIVE: no text, no logos, no watermarks, no subtitles. No cartoon or 3D-render look, no plastic CGI fur. Do not alter the animal's face or breed, no human eyes on the animal, no extra limbs, wings or tails, no distorted paws. Do not alter the rider's face. No speech, no lip movement. No sunlight, no blue sky, no saturated colours. No cuts, no camera flips.

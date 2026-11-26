@@ -1,0 +1,36 @@
+TASK: COMPLETE RAT REPLACEMENT — VIDEO-TO-VIDEO
+
+Replace BOTH rats in the original 4-second video with the rat from @image1.
+
+Use @image1 as the ONLY visual identity reference for both rats. Transfer the exact fur color, fur patterns, body shape, proportions, head shape, ears, eyes, nose, whiskers, paws, tail and all distinctive physical features.
+
+Both rats must look exactly like the animal in @image1, while remaining two separate animals.
+
+SECOND-BY-SECOND TIMELINE:
+
+00:00–00:01
+Two rats stand upright on their hind legs in a narrow, dirty alley. The left rat makes small dancing movements, while the right rat moves more energetically, swinging its front paws and shifting sideways. Replace both rats completely with the appearance from @image1.
+
+00:01–00:02
+Both rats continue dancing upright. The right rat bounces and moves its paws outward, while the left rat maintains smaller rhythmic movements. Preserve their original positions, body movements and timing.
+
+00:02–00:03
+The left rat moves closer toward the camera and suddenly jumps upward, extending one front paw high into the air. The right rat continues dancing in the background. Reproduce the exact jump trajectory, paw extension and natural body movement.
+
+00:03–00:04
+Both rats return to their upright dancing positions. The left rat moves its paws rhythmically, while the right rat shifts toward the wall and continues dancing. Preserve the original choreography until the final frame.
+
+STRICT REPLACEMENT RULES:
+
+* Replace BOTH original rats completely, not just their faces.
+* Exact animal identity from @image1.
+* Preserve original dancing choreography frame by frame.
+* Keep the original body movements, jumping, paw gestures and tail movements.
+* Maintain realistic fur texture, anatomy and consistent appearance.
+* Do not retain the original rats’ fur colors or facial features.
+* Do not add clothing, accessories or human facial features.
+* Preserve the original alley, concrete floor, dirty walls, debris, lighting and camera movement.
+* No extra animals, no morphing, no flickering, no anatomy distortions.
+* Maintain the original vertical video format and 4-second duration.
+
+FINAL RESULT: A photorealistic, funny dancing-rat video with both original rats fully replaced by the animal from @image1. Identical choreography, camera movement, background and timing. Maximum visual fidelity to the reference photo.

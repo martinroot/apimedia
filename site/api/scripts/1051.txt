@@ -1,0 +1,14 @@
+Fully replace both young men in @video1 with the people from the references: the man on the left is replaced with the person from @image1, the man on the right is replaced with the person from @image2. Each person must look exactly like their reference: same facial features, face shape and proportions, skin tone, eye color, hairstyle, hair color, clothing and body proportions. Nothing from the original people's appearance should remain, only their movements and positions.
+
+Person from @image1 replaces the blond man in the black t-shirt in every shot where he appears:
+0-7.5 sec: he sits on the left at the table, drinks through the straw, laughs, points and reaches his arm toward the camera.
+7.5-8.5 sec: close-up, he is alone in the frame, laughing excitedly with clenched fists.
+8.5 sec to the end: wide shot, he stands up behind the table and dances in the center of the frame.
+
+Person from @image2 replaces the dark curly-haired man in the dark t-shirt in every shot where he appears:
+0-7.5 sec: he sits on the right at the table, drinks through the straw, laughs and turns his head, then moves out of the frame on the right.
+8.5 sec to the end: wide shot, he leans back in his chair on the right behind the cups, laughing with his head thrown back.
+
+Keep all their movements exactly as in @video1: drinking through the straws, putting the cups on the table, gestures, head turns, facial expressions, laughter, the dance and the moment of leaning back.
+
+Do not change the iced drink cups with pink straws, the white marble table, the night outdoor terrace with palm trees, closed umbrellas and lights in the background. Keep the lighting, colors, camera angle, framing and editing exactly as in @video1. Both people must stay consistent from frame to frame, with no flickering, warping, face mixing between people or visible seams.

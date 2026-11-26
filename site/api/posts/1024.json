@@ -1,0 +1,35 @@
+{
+  "id": 1024,
+  "title": "Сделай так что этот кот пузатый в зарыганой майке пьет пиво и курит",
+  "model": "grok-imagine/image-to-video",
+  "model_name": "grok-imagine/image-to-video",
+  "media_type": "video",
+  "topics": [
+    "animals",
+    "humor"
+  ],
+  "video_url": "https://apimedia.live/media/results/676ea1c5104a168ae3ea027ed8e2cba9/0.mp4",
+  "download_video": "https://apimedia.live/media/results/676ea1c5104a168ae3ea027ed8e2cba9/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/676ea1c5104a168ae3ea027ed8e2cba9/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1024.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/676ea1c5104a168ae3ea027ed8e2cba9/0_thumb.webp",
+  "script": "Сделай так что этот кот пузатый в зарыганой майке пьет пиво и курит",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1024.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1024.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1024-img-0.webp",
+    "https://cdn.neuralbox.io/images/104841/52adde15f74097583c4c36cf92f1b369.jpg"
+  ],
+  "params": {
+    "input": {
+      "duration": "9",
+      "resolution": "480p"
+    },
+    "aspect_ratio": "16:9",
+    "model_fields": {
+      "grok_mode": "fun"
+    }
+  },
+  "created_at": "2026-10-13 07:47:35.093536Z",
+  "like_count": 16
+}

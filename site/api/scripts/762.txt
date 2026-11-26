@@ -1,0 +1,19 @@
+**Prompt (English)**
+
+Vertical 9:16 video, 5 seconds, one continuous shot, no cuts, photorealistic, shot-on-phone look.
+
+@video1 is the base scene. Take the person, face, hairstyle, clothing, pose, interior, lighting and camera angle from @video1 and keep them unchanged.
+
+@image1 is the animal. Preserve the species, color, fur and feather pattern, body proportions and face from @image1 exactly.
+
+Task: seamlessly place the animal from @image1 into the scene from @video1. One [ANIMAL] from @image1 rests on the person's lap and arms while the person from @video1 slowly and calmly strokes its back and head. Two more identical animals from @image1 stand on the floor in the foreground, close to the camera, large in frame, partly cropped by the edges.
+
+Motion: the animal from @image1 breathes, shifts slightly, turns its head and blinks, its fur reacts to the touch of the hand. The two animals on the floor slowly turn their heads and step in place. The person from @video1 moves naturally: blinks, tilts the head slightly, looks into the camera.
+
+Camera: keep the framing of @video1, static shot with subtle handheld breathing, very slow dolly-in toward the end.
+
+Light and physics: the lighting, color temperature and grain of the animal from @image1 match @video1 exactly. Soft contact shadows under its body and where the hands touch it, the animal overlaps the clothing, fingers rest on top of the fur and press it down slightly.
+
+Audio: quiet indoor ambience from @video1, no music, no speech.
+
+Negative: no cuts, no flicker, no face or hand distortion of the person from @video1, no change of species or color from @image1, no glow or halo around the animal, no floating body, no extra people or objects, no text or logos in frame, no cartoon style.

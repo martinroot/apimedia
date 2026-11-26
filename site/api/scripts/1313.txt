@@ -1,0 +1,64 @@
+TASK: TWO-PERSON IDENTITY REPLACEMENT — 13-SECOND VIDEO
+
+Replace both original people in the reference video with the individuals from the provided reference images.
+
+* @image1 — WOMAN: Replace the original woman throughout the entire video. Transfer her exact facial identity, facial structure, skin tone, hairstyle, hair color, hair length, body proportions, and clothing from @image1.
+* @image2 — MAN: Replace the original man throughout the entire video. Transfer his exact facial identity, facial structure, skin tone, hairstyle, hair color, body proportions, and clothing from @image2.
+
+Both characters must remain completely consistent with their reference images throughout the entire sequence.
+
+SECOND-BY-SECOND INSTRUCTIONS
+
+00:00–00:01
+Close-up of the woman from @image1 standing beside a large window at night. She looks slightly upward and to her right with a soft, affectionate expression. Preserve the original head angle, subtle facial movements, blinking, and natural breathing. Her face, hair, and outfit must match @image1 exactly.
+
+00:01–00:02
+The woman continues looking toward the approaching man. The camera shifts slightly as the man from @image2 enters the frame from the right. Preserve the original camera movement and the exact timing of his entrance. Both identities must remain accurate.
+
+00:02–00:03
+The man gently raises his hand toward the woman’s face, touching her hair and cheek. She tilts her head upward to meet his gaze. Reproduce the exact hand trajectory, finger placement, eye contact, and facial expressions. Maintain realistic physical contact between his hand and her face.
+
+00:03–00:04
+The couple stands face-to-face, very close together. The woman smiles affectionately while looking into the man’s eyes. His hand remains near her cheek and ear. Preserve the subtle smiles, natural eye movements, and original distance between their faces.
+
+00:04–00:05
+The woman slightly lifts her chin toward the man. He looks down at her with a gentle expression. Preserve their original posture, head movements, and romantic interaction. Ensure realistic facial anatomy from both side-profile angles.
+
+00:05–00:06
+The couple maintains intimate eye contact. The man’s hand moves subtly near the woman’s hair and shoulder. Reproduce the exact timing of their expressions and small body movements. Keep their reference-image clothing and hairstyles unchanged.
+
+00:06–00:07
+The man gently places his hand against the woman’s cheek again. She looks up at him with a soft smile. Preserve the original hand position, finger movements, head angles, and facial expressions. Ensure realistic skin contact without distortions.
+
+00:07–00:08
+The woman gradually lowers her gaze and closes her eyes slightly as the man gently caresses her cheek. His expression remains tender. Reproduce the precise motion of his fingers along her face and the natural movement of her hair.
+
+00:08–00:09
+The woman leans her face slightly into the man’s hand, her eyes lowered. He continues looking at her. Preserve the original emotional expression, head movement, and gentle physical interaction. Avoid any unnatural facial deformation.
+
+00:09–00:10
+The woman slowly lifts her face again, returning her gaze toward the man. His hand remains against her cheek. Match the exact speed of her movement and the original positioning of both characters.
+
+00:10–00:11
+The couple looks into each other’s eyes. The woman’s expression becomes affectionate and playful. The man maintains a soft, relaxed gaze. Preserve the original micro-expressions, blinking, and subtle head movements.
+
+00:11–00:12
+The woman briefly closes her eyes and leans slightly closer to the man. His hand gently supports the side of her face. Maintain accurate hand-to-face contact and natural movement of both characters.
+
+00:12–00:13
+The woman opens her eyes and looks up at the man with a gentle smile. He looks back at her while holding her cheek. Preserve the exact final pose, expressions, camera framing, and ending timing of the original video.
+
+STRICT IDENTITY AND VISUAL CONSISTENCY RULES
+
+1. Replace both original identities completely. No facial features from the original actors may remain.
+2. Use @image1 exclusively for the woman’s appearance and @image2 exclusively for the man’s appearance.
+3. Preserve the exact hairstyles, hair colors, hair lengths, skin tones, facial proportions, and clothing from their respective reference images.
+4. Preserve all original actions, gestures, expressions, eye movements, head rotations, and physical interactions.
+5. Maintain the original nighttime city background, illuminated buildings, window reflections, and colorful exterior lights.
+6. Preserve the original vertical 9:16 framing, camera angles, camera motion, lighting, and video duration.
+7. Ensure realistic hands, fingers, facial anatomy, skin texture, hair physics, and natural contact between both characters.
+8. Maintain stable facial identities during profile views, head rotations, partial occlusions, and close physical contact.
+9. Do not change the choreography, emotional tone, environment, or timing.
+10. Do not introduce additional people, objects, camera cuts, or new actions.
+
+FINAL OUTPUT: A photorealistic 13-second video matching the original reference footage frame by frame, with only the two original people replaced by the exact individuals from @image1 and @image2, including their faces, hairstyles, bodies, and clothing. No identity drift, face morphing, flickering, distorted fingers, or unnatural transitions.

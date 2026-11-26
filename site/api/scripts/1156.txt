@@ -1,0 +1,81 @@
+STRICT IDENTITY LOCK — PHOTO IDENTITY ONLY
+
+Use the uploaded PHOTO as the ONLY and EXACT source of the woman’s identity, face, hairstyle, hair color, eye color, body appearance, and clothing.
+
+Use the uploaded VIDEO ONLY as the source of motion, gestures, body movements, facial expressions in motion, timing, and camera movement.
+
+1. WOMAN FROM THE PHOTO — ABSOLUTE PRIORITY
+
+The woman visible in the final video MUST be the exact same woman from the reference PHOTO.
+
+Preserve her identity with maximum accuracy:
+
+* EXACT same face and facial structure as the photo.
+* EXACT same eyes and eye color.
+* EXACT same eyebrows, nose, lips, jawline, cheeks, and chin.
+* EXACT same skin tone and natural skin texture.
+* EXACT same hairstyle, haircut, hair length, hair color, and hair styling as the photo.
+* EXACT same body appearance and natural proportions.
+* EXACT same clothing, including the precise outfit, colors, cut, fabric, and visible details from the photo.
+
+The reference photo is the absolute authority for the woman’s appearance.
+
+2. VIDEO — MOTION ONLY
+
+Use the source video exclusively to reproduce:
+
+* Body movements and gestures.
+* Arm and hand movements.
+* Head movements and turns.
+* Walking, sitting, standing, or other actions shown in the video.
+* Movement timing and sequence.
+* Natural movement dynamics.
+* Camera movement and framing, if present.
+
+Reproduce the movements as closely as possible while keeping the woman from the reference photo.
+
+Do NOT use the woman in the source video as an identity reference.
+
+Do not copy the source video’s woman’s face, facial features, hairstyle, hair color, eye color, body appearance, or clothing.
+
+The original video provides movement only. It must NEVER determine what the woman looks like.
+
+3. STRICT SOURCE SEPARATION
+
+PHOTO = WOMAN’S IDENTITY + FACE + HAIR + HAIRSTYLE + HAIR COLOR + EYES + BODY APPEARANCE + CLOTHING.
+
+VIDEO = MOVEMENTS + GESTURES + ACTIONS + MOVEMENT TIMING + CAMERA MOVEMENT.
+
+Never exchange, blend, average, combine, or mix the woman’s appearance from the photo with the woman’s appearance from the video.
+
+Do not generate a new woman. Do not reinterpret the reference woman’s face. Do not replace her with a similar-looking person.
+
+4. CLOTHING AND HAIR PRESERVATION
+
+The woman must wear EXACTLY the same outfit shown in the reference photo throughout the entire video.
+
+Her hair must remain EXACTLY as shown in the reference photo, including the haircut, length, color, and styling.
+
+Do not copy the outfit or hairstyle from the source video.
+
+Do not invent new clothes, accessories, hairstyles, or appearance details.
+
+5. FINAL VIDEO REQUIREMENTS
+
+Create a photorealistic video in which the woman from the reference photo performs the actions from the source video.
+
+Maintain consistent facial identity during every frame, including head turns, changes in expression, and body movements.
+
+Preserve realistic human anatomy, natural skin texture, consistent hair, and accurate clothing.
+
+No identity swapping. No face morphing. No facial blending. No identity drift. No appearance changes between frames.
+
+ABSOLUTE FINAL RULE
+
+THE WOMAN IN THE FINAL VIDEO MUST BE THE WOMAN FROM THE PHOTO — NOT THE WOMAN FROM THE VIDEO.
+
+Her face, hair, hairstyle, hair color, eyes, body appearance, and clothing must come from the PHOTO.
+
+Only her movements and actions must come from the VIDEO.
+
+If any conflict occurs between the photo and the video, ALWAYS prioritize the PHOTO for the woman’s appearance and the VIDEO for movement only.

@@ -1,0 +1,35 @@
+{
+  "id": 944,
+  "title": "The character from image 1 performs all movements of the man from the reference v…",
+  "model": "higgsfield-genjutsu",
+  "model_name": "higgsfield-genjutsu",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "cinema"
+  ],
+  "video_url": "https://apimedia.live/media/results/52dd34db-95c5-4bab-b4a3-cd14cf0249fb/0.mp4",
+  "download_video": "https://apimedia.live/media/results/52dd34db-95c5-4bab-b4a3-cd14cf0249fb/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/52dd34db-95c5-4bab-b4a3-cd14cf0249fb/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/944.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/52dd34db-95c5-4bab-b4a3-cd14cf0249fb/0_thumb.webp",
+  "script": "The character from image 1 performs all movements of the man from the reference video, the character from image 2 performs all movements of the woman. Each character fully keeps their appearance from their image: face, hairstyle, body proportions, outfit and accessories. The character from image 2 wears white wired earphones in both ears, exactly as the woman in the original video. Follow the original motion, poses, gestures, camera movement and editing.\n\nShot by shot:\n0:00-0:01 - the character from image 2 stands by the red car in a rainy parking lot, looking down. The character from image 1 is not in the frame.\n0:01-0:02 - a blue van drives past. No characters in the frame.\n0:02-0:02.5 - wide shot: the character from image 2 pulls a dark cover over the red car.\n0:02.5-0:03 - close-up of the character from image 2 turning her head back over her shoulder.\n0:03-0:04 - the character from image 1 is pressed against the side of the blue van, his hand on the van. The character from image 2 is partly visible at the left edge.\n0:04-0:05.5 - close-up of the character from image 2 talking. The character from image 1 is out of focus in the right foreground.\n0:05.5-0:06.5 - close-up of the character from image 1 talking. The character from image 2 is out of focus at the left edge.\n0:06.5-0:08.5 - close-up of the character from image 2 talking. The character from image 1 is partly visible at the right edge.\n0:08.5-end - close-up of the character from image 1 talking. The character from image 2 is out of focus at the left edge.\n\nSame background, rainy weather and lighting as in the video, realistic and smooth.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/944.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/944.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/944-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/944-img-1.webp",
+    "https://cdn.neuralbox.io/images/1512/a7f41d5473fac203da870f7c90fb5a09.jpg",
+    "https://cdn.neuralbox.io/images/1512/326f883a5f3c766ef6b4d48bb826661a.png",
+    "https://cdn.neuralbox.io/gallery/refthumbs/944-0.webp",
+    "https://cdn.neuralbox.io/videos/1512/bd221ac7053969ae429053592e0a73f3.mp4"
+  ],
+  "params": {
+    "input": {
+      "video_url": "https://cdn.neuralbox.io/videos/1512/bd221ac7053969ae429053592e0a73f3.mp4",
+      "resolution": "720p"
+    }
+  },
+  "created_at": "2026-10-06 13:36:43.175245Z",
+  "like_count": 367
+}

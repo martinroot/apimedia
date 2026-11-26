@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>API MEDIA · Админка</title>
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="/">API<span>MEDIA</span></a>
+    <span class="header-title">Админка</span>
+    <nav class="header-nav">
+      <a class="header-nav-link" href="/">← Каталог</a>
+      <button class="header-nav-link" id="logout" hidden>Выйти</button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="login-card" id="login">
+    <h1>Вход в админку</h1>
+    <p class="muted">Управление шаблонами каталога API MEDIA.</p>
+    <form id="loginForm" class="login-form">
+      <label>Логин<input id="loginUser" value="admin" autocomplete="username"></label>
+      <label>Пароль<input id="loginPass" type="password" autocomplete="current-password" required></label>
+      <button class="primary" type="submit">Войти</button>
+      <span class="error" id="loginError" hidden></span>
+    </form>
+  </section>
+
+  <div id="panel" hidden>
+    <div class="admin-tabs">
+      <button class="tab active" data-tab="templates">Шаблоны</button>
+      <button class="tab" data-tab="import">Импорт из старого портала</button>
+      <button class="tab" data-tab="generate">Генерации</button>
+      <button class="tab" data-tab="diagnostics">Диагностика</button>
+      <button class="tab" data-tab="logs">Логи</button>
+    </div>
+
+    <section id="tab-templates">
+      <div class="toolbar">
+        <input id="search" placeholder="Поиск по названию или ID" autocomplete="off">
+        <select id="typeFilter">
+          <option value="">Все типы</option>
+          <option value="video">Видео</option>
+          <option value="image">Изображения</option>
+          <option value="logo">Логотипы</option>
+          <option value="presentation">Презентации</option>
+          <option value="music">Музыка</option>
+          <option value="voice">Текст в речь</option>
+        </select>
+        <label class="checkall"><input type="checkbox" id="selectAll"> Выбрать всё на странице</label>
+        <button class="danger" id="deleteSelected" disabled>Удалить выбранные</button>
+        <span class="muted" id="counter"></span>
+      </div>
+      <div class="admin-list" id="list"></div>
+      <button class="more" id="more" hidden>Показать ещё</button>
+    </section>
+
+    <section id="tab-import" hidden>
+    <h2>Импорт из старого портала (media / showcase.json)</h2>
+    <p class="muted">Отметьте генерации галочками — выбранные записи попадут в новую структуру (MySQL).</p>
+    <div class="toolbar">
+      <select id="oldState"><option value="missing">Не в базе</option><option value="imported">Уже в базе</option><option value="all">Все</option></select>
+      <select id="oldType"><option value="">Все типы</option><option value="video">video</option><option value="image">image</option><option value="audio">audio</option><option value="voice">voice</option></select>
+      <input id="oldSearch" type="search" placeholder="ID, модель, название…" style="width:240px" />
+      <button class="primary" id="oldReload">Обновить список</button>
+      <span class="muted" id="oldStats"></span>
+    </div>
+    <div class="toolbar">
+      <label class="checkall"><input type="checkbox" id="oldSelectAll" /> выбрать всё на странице</label>
+      <span class="muted" id="oldSelectedCount">Выбрано: 0</span>
+      <button class="primary" id="oldImportBtn">Импортировать выбранные</button>
+    </div>
+    <div id="oldList" class="admin-list"></div>
+    <p id="oldStatus" class="muted"></p>
+  </section>
+
+  <section id="tab-generate" hidden>
+      <div class="notice">Генерация выполняется через OpenRouter — это реальные платные запросы. Закрыты только модели с точным 1-в-1 аналогом: остальные помечаются в диагностике и не отправляются в генерацию. При «Повторить» исходники шаблона скачиваются в форму и их можно заменить. В логах сохраняются исходники и результаты генераций.</div>
+      <form id="genForm" class="gen-grid">
+        <label>Тип генерации
+          <select id="genType">
+            <option value="video">Видео</option>
+            <option value="image">Изображение</option>
+            <option value="logo">Логотип</option>
+            <option value="presentation">Презентация</option>
+          </select>
+        </label>
+        <label>Модель
+          <select id="genModel">
+            <option value="apimedia">apimedia</option>
+            <option value="higgsfield-genjutsu">higgsfield-genjutsu</option>
+          </select>
+        </label>
+        <label>Скрипт-провайдер
+          <input id="genProvider" list="providerList" placeholder="Например, higgsfield" autocomplete="off">
+          <datalist id="providerList"></datalist>
+        </label>
+        <label>Формат
+          <select id="genAspect">
+            <option value="16:9">16:9</option>
+            <option value="9:16">9:16</option>
+            <option value="1:1">1:1</option>
+          </select>
+        </label>
+        <label>Длительность
+          <select id="genDuration">
+            <option value="5">5 сек</option>
+            <option value="10">10 сек</option>
+          </select>
+        </label>
+        <label class="wide">Описание задачи
+          <textarea id="genPrompt" rows="4" placeholder="Опишите, что нужно сгенерировать"></textarea>
+        </label>
+        <div class="wide source-block">
+          <div class="source-head"><b>Исходные файлы</b><span class="muted" id="sourceHint">Нет — генерация только по тексту</span></div>
+          <div class="source-list" id="sourceList"></div>
+          <div class="source-add">
+            <input type="file" id="sourceFile" multiple accept="image/*,video/*,audio/*">
+            <input type="url" id="sourceUrl" placeholder="или ссылка на изображение/видео">
+            <button type="button" class="header-nav-link" id="addSourceUrl">Добавить ссылку</button>
+            <input type="file" id="replaceFile" hidden>
+          </div>
+          <p class="muted">Файлы из шаблона уже загружены на сервер — удалите лишние или замените своим файлом/ссылкой.</p>
+        </div>
+        <div class="wide gen-actions">
+          <button class="primary" type="submit">Сгенерировать</button>
+          <span class="muted" id="genStatus"></span>
+        </div>
+      </form>
+      <div class="gen-result" id="genResult">Здесь появится результат генерации</div>
+    </section>
+
+    <section id="tab-diagnostics" hidden>
+      <div class="diag-summary" id="diagSummary">Загрузка диагностики…</div>
+      <h2>Недостающие скрипты провайдеров</h2>
+      <p class="muted">Скрипт считается подключённым, если в <code id="diagScriptsDir"></code> есть файл <code>&lt;провайдер&gt;.py</code>.</p>
+      <div class="diag-list" id="diagScripts"></div>
+      <h2>Модели каталога без поддержки в бэкенде</h2>
+      <p class="muted">Модели из каталога, которых нет в списке доступных моделей генерации.</p>
+      <div class="diag-list" id="diagModels"></div>
+      <h2>Доступные модели генерации</h2>
+      <div class="diag-list" id="diagAvailable"></div>
+    </section>
+
+    <section id="tab-logs" hidden>
+      <div class="log-summary" id="logSummary">Загрузка логов…</div>
+      <div class="notice">Стоимость и ошибки пишутся реальными вызовами OpenRouter. Для каждой записи сохраняются и показываются медиа-исходники и результат генерации (превью/файл). Записи с нулевой ценой — служебные действия админки или ожидающие видеозадачи.</div>
+      <div class="log-list" id="logList"></div>
+    </section>
+  </div>
+
+  <div class="toast" id="toast" hidden></div>
+</main>
+<div class="modal" id="oldPreviewModal" hidden>
+    <div class="modal-backdrop" data-close-old-preview></div>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="oldPreviewTitle">
+      <button class="modal-close" type="button" data-close-old-preview aria-label="Закрыть">×</button>
+      <h3 id="oldPreviewTitle"></h3>
+      <div class="old-meta" id="oldPreviewMeta"></div>
+      <div class="counts-box" id="oldPreviewCounts"></div>
+      <div class="prompt-box" id="oldPreviewPrompt"></div>
+      <div class="media-grid" id="oldPreviewMedia"></div>
+    </div>
+  </div>
+<script src="admin.js?v=localmedia1"></script>
+</body>
+</html>

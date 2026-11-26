@@ -1,0 +1,34 @@
+{
+  "id": 732,
+  "title": "A 5-second photorealistic movie fight, one continuous medium-wide shot.",
+  "model": "kling-omni",
+  "model_name": "kling-omni",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "cinema"
+  ],
+  "video_url": "https://apimedia.live/media/results/ua_ccd1482e7d2f6019db97a8c5/0.mp4",
+  "download_video": "https://apimedia.live/media/results/ua_ccd1482e7d2f6019db97a8c5/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/ua_ccd1482e7d2f6019db97a8c5/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/732.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/ua_ccd1482e7d2f6019db97a8c5/0_thumb.webp",
+  "script": "A 5-second photorealistic movie fight, one continuous medium-wide shot.\n\nIDENTITY: @image_1 is the main actor. @image_2 is the SAME person viewed from another angle, used only for facial reference. Match his original facial proportions, eyes, eyebrows, nose, lips, ears, jawline, beard, skin tone and hair. Preserve his black cap, black T-shirt and blue jeans from @image_1. Retain his natural youthful appearance and slim build.\n\nLOCATION: The same elegant hotel corridor, cream walls, dark marble columns, warm wall lamps and turquoise accent lighting. Soft light keeps the actor's face visible.\n\nACTION:\n0–1 seconds: The lead stands alert in a natural stance. One clearly different adult stunt performer in a grey jacket approaches from screen-right.\n1–3 seconds: The attacker throws one broad staged punch. The lead ducks under it and responds with one short cinematic body punch. Show a readable moment of apparent contact, immediately followed by the attacker's reaction.\n3–5 seconds: The attacker recoils, takes two unsteady steps backward and stops against the wall. The lead regains his stance, watching him.\n\nGrounded stunt choreography: planted feet, believable weight shifts, balanced bodies, clear spacing and anatomically natural arms and hands. One action follows another. Keep both performers visible from head to below the knees. Camera stays steady with a subtle lateral movement. The lead's face remains mainly at a three-quarter angle.\n\nOnly two people. No spins, acrobatics, throws, flying bodies, extra attacks, gunfire or cuts. No slow motion. Natural motion blur confined to rapid movement. Sound: footsteps, clothing movement, one impact and breathing. No dialogue, music, bl",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/732.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/732.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/732-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/732-img-1.webp",
+    "https://cdn.neuralbox.io/images/124336/2bef2d40e567f79f598e18cea05ad605.jpeg",
+    "https://cdn.neuralbox.io/images/124336/1aa7782ee799022ff0088f74f09c2235.jpeg"
+  ],
+  "params": {
+    "input": {
+      "duration": 5,
+      "resolution": "720p"
+    },
+    "aspect_ratio": "16:9"
+  },
+  "created_at": "2026-09-11 11:06:35.01044Z",
+  "like_count": 87
+}

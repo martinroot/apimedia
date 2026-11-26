@@ -1,0 +1,37 @@
+{
+  "id": 1419,
+  "title": "Пресс-конференция GTA VI",
+  "model": "bytedance/seedance-2-5-flash",
+  "model_name": "bytedance/seedance-2-5-flash",
+  "media_type": "video",
+  "topics": [
+    "cinema",
+    "ads"
+  ],
+  "video_url": "https://apimedia.live/media/results/b8d1d1409e0b12db178e0a13c49d9e70/0.mp4",
+  "download_video": "https://apimedia.live/media/results/b8d1d1409e0b12db178e0a13c49d9e70/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/b8d1d1409e0b12db178e0a13c49d9e70/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1419.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/b8d1d1409e0b12db178e0a13c49d9e70/0_thumb.webp",
+  "script": "9:16 vertical video, 7 seconds, realistic handheld off-screen camera recording of a live broadcast press conference, slightly grainy TV screen look, clean full-frame without social media UI, overlays, or split-screen.\n0s to 1.2s: Wide shot of a professional keynote stage at a major gaming press event. A male executive in a dark blazer and black t-shirt stands behind a podium in front of a massive glowing screen showing pink and sunset-orange Vice City palm trees and a giant \"VI\" logo, matching the first reference image.\n1.2s to 5.5s: Fast broadcast cut to a tight close-up of the middle-aged executive with short brown hair and light stubble speaking seriously to the camera, matching the second reference image. He says clearly: \"I am sorry to announce that due to issues, GTA Online for GTA 6 is delayed until March 23rd, 2031.\"\n5.5s to 7s: Cut back to the wide stage shot with the giant \"VI\" logo and palm trees behind the speaker, matching the third reference image. Massive, bold white sans-serif text with a thick black outline slams onto the center of the screen on two lines reading: \"March 23,\" on the top line and \"2031\" on the bottom line. A dramatic, melancholic piano outro plays as the stream ends, and the crowd start booing. @image1 @image2 @image3",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1419.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1419.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1419-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1419-img-1.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1419-img-2.webp",
+    "https://cdn.neuralbox.io/seedance/18/33df89c7fd5f0c54776cbec9521ccfd2.jpg",
+    "https://cdn.neuralbox.io/seedance/18/1b32898a998312031e803c260fef93d0.jpg",
+    "https://cdn.neuralbox.io/seedance/18/a8807a3815fe333a6f7f1444b54f9b15.jpg"
+  ],
+  "params": {
+    "input": {
+      "duration": "7",
+      "resolution": "480p"
+    },
+    "aspect_ratio": "9:16",
+    "generate_audio": true
+  },
+  "created_at": "2026-11-18 21:38:15.813721Z",
+  "like_count": 50
+}

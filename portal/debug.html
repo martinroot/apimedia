@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="ru" data-bs-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Debug — GPU Portal</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<style>
+:root{--bg:#0a0e17;--card:#111827;--border:#1e293b;--primary:#6366f1;--primary-glow:rgba(99,102,241,.2);--success:#10b981;--danger:#ef4444;--warn:#f59e0b}
+*{box-sizing:border-box}
+body{background:var(--bg);color:#e2e8f0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;min-height:100vh;margin:0}
+.top-bar{position:sticky;top:0;z-index:100;background:rgba(10,14,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:14px 20px;display:flex;align-items:center;gap:14px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;font-weight:700;font-size:16px}
+.logo-icon{width:32px;height:32px;border-radius:9px;background:linear-gradient(135deg,var(--primary),#a855f7);display:flex;align-items:center;justify-content:center;font-size:15px}
+.badge-debug{background:rgba(239,68,68,.15);color:#ef4444;border:1px solid rgba(239,68,68,.3);border-radius:6px;padding:3px 10px;font-size:12px;font-weight:700;letter-spacing:.5px}
+.back-link{margin-left:auto;color:#64748b;text-decoration:none;font-size:14px;display:flex;align-items:center;gap:6px}
+.back-link:hover{color:#fff}
+.layout{display:grid;grid-template-columns:380px 1fr;gap:0;min-height:calc(100vh - 57px)}
+.sidebar{border-right:1px solid var(--border);padding:24px 20px;overflow-y:auto}
+.main{padding:24px 24px 60px;overflow-y:auto}
+.section-title{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:#475569;margin:0 0 12px}
+.card-block{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:18px;margin-bottom:16px}
+.field-label{font-size:12px;color:#64748b;margin-bottom:5px;display:block}
+.field-input{width:100%;background:#0d1421;border:1px solid var(--border);border-radius:8px;color:#e2e8f0;padding:9px 12px;font-size:13px;transition:border .15s}
+.field-input:focus{outline:none;border-color:var(--primary)}
+.token-row{display:flex;gap:8px;align-items:flex-end}
+.token-val{flex:1;background:#0d1421;border:1px solid var(--border);border-radius:8px;color:#10b981;padding:8px 10px;font-size:11px;font-family:monospace;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;cursor:pointer;min-height:36px;display:flex;align-items:center}
+.token-val.empty{color:#475569}
+.upload-zone{border:2px dashed var(--border);border-radius:10px;padding:24px 16px;text-align:center;cursor:pointer;transition:all .2s;position:relative}
+.upload-zone:hover,.upload-zone.drag{border-color:var(--primary);background:var(--primary-glow)}
+.upload-zone input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%}
+.upload-zone .icon{font-size:28px;color:#475569;margin-bottom:6px}
+.upload-zone p{font-size:12px;color:#64748b;margin:0}
+.preview-wrap{display:none;align-items:center;gap:12px;padding:10px 0}
+.preview-img{width:54px;height:96px;object-fit:cover;border-radius:8px;border:2px solid var(--primary)}
+.preview-info{font-size:12px;color:#94a3b8}
+.preview-name{font-size:13px;font-weight:600;color:#fff;margin-bottom:2px}
+.tpl-list{display:flex;flex-direction:column;gap:6px;max-height:220px;overflow-y:auto}
+.tpl-item{background:#0d1421;border:1px solid var(--border);border-radius:8px;padding:10px 12px;cursor:pointer;transition:all .15s;display:flex;align-items:center;gap:10px}
+.tpl-item:hover{border-color:var(--primary)}
+.tpl-item.selected{border-color:var(--primary);background:var(--primary-glow)}
+.tpl-item .tpl-name{font-size:13px;font-weight:600;flex:1}
+.tpl-item .tpl-type{font-size:10px;color:#64748b;background:#1e293b;border-radius:4px;padding:2px 6px}
+.tpl-empty{font-size:12px;color:#475569;text-align:center;padding:16px}
+.prompt-area{width:100%;background:#0d1421;border:1px solid var(--border);border-radius:8px;color:#e2e8f0;padding:10px 12px;font-size:13px;resize:vertical;min-height:70px;font-family:inherit;transition:border .15s}
+.prompt-area:focus{outline:none;border-color:var(--primary)}
+.btn-primary{background:var(--primary);color:#fff;border:none;border-radius:8px;padding:10px 18px;font-size:14px;font-weight:600;cursor:pointer;transition:opacity .15s;display:inline-flex;align-items:center;gap:7px}
+.btn-primary:hover{opacity:.85}
+.btn-primary:disabled{opacity:.4;cursor:not-allowed}
+.btn-sm{background:#1e293b;color:#94a3b8;border:1px solid var(--border);border-radius:6px;padding:6px 12px;font-size:12px;cursor:pointer;transition:all .15s;display:inline-flex;align-items:center;gap:5px}
+.btn-sm:hover{border-color:var(--primary);color:#fff}
+.btn-run{width:100%;justify-content:center;padding:12px}
+.btn-danger{background:rgba(239,68,68,.12);color:#ef4444;border:1px solid rgba(239,68,68,.25)}
+.btn-danger:hover{background:rgba(239,68,68,.2);border-color:#ef4444;color:#ef4444}
+.status-dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px}
+.s-queued{background:#f59e0b}.s-starting{background:#3b82f6;animation:pulse 1s infinite}
+.s-generating{background:var(--primary);animation:pulse 1s infinite}.s-done{background:var(--success)}
+.s-error{background:var(--danger)}.s-starting_worker{background:#8b5cf6;animation:pulse 1s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.4}}
+.jobs-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+.jobs-list{display:flex;flex-direction:column;gap:8px}
+.job-card{background:var(--card);border:1px solid var(--border);border-radius:10px;overflow:hidden;cursor:pointer;transition:border .15s}
+.job-card:hover{border-color:#334155}
+.job-card.active{border-color:var(--primary)}
+.job-head{display:flex;align-items:center;gap:10px;padding:12px 14px}
+.job-id{font-family:monospace;font-size:12px;color:#94a3b8;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.job-status-badge{font-size:11px;font-weight:600;padding:3px 8px;border-radius:5px;white-space:nowrap}
+.js-queued{background:rgba(245,158,11,.12);color:#f59e0b}
+.js-starting_worker,.js-starting{background:rgba(59,130,246,.12);color:#60a5fa}
+.js-generating{background:rgba(99,102,241,.12);color:#a5b4fc}
+.js-done{background:rgba(16,185,129,.12);color:#34d399}
+.js-error{background:rgba(239,68,68,.12);color:#f87171}
+.detail-panel{background:var(--card);border:1px solid var(--border);border-radius:12px;overflow:hidden}
+.detail-empty{padding:60px 20px;text-align:center;color:#475569}
+.detail-empty i{font-size:40px;margin-bottom:12px;display:block}
+.detail-header{padding:16px 18px;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:10px}
+.detail-job-id{font-family:monospace;font-size:13px;color:#94a3b8;flex:1}
+.detail-body{padding:18px}
+.progress-ring{display:flex;flex-direction:column;align-items:center;padding:20px 0}
+.spinner{width:56px;height:56px;border:3px solid var(--border);border-top-color:var(--primary);border-radius:50%;animation:spin .8s linear infinite;margin-bottom:14px}
+@keyframes spin{to{transform:rotate(360deg)}}
+.progress-phase{font-size:15px;font-weight:700;margin-bottom:4px}
+.progress-bar-wrap{width:100%;height:5px;background:#1e293b;border-radius:3px;overflow:hidden;margin:12px 0 4px}
+.progress-fill{height:5px;background:var(--primary);border-radius:3px;transition:width 1s}
+.result-video{width:100%;aspect-ratio:9/16;max-height:440px;object-fit:contain;background:#000;display:block;border-radius:8px}
+.meta-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:14px 0}
+.meta-item{background:#0d1421;border:1px solid var(--border);border-radius:8px;padding:10px 12px}
+.meta-label{font-size:10px;color:#475569;margin-bottom:3px}
+.meta-value{font-size:15px;font-weight:700;color:#fff}
+.meta-sub{font-size:10px;color:#64748b}
+.log-block{background:#050b14;border:1px solid var(--border);border-radius:8px;padding:12px;font-family:monospace;font-size:11px;color:#94a3b8;max-height:220px;overflow-y:auto;white-space:pre-wrap;word-break:break-all;margin-top:12px}
+.log-block .key{color:#7dd3fc}.log-block .str{color:#86efac}.log-block .num{color:#fca5a5}.log-block .bool{color:#c4b5fd}
+.toast-wrap{position:fixed;bottom:20px;right:20px;z-index:999;display:flex;flex-direction:column;gap:8px}
+.toast{background:#1e293b;border:1px solid var(--border);border-radius:8px;padding:10px 16px;font-size:13px;animation:slide-in .2s ease;display:flex;align-items:center;gap:8px;min-width:220px;max-width:320px}
+.toast.ok{border-left:3px solid var(--success);color:#34d399}
+.toast.err{border-left:3px solid var(--danger);color:#f87171}
+.toast.info{border-left:3px solid var(--primary);color:#a5b4fc}
+@keyframes slide-in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:860px){.layout{grid-template-columns:1fr}.sidebar{border-right:none;border-bottom:1px solid var(--border)}}
+</style>
+</head>
+<body>
+
+<div class="top-bar">
+  <a href="index.html" class="logo">
+    <div class="logo-icon">⚡</div>
+    GPU Portal
+  </a>
+  <span class="badge-debug"><i class="bi bi-bug-fill"></i> DEBUG</span>
+  <div style="margin-left:8px;font-size:13px;color:#64748b">Video API Tester</div>
+  <a href="index.html" class="back-link"><i class="bi bi-arrow-left"></i> Portal</a>
+</div>
+
+<div class="layout">
+  <div class="sidebar">
+    <div class="section-title">1. Авторизация</div>
+    <div class="card-block" style="margin-bottom:20px">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px">
+        <div>
+          <label class="field-label">Логин</label>
+          <input class="field-input" id="inp-user" type="text" value="admin">
+        </div>
+        <div>
+          <label class="field-label">Пароль</label>
+          <input class="field-input" id="inp-pass" type="password" value="gpu2026">
+        </div>
+      </div>
+      <div style="margin-bottom:10px">
+        <label class="field-label">Хост API</label>
+        <input class="field-input" id="inp-host" type="text" placeholder="http://localhost:8899">
+      </div>
+      <div class="token-row">
+        <div style="flex:1">
+          <label class="field-label">Токен</label>
+          <div class="token-val empty" id="token-display">— нет токена —</div>
+        </div>
+        <button class="btn-sm" id="btn-login" onclick="doLogin()" style="margin-bottom:0;align-self:flex-end"><i class="bi bi-key"></i> Login</button>
+        <button class="btn-sm" onclick="checkHealth()" style="align-self:flex-end"><i class="bi bi-heart-pulse"></i></button>
+      </div>
+    </div>
+
+    <div class="section-title">2. Фото</div>
+    <div class="card-block" style="margin-bottom:20px">
+      <div class="upload-zone" id="drop-zone">
+        <input type="file" id="file-input" accept="image/*" onchange="handleFile(this.files[0])">
+        <div class="icon"><i class="bi bi-image"></i></div>
+        <p>Перетащите фото или нажмите</p>
+        <p style="margin-top:4px;font-size:11px">JPG, PNG, WEBP</p>
+      </div>
+      <div class="preview-wrap" id="preview-wrap">
+        <img class="preview-img" id="preview-img" src="" alt="">
+        <div>
+          <div class="preview-name" id="preview-name">—</div>
+          <div class="preview-info" id="preview-size">—</div>
+        </div>
+        <button class="btn-sm" style="margin-left:auto" onclick="clearFile()"><i class="bi bi-x"></i></button>
+      </div>
+    </div>
+
+    <div class="section-title">3. Шаблон</div>
+    <div class="card-block" style="margin-bottom:20px">
+      <div class="tpl-list" id="tpl-list">
+        <div class="tpl-empty">Войдите для загрузки шаблонов</div>
+      </div>
+      <div style="margin-top:10px">
+        <label class="field-label">Ручной ID шаблона</label>
+        <input class="field-input" id="tpl-manual" type="text" placeholder="wan22-i2v" oninput="manualTplSelect(this.value)">
+      </div>
+    </div>
+
+    <div class="section-title">4. Промпт</div>
+    <div class="card-block" style="margin-bottom:20px">
+      <textarea class="prompt-area" id="prompt-input" placeholder="slowly turns head, cinematic, 4k..."></textarea>
+      <div style="margin-top:8px;display:flex;gap:6px;flex-wrap:wrap">
+        <button class="btn-sm" onclick="setPrompt('slowly turns head, cinematic, soft light')"><i class="bi bi-magic"></i> Preset 1</button>
+        <button class="btn-sm" onclick="setPrompt('zoom in slowly, bokeh background, portrait film')"><i class="bi bi-magic"></i> Preset 2</button>
+        <button class="btn-sm" onclick="setPrompt('wind blowing hair, outdoor, golden hour')"><i class="bi bi-magic"></i> Preset 3</button>
+      </div>
+    </div>
+
+    <button class="btn-primary btn-run" id="btn-run" onclick="runJob()" disabled>
+      <i class="bi bi-play-fill"></i> Запустить генерацию
+    </button>
+    <div style="margin-top:10px;font-size:11px;color:#475569;text-align:center">POST /api/test → polling /api/jobs/{id}</div>
+  </div>
+
+  <div class="main">
+    <div class="jobs-header">
+      <div class="section-title" style="margin:0">Задачи</div>
+      <div style="display:flex;gap:8px">
+        <button class="btn-sm" onclick="loadJobs()"><i class="bi bi-arrow-clockwise"></i> Refresh</button>
+        <button class="btn-sm btn-danger" onclick="clearDetail()"><i class="bi bi-x-circle"></i> Clear</button>
+      </div>
+    </div>
+    <div style="display:grid;grid-template-columns:300px 1fr;gap:16px;align-items:start">
+      <div>
+        <div class="jobs-list" id="jobs-list">
+          <div style="font-size:12px;color:#475569;text-align:center;padding:20px">Нет задач</div>
+        </div>
+      </div>
+      <div class="detail-panel" id="detail-panel">
+        <div class="detail-empty">
+          <i class="bi bi-terminal"></i>
+          <div>Выберите задачу или запустите генерацию</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="toast-wrap" id="toast-wrap"></div>
+
+<script>
+var TOKEN = '';
+var SELECTED_TPL = '';
+var SELECTED_FILE = null;
+var ACTIVE_JOB_ID = null;
+var POLL_TIMER = null;
+
+function apiBase() {
+  var h = document.getElementById('inp-host').value.trim();
+  return h || location.origin;
+}
+
+async function apiFetch(path, opts) {
+  opts = opts || {};
+  var url = apiBase() + path;
+  var headers = Object.assign({}, opts.headers || {});
+  if (TOKEN) headers['Authorization'] = 'Bearer ' + TOKEN;
+  var res = await fetch(url, Object.assign({}, opts, {headers: headers}));
+  return res;
+}
+
+function toast(msg, type) {
+  type = type || 'info';
+  var wrap = document.getElementById('toast-wrap');
+  var el = document.createElement('div');
+  el.className = 'toast ' + type;
+  var icon = type === 'ok' ? 'check-circle' : type === 'err' ? 'x-circle' : 'info-circle';
+  el.innerHTML = '<i class="bi bi-' + icon + '"></i> ' + msg;
+  wrap.appendChild(el);
+  setTimeout(function() { el.remove(); }, 3500);
+}
+
+function fmtSec(s) { return s != null ? s.toFixed(1) + 's' : '—'; }
+function fmtUSD(u) { return u != null ? '$' + u.toFixed(4) : '—'; }
+function fmtSize(b) { return b > 1048576 ? (b/1048576).toFixed(1)+' MB' : Math.round(b/1024)+' KB'; }
+
+async function doLogin() {
+  var btn = document.getElementById('btn-login');
+  btn.disabled = true; btn.innerHTML = '<i class="bi bi-hourglass"></i>';
+  try {
+    var res = await apiFetch('/api/login', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({username: document.getElementById('inp-user').value, password: document.getElementById('inp-pass').value})
+    });
+    var data = await res.json();
+    if (data.token) {
+      TOKEN = data.token;
+      var td = document.getElementById('token-display');
+      td.textContent = TOKEN.substring(0,32) + '...';
+      td.classList.remove('empty');
+      td.onclick = function() { navigator.clipboard.writeText(TOKEN); toast('Токен скопирован', 'ok'); };
+      toast('Авторизация успешна', 'ok');
+      updateRunBtn(); loadTemplates(); loadJobs();
+    } else { toast(data.error || 'Ошибка авторизации', 'err'); }
+  } catch(e) { toast('Нет соединения: ' + e.message, 'err'); }
+  finally { btn.disabled = false; btn.innerHTML = '<i class="bi bi-key"></i> Login'; }
+}
+
+async function checkHealth() {
+  try {
+    var res = await apiFetch('/api/health');
+    var data = await res.json();
+    toast('Health: ' + (data.status || JSON.stringify(data)), 'ok');
+  } catch(e) { toast('Health fail: ' + e.message, 'err'); }
+}
+
+async function loadTemplates() {
+  if (!TOKEN) return;
+  try {
+    var res = await apiFetch('/api/templates');
+    var data = await res.json();
+    renderTemplates(data.templates || []);
+  } catch(e) {}
+}
+
+function renderTemplates(tpls) {
+  var el = document.getElementById('tpl-list');
+  if (!tpls.length) { el.innerHTML = '<div class="tpl-empty">Нет шаблонов</div>'; return; }
+  el.innerHTML = tpls.map(function(t) {
+    return '<div class="tpl-item" data-id="' + t.id + '" onclick="selectTpl(\'' + t.id + '\',this)">' +
+      '<div class="tpl-name">' + (t.name || t.id) + '</div>' +
+      '<span class="tpl-type">' + (t.type || t.mode || '?') + '</span></div>';
+  }).join('');
+}
+
+function selectTpl(id, el) {
+  SELECTED_TPL = id;
+  document.querySelectorAll('.tpl-item').forEach(function(e) { e.classList.remove('selected'); });
+  el.classList.add('selected');
+  document.getElementById('tpl-manual').value = id;
+  updateRunBtn();
+}
+
+function manualTplSelect(val) {
+  SELECTED_TPL = val.trim();
+  document.querySelectorAll('.tpl-item').forEach(function(e) { e.classList.remove('selected'); });
+  updateRunBtn();
+}
+
+function setPrompt(text) { document.getElementById('prompt-input').value = text; }
+
+function handleFile(file) {
+  if (!file) return;
+  SELECTED_FILE = file;
+  var reader = new FileReader();
+  reader.onload = function(e) {
+    document.getElementById('preview-img').src = e.target.result;
+    document.getElementById('preview-name').textContent = file.name;
+    document.getElementById('preview-size').textContent = fmtSize(file.size) + ' · ' + file.type;
+    document.getElementById('drop-zone').style.display = 'none';
+    var pw = document.getElementById('preview-wrap');
+    pw.style.display = 'flex';
+  };
+  reader.readAsDataURL(file);
+  updateRunBtn();
+}
+
+function clearFile() {
+  SELECTED_FILE = null;
+  document.getElementById('file-input').value = '';
+  document.getElementById('drop-zone').style.display = 'block';
+  document.getElementById('preview-wrap').style.display = 'none';
+  updateRunBtn();
+}
+
+var dz = document.getElementById('drop-zone');
+['dragover','dragenter'].forEach(function(ev) { dz.addEventListener(ev, function(e) { e.preventDefault(); dz.classList.add('drag'); }); });
+['dragleave','drop'].forEach(function(ev) { dz.addEventListener(ev, function(e) { e.preventDefault(); dz.classList.remove('drag'); }); });
+dz.addEventListener('drop', function(e) { var f = e.dataTransfer.files[0]; if(f) handleFile(f); });
+
+function updateRunBtn() {
+  document.getElementById('btn-run').disabled = !(TOKEN && SELECTED_FILE && SELECTED_TPL);
+}
+
+async function runJob() {
+  if (!TOKEN || !SELECTED_FILE || !SELECTED_TPL) { toast('Заполните все поля', 'err'); return; }
+  var btn = document.getElementById('btn-run');
+  btn.disabled = true; btn.innerHTML = '<i class="bi bi-hourglass-split"></i> Отправка...';
+  var fd = new FormData();
+  fd.append('template_id', SELECTED_TPL);
+  fd.append('prompt', document.getElementById('prompt-input').value);
+  fd.append('image', SELECTED_FILE, SELECTED_FILE.name);
+  try {
+    var res = await apiFetch('/api/test', {method: 'POST', body: fd});
+    var data = await res.json();
+    if (data.job_id) {
+      toast('Job создан: ' + data.job_id.slice(-10), 'ok');
+      ACTIVE_JOB_ID = data.job_id;
+      startPolling(data.job_id);
+      setTimeout(loadJobs, 500);
+    } else { toast(data.error || 'Ошибка запуска', 'err'); }
+  } catch(e) { toast('Ошибка: ' + e.message, 'err'); }
+  finally { btn.disabled = false; btn.innerHTML = '<i class="bi bi-play-fill"></i> Запустить генерацию'; updateRunBtn(); }
+}
+
+function startPolling(jobId) {
+  stopPolling();
+  pollOnce(jobId);
+  POLL_TIMER = setInterval(function() { pollOnce(jobId); }, 3000);
+}
+function stopPolling() { if (POLL_TIMER) { clearInterval(POLL_TIMER); POLL_TIMER = null; } }
+
+async function pollOnce(jobId) {
+  try {
+    var res = await apiFetch('/api/jobs/' + jobId);
+    var job = await res.json();
+    renderDetail(job);
+    if (ACTIVE_JOB_ID === jobId) loadJobs();
+    if (job.status === 'done' || job.status === 'error') {
+      stopPolling();
+      toast(job.status === 'done' ? 'Генерация завершена!' : 'Ошибка генерации', job.status === 'done' ? 'ok' : 'err');
+    }
+  } catch(e) {}
+}
+
+async function loadJobs() {
+  if (!TOKEN) return;
+  try {
+    var res = await apiFetch('/api/jobs');
+    var data = await res.json();
+    renderJobs(data.jobs || []);
+  } catch(e) {}
+}
+
+function renderJobs(jobs) {
+  var el = document.getElementById('jobs-list');
+  if (!jobs.length) { el.innerHTML = '<div style="font-size:12px;color:#475569;text-align:center;padding:20px">Нет задач</div>'; return; }
+  el.innerHTML = jobs.map(function(j) { return jobCardHtml(j); }).join('');
+}
+
+function statusLabel(s) {
+  var map = {queued:'Очередь',starting_worker:'Запуск GPU',starting:'Старт',generating:'Генерация',done:'Готово',error:'Ошибка'};
+  return map[s] || s;
+}
+
+function jobCardHtml(j) {
+  var isActive = j.job_id === ACTIVE_JOB_ID;
+  var shortId = j.job_id.replace('test-','').substring(0,16);
+  var st = j.status || 'unknown';
+  var meta = j.template_id ? ('<div style="padding:0 14px 10px;font-size:11px;color:#475569">' + j.template_id + (j.total_sec ? ' · ' + fmtSec(j.total_sec) : '') + '</div>') : '';
+  return '<div class="job-card' + (isActive?' active':'') + '" onclick="selectJob(\'' + j.job_id + '\')">' +
+    '<div class="job-head"><span class="status-dot s-' + st + '"></span><span class="job-id">' + shortId + '</span>' +
+    '<span class="job-status-badge js-' + st + '">' + statusLabel(st) + '</span></div>' + meta + '</div>';
+}
+
+async function selectJob(jobId) {
+  ACTIVE_JOB_ID = jobId;
+  document.querySelectorAll('.job-card').forEach(function(c) { c.classList.remove('active'); });
+  try {
+    var res = await apiFetch('/api/jobs/' + jobId);
+    var job = await res.json();
+    renderDetail(job);
+    loadJobs();
+    if (job.status !== 'done' && job.status !== 'error') startPolling(jobId);
+  } catch(e) { toast('Ошибка загрузки задачи', 'err'); }
+}
+
+function clearDetail() {
+  stopPolling(); ACTIVE_JOB_ID = null;
+  document.getElementById('detail-panel').innerHTML = '<div class="detail-empty"><i class="bi bi-terminal"></i><div>Выберите задачу или запустите генерацию</div></div>';
+  document.querySelectorAll('.job-card').forEach(function(c) { c.classList.remove('active'); });
+}
+
+function jsonBlock(obj) {
+  var j = JSON.stringify(obj, null, 2)
+    .replace(/("[\w_]+")\s*:/g, '<span class="key">$1</span>:')
+    .replace(/:\s*"([^"]*)"/g, ': <span class="str">"$1"</span>')
+    .replace(/:\s*(\d+\.?\d*)/g, ': <span class="num">$1</span>')
+    .replace(/:\s*(true|false|null)/g, ': <span class="bool">$1</span>');
+  return '<div class="log-block">' + j + '</div>';
+}
+
+function renderDetail(job) {
+  var panel = document.getElementById('detail-panel');
+  var st = job.status;
+  var header = '<div class="detail-header">' +
+    '<span class="status-dot s-' + st + '"></span>' +
+    '<span class="detail-job-id">' + job.job_id + '</span>' +
+    '<span class="job-status-badge js-' + st + '">' + statusLabel(st) + '</span>' +
+    '<button class="btn-sm" style="margin-left:auto" onclick="navigator.clipboard.writeText(\'' + job.job_id + '\');toast(\'Скопировано\',\'ok\')"><i class="bi bi-clipboard"></i></button>' +
+    '</div>';
+  var body = '';
+  if (st === 'done') {
+    var outputs = (job.result && job.result.outputs) ? job.result.outputs : [];
+    var videoSrc = outputs[0] ? apiBase() + '/results/' + outputs[0] : null;
+    body = '<div class="detail-body">' +
+      (videoSrc ? '<video class="result-video" controls autoplay muted loop src="' + videoSrc + '"></video>' : '<div style="padding:20px;color:#475569;text-align:center">Нет видео-файла</div>') +
+      '<div class="meta-grid">' +
+        '<div class="meta-item"><div class="meta-label">Генерация</div><div class="meta-value">' + fmtSec(job.generation_sec) + '</div></div>' +
+        '<div class="meta-item"><div class="meta-label">Загрузка GPU</div><div class="meta-value">' + fmtSec(job.worker_boot_sec) + '</div></div>' +
+        '<div class="meta-item"><div class="meta-label">Итого</div><div class="meta-value">' + fmtSec(job.total_sec) + '</div></div>' +
+        '<div class="meta-item"><div class="meta-label">Стоимость</div><div class="meta-value">' + fmtUSD(job.cost_usd) + '</div><div class="meta-sub">' + (job.gpu||'—') + ' · $' + (job.dph||'?') + '/ч</div></div>' +
+      '</div>' +
+      (videoSrc ? '<a href="' + videoSrc + '" download class="btn-sm" style="width:100%;justify-content:center;margin-bottom:10px;padding:10px"><i class="bi bi-download"></i> Скачать видео</a>' : '') +
+      '<div style="font-size:11px;color:#475569;margin-bottom:4px">Raw JSON</div>' + jsonBlock(job) + '</div>';
+  } else if (st === 'error') {
+    body = '<div class="detail-body">' +
+      '<div style="background:rgba(239,68,68,.08);border:1px solid rgba(239,68,68,.2);border-radius:8px;padding:14px;color:#f87171;font-size:13px;margin-bottom:14px">' +
+      '<i class="bi bi-exclamation-triangle-fill"></i> ' + (job.error || 'Неизвестная ошибка') + '</div>' +
+      jsonBlock(job) + '</div>';
+  } else {
+    var phases = {queued:5,starting_worker:25,starting:60,generating:85};
+    var pct = phases[st] || 0;
+    var phaseNames = {queued:'В очереди',starting_worker:'Запуск GPU-воркера...',starting:'Инициализация ComfyUI...',generating:'Генерация видео (Wan 2.2)...'};
+    body = '<div class="detail-body"><div class="progress-ring"><div class="spinner"></div>' +
+      '<div class="progress-phase">' + (phaseNames[st] || st) + '</div>' +
+      '<div style="font-size:12px;color:#64748b">Шаблон: ' + (job.template_id||'—') + '</div>' +
+      '<div class="progress-bar-wrap"><div class="progress-fill" style="width:' + pct + '%"></div></div>' +
+      '<div style="font-size:11px;color:#475569">' + pct + '% · polling каждые 3с</div></div>' +
+      jsonBlock(job) + '</div>';
+  }
+  panel.innerHTML = header + body;
+}
+
+document.getElementById('inp-host').value = location.origin;
+setInterval(function() { if (TOKEN) loadJobs(); }, 10000);
+</script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+{
+  "id": 833,
+  "title": "Use as the main reference for the scene, camera movement, pacing, choreography an…",
+  "model": "bytedance/seedance-2-5",
+  "model_name": "bytedance/seedance-2-5",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "cinema",
+    "holiday"
+  ],
+  "video_url": "https://apimedia.live/media/results/4d764d7f34f6c37592e810857e7d3089/0.mp4",
+  "download_video": "https://apimedia.live/media/results/4d764d7f34f6c37592e810857e7d3089/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/4d764d7f34f6c37592e810857e7d3089/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/833.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/4d764d7f34f6c37592e810857e7d3089/0_thumb.webp",
+  "script": "Use @video1 as the main reference for the scene, camera movement, pacing, choreography and overall cinematic composition.\n\nUse @image1 as the identity reference for the man. Preserve his face, hairstyle, body proportions, clothing and overall appearance. He is holding a handgun.\n\nUse @image2 as the identity and appearance reference for the woman as a zombie. Preserve her recognizable face, hairstyle, clothing and zombie appearance.\n\nUse @image3 as the reference for both characters together, especially their facial identity, proportions, relationship, chemistry and the way they look as a couple.\n\nThe scene begins as a tense cinematic zombie-horror sequence. The zombie woman from @image2 approaches and lunges toward the man from @image1, following the movement and staging of @video1.\n\nWhen she reaches him, do not show violence. Instead, the tension suddenly turns into an emotional reunion. She recognizes him, becomes calm and affectionate, and they embrace each other warmly.\n\nRecreate the final embrace using @image3 as the main relationship reference. They hold each other closely, smile naturally and look genuinely happy to be together. Their faces must remain clearly recognizable as the same man and woman from the reference images.\n\nCreate a smooth cinematic transition from dark zombie horror to a warm emotional romantic ending. Natural realistic movements, believable physical interaction, realistic hands and arms, detailed facial expressions, cinematic lighting and professional live-action movie quality.\n\nVery important: preserve both identities throughout the entire video. Do not alter their faces, age, hairstyle or body proportions. No face morphing, no extra people, no duplicated characters, no extra limbs, no deformed hands. Keep the man consistent with @image1, the zombie woman consistent with @image2, and their final embrace consistent with @image3.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/833.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/833.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/833-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/833-img-1.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/833-img-2.webp",
+    "https://cdn.neuralbox.io/seedance/163209/00c6c0bb46813c0500e97a9698eb2ca0.jpg",
+    "https://cdn.neuralbox.io/seedance/163209/3a58b2b5f71deb8c3ff68c1bad8b627a.jpg",
+    "https://cdn.neuralbox.io/seedance/163209/a2762f9f352224c9bad056cbb9e8e128.jpg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/833-0.webp",
+    "https://cdn.neuralbox.io/videos/163209/f42449d24eeb295b7d64b39a6d3867dd.mp4"
+  ],
+  "params": {
+    "input": {
+      "duration": "12",
+      "resolution": "720p",
+      "reference_video_urls": [
+        "https://cdn.neuralbox.io/videos/163209/f42449d24eeb295b7d64b39a6d3867dd.mp4"
+      ]
+    },
+    "aspect_ratio": "9:16"
+  },
+  "created_at": "2026-09-26 16:57:37.638915Z",
+  "like_count": 238
+}

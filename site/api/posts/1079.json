@@ -1,0 +1,39 @@
+{
+  "id": 1079,
+  "title": "PROMPT FOR WAN 3.0 — STRICT IDENTITY AND OUTFIT REPLACEMENT Use the uploaded vide…",
+  "model": "wan/3-0-video",
+  "model_name": "wan/3-0-video",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "fashion",
+    "portrait"
+  ],
+  "video_url": "https://apimedia.live/media/results/74a26601-721e-4253-ba2e-dc0bd2673f48/0.mp4",
+  "download_video": "https://apimedia.live/media/results/74a26601-721e-4253-ba2e-dc0bd2673f48/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/74a26601-721e-4253-ba2e-dc0bd2673f48/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1079.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/74a26601-721e-4253-ba2e-dc0bd2673f48/0_thumb.webp",
+  "script": "PROMPT FOR WAN 3.0 — STRICT IDENTITY AND OUTFIT REPLACEMENT\n\nUse the uploaded video as the exact motion, scene, and camera reference. Use the uploaded photo as the ONLY reference for the woman’s identity and appearance.\n\nReplace the woman in the original video with the exact same woman from the reference photo. She must remain visually identical to the photo throughout the entire video.\n\nIDENTITY LOCK — ABSOLUTE PRIORITY:\nPreserve her exact face shape, facial proportions, forehead, eyebrows, nose, lips, cheekbones, jawline, skin tone, and all distinctive facial features. Her eyes must remain naturally dark brown. Her hair must remain blonde, with the exact same light blonde shade, medium-length layered bob, volume, parting, and blowout styling as in the reference photo. Do not change her identity, age, facial structure, eye color, or hairstyle in any frame.\n\nOUTFIT LOCK — ABSOLUTE PRIORITY:\nShe must wear exactly the same black sheer lace mini dress from the reference photo, with thin shoulder straps, a floral lace pattern, a fitted silhouette, transparent mesh panels, and the same scalloped lace hem. Preserve the original dress design, material, transparency, fit, and details. Keep the same black handbag with its gold chain strap whenever it is visible in the reference appearance. Do not substitute, redesign, recolor, or add clothing.\n\nVIDEO MOTION AND SCENE:\nPreserve the original video’s location, background, lighting, camera angle, framing, camera movement, body movements, gestures, poses, timing, and sequence of actions. The woman from the photo must perform exactly the same actions as the original woman in the video. Match the original body posture and movement naturally, adapting only what is necessary to fit the reference woman’s appearance and outfit.\n\nREALISM AND CONSISTENCY:\nPhotorealistic live-action footage, natural skin texture, realistic anatomy, anatomically correct hands and fingers, natural body proportions, realistic fabric and lace physics, consistent lighting and shadows. Keep the face stable and recognizable in every frame, including head turns and changes in camera angle. No identity drift, no face morphing, no flickering facial features, no eye color changes, no hairstyle changes, no outfit changes, no distorted hands, no extra fingers, no artificial CGI appearance, no beauty filters, no plastic skin.\n\nFINAL REQUIREMENT:\nThe final video must look as if the woman in the reference photo was the original woman filmed in the source video. The reference photo determines the woman’s identity, face, brown eyes, blonde hairstyle, and exact outfit. The source video determines the scene, actions, poses, and camera movement. Do not alter either set of defining characteristics.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1079.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1079.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1079-img-0.webp",
+    "https://cdn.neuralbox.io/images/104646/884cbf174ea0a057f7dc6894fb5783a0.jpg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1079-0.webp",
+    "https://cdn.neuralbox.io/videos/104646/6ea0fc57bedcf8552191aae5e49a66b6.mp4"
+  ],
+  "params": {
+    "input": {
+      "duration": 13,
+      "resolution": "720P",
+      "reference_video_urls": [
+        "https://cdn.neuralbox.io/videos/104646/6ea0fc57bedcf8552191aae5e49a66b6.mp4"
+      ]
+    },
+    "aspect_ratio": "9:16",
+    "generate_audio": true
+  },
+  "created_at": "2026-10-19 06:24:02.311447Z",
+  "like_count": 119
+}

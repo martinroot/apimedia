@@ -1,0 +1,56 @@
+TASK
+Replace the performer wearing the bright green full-body motion-capture suit in @video1 with the character shown in @image1 throughout the entire video.
+
+Preserve the source video's duration, vertical framing, continuous handheld camera movement and original sequence of actions. Perform a targeted character replacement.
+
+REFERENCES
+@video1 = source footage and exact performance reference. Preserve the original camera trajectory, framing, perspective, timing, scene layout and interactions.
+@image1 = replacement character identity and appearance. Preserve the recognizable face or character design, hairstyle, body proportions, clothing, accessories and materials. Do not transfer the image background, lighting or pose.
+
+TARGET IDENTIFICATION
+The replacement target is the central performer wearing a green hooded bodysuit with small tracking markers and a white chest emblem, surrounded by people near red illuminated architectural frames and a lit staircase.
+Track this same performer through turns, gestures, partial occlusions and changes in framing.
+
+PERFORMANCE TRANSFER
+Transfer the original performance frame by frame:
+walking and weight shifts, torso movement, head turns, arm gestures, hand positions, pointing, raised hands and interactions with surrounding people.
+
+Preserve the timing and direction of every gesture.
+Retarget the movement naturally to the replacement character's anatomy and proportions.
+Transfer the visible facial expression and mouth-motion timing to the replacement face without retaining the original performer's facial features.
+
+FULL CHARACTER REPLACEMENT
+Replace the entire original performer, including the exposed face, hood, torso, arms, hands, legs and feet wherever visible.
+Remove the source suit's tracking markers and chest emblem.
+Use the replacement character's complete appearance rather than placing a new face onto the green suit.
+
+Maintain one consistent character across front, profile and rear views. Clothing, hairstyle and distinctive features remain stable throughout.
+
+OCCLUSIONS AND CONTACT
+Preserve the original depth ordering.
+Foreground people, heads, shoulders, cameras, phones and hands must continue to pass in front of the replacement at the correct moments.
+Do not paint the replacement over foreground objects.
+Preserve visible interpersonal contacts and adapt the replacement's hands and limbs naturally to those contact points.
+
+Reconstruct only background areas newly revealed by differences in the replacement's silhouette.
+Where the target appears recognizably in a reflection or phone display, update that depiction consistently.
+
+LIGHTING AND INTEGRATION
+Match the source's strong red architectural lighting, warm ambient illumination, local shadows, motion blur, image sharpness and compression texture.
+Apply the scene's red light naturally to the replacement's skin, clothing or surface materials.
+Preserve grounded foot placement and physically consistent contact shadows.
+
+SCENE AND CAMERA LOCK
+Keep all other people, their faces, clothing, movements and expressions unchanged.
+Preserve the staircase, illuminated red frames, furnishings and existing scene details.
+Retain the exact handheld camera behavior. No added zooms, stabilization, camera rolls, cuts or reframing.
+
+AUDIO
+The supplied source has no audio track. Keep the result silent.
+Do not generate speech, music, Foley or ambient sound.
+
+CONSTRAINTS
+No duplicate replacement characters.
+No identity drift, flickering, extra limbs, malformed hands or changing wardrobe.
+No remnants of the original green suit, tracking markers, emblem or original face, unless a matching feature genuinely belongs to @image1.
+No added captions, logos, watermarks, props or scene elements.

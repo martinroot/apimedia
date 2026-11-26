@@ -1,0 +1,38 @@
+{
+  "id": 1037,
+  "title": "Окно напротив · 2",
+  "model": "bytedance/seedance-2-5",
+  "model_name": "bytedance/seedance-2-5",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "ads",
+    "humor"
+  ],
+  "video_url": "https://apimedia.live/media/results/c6c6e4fbb6c9e54e49a4277cb3f5b7f1/0.mp4",
+  "download_video": "https://apimedia.live/media/results/c6c6e4fbb6c9e54e49a4277cb3f5b7f1/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/c6c6e4fbb6c9e54e49a4277cb3f5b7f1/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1037.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/c6c6e4fbb6c9e54e49a4277cb3f5b7f1/0_thumb.webp",
+  "script": "Handheld telephoto shot filmed from an apartment window in the building across the street, voyeur style, like a neighbor secretly filming. Evening, blue hour, a typical panel apartment building facade with white plastic window frames, cool blue tones outside, a few windows glowing warm.\n\nThe camera slowly zooms in on one warmly lit window on a middle floor until the window fills the frame. Slight handshake, small focus breathing, faint reflections on the glass, the window frame visible around the edges.\n\nInside a small cozy room with warm light: the person from @image1 sits at a small table by the window, facing the camera, holding the item from @image3 and enjoying it with closed eyes and pure blissful pleasure, interacting with it in the natural way this item is meant to be used, slowly savoring the moment. The table is clean, only the item from @image3 is in focus.\n\nBehind them in the background, comedic detail: a man sits tied to a chair with a rope, a strip of grey duct tape over his mouth, staring at the item from @image3 with sad envious eyes, motionless. Funny, absurd, not scary.\n\nSuddenly the person from @image1 opens their eyes and notices they are being filmed. They freeze and stare directly into the camera with a cold, suspicious expression. A short pause, then they put the item down on the table, stand up, walk to the window and sharply pull a grey curtain closed right in front of the camera. Final shot: the closed curtain filling the window, still swaying slightly.\n\nRealistic, cinematic, natural iPhone telephoto look, soft film grain, comedic tone. Preserve the face, gender and appearance of the person from @image1 and the exact look and design of the item from @image3. No text, no captions, no subtitles, no logos, no watermarks, no lettering anywhere in the frame.\n@image2",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1037.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1037.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1037-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1037-img-1.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1037-img-2.webp",
+    "https://cdn.neuralbox.io/seedance/1512/dc2258d23ab19ab8aaba150c00bda287.jpg",
+    "https://cdn.neuralbox.io/seedance/1512/0a688aba2a3cd7ac2cf51cfa702fbca1.jpg",
+    "https://cdn.neuralbox.io/seedance/1512/ff811d127e8fc06729d20d77641fed72.jpg"
+  ],
+  "params": {
+    "input": {
+      "duration": "10",
+      "resolution": "720p"
+    },
+    "aspect_ratio": "9:16",
+    "generate_audio": true
+  },
+  "created_at": "2026-10-14 11:11:30.958763Z",
+  "like_count": 248
+}

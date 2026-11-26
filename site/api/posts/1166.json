@@ -1,0 +1,52 @@
+{
+  "id": 1166,
+  "title": "Повтори видео в точности , собаку возьми из представленных фото.",
+  "model": "bytedance/seedance-2-5",
+  "model_name": "bytedance/seedance-2-5",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "animals"
+  ],
+  "video_url": "https://apimedia.live/media/results/afd33dcdd43d157cfab9b74cc2ef2300/0.mp4",
+  "download_video": "https://apimedia.live/media/results/afd33dcdd43d157cfab9b74cc2ef2300/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/afd33dcdd43d157cfab9b74cc2ef2300/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1166.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/afd33dcdd43d157cfab9b74cc2ef2300/0_thumb.webp",
+  "script": "Повтори видео в точности , собаку возьми из представленных фото. @image1 @video1 @image2 @image3 @image4 @image5 @image6 @image7 @image8",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1166.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1166.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1166-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1166-img-1.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1166-img-2.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1166-img-3.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1166-img-4.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1166-img-5.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1166-img-6.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1166-img-7.webp",
+    "https://cdn.neuralbox.io/seedance/188305/eaaa364ba66815c14bd2a7e74ddf77c1.jpg",
+    "https://cdn.neuralbox.io/seedance/188305/5c3f234fe61116db30335208b5a9a239.jpg",
+    "https://cdn.neuralbox.io/seedance/188305/c9a9fd2252985dcac4cae48911f13e5c.jpg",
+    "https://cdn.neuralbox.io/seedance/188305/497de0220315aa314497e6ef1bdf07fb.jpg",
+    "https://cdn.neuralbox.io/seedance/188305/c794303c074d9fe12b48c8840fca4e6f.jpg",
+    "https://cdn.neuralbox.io/seedance/188305/49935c63481167652922ba33a3234c0c.jpg",
+    "https://cdn.neuralbox.io/seedance/188305/83d50c1b1e2fcf7978eeba10354c91ff.jpg",
+    "https://cdn.neuralbox.io/seedance/188305/ba23d722f669a1236775c765770bf764.jpg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1166-0.webp",
+    "https://cdn.neuralbox.io/videos/188305/78dbac8c1fdf80630900f3a9d83cb22d.mp4"
+  ],
+  "params": {
+    "input": {
+      "duration": "27",
+      "resolution": "480p",
+      "reference_video_urls": [
+        "https://cdn.neuralbox.io/videos/188305/78dbac8c1fdf80630900f3a9d83cb22d.mp4"
+      ]
+    },
+    "aspect_ratio": "9:16",
+    "generate_audio": true
+  },
+  "created_at": "2026-10-26 20:24:44.914361Z",
+  "like_count": 0
+}

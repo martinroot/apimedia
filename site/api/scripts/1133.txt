@@ -1,0 +1,31 @@
+**WAN VIDEO PROMPT — SCENE 6: “OUR FUTURE FAMILY”**
+
+**Duration:** exactly 10 seconds
+**Format:** vertical 9:16
+**Style:** photorealistic live-action cinematic family drama, real human actors, natural movements, realistic facial expressions, professional film quality.
+
+**CHARACTER REFERENCE LOCK — VERY IMPORTANT**
+
+**Image 1 — Amina:** Use the provided reference image of Amina. Preserve her exact face, facial features, eye shape, nose, lips, hairstyle, body proportions and natural skin tone. Do not lighten or darken her facial skin or change its undertone. She wears a fitted cream square-neck long-sleeve top, elegant beige wide-leg trousers and white sneakers. Her long dark brown hair falls naturally over her shoulders.
+
+**Image 2 — Kamil:** Use the provided reference image of Kamil. Preserve his exact face, short dark brown hair, neatly trimmed beard, eye color, body proportions and natural skin tone. Do not lighten or darken his facial skin or change its undertone. He wears a plain white shirt with sleeves casually rolled up and dark blue jeans. No accessories.
+
+**LOCATION:** A cozy, modern living room in the couple’s first shared apartment. Beige sofa, soft cushions, warm floor lamp, neutral walls and gentle evening light. Intimate, peaceful atmosphere.
+
+**ACTION AND TIMING**
+
+**0–2 seconds:** Amina and Kamil sit close together on the sofa, looking at each other lovingly. Medium two-shot, natural eye contact. Amina gently asks in Russian: «А ты хочешь детей?»
+
+**2–4 seconds:** Kamil smiles warmly and answers in Russian: «Хочу. Чтобы у нас была большая семья».
+
+**4–6 seconds:** Amina looks into his eyes with a hopeful, affectionate expression and asks in Russian: «И ты будешь помогать мне?»
+
+**6–10 seconds:** Kamil gives a gentle, natural laugh, smiles at Amina and replies in Russian: «Конечно. Мы же одна команда». Amina smiles warmly. They share a tender, loving look.
+
+**CAMERA:** Smooth, subtle cinematic movement. Begin with a medium two-shot, then use gentle alternating close-ups during the dialogue. Keep both characters visually consistent throughout the entire clip.
+
+**AUDIO:** All dialogue spoken clearly in Russian, with accurate lip synchronization. Natural adult voices, intimate conversational tone, realistic pauses. Very soft emotional instrumental background music, lower than the dialogue.
+
+**NEGATIVE PROMPT:** No face changes, no identity swapping, no skin tone changes, no skin lightening, no skin darkening, no hairstyle changes, no clothing changes, no extra characters, no additional dialogue, no subtitles, no text on screen, no distorted hands, no unnatural facial expressions, no exaggerated laughter, no artificial plastic skin, no cartoon appearance, no abrupt camera cuts, no fast speech.
+
+**ENDING:** End at exactly 10 seconds on the couple smiling at each other, conveying trust, love and hope for their future family.

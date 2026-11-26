@@ -1,0 +1,38 @@
+{
+  "id": 1369,
+  "title": "Create a cinematic video with a seamless transformation from real life into a 3D…",
+  "model": "kling-4.0/video",
+  "model_name": "kling-4.0/video",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "art",
+    "cinema"
+  ],
+  "video_url": "https://apimedia.live/media/results/ua_242aa9770fe2fedd75848236/0.mp4",
+  "download_video": "https://apimedia.live/media/results/ua_242aa9770fe2fedd75848236/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/ua_242aa9770fe2fedd75848236/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1369.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/ua_242aa9770fe2fedd75848236/0_thumb.webp",
+  "script": "Create a cinematic video with a seamless transformation from real life into a 3D video game world.\n\nREFERENCE IMAGES:\n@Image1 — Identity reference ONLY. Use the person’s exact face, hairstyle, skin tone, body proportions and clothing. NEVER display the original reference photo anywhere in the video.\n\n@Image2 — 3D video game environment reference. Recreate its graphics, streets, buildings, lighting and atmosphere.\n\n@Image3 — Game character reference. Preserve the exact appearance and clothing of the characters inside the car.\n\n0:00–0:03 — PLAYING AT HOME\n\nA realistic living room at night. The person from @Image1 sits on a couch, holding a game controller and actively playing a video game.\n\nIMPORTANT CAMERA POSITION: Film from behind the person’s shoulder, showing their back, hands holding the controller and the large television DIRECTLY IN FRONT OF THEM.\n\nThe person faces the television throughout the entire scene. The TV is positioned against the wall opposite the couch, NEVER behind the person.\n\nThe television displays the 3D game environment from @Image2.\n\nSuddenly, the TV begins glowing intensely.\n\n0:03–0:06 — SUCKED INTO THE GAME\n\nA powerful invisible force pulls the person forward off the couch, directly toward the television in front of them.\n\nThe controller falls from their hands.\n\nTheir body flies horizontally toward the glowing screen. The camera follows continuously from behind as they pass THROUGH the television.\n\nDuring the transition, their realistic appearance gradually transforms into a 3D video game character, preserving their exact recognizable face, hair and outfit.\n\n0:06–0:09 — INSIDE THE GAME\n\nThe character falls onto an asphalt road in the game environment from @Image2.\n\nEverything now uses authentic 3D video game graphics: characters, buildings, vehicles, textures and lighting.\n\nThe character stands up, confused, and looks around.\n\nA car suddenly approaches and brakes beside them.\n\n0:09–0:11 — FIRST DIALOGUE\n\nThe car window rolls down. The driver from @Image3 looks at the main character and asks in Russian:\n\n“Ты кто такая?”\n\nThe main character looks surprised.\n\n0:11–0:15 — FINAL PUNCHLINE\n\nAnother passenger from @Image3 immediately recognizes the character and says in Russian:\n\n“Она 13 лет за нас играла! Садись, подвезём!”\n\nThe passengers smile. The car door opens. The main character looks shocked, then smiles.\n\nEnd immediately after the door opens.\n\nSTRICT REQUIREMENTS:\n\n* @Image1 is ONLY a character identity reference, never a visible photograph.\n* Never insert reference images as static frames, posters, backgrounds or objects.\n* The television must ALWAYS be directly IN FRONT of the seated character.\n* Camera starts behind the character, facing the television.\n* Maintain correct room geometry and spatial continuity.\n* The character physically flies FORWARD into the television.\n* One seamless transformation from photorealistic live action to stylized 3D game graphics.\n* All scenes after 0:06 must match @Image2 and @Image3.\n* Preserve the main character’s identity and clothing throughout.\n* Natural Russian dialogue with accurate lip synchronization.\n* Only the speaking character moves their lips.\n* Fast comedic pacing, dynamic camera movement.\n* No subtitles, no captions, no watermarks.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1369.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1369.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1369-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1369-img-1.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1369-img-2.webp",
+    "https://cdn.neuralbox.io/images/1512/12a2acd5881210ad0df97280021bd38a.jpg",
+    "https://cdn.neuralbox.io/images/1512/2e3d0bf2f2bd9c896e64ec5a7323451a.jpeg",
+    "https://cdn.neuralbox.io/images/1512/aaa838c4fa3dfc18d75587ec9b5bf3fd.jpeg"
+  ],
+  "params": {
+    "input": {
+      "duration": 15
+    },
+    "duration": 15,
+    "klingMode": "std",
+    "aspect_ratio": "9:16"
+  },
+  "created_at": "2026-11-14 13:05:50.253408Z",
+  "like_count": 286
+}

@@ -1,0 +1,35 @@
+{
+  "id": 956,
+  "title": "Replace the man in the video with the person from Image 1.",
+  "model": "higgsfield-genjutsu",
+  "model_name": "higgsfield-genjutsu",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "portrait"
+  ],
+  "video_url": "https://apimedia.live/media/results/36840950-ef73-4eec-8a0d-a71bc6d9bbb1/0.mp4",
+  "download_video": "https://apimedia.live/media/results/36840950-ef73-4eec-8a0d-a71bc6d9bbb1/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/36840950-ef73-4eec-8a0d-a71bc6d9bbb1/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/956.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/36840950-ef73-4eec-8a0d-a71bc6d9bbb1/0_thumb.webp",
+  "script": "Replace the man in the video with the person from Image 1. Take everything from Image 1: the full face, facial features, face shape, skin tone, hairstyle and hair color, beard or lack of it, and the complete outfit (clothing, colors, fabric, shoes). The new person must look exactly like Image 1 in every frame, with stable identity and no drift, while performing exactly the same motion as the original man: playful dance, finger guns, beckoning \"come here\" gestures, swaying hips, small steps toward the camera, wide happy grin, teasing expressions.\n\nReplace the green 100 euro banknote in the first-person hand with the object from Image 2. Keep the same grip, position and movement: the hand in a grey sleeve holds the object out toward the person, waving it slightly like bait. The object from Image 2 keeps its real shape, colors, logos and proportions, scaled naturally to fit in a hand.\n\nKeep everything else unchanged: night scene, empty asphalt parking lot, strip of dark grass and bushes behind, distant streetlights in the dark, harsh phone flash lighting from the camera, the person's long shadow on the asphalt, handheld POV smartphone footage with natural shake and slight motion blur. Realistic, natural skin, consistent lighting on the face and clothes matching the flash.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/956.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/956.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/956-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/956-img-1.webp",
+    "https://cdn.neuralbox.io/images/1512/c863e779ac5cb51584ee7a1ee48cd774.jpg",
+    "https://cdn.neuralbox.io/images/1512/564cf45aa03df88a8db66aea576fe42c.jpg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/956-0.webp",
+    "https://cdn.neuralbox.io/videos/1512/1852e3589a63009433034e85e74f8221.mp4"
+  ],
+  "params": {
+    "input": {
+      "video_url": "https://cdn.neuralbox.io/videos/1512/1852e3589a63009433034e85e74f8221.mp4",
+      "resolution": "480p"
+    }
+  },
+  "created_at": "2026-10-07 14:45:37.021067Z",
+  "like_count": 269
+}

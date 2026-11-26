@@ -1,0 +1,31 @@
+{
+  "id": 1403,
+  "title": "Нерпенок с плывет под водой зимнего Байкала, наверху у него лед как на вдруг в мо…",
+  "model": "bytedance/seedance-2-5",
+  "model_name": "bytedance/seedance-2-5",
+  "media_type": "video",
+  "topics": [
+    "animals",
+    "nature"
+  ],
+  "video_url": "https://apimedia.live/media/results/pxb_4be088fdb1363f4113c9c750/0.mp4",
+  "download_video": "https://apimedia.live/media/results/pxb_4be088fdb1363f4113c9c750/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/pxb_4be088fdb1363f4113c9c750/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1403.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/pxb_4be088fdb1363f4113c9c750/0_thumb.webp",
+  "script": "@image1 @image2\n Нерпенок с @image1 плывет под водой зимнего Байкала, наверху у него лед как на @image1\n вдруг в мордочку ему в воде льется поток сточных вод.Сцена 2: нерпенок с @image1 всплывает из воды и видит что берег Байкала заставлен домами как  на @image2.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1403.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1403.json",
+  "source_files": [],
+  "params": {
+    "input": {
+      "duration": 14,
+      "resolution": "480p"
+    },
+    "resolution": "480p",
+    "aspect_ratio": "9:16",
+    "generate_audio": true
+  },
+  "created_at": "2026-11-18 10:15:14.067316Z",
+  "like_count": 0
+}

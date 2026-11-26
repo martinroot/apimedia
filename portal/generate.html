@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="ru" data-bs-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Генерация видео — GPU Portal</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<style>
+:root{--bg:#0a0e17;--card:#111827;--border:#1e293b;--primary:#6366f1;--primary-glow:rgba(99,102,241,.2)}
+*{box-sizing:border-box}
+body{background:var(--bg);color:#e2e8f0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;min-height:100vh}
+.top-bar{position:sticky;top:0;z-index:100;background:rgba(10,14,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:14px 20px;display:flex;align-items:center;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff}
+.logo-icon{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,var(--primary),#a855f7);display:flex;align-items:center;justify-content:center;font-size:16px}
+.back-link{margin-left:auto;color:#64748b;text-decoration:none;font-size:14px;display:flex;align-items:center;gap:6px}
+.back-link:hover{color:#fff}
+.container-narrow{max-width:680px;margin:0 auto;padding:32px 20px 80px}
+h2{font-size:26px;font-weight:800;margin-bottom:6px}
+.subtitle{color:#64748b;font-size:14px;margin-bottom:32px}
+/* Steps */
+.steps{display:flex;gap:0;margin-bottom:32px}
+.step{flex:1;text-align:center;position:relative}
+.step:not(:last-child)::after{content:'';position:absolute;top:16px;left:50%;width:100%;height:2px;background:var(--border);z-index:0}
+.step.done::after{background:var(--primary)}
+.step-circle{width:32px;height:32px;border-radius:50%;border:2px solid var(--border);background:var(--bg);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;margin:0 auto 6px;position:relative;z-index:1;color:#475569;transition:all .3s}
+.step.active .step-circle{border-color:var(--primary);background:var(--primary-glow);color:var(--primary)}
+.step.done .step-circle{border-color:var(--primary);background:var(--primary);color:#fff}
+.step-label{font-size:11px;color:#475569}
+.step.active .step-label{color:#a5b4fc}
+.step.done .step-label{color:#6366f1}
+/* Cards */
+.section-card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:24px;margin-bottom:20px}
+.section-title{font-size:15px;font-weight:700;margin-bottom:16px;display:flex;align-items:center;gap:8px;color:#fff}
+.section-title i{color:var(--primary)}
+/* Upload zone */
+.upload-zone{border:2px dashed var(--border);border-radius:12px;padding:40px 20px;text-align:center;cursor:pointer;transition:all .2s;position:relative}
+.upload-zone:hover,.upload-zone.drag{border-color:var(--primary);background:var(--primary-glow)}
+.upload-zone input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%}
+.upload-zone .icon{font-size:36px;margin-bottom:10px;color:#475569}
+.upload-zone .hint{font-size:12px;color:#475569;margin-top:6px}
+.preview-img{width:120px;height:213px;object-fit:cover;border-radius:10px;border:2px solid var(--primary)}
+/* Template cards */
+.tpl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px}
+.tpl-card{background:#0d1421;border:2px solid var(--border);border-radius:10px;padding:14px;cursor:pointer;transition:all .15s}
+.tpl-card:hover{border-color:var(--primary);background:var(--primary-glow)}
+.tpl-card.selected{border-color:var(--primary);background:var(--primary-glow)}
+.tpl-name{font-size:13px;font-weight:600;margin-bottom:4px}
+.tpl-meta{font-size:11px;color:#64748b}
+/* Prompts */
+.prompt-area{width:100%;background:#0d1421;border:1px solid var(--border);border-radius:8px;color:#e2e8f0;padding:12px;font-size:13px;resize:vertical;min-height:80px;transition:border .15s}
+.prompt-area:focus{outline:none;border-color:var(--primary)}
+.prompt-label{font-size:12px;color:#64748b;margin-bottom:6px;display:block}
+.grok-btn{background:none;border:1px solid var(--border);color:#94a3b8;border-radius:6px;padding:6px 14px;font-size:12px;cursor:pointer;transition:all .15s;display:flex;align-items:center;gap:5px}
+.grok-btn:hover{border-color:var(--primary);color:#a5b4fc}
+.grok-btn.loading{opacity:.6;pointer-events:none}
+/* Submit */
+.submit-btn{width:100%;background:var(--primary);color:#fff;border:none;border-radius:10px;padding:16px;font-size:16px;font-weight:700;cursor:pointer;transition:opacity .15s;display:flex;align-items:center;justify-content:center;gap:8px}
+.submit-btn:hover{opacity:.88}
+.submit-btn:disabled{opacity:.4;cursor:not-allowed}
+/* Progress */
+.progress-card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:32px;text-align:center}
+.progress-icon{font-size:48px;margin-bottom:16px;display:block}
+.progress-title{font-size:20px;font-weight:800;margin-bottom:8px}
+.progress-sub{font-size:13px;color:#64748b;margin-bottom:24px}
+.progress-bar-wrap{height:6px;background:#1e293b;border-radius:3px;margin-bottom:10px;overflow:hidden}
+.progress-fill{height:6px;background:var(--primary);border-radius:3px;transition:width .5s}
+.progress-status{font-size:12px;color:#475569}
+/* Result */
+.result-card{background:var(--card);border:1px solid var(--primary);border-radius:14px;overflow:hidden}
+.result-video{width:100%;aspect-ratio:9/16;max-height:60vh;object-fit:contain;background:#000;display:block}
+.result-body{padding:20px}
+.result-title{font-size:18px;font-weight:700;margin-bottom:8px}
+.result-meta{font-size:12px;color:#64748b;margin-bottom:16px}
+.result-actions{display:flex;gap:10px}
+.btn-save{flex:1;background:var(--primary);color:#fff;border:none;border-radius:8px;padding:12px;font-size:14px;font-weight:600;cursor:pointer;transition:opacity .15s}
+.btn-save:hover{opacity:.85}
+.btn-dl{flex:1;background:#1e293b;color:#94a3b8;border:1px solid var(--border);border-radius:8px;padding:12px;font-size:14px;font-weight:600;text-decoration:none;display:flex;align-items:center;justify-content:center;gap:6px;transition:all .15s}
+.btn-dl:hover{border-color:var(--primary);color:#fff}
+.btn-new{margin-top:10px;width:100%;background:none;border:1px solid var(--border);color:#64748b;border-radius:8px;padding:10px;font-size:13px;cursor:pointer;transition:all .15s}
+.btn-new:hover{border-color:#475569;color:#94a3b8}
+.err-box{background:rgba(239,68,68,.1);border:1px solid rgba(239,68,68,.3);border-radius:8px;padding:14px;color:#f87171;font-size:13px;margin-top:12px;display:flex;align-items:flex-start;gap:8px}
+</style>
+</head>
+<body>
+<div class="top-bar">
+  <a href="/" class="logo">
+    <div class="logo-icon">⚡</div>
+    <div style="font-size:15px;font-weight:700">GPU Portal</div>
+  </a>
+  <a href="/catalog" class="back-link"><i class="bi bi-collection-play"></i> Каталог</a>
+</div>
+
+<div class="container-narrow">
+  <h2>Генерация видео</h2>
+  <p class="subtitle">Загрузи фото, выбери стиль и получи AI-видео на GPU H200 за ~45 секунд</p>
+
+  <!-- Steps -->
+  <div class="steps" id="stepsRow">
+    <div class="step active" id="step1"><div class="step-circle">1</div><div class="step-label">Фото</div></div>
+    <div class="step" id="step2"><div class="step-circle">2</div><div class="step-label">Стиль</div></div>
+    <div class="step" id="step3"><div class="step-circle">3</div><div class="step-label">Промпт</div></div>
+    <div class="step" id="step4"><div class="step-circle">4</div><div class="step-label">Результат</div></div>
+  </div>
+
+  <!-- Phase 1: Upload + Template + Prompt -->
+  <div id="formPhase">
+    <!-- Upload -->
+    <div class="section-card">
+      <div class="section-title"><i class="bi bi-camera"></i> Шаг 1: Загрузи фото</div>
+      <div class="upload-zone" id="uploadZone">
+        <input type="file" accept="image/*" id="fileInput" onchange="handleFile(this.files[0])">
+        <div id="uploadContent">
+          <div class="icon">📸</div>
+          <div>Перетащи фото или нажми для выбора</div>
+          <div class="hint">JPG, PNG до 20MB · Лучше подходят чёткие портреты</div>
+        </div>
+        <div id="previewContent" style="display:none;pointer-events:none">
+          <img id="previewImg" class="preview-img" src="" alt="">
+          <div style="margin-top:10px;font-size:13px;color:#94a3b8" id="previewName"></div>
+          <div style="margin-top:6px;font-size:11px;color:#475569">Нажми чтобы сменить</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Template -->
+    <div class="section-card">
+      <div class="section-title"><i class="bi bi-gpu-card"></i> Шаг 2: Выбери шаблон</div>
+      <div class="tpl-grid" id="tplGrid">
+        <div class="spinner-border text-primary spinner-border-sm m-2"></div>
+      </div>
+    </div>
+
+    <!-- Prompts -->
+    <div class="section-card">
+      <div class="section-title"><i class="bi bi-chat-text"></i> Шаг 3: Промпт</div>
+      <div id="imagePromptRow" style="margin-bottom:14px;display:none">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
+          <label class="prompt-label" style="margin:0">Промпт изображения (Flux2)</label>
+          <button class="grok-btn" id="grokImgBtn" onclick="grokPrompt('image')"><i class="bi bi-stars"></i> Grok AI</button>
+        </div>
+        <textarea class="prompt-area" id="imagePromptPos" placeholder="Опиши как трансформировать фото..."></textarea>
+      </div>
+      <div>
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
+          <label class="prompt-label" style="margin:0">Видео промпт <span style="color:#ef4444">*</span></label>
+          <button class="grok-btn" id="grokVidBtn" onclick="grokPrompt('video')"><i class="bi bi-stars"></i> Grok AI</button>
+        </div>
+        <textarea class="prompt-area" id="videoPromptPos" placeholder="Опиши движение и сцену... напр: slowly turns head, cinematic lighting"></textarea>
+      </div>
+      <div id="foleyPromptRow" style="margin-top:14px;display:none">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
+          <label class="prompt-label" style="margin:0">Аудио промпт (Foley) <span style="color:#10b981">&#9835;</span></label>
+          <button class="grok-btn" id="grokFoleyBtn" onclick="grokPrompt('foley')"><i class="bi bi-stars"></i> Grok AI</button>
+        </div>
+        <textarea class="prompt-area" id="foleyPrompt" placeholder="Опиши звуки... напр: footsteps on gravel, wind blowing, birds chirping"></textarea>
+      </div>
+      <div style="margin-top:14px">
+        <label class="prompt-label">Негативный промпт (необязательно)</label>
+        <textarea class="prompt-area" id="videoPromptNeg" placeholder="Что исключить из видео..." style="min-height:50px"></textarea>
+      </div>
+    </div>
+
+    <div id="errBox" class="err-box" style="display:none"><i class="bi bi-exclamation-triangle"></i><span id="errMsg"></span></div>
+    <button class="submit-btn" id="submitBtn" onclick="startGeneration()" disabled>
+      <i class="bi bi-play-fill"></i> Запустить генерацию
+    </button>
+  </div>
+
+  <!-- Phase 2: Generating -->
+  <div id="generatingPhase" style="display:none">
+    <div class="progress-card">
+      <span class="progress-icon" id="progressIcon">⚙️</span>
+      <div class="progress-title" id="progressTitle">Запускаем воркер</div>
+      <div class="progress-sub" id="progressSub">Ищем GPU H200 на vast.ai...</div>
+      <div class="progress-bar-wrap"><div class="progress-fill" id="progressFill" style="width:0%"></div></div>
+      <div class="progress-status" id="progressStatus">Статус: queued</div>
+    </div>
+  </div>
+
+  <!-- Phase 3: Result -->
+  <div id="resultPhase" style="display:none">
+    <div class="result-card">
+      <video id="resultVideo" class="result-video" controls autoplay loop playsinline></video>
+      <div class="result-body">
+        <div class="result-title">Видео готово! 🎉</div>
+        <div class="result-meta" id="resultMeta"></div>
+        <div class="result-actions">
+          <button class="btn-save" onclick="saveToShowcase()"><i class="bi bi-collection-play"></i> В каталог</button>
+          <a class="btn-dl" id="dlBtn" download><i class="bi bi-download"></i> Скачать</a>
+        </div>
+        <button class="btn-new" onclick="newGeneration()">← Создать ещё одно</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+const API='';
+let G={file:null,template:null,templates:[],jobId:null,jobResult:null,pollTimer:null};
+
+// ── Load templates ──
+(async()=>{
+  try{
+    const r=await fetch(API+'/api/templates');
+    const d=await r.json();
+    G.templates=Array.isArray(d)?d:(d.templates||[]);
+    renderTemplates();
+  }catch(e){document.getElementById('tplGrid').innerHTML='<div style="color:#64748b;font-size:13px">Не удалось загрузить шаблоны</div>'}
+})();
+
+function renderTemplates(){
+  const g=document.getElementById('tplGrid');
+  if(!G.templates.length){g.innerHTML='<div style="color:#64748b;font-size:13px">Нет шаблонов</div>';return}
+  g.innerHTML='';
+  for(const t of G.templates){
+    const d=document.createElement('div');
+    d.className='tpl-card';
+    d.dataset.id=t.id;
+    const typeMap={'i2v':'Image → Video','t2v':'Text → Video'};
+    const hasFoley=(t.id||'').includes('foley');
+    const ttype=(typeMap[t.type]||t.type||'')+(hasFoley?' + Audio 🔊':'');
+    d.innerHTML=`<div class="tpl-name">${esc(t.name||t.id)}</div>
+      <div class="tpl-meta">${ttype}${t.generation_sec_avg?` · ~${Math.round(t.generation_sec_avg)}с`:''}
+      ${t.model_name?`<br>${esc(t.model_name)}`:''}
+      </div>`;
+    d.onclick=()=>selectTemplate(t);
+    g.appendChild(d);
+    // Auto-select first
+    if(!G.template){selectTemplate(t)}
+  }
+}
+
+function selectTemplate(t){
+  G.template=t;
+  document.querySelectorAll('.tpl-card').forEach(c=>c.classList.toggle('selected',c.dataset.id===t.id));
+  // Show image prompt row only for flux2 templates
+  const isFlux=(t.id||'').includes('flux');
+  document.getElementById('imagePromptRow').style.display=isFlux?'block':'none';
+  // Show foley audio prompt row only for foley templates
+  const isFoley=(t.id||'').includes('foley');
+  document.getElementById('foleyPromptRow').style.display=isFoley?'block':'none';
+  setStep(2);
+  checkReady();
+}
+
+// ── File upload ──
+const zone=document.getElementById('uploadZone');
+zone.addEventListener('dragover',e=>{e.preventDefault();zone.classList.add('drag')});
+zone.addEventListener('dragleave',()=>zone.classList.remove('drag'));
+zone.addEventListener('drop',e=>{e.preventDefault();zone.classList.remove('drag');if(e.dataTransfer.files[0])handleFile(e.dataTransfer.files[0])});
+
+function handleFile(f){
+  if(!f||!f.type.startsWith('image/'))return;
+  G.file=f;
+  const url=URL.createObjectURL(f);
+  document.getElementById('previewImg').src=url;
+  document.getElementById('previewName').textContent=f.name;
+  document.getElementById('uploadContent').style.display='none';
+  document.getElementById('previewContent').style.display='block';
+  setStep(1);checkReady();
+}
+
+function checkReady(){
+  const ok=G.file&&G.template;
+  document.getElementById('submitBtn').disabled=!ok;
+  if(G.file)setStep(G.template?2:1);
+}
+
+// ── Grok prompt ──
+async function grokPrompt(type){
+  const btn=document.getElementById(type==='image'?'grokImgBtn':type==='foley'?'grokFoleyBtn':'grokVidBtn');
+  btn.classList.add('loading');
+  btn.innerHTML='<div class="spinner-border spinner-border-sm"></div> Генерирую...';
+  try{
+    // Use API with Grok to generate prompt
+    const r=await fetch(API+'/api/grok/prompt',{
+      method:'POST',
+      headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({type,template_id:G.template?.id||'wan22-i2v'})
+    });
+    if(r.ok){
+      const d=await r.json();
+      const ta=document.getElementById(type==='image'?'imagePromptPos':type==='foley'?'foleyPrompt':'videoPromptPos');
+      ta.value=d.prompt||d.text||'';
+    }
+  }catch(e){}
+  btn.classList.remove('loading');
+  btn.innerHTML='<i class="bi bi-stars"></i> Grok AI';
+}
+
+// ── Submit ──
+async function startGeneration(){
+  clearErr();
+  const videoPrompt=document.getElementById('videoPromptPos').value.trim();
+  if(!videoPrompt){showErr('Введи видео промпт');return}
+  if(!G.file){showErr('Загрузи фото');return}
+  if(!G.template){showErr('Выбери шаблон');return}
+
+  showPhase('generating');
+  setStep(4);
+
+  const fd=new FormData();
+  fd.append('image',G.file);
+  fd.append('template_id',G.template.id);
+  fd.append('video_prompt_positive',videoPrompt);
+  fd.append('video_prompt_negative',document.getElementById('videoPromptNeg').value.trim());
+  const imgPrompt=document.getElementById('imagePromptPos').value.trim();
+  if(imgPrompt)fd.append('image_prompt_positive',imgPrompt);
+  const foleyPrompt=document.getElementById('foleyPrompt').value.trim();
+  if(foleyPrompt)fd.append('foley_prompt',foleyPrompt);
+
+  try{
+    const r=await fetch(API+'/api/showcase/generate',{method:'POST',body:fd});
+    if(!r.ok){const e=await r.json();showPhase('form');showErr(e.error||'Ошибка запуска');return}
+    const d=await r.json();
+    G.jobId=d.job_id;
+    pollJob();
+  }catch(e){showPhase('form');showErr('Сетевая ошибка: '+e.message)}
+}
+
+// ── Poll ──
+let pollAttempt=0;
+async function pollJob(){
+  pollAttempt=0;
+  G.pollTimer=setInterval(async()=>{
+    pollAttempt++;
+    try{
+      const r=await fetch(API+'/api/jobs/'+G.jobId);
+      if(!r.ok)return;
+      const d=await r.json();
+      updateProgress(d);
+      if(d.status==='done'){clearInterval(G.pollTimer);showResult(d)}
+      else if(d.status==='failed'||d.status==='error'){clearInterval(G.pollTimer);showPhase('form');showErr(d.error||'Генерация завершилась с ошибкой')}
+    }catch(e){}
+    if(pollAttempt>180){clearInterval(G.pollTimer);showPhase('form');showErr('Тайм-аут ожидания')}
+  },3000);
+}
+
+function updateProgress(d){
+  const statusMap={
+    queued:{icon:'⏳',title:'В очереди',sub:'Ожидаем запуска воркера...',pct:5},
+    starting:{icon:'🚀',title:'Запускаем GPU',sub:'Поиск и аренда H200 на vast.ai...',pct:15},
+    booting:{icon:'⚙️',title:'Загружаем воркер',sub:'ComfyUI и модели загружаются...',pct:30},
+    uploading:{icon:'📤',title:'Отправляем фото',sub:'Загружаем изображение на GPU...',pct:50},
+    generating:{icon:'✨',title:'Генерируем видео',sub:'Wan 2.2 на H200 обрабатывает...',pct:60},
+    generating_audio:{icon:'🔊',title:'Генерируем звук',sub:'HunyuanFoley создаёт аудиодорожку...',pct:80},
+    downloading:{icon:'📥',title:'Скачиваем результат',sub:'Видео почти готово...',pct:90},
+    done:{icon:'🎉',title:'Готово!',sub:'',pct:100},
+  };
+  const s=statusMap[d.status]||{icon:'⚙️',title:d.status,sub:'',pct:40};
+  document.getElementById('progressIcon').textContent=s.icon;
+  document.getElementById('progressTitle').textContent=s.title;
+  document.getElementById('progressSub').textContent=s.sub;
+  document.getElementById('progressFill').style.width=s.pct+'%';
+  document.getElementById('progressStatus').textContent='Статус: '+d.status+(d.generation_sec?` · ${d.generation_sec.toFixed(0)}с`:'');
+}
+
+function showResult(d){
+  G.jobResult=d;
+  const outputs=d.result?.outputs||[];
+  const videoUrl=outputs.find(u=>u.match(/\.(mp4|webm|mov)$/i))||'';
+  document.getElementById('resultVideo').src=videoUrl;
+  document.getElementById('dlBtn').href=videoUrl;
+  let meta='';
+  if(d.generation_sec)meta+=`Генерация: ${d.generation_sec.toFixed(1)}с`;
+  if(d.total_sec)meta+=` · Всего: ${d.total_sec.toFixed(0)}с`;
+  if(d.cost_usd)meta+=` · $${d.cost_usd.toFixed(4)}`;
+  if(d.gpu)meta+=` · ${d.gpu}`;
+  document.getElementById('resultMeta').textContent=meta;
+  setStep(4,'done');
+  showPhase('result');
+}
+
+async function saveToShowcase(){
+  if(!G.jobId)return;
+  // Job is already saved as showcase item by the backend
+  window.location.href='/catalog';
+}
+
+function newGeneration(){
+  clearInterval(G.pollTimer);
+  G={file:null,template:G.template,templates:G.templates,jobId:null,jobResult:null,pollTimer:null};
+  document.getElementById('fileInput').value='';
+  document.getElementById('uploadContent').style.display='block';
+  document.getElementById('previewContent').style.display='none';
+  document.getElementById('videoPromptPos').value='';
+  document.getElementById('videoPromptNeg').value='';
+  document.getElementById('imagePromptPos').value='';
+  document.getElementById('foleyPrompt').value='';
+  showPhase('form');
+  setStep(1);
+  checkReady();
+}
+
+// ── UI helpers ──
+function showPhase(p){
+  document.getElementById('formPhase').style.display=p==='form'?'block':'none';
+  document.getElementById('generatingPhase').style.display=p==='generating'?'block':'none';
+  document.getElementById('resultPhase').style.display=p==='result'?'block':'none';
+}
+function setStep(n,state){
+  for(let i=1;i<=4;i++){
+    const el=document.getElementById('step'+i);
+    el.className='step'+(i<n?' done':i===n?' active':'');
+  }
+}
+function showErr(msg){document.getElementById('errBox').style.display='flex';document.getElementById('errMsg').textContent=msg}
+function clearErr(){document.getElementById('errBox').style.display='none'}
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+</script>
+</body>
+</html>

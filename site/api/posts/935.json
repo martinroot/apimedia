@@ -1,0 +1,33 @@
+{
+  "id": 935,
+  "title": "Без названия",
+  "model": "higgsfield-genjutsu",
+  "model_name": "higgsfield-genjutsu",
+  "media_type": "video",
+  "topics": [
+    "animals",
+    "humor"
+  ],
+  "video_url": "https://apimedia.live/media/results/b75b9c10-142a-41eb-b304-1496d92a3fc6/0.mp4",
+  "download_video": "https://apimedia.live/media/results/b75b9c10-142a-41eb-b304-1496d92a3fc6/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/b75b9c10-142a-41eb-b304-1496d92a3fc6/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/935.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/b75b9c10-142a-41eb-b304-1496d92a3fc6/0_thumb.webp",
+  "script": "",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/935.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/935.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/935-img-0.webp",
+    "https://cdn.neuralbox.io/images/1512/1376c8ebbb97ddfb372f9a497f6b1375.jpeg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/935-0.webp",
+    "https://cdn.neuralbox.io/videos/1512/db75377c70c87ec7f7c203ab528bec25.mp4"
+  ],
+  "params": {
+    "input": {
+      "video_url": "https://cdn.neuralbox.io/videos/1512/db75377c70c87ec7f7c203ab528bec25.mp4",
+      "resolution": "720p"
+    }
+  },
+  "created_at": "2026-10-05 23:10:30.16407Z",
+  "like_count": 107
+}

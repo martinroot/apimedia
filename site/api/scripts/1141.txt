@@ -1,0 +1,19 @@
+WAN 3.0 — STRICT IDENTITY + OUTFIT TRANSFER
+
+@Image1 = the exact blonde woman in the white embroidered lace corset and matching mini skirt. Use this image as the ONLY source of the woman’s identity, face, hairstyle, and outfit.
+
+@Video1 = the original video. Use it as the source of the scene, location, movements, poses, gestures, camera motion, timing, and framing.
+
+MAIN OBJECTIVE: Replace the woman in @Video1 with the exact woman from @Image1. The final video must feature the blonde woman from the photograph, not the original woman from the video.
+
+FACE AND HAIR — STRICT IDENTITY LOCK: Preserve the exact face, facial proportions, eyes, eyebrows, nose, lips, skin tone, and recognizable identity of the woman in @Image1. Keep her blonde, shoulder-length layered bob, center part, and outward-curved ends exactly as shown in the photograph. Do not change her face or hairstyle. No blending with the original video character.
+
+OUTFIT — COPY EXACTLY FROM @Image1: She must wear the same ivory-white embroidered lace corset with thin straps, structured cups, visible boning, flared peplum hem, and matching fitted embroidered mini skirt. Preserve the intricate swirling lace pattern, ivory color, garment shape, fit, and delicate fabric texture. Do not use the original video’s outfit. Do not add a blazer, different top, trousers, or other clothing.
+
+MOTION AND SCENE — COPY FROM @Video1: Reproduce the original video’s actions, body movements, poses, gestures, head turns, facial expressions, gaze direction, timing, camera movement, framing, and perspective. Preserve the original location, background, lighting, and atmosphere. Change the woman’s identity, hairstyle, and clothing to match @Image1 while keeping the original scene and choreography.
+
+PHOTOREALISM: Realistic live-action footage, natural skin texture, stable facial identity in every frame, realistic blonde hair movement, physically plausible lace and fabric movement, anatomically correct hands and body, consistent lighting and shadows.
+
+NEGATIVE CONSTRAINTS: No original woman’s face, no identity blending, no face morphing, no hairstyle changes, no outfit substitution, no changes to the location or camera sequence, no flickering facial features, no distorted hands, no extra fingers, no CGI appearance.
+
+FINAL RESULT: The exact blonde woman from @Image1, wearing her white lace corset and matching mini skirt, appears in @Video1 and performs the original actions in the original location. Her face, blonde bob haircut, and outfit remain consistent throughout the entire video.

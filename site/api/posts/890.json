@@ -1,0 +1,31 @@
+{
+  "id": 890,
+  "title": "Я танцую бачату",
+  "model": "grok-imagine/image-to-video",
+  "model_name": "grok-imagine/image-to-video",
+  "media_type": "video",
+  "topics": [
+    "portrait"
+  ],
+  "video_url": "https://apimedia.live/media/results/da91bf1adb7867fa029822319bcbab76/0.mp4",
+  "download_video": "https://apimedia.live/media/results/da91bf1adb7867fa029822319bcbab76/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/da91bf1adb7867fa029822319bcbab76/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/890.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/da91bf1adb7867fa029822319bcbab76/0_thumb.webp",
+  "script": "Я танцую бачату",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/890.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/890.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/890-img-0.webp",
+    "https://cdn.neuralbox.io/images/170620/280ebb70d7951832e4a6ef8487156bc4.jpg"
+  ],
+  "params": {
+    "input": {
+      "duration": "15",
+      "resolution": "480p"
+    },
+    "aspect_ratio": "16:9"
+  },
+  "created_at": "2026-10-01 21:49:15.265415Z",
+  "like_count": 1
+}

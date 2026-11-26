@@ -1,0 +1,35 @@
+{
+  "id": 1060,
+  "title": "Videoimage3 Video is the strict reference for the entire scene, motion, timing, v…",
+  "model": "kling-3.0/motion-control",
+  "model_name": "kling-3.0/motion-control",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "humor"
+  ],
+  "video_url": "https://apimedia.live/media/results/ua_c5b5ccb47c1a614378de0d32/0.mp4",
+  "download_video": "https://apimedia.live/media/results/ua_c5b5ccb47c1a614378de0d32/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/ua_c5b5ccb47c1a614378de0d32/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1060.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/ua_c5b5ccb47c1a614378de0d32/0_thumb.webp",
+  "script": "Videoimage3 Video is the strict reference for the entire scene, motion, timing, vehicles and camera movement. Replace ONLY the man on top of the moving car with the man from , , image3and . Keep everything else unchanged.\n\nimage1defines his muscular full-body proportions, shoulders, arms and overall build.\nimage2defines his exact face, haircut, eyebrows, beard, skin tone .\nimage3defines his side profile, jawline, beard, head shape .\nreinforces his nighttime appearance, muscular build .\n\nAll images show the same man. Use them only for identity, body . Do not copy their poses, backgrounds or clothing.\n\nPreserve the original clothing and reproduce exactly the original man’s position, gestures, body movements and timing on top of the car.\n\nDo not modify the car, motorcycle, motorcycle rider, road, traffic, lighting or camera choreography.\n\nKeep the same face, beard, body consistent in every frame and angle. Photorealistic nighttime footage, natural motion blur, realistic body physics and wind.\n\nNo identity drift, face morphing, extra limbs, distorted hands, body deformation, altered vehicles or CGI look.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1060.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1060.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1060-img-0.webp",
+    "https://cdn.neuralbox.io/images/1512/ac561768c2fa26590c3dcc11b7030920.jpeg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1060-0.webp",
+    "https://cdn.neuralbox.io/videos/1512/eea0a286a55ceacb0d882759b3cea89d.mp4"
+  ],
+  "params": {
+    "input": {
+      "video_urls": [
+        "https://cdn.neuralbox.io/videos/1512/eea0a286a55ceacb0d882759b3cea89d.mp4"
+      ]
+    },
+    "aspect_ratio": "1:1"
+  },
+  "created_at": "2026-10-17 13:42:51.697333Z",
+  "like_count": 315
+}

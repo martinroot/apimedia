@@ -1,0 +1,13 @@
+Fully replace the four young men standing in a row in @video1 with the people from the references, counting from left to right. Each person must look exactly like their reference: same facial features, face shape and proportions, skin tone, eye color, hairstyle, hair color, clothing and body proportions. Nothing from the original people's appearance should remain, only their movements and positions.
+
+@image1 replaces the young man in the dark blue jacket on the far left who speaks into the microphone.
+
+@image2 replaces the young man in the white shirt next to him.
+
+@image3 replaces the shorter young man in black.
+
+@image4 replaces the tall young man in black on the far right.
+
+Each person keeps the orange scarf around the neck as in @video1. Keep their positions, poses, gestures, head turns, facial expressions, lip movements and the moment at the end when they turn and walk out of the frame.
+
+Do not change the interviewer's arm with the microphone on the left, it stays exactly as in @video1. Keep the room with the light wall and the TV screen, lighting, colors, camera angle, camera movement and editing exactly as in @video1. All people must stay consistent from frame to frame, with no flickering, warping, face mixing between people or visible seams.

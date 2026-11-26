@@ -1,0 +1,42 @@
+{
+  "id": 823,
+  "title": "Заправка — версия Seedance 2.5",
+  "model": "bytedance/seedance-2-5",
+  "model_name": "bytedance/seedance-2-5",
+  "media_type": "video",
+  "topics": [
+    "face"
+  ],
+  "video_url": "https://apimedia.live/media/results/showcase_f1d155b94735515c/0.mp4",
+  "download_video": "https://apimedia.live/media/results/showcase_f1d155b94735515c/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/showcase_f1d155b94735515c/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/823.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/showcase_f1d155b94735515c/0_thumb.webp",
+  "script": "Видео оставь как есть, поменяй только лица и внешний вид людей, кто как в кадре появляется - попорядку @image1 @image3 @image4 @image2 @video1",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/823.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/823.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/823-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/823-img-1.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/823-img-2.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/823-img-3.webp",
+    "https://cdn.neuralbox.io/seedance/126102/08372b947974dbc1e33f7e7b2b2d17a9.jpg",
+    "https://cdn.neuralbox.io/seedance/126102/0b480e62b5d2dfe3baf35c82bae08cf3.jpg",
+    "https://cdn.neuralbox.io/seedance/126102/fc8af3db6ab1443d4bb5193dac0c7a27.jpg",
+    "https://cdn.neuralbox.io/seedance/126102/72b76e38693504650b07f158d7ba3a42.jpg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/823-0.webp",
+    "https://cdn.neuralbox.io/videos/126102/b2343f0d39f996fcd8635260defe5618.mp4"
+  ],
+  "params": {
+    "input": {
+      "duration": "14",
+      "resolution": "720p",
+      "reference_video_urls": [
+        "https://cdn.neuralbox.io/videos/126102/b2343f0d39f996fcd8635260defe5618.mp4"
+      ]
+    },
+    "aspect_ratio": "9:16"
+  },
+  "created_at": "2026-09-25 10:25:18.891957Z",
+  "like_count": 321
+}

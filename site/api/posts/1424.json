@@ -1,0 +1,37 @@
+{
+  "id": 1424,
+  "title": "Create a video, accurately recreating the original reference video’s camera movem…",
+  "model": "bytedance/seedance-2-5",
+  "model_name": "bytedance/seedance-2-5",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "humor"
+  ],
+  "video_url": "https://apimedia.live/media/results/b5b752538d211584ccc642dd42b18616/0.mp4",
+  "download_video": "https://apimedia.live/media/results/b5b752538d211584ccc642dd42b18616/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/b5b752538d211584ccc642dd42b18616/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1424.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/b5b752538d211584ccc642dd42b18616/0_thumb.webp",
+  "script": "Create a video, accurately recreating the original reference video’s camera movements, actions, atmosphere and composition.\n\nREFERENCE IMAGES:\n\n* @image2 - Man. Preserve his exact face, hairstyle, skin tone, facial hair, body proportions and recognizable appearance.\n* @image3 - Woman. Preserve her exact face, hairstyle, skin tone, facial features and body proportions.\n* @image1 - Video game title screen. Reproduce this image exactly on the television screen, preserving its original composition, characters, colors, logos and text. Do not redesign, reinterpret or replace the game screen.\n\n0-3 SECONDS:\n\nNighttime exterior of a modern residential building. The camera slowly zooms toward a large illuminated apartment window. Warm interior lighting contrasts with the dark surroundings.\n\n3-6 SECONDS:\n\nThe camera approaches the window, revealing a cozy modern living room with a beige sofa and a large flat-screen television.\n\nThe television displays the exact game title screen from @image1, clearly visible and recognizable.\n\nThe man from @image2 stands directly in front of the television.\n\n6-10 SECONDS:\n\nThe man enthusiastically embraces the television with both arms, pressing his body against it as if hugging someone he deeply loves.\n\nHe wraps his arms around the sides of the television, gently presses his cheek against its edge and smiles with genuine happiness.\n\nHis behavior is exaggerated, affectionate and slightly comedic.\n\nThe television remains upright and stable. The game title screen from @image1 remains unchanged and clearly visible throughout the entire scene.\n\n10-13 SECONDS:\n\nThe camera shifts attention toward the woman from @image3, sitting on the beige sofa.\n\nShe wears light-colored satin pajamas. One leg is raised, showing a white sock with a hole near the toes.\n\nShe carefully repairs the sock using a needle and thread, concentrating on the task with a serious, slightly tired expression.\n\n13-15 SECONDS:\n\nThe camera frames both characters together.\n\nIn the background, the man continues lovingly hugging the television displaying @image1.\n\nIn the foreground, the woman calmly continues sewing her sock.\n\nThe humor comes from the contrast between the man’s emotional attachment to the video game and the woman’s ordinary domestic activity.\n\nVISUAL STYLE:\n\nUltra-photorealistic, natural smartphone video aesthetic, cinematic nighttime lighting, warm apartment atmosphere, realistic body movements, authentic facial expressions, smooth camera motion, natural depth of field.\n\nSTRICT REQUIREMENTS:\n\n* Preserve the exact identities of @image2 and @image3.\n* Use @image1 exclusively as the television screen content.\n* The man must HUG the television, not play with a controller.\n* The television screen must remain visible.\n* No changes to the game title screen.\n* No additional characters.\n* No unnatural hands, fingers or body movements.\n* No dialogue, subtitles or watermarks.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1424.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1424.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1424-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1424-img-1.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1424-img-2.webp",
+    "https://cdn.neuralbox.io/seedance/1512/ce6f025d6d33f519abebeecb9879bedc.jpg",
+    "https://cdn.neuralbox.io/seedance/1512/d654d29838ae8237cf6e319e6c48a3be.jpg",
+    "https://cdn.neuralbox.io/seedance/1512/40fd0d1dd1e22cfedc6da9aeb12c9cc5.jpg"
+  ],
+  "params": {
+    "input": {
+      "duration": "15",
+      "resolution": "480p"
+    },
+    "aspect_ratio": "9:16",
+    "generate_audio": true
+  },
+  "created_at": "2026-11-19 09:08:23.028779Z",
+  "like_count": 203
+}

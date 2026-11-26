@@ -1,0 +1,32 @@
+{
+  "id": 922,
+  "title": "Use the face from the reference photo as the main character: a teacher.",
+  "model": "bytedance/seedance-2-5",
+  "model_name": "bytedance/seedance-2-5",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "holiday"
+  ],
+  "video_url": "https://apimedia.live/media/results/60570662c63d63eebf908f4b9991e039/0.mp4",
+  "download_video": "https://apimedia.live/media/results/60570662c63d63eebf908f4b9991e039/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/60570662c63d63eebf908f4b9991e039/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/922.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/60570662c63d63eebf908f4b9991e039/0_thumb.webp",
+  "script": "Use the face from the reference photo as the main character: a teacher. Keep the facial features, skin tone, eyes and hairstyle identical to the reference in every shot. Only the teacher has this face. Students are shown from behind, in silhouette, or out of focus, their faces are never in close-up. Warm, touching, realistic cinematic style.\n\nShot 1: Early autumn morning. The teacher in elegant smart clothes walks down an empty school corridor holding a cup of coffee, golden sunlight through the windows, calm face. Smooth side tracking shot.\n\nShot 2: The teacher opens the classroom door and stops in surprise. Inside, the room is full of autumn flowers, bouquets on the desks, garlands of maple leaves and paper hearts. Students stand with their backs to the camera, clapping.\n\nShot 3: Close-up of the teacher's face: surprise turns into a wide sincere smile, eyes shining with emotion, hand on the heart.\n\nShot 4: Hands of a student hand the teacher a big bouquet of flowers. The teacher holds the flowers close and laughs. Medium shot, students blurred in the foreground.\n\nShot 5: Final shot. The teacher stands at the blackboard with colorful chalk drawings of hearts and flowers, smiling at the camera, autumn leaves gently falling. Slow camera pull-back, warm golden light.\n\nSmooth transitions, soft cinematic lighting, warm color grading, shallow depth of field, gentle film grain, no text, no captions, consistent face, no face distortion.\n@image1",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/922.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/922.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/922-img-0.webp",
+    "https://cdn.neuralbox.io/seedance/1512/87314b78f97f1b93c16aefb9577c30c7.jpg"
+  ],
+  "params": {
+    "input": {
+      "duration": "9",
+      "resolution": "720p"
+    },
+    "aspect_ratio": "9:16"
+  },
+  "created_at": "2026-10-05 11:34:14.243087Z",
+  "like_count": 101
+}

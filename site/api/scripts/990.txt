@@ -1,0 +1,10 @@
+Replace the girl in the video with the characters from the reference images. From the start of the video until 5.5 seconds she is the character from image1. From 5.5 seconds until the end she is the character from image2.
+
+The transition happens exactly at 5.5 seconds, as an instant hard cut while the camera is turned sideways during the mirror selfie, exactly like in the original video. Before 5.5 seconds the girl is always image1, after 5.5 seconds she is always image2. No morphing, no blending between the two looks, no early or late change.
+
+Transfer each look completely and exactly from its reference image: face and facial features, skin tone, makeup, hairstyle, hair color and hair length, body type and build, body proportions, clothing, colors, fabrics, textures, nails, jewelry, earrings, rings and all small details. Do not keep anything from the original girl: no original hair, outfit, jewelry or makeup unless it is present in the reference images. Do not mix up the looks: image1 is only before 5.5 seconds, image2 is only after 5.5 seconds.
+
+Keep everything else from the original video unchanged: the mirror selfie, the phone and its pearl case in her hand, all movements, poses, hand gestures, head tilts, facial expressions, lip movement, the camera rotation, framing, the room with the chandelier, the vanity mirror lights, the bed and the dark furniture, timing.
+
+Each look must stay identical in every frame of its part, without flickering or drifting back to the original girl. Match the warm indoor lighting, soft shadows and the glow of the chandelier and mirror lights, so the character blends naturally into the footage. Photorealistic, high detail, sharp face, no distortions, no extra limbs or fingers.
+@image1 @image2

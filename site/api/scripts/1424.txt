@@ -1,0 +1,62 @@
+Create a video, accurately recreating the original reference video’s camera movements, actions, atmosphere and composition.
+
+REFERENCE IMAGES:
+
+* @image2 - Man. Preserve his exact face, hairstyle, skin tone, facial hair, body proportions and recognizable appearance.
+* @image3 - Woman. Preserve her exact face, hairstyle, skin tone, facial features and body proportions.
+* @image1 - Video game title screen. Reproduce this image exactly on the television screen, preserving its original composition, characters, colors, logos and text. Do not redesign, reinterpret or replace the game screen.
+
+0-3 SECONDS:
+
+Nighttime exterior of a modern residential building. The camera slowly zooms toward a large illuminated apartment window. Warm interior lighting contrasts with the dark surroundings.
+
+3-6 SECONDS:
+
+The camera approaches the window, revealing a cozy modern living room with a beige sofa and a large flat-screen television.
+
+The television displays the exact game title screen from @image1, clearly visible and recognizable.
+
+The man from @image2 stands directly in front of the television.
+
+6-10 SECONDS:
+
+The man enthusiastically embraces the television with both arms, pressing his body against it as if hugging someone he deeply loves.
+
+He wraps his arms around the sides of the television, gently presses his cheek against its edge and smiles with genuine happiness.
+
+His behavior is exaggerated, affectionate and slightly comedic.
+
+The television remains upright and stable. The game title screen from @image1 remains unchanged and clearly visible throughout the entire scene.
+
+10-13 SECONDS:
+
+The camera shifts attention toward the woman from @image3, sitting on the beige sofa.
+
+She wears light-colored satin pajamas. One leg is raised, showing a white sock with a hole near the toes.
+
+She carefully repairs the sock using a needle and thread, concentrating on the task with a serious, slightly tired expression.
+
+13-15 SECONDS:
+
+The camera frames both characters together.
+
+In the background, the man continues lovingly hugging the television displaying @image1.
+
+In the foreground, the woman calmly continues sewing her sock.
+
+The humor comes from the contrast between the man’s emotional attachment to the video game and the woman’s ordinary domestic activity.
+
+VISUAL STYLE:
+
+Ultra-photorealistic, natural smartphone video aesthetic, cinematic nighttime lighting, warm apartment atmosphere, realistic body movements, authentic facial expressions, smooth camera motion, natural depth of field.
+
+STRICT REQUIREMENTS:
+
+* Preserve the exact identities of @image2 and @image3.
+* Use @image1 exclusively as the television screen content.
+* The man must HUG the television, not play with a controller.
+* The television screen must remain visible.
+* No changes to the game title screen.
+* No additional characters.
+* No unnatural hands, fingers or body movements.
+* No dialogue, subtitles or watermarks.

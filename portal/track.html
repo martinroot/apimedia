@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Motionfy · Ad Tracker</title>
+<style>
+  :root{
+    --plane:#f4f6fb; --surface:#ffffff; --ink:#0b0b0b; --ink2:#52514e; --muted:#898781;
+    --grid:#e8eaf0; --border:rgba(11,11,11,.08); --blue:#2a78d6; --violet:#4a3aa7;
+    --aqua:#1baf7a; --good:#0ca30c; --goodtext:#0a8f0a; --crit:#d03b3b; --warn:#eda100;
+    --grad:linear-gradient(100deg,#2a78d6,#4a3aa7);
+    color-scheme:light;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:
+      radial-gradient(1200px 500px at 15% -10%, #eaf1ff 0%, rgba(234,241,255,0) 60%),
+      radial-gradient(1000px 500px at 100% 0%, #f3ecff 0%, rgba(243,236,255,0) 55%),
+      var(--plane);
+    color:var(--ink);font:14px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100vh}
+  a{color:var(--blue)}
+  header{padding:18px 24px 6px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+  header h1{font-size:20px;margin:0;font-weight:750;letter-spacing:-.02em}
+  header .sub{color:var(--muted);font-size:12px}
+  .grad-txt{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .bar{display:flex;gap:10px;flex-wrap:wrap;align-items:end;margin:8px 24px;padding:14px 16px;background:var(--surface);
+       border:1px solid var(--border);border-radius:16px;box-shadow:0 6px 24px -12px rgba(30,41,90,.18)}
+  .fld{display:flex;flex-direction:column;gap:4px}
+  .fld label{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;font-weight:600}
+  input,select,button{font:inherit;background:#fff;border:1px solid #dfe3ec;color:var(--ink);border-radius:10px;padding:8px 11px}
+  input:focus,select:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 3px rgba(42,120,214,.15)}
+  button{cursor:pointer}
+  button.primary{background:var(--grad);border:none;color:#fff;font-weight:650;padding:9px 16px}
+  button.ghost{background:#fff;color:var(--ink2)}
+  .presets{display:flex;gap:8px;flex-wrap:wrap;margin:2px 24px 6px}
+  .chip{padding:7px 14px;border:1px solid #dfe3ec;border-radius:999px;font-size:12.5px;color:var(--ink2);background:#fff;font-weight:550}
+  .chip.active{background:var(--grad);border-color:transparent;color:#fff}
+  section{margin:14px 24px}
+  .h{font-size:12px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;margin:0 0 10px 2px}
+  /* KPI */
+  .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+  .kpi{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:14px 16px;position:relative;overflow:hidden;
+       box-shadow:0 6px 22px -14px rgba(30,41,90,.22)}
+  .kpi::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--grad)}
+  .kpi .v{font-size:26px;font-weight:800;letter-spacing:-.02em;line-height:1.1}
+  .kpi .k{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;font-weight:650;margin-top:4px}
+  .kpi.good .v{color:var(--goodtext)} .kpi.good::before{background:linear-gradient(180deg,#22c55e,#0ca30c)}
+  .kpi.bad .v{color:var(--crit)} .kpi.bad::before{background:linear-gradient(180deg,#f87171,#d03b3b)}
+  /* sources */
+  .srcgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+  .src{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:12px 14px;box-shadow:0 4px 16px -12px rgba(30,41,90,.2)}
+  .src .name{font-weight:700;font-size:14px;display:flex;align-items:center;gap:8px}
+  .dot{width:9px;height:9px;border-radius:50%;flex:none}
+  .src .row{display:flex;justify-content:space-between;font-size:12.5px;color:var(--ink2);margin-top:6px}
+  .src .row b{color:var(--ink);font-variant-numeric:tabular-nums}
+  .roas-good{color:var(--goodtext);font-weight:700}.roas-bad{color:var(--crit);font-weight:700}
+  /* chart */
+  .chartcard{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:14px 16px 6px;box-shadow:0 6px 22px -14px rgba(30,41,90,.22)}
+  svg{display:block;width:100%;height:210px}
+  .tip{position:fixed;pointer-events:none;background:#0b0b0b;color:#fff;padding:6px 9px;border-radius:8px;font-size:12px;opacity:0;transition:opacity .1s;white-space:nowrap;z-index:9}
+  /* table */
+  .wrap{overflow-x:auto;background:var(--surface);border:1px solid var(--border);border-radius:16px;box-shadow:0 6px 22px -14px rgba(30,41,90,.22)}
+  table{border-collapse:collapse;width:100%;font-size:13px;min-width:860px}
+  th,td{padding:10px 12px;text-align:right;white-space:nowrap;border-bottom:1px solid var(--grid);font-variant-numeric:tabular-nums}
+  th.dim,td.dim{text-align:left;font-variant-numeric:normal}
+  thead th{position:sticky;top:0;background:#fbfcfe;cursor:pointer;user-select:none;color:var(--muted);font-weight:700;font-size:11px;text-transform:uppercase;letter-spacing:.03em}
+  thead th:hover{color:var(--ink)}
+  tbody tr:hover{background:#f6f8fd}
+  tfoot td{font-weight:800;border-top:2px solid #e3e7f0;background:#fbfcfe}
+  .zero{color:#b9b8b2}
+  #status{color:var(--muted);margin:6px 26px;font-size:12.5px}
+  .foot{color:var(--muted);font-size:11px;margin:8px 26px 40px}
+</style>
+</head>
+<body>
+<header>
+  <h1><span class="grad-txt">Motionfy Ad Tracker</span></h1>
+  <span class="sub" id="periodlbl"></span>
+  <span class="sub" style="margin-left:auto">Adjust · attribution: first · immature cohorts</span>
+</header>
+
+<div class="bar">
+  <div class="fld"><label>From</label><input type="date" id="from"></div>
+  <div class="fld"><label>To</label><input type="date" id="to"></div>
+  <div class="fld"><label>Source</label>
+    <select id="partner">
+      <option value="facebook">Facebook</option>
+      <option value="facebook_web">Facebook web</option>
+      <option value="adwords">Google (adwords)</option>
+      <option value="Organic">Organic</option>
+      <option value="all">All sources</option>
+    </select>
+  </div>
+  <div class="fld"><label>Breakdown</label><input id="dimensions" size="22" placeholder="campaign,creative"></div>
+  <button class="primary" id="go">Apply</button>
+  <button class="ghost" id="copylink">🔗 Copy link</button>
+</div>
+
+<div class="presets" id="presets"></div>
+<div id="status">Loading…</div>
+
+<section><div class="h">KPIs</div><div class="kpis" id="kpis"></div></section>
+<section><div class="h">Sources</div><div class="srcgrid" id="sources"></div></section>
+<section><div class="h">Spend by day</div><div class="chartcard"><svg id="chart" viewBox="0 0 800 210" preserveAspectRatio="none"></svg></div></section>
+<section><div class="h" id="tblh">Breakdown</div><div class="wrap"><table id="tbl"><thead></thead><tbody></tbody><tfoot></tfoot></table></div></section>
+<div class="foot">* ARPU/LTV = attributed revenue ÷ installs in the window (immature cohorts). Adjust revenue is partial (IAP also flows via RevenueCat) — true cohort LTV can be added next.</div>
+<div class="tip" id="tip"></div>
+
+<script>
+const DIMS=["day","week","month","partner","network","campaign","adgroup","creative","country","os_name"];
+const PRESETS=[{l:"By creative",d:"campaign,creative"},{l:"By campaign",d:"campaign"},{l:"By ad group",d:"adgroup"},{l:"By day",d:"day"},{l:"By country",d:"country"},{l:"By source",d:"partner"}];
+const SRC_COLORS={facebook:"#2a78d6",facebook_web:"#4a3aa7",adwords:"#eda100",Organic:"#1baf7a"};
+const COLS=[
+ {k:"cost",l:"Spend",t:"money"},{k:"installs",l:"Installs",t:"int"},{k:"cpi",l:"CPI",t:"money"},
+ {k:"clicks",l:"Clicks",t:"int"},{k:"cpc",l:"CPC",t:"money"},{k:"cvr",l:"CVR",t:"pct"},
+ {k:"revenue",l:"Revenue",t:"money"},{k:"arpu",l:"ARPU/LTV",t:"money"},{k:"roas",l:"ROAS",t:"x"},
+ {k:"subscription_started_events",l:"Subs",t:"int"},{k:"cpa_sub",l:"CPA sub",t:"money"},
+ {k:"tokens_purchased_events",l:"Tokens",t:"int"},{k:"paywall_view_events",l:"Paywall",t:"int"}];
+let S={rows:[],dims:[],totals:{},sortKey:"cost",sortDir:-1};
+const $=id=>document.getElementById(id);
+const qp=()=>new URLSearchParams(location.search);
+const num=v=>parseFloat(v)||0;
+function fmt(v,t){const n=num(v);
+ if(t==="money")return "$"+n.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2});
+ if(t==="int")return Math.round(n).toLocaleString();
+ if(t==="pct")return n.toFixed(1)+"%"; if(t==="x")return n.toFixed(2)+"×"; return v;}
+function roasCls(v){return num(v)>=1?"roas-good":(num(v)>0?"roas-bad":"zero");}
+function initURL(){const p=qp();const iso=d=>d.toISOString().slice(0,10);
+ $("from").value=p.get("from")||iso(new Date(Date.now()-14*864e5));
+ $("to").value=p.get("to")||iso(new Date());
+ $("partner").value=p.get("partner")||"facebook";
+ $("dimensions").value=p.get("dimensions")||"campaign,creative";
+ S.sortKey=(p.get("sort")||"-cost").replace(/^-/,"");S.sortDir=(p.get("sort")||"-cost").startsWith("-")?-1:1;}
+function params(){return {from:$("from").value,to:$("to").value,partner:$("partner").value,dimensions:$("dimensions").value,sort:(S.sortDir<0?"-":"")+S.sortKey};}
+function pushURL(){history.replaceState(null,"","/track/?"+new URLSearchParams(params()));}
+function api(extra){const q=new URLSearchParams(Object.assign(params(),extra||{}));return fetch("/api/track/report?"+q,{credentials:"same-origin"}).then(r=>r.json());}
+function presets(){$("presets").innerHTML="";PRESETS.forEach(p=>{const b=document.createElement("button");
+ b.className="chip"+($("dimensions").value===p.d?" active":"");b.textContent=p.l;b.onclick=()=>{$("dimensions").value=p.d;load();};$("presets").appendChild(b);});}
+async function load(){
+ pushURL();presets();$("status").textContent="Loading…";
+ $("periodlbl").textContent=`${$("from").value} → ${$("to").value} · ${$("partner").value}`;
+ try{
+   const [detail,srcs,daily]=await Promise.all([
+     api(),
+     api({dimensions:"partner",partner:"all"}),
+     api({dimensions:"day"})
+   ]);
+   if(detail.error)throw new Error(JSON.stringify(detail.detail||detail.error));
+   S.rows=detail.rows||[];S.dims=detail.dimensions||[];S.totals=detail.totals||{};
+   $("status").textContent=`${S.rows.length} rows · ${$("from").value} → ${$("to").value}`;
+   renderKPIs();renderSources(srcs.rows||[]);renderChart((daily.rows||[]));renderTable();
+ }catch(e){$("status").textContent="Error: "+e.message;}
+}
+function renderKPIs(){const t=S.totals;const roas=num(t.roas);
+ const items=[["Spend",fmt(t.cost,"money"),""],["Revenue",fmt(t.revenue,"money"),""],
+  ["ROAS",fmt(t.roas,"x"),roas>=1?"good":(roas>0?"bad":"")],["Installs",fmt(t.installs,"int"),""],
+  ["CPI",fmt(t.cpi,"money"),""],["ARPU / LTV*",fmt(t.arpu,"money"),""],
+  ["Subs",fmt(t.subscription_started_events,"int"),""],["Paywall views",fmt(t.paywall_view_events,"int"),""]];
+ $("kpis").innerHTML=items.map(([k,v,c])=>`<div class="kpi ${c}"><div class="v ${c?'':'grad-txt'}">${v}</div><div class="k">${k}</div></div>`).join("");}
+function renderSources(rows){
+ rows.sort((a,b)=>num(b.cost)-num(a.cost)||num(b.installs)-num(a.installs));
+ $("sources").innerHTML=rows.map(r=>{const c=SRC_COLORS[r.partner]||"#898781";
+  return `<div class="src"><div class="name"><span class="dot" style="background:${c}"></span>${r.partner}</div>
+   <div class="row"><span>Spend</span><b>${fmt(r.cost,"money")}</b></div>
+   <div class="row"><span>Installs</span><b>${fmt(r.installs,"int")}</b></div>
+   <div class="row"><span>CPI</span><b>${fmt(r.cpi,"money")}</b></div>
+   <div class="row"><span>Revenue</span><b>${fmt(r.revenue,"money")}</b></div>
+   <div class="row"><span>ROAS</span><b class="${roasCls(r.roas)}">${fmt(r.roas,"x")}</b></div></div>`;}).join("")
+  ||`<div class="src">No source data</div>`;}
+function renderChart(rows){
+ rows=rows.slice().sort((a,b)=>a.day<b.day?-1:1);
+ const W=800,H=210,pl=44,pr=12,pt=14,pb=26,iw=W-pl-pr,ih=H-pt-pb;
+ const max=Math.max(1,...rows.map(r=>num(r.cost)));
+ const n=rows.length||1,bw=Math.min(46,iw/n*0.7),gap=iw/n;
+ const y=v=>pt+ih-(v/max)*ih;
+ let s=`<line x1="${pl}" y1="${pt+ih}" x2="${W-pr}" y2="${pt+ih}" stroke="#c3c2b7" stroke-width="1"/>`;
+ [0,.5,1].forEach(f=>{const yy=pt+ih-f*ih;s+=`<line x1="${pl}" y1="${yy}" x2="${W-pr}" y2="${yy}" stroke="#e8eaf0" stroke-width="1"/>`
+   +`<text x="${pl-6}" y="${yy+3}" text-anchor="end" font-size="10" fill="#898781">$${Math.round(max*f)}</text>`;});
+ rows.forEach((r,i)=>{const cx=pl+gap*i+gap/2,v=num(r.cost),h=Math.max(0,(v/max)*ih),yy=pt+ih-h;
+  const x=cx-bw/2;const rad=Math.min(4,bw/2,h);
+  s+=`<path class="b" data-d="${r.day}" data-v="${v.toFixed(2)}" d="M${x},${pt+ih} L${x},${yy+rad} Q${x},${yy} ${x+rad},${yy} L${x+bw-rad},${yy} Q${x+bw},${yy} ${x+bw},${yy+rad} L${x+bw},${pt+ih} Z" fill="url(#g)"/>`;
+  if(i%Math.ceil(n/8||1)===0||i===n-1)s+=`<text x="${cx}" y="${H-8}" text-anchor="middle" font-size="10" fill="#898781">${r.day.slice(5)}</text>`;});
+ $("chart").innerHTML=`<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a3aa7"/><stop offset="1" stop-color="#2a78d6"/></linearGradient></defs>`+s;
+ const tip=$("tip");
+ $("chart").querySelectorAll(".b").forEach(b=>{
+  b.style.cursor="pointer";
+  b.onmousemove=e=>{tip.style.opacity=1;tip.style.left=(e.clientX+12)+"px";tip.style.top=(e.clientY-10)+"px";tip.textContent=`${b.dataset.d}: $${b.dataset.v}`;};
+  b.onmouseleave=()=>tip.style.opacity=0;});}
+function renderTable(){
+ const th=$("tbl").tHead,tb=$("tbl").tBodies[0],tf=$("tbl").tFoot;
+ const arrow=k=>S.sortKey===k?(S.sortDir<0?" ▾":" ▴"):"";
+ th.innerHTML="<tr>"+S.dims.map(d=>`<th class="dim">${d}</th>`).join("")+COLS.map(c=>`<th data-k="${c.k}">${c.l}${arrow(c.k)}</th>`).join("")+"</tr>";
+ th.querySelectorAll("th[data-k]").forEach(el=>el.onclick=()=>{const k=el.dataset.k;if(S.sortKey===k)S.sortDir*=-1;else{S.sortKey=k;S.sortDir=-1;}pushURL();renderTable();});
+ const rows=[...S.rows].sort((a,b)=>(num(a[S.sortKey])-num(b[S.sortKey]))*S.sortDir);
+ tb.innerHTML=rows.map(r=>"<tr>"+S.dims.map(d=>`<td class="dim">${(r[d]||"").toString().replace(/</g,"&lt;")}</td>`).join("")
+  +COLS.map(c=>{const cl=c.k==="roas"?roasCls(r[c.k]):(num(r[c.k])===0?"zero":"");return `<td class="${cl}">${fmt(r[c.k],c.t)}</td>`;}).join("")+"</tr>").join("");
+ const t=S.totals;
+ tf.innerHTML="<tr><td class='dim'>TOTAL</td>"+S.dims.slice(1).map(()=>"<td></td>").join("")+COLS.map(c=>`<td class="${c.k==='roas'?roasCls(t[c.k]):''}">${fmt(t[c.k],c.t)}</td>`).join("")+"</tr>";
+ $("tblh").textContent="Breakdown · "+S.dims.join(" / ");}
+$("go").onclick=load;
+$("copylink").onclick=()=>{navigator.clipboard.writeText(location.href);$("copylink").textContent="✓ Copied";setTimeout(()=>$("copylink").textContent="🔗 Copy link",1200);};
+["from","to","partner","dimensions"].forEach(id=>$(id).addEventListener("keydown",e=>{if(e.key==="Enter")load();}));
+$("partner").addEventListener("change",load);
+initURL();load();
+</script>
+</body>
+</html>

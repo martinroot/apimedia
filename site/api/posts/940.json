@@ -1,0 +1,34 @@
+{
+  "id": 940,
+  "title": "Тренд Snaper Wifey",
+  "model": "higgsfield-genjutsu",
+  "model_name": "higgsfield-genjutsu",
+  "media_type": "video",
+  "topics": [
+    "face"
+  ],
+  "video_url": "https://apimedia.live/media/results/715faf46-c992-4813-a161-98a64e2d8294/0.mp4",
+  "download_video": "https://apimedia.live/media/results/715faf46-c992-4813-a161-98a64e2d8294/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/715faf46-c992-4813-a161-98a64e2d8294/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/940.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/715faf46-c992-4813-a161-98a64e2d8294/0_thumb.webp",
+  "script": "The character from image 1 performs the movements of the man from the reference video, the character from image 2 performs the movements of the girl. Each character fully keeps their appearance from their image: hairstyle, body proportions, outfit and accessories. Follow the original motion, poses, gestures and camera movement. Same background and lighting as in the video, realistic and smooth.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/940.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/940.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/940-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/940-img-1.webp",
+    "https://cdn.neuralbox.io/images/1512/de7779bd86ddc8266b8b30e6812ca925.jpg",
+    "https://cdn.neuralbox.io/images/1512/954066e754c1cb44d99e1196d0eab2d1.jpg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/940-0.webp",
+    "https://cdn.neuralbox.io/videos/1512/0a9b07f3d4896d59c348afd189f5a418.mp4"
+  ],
+  "params": {
+    "input": {
+      "video_url": "https://cdn.neuralbox.io/videos/1512/0a9b07f3d4896d59c348afd189f5a418.mp4",
+      "resolution": "720p"
+    }
+  },
+  "created_at": "2026-10-06 13:08:31.909976Z",
+  "like_count": 224
+}

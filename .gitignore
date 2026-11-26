@@ -1,0 +1,30 @@
+# Secrets / local env
+.env
+.env.*
+*.env
+!*.env.example
+portal.env
+*.bak
+*.bak-*
+*.log
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Media, caches and large binaries (deployed separately on the VPS)
+media/
+showcase/
+uploads/
+results/
+public/
+geoip/
+*.mmdb
+*.tar.gz
+*.zip
+
+# Runtime state
+user_sessions.json
+fake_cache.json
+events.jsonl
+raw_requests.jsonl

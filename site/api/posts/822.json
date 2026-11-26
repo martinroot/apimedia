@@ -1,0 +1,40 @@
+{
+  "id": 822,
+  "title": "Заправка — версия Hailuo 3",
+  "model": "hailuo-3",
+  "model_name": "hailuo-3",
+  "media_type": "video",
+  "topics": [
+    "face"
+  ],
+  "video_url": "https://apimedia.live/media/results/showcase_08a66c0fba69f5aa/0.mp4",
+  "download_video": "https://apimedia.live/media/results/showcase_08a66c0fba69f5aa/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/showcase_08a66c0fba69f5aa/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/822.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/showcase_08a66c0fba69f5aa/0_thumb.webp",
+  "script": "Видео оставь как есть, поменяй только лица и внешний вид людей, кто как в кадре появляется - попорядку",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/822.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/822.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/822-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/822-img-1.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/822-img-2.webp",
+    "https://cdn.neuralbox.io/images/126099/a3d6f3ebf7efecc925d1d4464859327e.jpg",
+    "https://cdn.neuralbox.io/images/126099/74d69c3c7c88c76d57733117f3d6b1d0.jpg",
+    "https://cdn.neuralbox.io/images/126099/5234d8bc4b9d12c50c76300389db77ca.jpg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/822-0.webp",
+    "https://cdn.neuralbox.io/videos/126099/6b100178110f36ab86a2ac3cce70ada9.mp4"
+  ],
+  "params": {
+    "input": {
+      "reference_video_urls": [
+        "https://cdn.neuralbox.io/videos/126099/6b100178110f36ab86a2ac3cce70ada9.mp4"
+      ]
+    },
+    "duration": 15,
+    "resolution": "1440",
+    "aspect_ratio": "Auto"
+  },
+  "created_at": "2026-09-25 00:25:06.18532Z",
+  "like_count": 525
+}

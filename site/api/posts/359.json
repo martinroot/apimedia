@@ -1,0 +1,22 @@
+{
+  "id": 359,
+  "title": "Driving through the city as city lights fly past, retro gaming, 16 bit",
+  "model": "kling-2.6/text-to-video",
+  "model_name": "kling-2.6/text-to-video",
+  "media_type": "video",
+  "topics": [
+    "nature"
+  ],
+  "video_url": "https://apimedia.live/media/results/showcase_2665951487df4623/0.mp4",
+  "download_video": "https://apimedia.live/media/results/showcase_2665951487df4623/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/showcase_2665951487df4623/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/359.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/showcase_2665951487df4623/0_thumb.webp",
+  "script": "Driving through the city as city lights fly past, retro gaming, 16 bit",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/359.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/359.json",
+  "source_files": [],
+  "params": {},
+  "created_at": "2026-07-22 16:55:05.71781Z",
+  "like_count": 51
+}

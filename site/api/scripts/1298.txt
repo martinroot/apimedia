@@ -1,0 +1,23 @@
+Replace the woman in the original video entirely with the woman from the reference photo.
+
+Use the reference photo as the exact source for:
+
+* Facial features and identity
+* Skin tone and complexion
+* Hair color, length, texture, and hairstyle
+* Body appearance and proportions
+* Clothing and outfit
+
+Use the original video as the exact source for:
+
+* All body movements, gestures, poses, and facial expressions
+* Head turns, posture, and timing
+* Camera angle, framing, and perspective
+
+Preserve all original objects and environment: Keep the phone exactly as it appears in the video, including its model, color, and case. Keep the flowers completely unchanged, including their appearance, colors, and position. Preserve the background, mirror, furniture, lighting, and room.
+
+Maintain perfect visual consistency throughout the entire video. The woman’s face, skin tone, hair, body, and outfit must remain identical to the reference photo in every frame.
+
+Strict requirements: Photorealistic result, natural skin texture, realistic hair movement, accurate anatomy, seamless frame-to-frame consistency. No flickering, face distortion, morphing, or changes in identity.
+
+Final result: The original video recreated with the woman from the reference photo, including her exact appearance and outfit. Everything else remains unchanged. Do not add or remove anything.

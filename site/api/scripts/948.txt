@@ -1,0 +1,10 @@
+The character from image 1 performs all movements of the driver from the reference video, the character from image 2 performs all movements of the front seat passenger, the character from image 3 performs all movements of the rear passenger on the left side of the frame (the bearded man in the olive jacket), the character from image 4 performs all movements of the rear passenger on the right side of the frame (the man in the grey hoodie). Each character fully keeps their appearance from their image: face, hairstyle, body proportions, outfit and accessories. Each character stays in their own seat and position, never swap characters. Follow the original motion, poses, gestures, camera movement and editing.
+
+Shot by shot:
+0:00-0:02 - the camera faces the people in the golf cart from the front. The character from image 1 sits in the driver's seat on the left side of the frame, hand on the steering wheel, smiling. The character from image 2 sits in the front passenger seat on the right side of the frame, holding a plastic cup, then leaves the frame. The character from image 3 sits in the back on the left, the character from image 4 sits in the back on the right.
+0:02-0:03 - the front passenger seat is empty. The character from image 1 turns back to the characters from image 3 and image 4, talks and gestures. The characters from image 3 and image 4 react from the back seat.
+0:03-0:05.5 - the character from image 1 leaves the driver's seat, only his arm is briefly visible at the edge. Both front seats are empty. The characters from image 3 and image 4 sit in the back, the character from image 4 holds the backrest of the front seat with his hands.
+0:05.5-0:07 - the camera falls, blurry shots of the cart interior. No characters in the frame.
+0:07-end - low angle from the floor under the steering wheel. The character from image 1 is on the left looking into the camera, the character from image 4 is on the right talking and gesturing, the character from image 3 leans in from behind between them.
+
+Same golf cart, road, background and daylight as in the video, realistic and smooth.

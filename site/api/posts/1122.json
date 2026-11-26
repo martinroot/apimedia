@@ -1,0 +1,41 @@
+{
+  "id": 1122,
+  "title": "Аромат с характером",
+  "model": "bytedance/seedance-2-5",
+  "model_name": "bytedance/seedance-2-5",
+  "media_type": "video",
+  "topics": [
+    "fashion",
+    "ads"
+  ],
+  "video_url": "https://apimedia.live/media/results/8c2db5f3c10e92e5a79aeb64a5eb9542/0.mp4",
+  "download_video": "https://apimedia.live/media/results/8c2db5f3c10e92e5a79aeb64a5eb9542/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/8c2db5f3c10e92e5a79aeb64a5eb9542/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1122.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/8c2db5f3c10e92e5a79aeb64a5eb9542/0_thumb.webp",
+  "script": "Сценарий Reels «Аромат с характером» — 25–30 секунд\n\n0–5 сек. Женщина сидит в кресле, задумчиво смотрит перед собой.\nЖенщина говорит вслух:\n«Знаете, что мне нравится в духах ESSENS? Их невозможно просто описать одним словом…»@image1\n\n5–9 сек. Она берёт флакон, рассматривает его и слегка улыбается.\nЖенщина говорит:\n«У каждого аромата — своё настроение и своя история».@image2@image3\n\n9–14 сек. Женщина встаёт, заходит за спинку кресла, поворачивается лицом к зрителю,снимает пиджак и аккуратно вешает его на спинку кресла.\nЖенщина говорит:\n«Иногда достаточно одного вдоха, чтобы перенестись в особенный момент…»@image4\n\n14–21 сек. Подходит к окну, подносит флакон к лицу и нюхает духи. Затем переводит взгляд на город вдали.\nЖенщина говорит:\n«Этот аромат раскрывается постепенно — и каждый слышит в нём что-то своё».\n@image5\n21–27 сек. Пауза у окна. Она задумчиво смотрит вдаль, легко держит флакон в руке.\nЖенщина говорит:\n«А какой аромат стал бы вашей историей?»@image5\n\nФинальный кадр: флакон на кресле или в руке.\nНадпись на экране: «ESSENS. Найдите аромат, который откликается именно вам».\nПризыв: «Напишите мне — помогу подобрать». @image1 @image2 @image3 @image4 @image5",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1122.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1122.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1122-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1122-img-1.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1122-img-2.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1122-img-3.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1122-img-4.webp",
+    "https://cdn.neuralbox.io/seedance/197680/db306590c2f7b39226537f9079b524d9.jpg",
+    "https://cdn.neuralbox.io/seedance/197680/db8350979ee9497d86b1f67f84597211.jpg",
+    "https://cdn.neuralbox.io/seedance/197680/7b0356ee310bc611860ee8a7da46b7cc.jpg",
+    "https://cdn.neuralbox.io/seedance/197680/57c6f45f25b8864074bb6084e3cecfda.jpg",
+    "https://cdn.neuralbox.io/seedance/197680/4354ee802aa862113744e1f82a508b84.jpg"
+  ],
+  "params": {
+    "input": {
+      "duration": "19",
+      "resolution": "480p"
+    },
+    "aspect_ratio": "9:16",
+    "generate_audio": true
+  },
+  "created_at": "2026-10-23 20:04:52.893865Z",
+  "like_count": 0
+}

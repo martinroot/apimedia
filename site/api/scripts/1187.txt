@@ -1,0 +1,13 @@
+Replace both people in the video with the characters from the reference images. The man in the foreground, in the main shot, becomes the character from image 1. The man in the background, farther away, becomes the character from image 2.
+
+Transfer the appearance of the character from image 1 completely and exactly: face and facial features, skin tone, hairstyle and hair color, body type and build, height and body proportions, clothing, colors, fabrics, textures, accessories, and all small details. Do not keep any features of the original man. The glasses may remain.
+
+Character 1 repeats the movements, facial expressions, poses, gestures, head turns, and speech of the man in the foreground. When the man sings, character 1’s mouth moves in sync with the song. The words character 1 sings are: “ia angelom budu tvoim navsegda”. Character 1’s mouth opens in sync with the song lyrics.
+
+Transfer the appearance of the character from image 2 completely and exactly: face and facial features, skin tone, hairstyle and hair color, body type and build, height and body proportions, clothing, colors, fabrics, textures, accessories, and all small details. Do not keep any features of the original man. Character 2 repeats the movements, facial expressions, poses, gestures, head turns, and speech of the man in the background. When the man sings, character 2’s mouth moves in sync with the song. The words character 2 sings are: “ty ne boysia nochi ved ia riadom”. Character 2’s mouth opens in sync with the song lyrics.
+
+Do not mix up the characters: image 1 always corresponds to character 1, and image 2 always corresponds to character 2.
+
+Keep everything else in the original video unchanged: movements, poses, gestures, facial expressions, lip movements, head turns, camera movement, framing, and timing.
+
+Each character’s appearance must remain consistent in every frame and shot, without flickering, shrinking, or reverting to the original people. Match the characters to the scene’s daylight and shadows so they blend naturally into the video. Photorealistic, high detail, sharp faces. No distortions, extra limbs, or fingers.

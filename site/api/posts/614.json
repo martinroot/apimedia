@@ -1,0 +1,35 @@
+{
+  "id": 614,
+  "title": "Теннисный образ",
+  "model": "bytedance/seedance-2-5",
+  "model_name": "bytedance/seedance-2-5",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "fashion",
+    "ads"
+  ],
+  "video_url": "https://apimedia.live/media/results/e378be83a5141f7aafdaccceffa4c4a5/0.mp4",
+  "download_video": "https://apimedia.live/media/results/e378be83a5141f7aafdaccceffa4c4a5/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/e378be83a5141f7aafdaccceffa4c4a5/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/614.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/e378be83a5141f7aafdaccceffa4c4a5/0_thumb.webp",
+  "script": "References\n@Image1 — use for identity only: exact face, skin tone, hair color and texture from this photo. No beautifying, no restyling of facial features, no elongating or stretching the head or face — natural facial proportions throughout. Body build may be stylized taller and more athletic/slim, editorial-fashion proportions — only the body build is stylized, never the face.\n@Image2 — tennis ball reference. Reproduce exactly: same ball color, felt texture, seam pattern and any printed branding shown. Do not redesign or invent a different ball design.\n\nWardrobe & setting\nA classic white pleated tennis skirt and a fitted white sleeveless polo, white leather tennis shoes, hair pulled back into a low sleek ponytail or braid, small gold stud earrings. Location: a private old-money country-club tennis court — manicured grass court with crisp white line markings, a cream-and-white clubhouse with ivy climbing the brick facade in the background, tall clipped hedges, a wooden umpire's chair off to the side, warm golden late-afternoon light. No crowd, no other players, quiet and exclusive atmosphere.\n\nCore scene\nThe character from @Image1 is already mid-service-motion, tossing the ball up and drawing the racket back, about to serve. She strikes the ball from @Image2 with the racket at normal speed — the exact instant of contact is the trigger point where the footage ramps smoothly into slow motion. From that instant, the camera stops following her and instead tracks the ball itself: the topspin-rotating ball, seams clearly visible as it spins, arcing over the net in slow motion, the court and clubhouse sliding past softly out of focus in the background as the camera moves to keep pace with the ball's flight, all the way to the far side of the court where it lands. The camera framing changes come from the camera itself panning/tracking to follow the ball — never from the ball slowing down in its actual physical trajectory; only the footage's apparent frame rate slows, the ball's real-world arc, gravity and spin stay physically consistent throughout.\n\nGlobal setup / style\nPhotorealistic, warm golden-hour daylight, soft natural light with gentle long shadows across the grass, natural film grain, crisp fine detail on the ball's felt texture and seams during the slow-motion tracking. Camera is static and eye-level during the serve itself (0:00–0:02), then transitions into a smooth tracking move that follows only the ball once the slow-motion ramp begins — her own body is never the subject of camera movement, only the ball is. Vertical 9:16. No on-screen text, no logos, no watermark.\n\nTimeline\n0:00–0:02 — Normal speed. Static camera, medium-wide, eye level. She is already mid-toss, ball rising above her head, racket drawing back, body coiling into the serve motion, continuous natural motion throughout (weight shifting onto her front foot, arm extending).\n\n0:02–0:02.5 — Normal speed continues into the strike: racket makes contact with the ball from @Image2. The exact moment of contact is the ramp point.\n\n0:02.5–0:05 — Slow motion begins here. The camera releases from her and begins tracking the ball in flight — spinning with visible seam rotation, arcing over the net, camera moving smoothly to keep the ball centered in frame as the court and clubhouse blur gently in the background.\n\n0:05–0:08 — Slow motion continues. The ball keeps arcing across the court in a physically consistent trajectory (real gravity, real spin, no floaty or unnatural deceleration of the ball itself — only the footage plays back slowed), camera still tracking it closely, until it lands and bounces near the far service line, a small puff of dust or a spray of grass clippings kicking up on contact.\n\nSound\nNatural location audio only:\n<the sharp thwack of the racket strings hitting the ball at 0:02.5>\n<a low, stretched, pitched-down whoosh as the ball flies in slow motion>\n<faint ambient birdsong and a light breeze>\n<a soft, deep bounce/thud when the ball lands and a spray of grass/dust kicks up>\nNo music, no dialogue, no voiceover.\n\nPhysics/continuity lock\nHer face matches @Image1 exactly throughout the serve — natural facial proportions, no elongating or stretching the head or face. Only her body build/height may be stylized taller and slimmer, never the face. The ball matches @Image2 exactly — same color, felt texture, seams and branding, unaltered. The ball's physical trajectory, spin and gravity stay realistic and consistent even though the footage's frame rate slows down at 0:02.5 — the ball never floats, hovers, or moves in a way inconsistent with real physics, it only appears slowed on screen. The camera does not move during the serve itself (0:00–0:02.5); once the slow-motion ramp begins, all camera movement tracks the ball exclusively, never cutting back to follow her. Her hand and grip on the racket are anatomically correct — five fingers, natural grip, no distortion. She is never static/frozen within a shot — continuous small natural motion throughout, even in the brief pre-contact moment. No extra people, no other players, no crowd, no logos, no watermarks, no on-screen text, no duplicated character.\n\nStyle lock\nElegant old-money country-club tennis aesthetic — grass court, ivy-covered clubhouse, warm golden light, understated white wardrobe — cut like a high-end sports commercial: a clean, controlled real-time serve giving way to a beautifully tracked slow-motion ball flight, with the ball's own physics staying grounded and real throughout.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/614.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/614.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/614-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/614-img-1.webp",
+    "https://cdn.neuralbox.io/seedance/1512/997266052827797c8e2fe34c0c60eea5.jpg",
+    "https://cdn.neuralbox.io/seedance/1512/5ca6b6430b35da700a7c6a955bf7dfb2.jpg"
+  ],
+  "params": {
+    "input": {
+      "duration": "9",
+      "resolution": "480p"
+    },
+    "aspect_ratio": "9:16"
+  },
+  "created_at": "2026-08-30 21:30:30.205334Z",
+  "like_count": 100
+}

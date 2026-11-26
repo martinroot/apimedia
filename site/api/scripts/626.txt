@@ -1,0 +1,29 @@
+References
+@Image1 — user-uploaded face photo. Use for identity only: exact face, skin tone, hair color and texture. No beautifying, no restyling of facial features, natural undistorted proportions. @Image2 — user-uploaded product photo. Reproduce the product exactly as shown: same packaging shape, colors, logo, labels and text, unaltered — do not redesign, rename or invent branding.
+
+Core scene
+The video is one long continuous locked-off shot followed by exactly one hard cut at the very end — no other cuts anywhere. Main shot: the camera is mounted low inside a vintage American sedan (dark wood door trim, black leather bench seat), looking outward through the closed rear side window, completely static. The product from @Image2 sits on the black leather seat in the lower-center of frame, hero-lit and in focus. Outside the window, the woman from @Image1 walks up, notices the product through the glass, presses her palm flat against the window and lowers her sunglasses to stare at it, visibly tempted. She steps out of frame, returns holding a rock, raises it and smashes the window — glass shatters and rains down across the seat and around the product. She reaches her arm in through the broken window, grabs the product, and pulls it out of frame. The frame sits empty for a beat — broken glass scattered on the leather — and two uniformed police officers appear on the sidewalk across the street, noticing the scene. Then one hard cut to the final shot: outside on the street, she runs away from the camera down the sidewalk clutching the product to her chest, glancing back over her shoulder, with the two officers running after her.
+
+Wardrobe & setting
+She wears a white sleeveless cropped shirt with a pointed collar, worn unbuttoned and open at the front with a structured corset-style waist and an exposed midriff; fitted black knee-length cycling shorts; black heeled thong sandals (flip-flop style with a heel); large dark oversized sunglasses; a thin delicate bracelet on one wrist. Hair loose and long, color and texture exactly as in @Image1. No bag, no purse, no handbag of any kind — her hands stay free. Street outside: warm golden-hour sunlight, brick and brownstone city buildings across the road, parked cars. Car interior stays dark and shadowed, with the product catching the warm light from the window.
+
+Global setup / style
+Photorealistic 90s film-commercial aesthetic — warm golden color grade, rich contrast, visible film grain, slightly blown highlights in the sunlight, deep shadow in the car interior. In the main shot the camera is completely static on a tripod inside the car — no pan, no zoom, no push-in, no handheld shake, the framing never changes. Only the final running shot is a separate camera setup: a wider street-level shot with slight handheld energy to sell the chase. Vertical 9:16.
+
+Timeline
+0:00–0:02 — Static frame: product on the black leather seat in the foreground, she walks up outside the window and notices it through the glass.
+0:02–0:04 — She leans in close to the window, presses her palm against the glass, lowers her sunglasses and stares at the product.
+0:04–0:06 — She steps out of frame, then returns holding a rock, raising it above her head.
+0:06–0:07 — She smashes the window; glass shatters and showers down onto the seat and around the product.
+0:07–0:10 — She reaches her bare arm in through the broken window, grabs the product and lifts it out of frame.
+0:10–0:12 — Empty frame, broken glass scattered on the leather seat; two uniformed police officers appear on the sidewalk across the street and spot the scene.
+0:12–0:15 — Hard cut to a wider street-level shot: she runs away down the sidewalk holding the product tightly, looking back over her shoulder, the two officers chasing after her, warm golden light and long shadows on the pavement.
+
+Sound
+Diegetic only — <warm street ambience>, <distant traffic>, <the sharp crash of shattering glass>, <glass fragments falling on leather>, <running footsteps on pavement>, <shouting police officers>. No music, no dialogue, no voiceover.
+
+Physics/continuity lock
+Face matches @Image1 exactly throughout; the product matches @Image2 exactly — same packaging, logo, colors and text, never altered or re-branded, and still intact and held in her hands during the chase. Her outfit stays identical in every shot, and she never carries a bag. The camera never moves during the main in-car shot, and there is exactly one cut in the whole video — at 0:12, into the running shot. Glass must shatter realistically inward, with fragments landing on the seat and staying there for the rest of the in-car shot. The product stays in the exact same spot until she physically pulls it out. No extra people other than her and the two officers, no logos beyond the product's own, no watermarks, no on-screen text.
+
+Style lock
+Cinematic 90s advertising look — warm sun, film grain, one unbroken static frame with the product as the constant anchor, comedic escalation carried by her action outside the window, resolving in a single chase cut at the end.

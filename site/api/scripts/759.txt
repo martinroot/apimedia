@@ -1,0 +1,187 @@
+PROMPT — 10 SEC / HIGGSFIELD SEEDANCE 2.5
+
+STRICT REFERENCE-BASED VIDEO. Duration exactly 10 seconds. Vertical 9:16.
+
+Use @video1 ONLY as motion, camera, transition and VFX reference: reproduce the flying-phone mechanics, phone rotation, sudden blackout, woman appearing inside the phone, hand emerging through the screen, portal pull and final floating smartphone-interface environment.
+
+Do NOT copy the woman from @video1.
+
+@image1 = IDENTITY ONLY. Preserve the exact blonde woman’s face, brown eyes, facial proportions, long blonde hair, skin tone and body proportions. NEVER use the white tank top or grey shorts from @image1.
+
+@image2 = EXACT LOOK 1 AND METRO LOOK. Before entering the phone she wears exactly: black-and-white striped fitted corset top, light-blue wide-leg distressed jeans, black high-heeled sandals, black structured handbag, long straight blonde hair.
+
+@image3 = EXACT LOOK 2. Inside the phone and digital world she wears the exact red lace outfit from @image3 with the SAME face and long blonde hair.
+
+ONE WOMAN. ONE IDENTITY. TWO LOOKS.
+
+⸻
+
+0:00–1:30 — SHOT 1: THROW
+
+Empty realistic metro carriage, no passengers. Camera centered low in the aisle.
+
+At the far end stands the woman from @image1 wearing EXACT LOOK 1 from @image2.
+
+Full body visible.
+
+She dynamically leans sideways exactly following @video1 and throws ONE smartphone directly toward the camera.
+
+Her body remains near the doors.
+
+Only the phone flies forward.
+
+Natural human-speed movement.
+
+⸻
+
+1:30–2:70 — SHOT 2: FLYING PHONE
+
+The smartphone flies through the empty carriage toward the camera in controlled slow motion.
+
+Match @video1.
+
+It physically rotates:
+
+BACK CAMERAS → SIDE EDGE → SCREEN FACING CAMERA.
+
+Realistic inertia, reflections and motion blur.
+
+The phone rapidly grows in frame because it approaches the lens.
+
+Do NOT teleport or deform the phone.
+
+⸻
+
+2:70–3:20 — SHOT 3: BLACKOUT
+
+Exactly when the screen faces the viewer:
+
+METRO LIGHTS INSTANTLY SWITCH OFF.
+
+LIGHT → CLICK → DARK.
+
+No fade.
+
+The carriage becomes dark and the smartphone screen becomes the main bright light source.
+
+⸻
+
+3:20–4:50 — SHOT 4: GIRL INSIDE PHONE
+
+The smartphone is now huge in the foreground.
+
+Inside the bright screen appears THE SAME BLONDE WOMAN from @image1 wearing EXACT RED LOOK 2 from @image3.
+
+Same face. Same brown eyes. Same blonde hair.
+
+She looks directly outward through the screen.
+
+The dark metro remains physically visible around the edges of the phone.
+
+⸻
+
+4:50–5:80 — SHOT 5: HAND THROUGH SCREEN
+
+The woman inside the phone raises ONE hand.
+
+Her fingertips physically cross through the smartphone glass.
+
+Then palm → wrist → forearm.
+
+The arm remains anatomically connected to her body inside the screen.
+
+She spreads her five fingers toward the camera.
+
+Because her hand approaches the lens it becomes dramatically large through perspective, exactly like @video1.
+
+Exactly five anatomically correct fingers.
+
+She rotates her open hand in one deliberate pulling motion.
+
+⸻
+
+5:80–7:00 — SHOT 6: PULLED INTO PHONE
+
+Her hand gesture creates a strong physical pull toward the screen.
+
+The real-world blonde in LOOK 1 is pulled toward the smartphone.
+
+Her long blonde hair and loose clothing react naturally to the airflow.
+
+The handbag moves with believable inertia.
+
+The camera travels forward with her.
+
+Phone screen rapidly fills the entire frame.
+
+PHONE SCREEN FULL-FRAME OCCLUSION → MATCH CUT THROUGH SCREEN.
+
+No body morphing.
+
+We physically pass through the phone.
+
+⸻
+
+7:00–8:00 — SHOT 7: DIGITAL WORLD
+
+We emerge inside a luminous white digital smartphone world.
+
+The metro is gone.
+
+Now there is ONLY ONE woman, wearing EXACT RED LOOK 2 from @image3.
+
+She stands centered and looks around with genuine surprise.
+
+Her face remains exactly @image1.
+
+⸻
+
+8:00–10:00 — SHOT 8: UI WORLD / HERO ENDING
+
+Smartphone interface elements begin floating around her at MEDIUM, controlled speed, matching @video1.
+
+Wi-Fi symbol, battery indicator, search icon, browser compass, share symbol, blue toggle switches, sliders, arrows, notification panels, percentages, status indicators and abstract smartphone UI fragments.
+
+Create true 3D depth:
+
+some elements behind her, some beside her, some passing naturally in front of her, several very close to the camera.
+
+She slowly turns her head and follows the floating elements with her eyes.
+
+A soft digital airflow moves through the scene.
+
+Her long blonde hair blows beautifully backward and around her face, individual strands moving naturally.
+
+She looks directly into camera for the final moment while UI elements continue floating around her.
+
+Strong final hero frame.
+
+⸻
+
+ABSOLUTE LOCKS
+
+@image1 = FACE + IDENTITY + BODY ONLY.
+@image2 = LOOK 1 ONLY.
+@image3 = LOOK 2 ONLY.
+@video1 = MOTION + CAMERA + TIMING + VFX ONLY.
+
+Never copy clothing or identity from @video1.
+
+Never show white tank top or grey shorts from @image1.
+
+0:00–7:00: @image2 outfit.
+Inside phone + after portal: @image3 red outfit.
+
+Same woman throughout. Outfit change occurs ONLY behind the phone-screen transition.
+
+No brunette. No second identity. No face blending.
+
+REALISM CODE
+
+Authentic real-camera footage. Real skin pores and texture, natural blinking and breathing, realistic hair physics, clothing physics, handbag inertia, smartphone weight, glass reflections, screen illumination and physically correct shadows.
+
+Natural human speed except the deliberate slow-motion flying phone.
+
+No CGI look, plastic skin, face flicker, identity drift, morphing, extra fingers, warped hands, duplicated phone, teleportation, floating body, melting environment, artificial speed ramps or impossible object physics.
+
+The impossible VFX must look as though it was physically filmed in a real metro carriage.

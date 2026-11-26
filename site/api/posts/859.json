@@ -1,0 +1,33 @@
+{
+  "id": 859,
+  "title": "Из фильма «Страх»",
+  "model": "higgsfield-genjutsu",
+  "model_name": "higgsfield-genjutsu",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "fashion"
+  ],
+  "video_url": "https://apimedia.live/media/results/2513b36f-f4be-4c65-83b6-cce410ee5cf0/0.mp4",
+  "download_video": "https://apimedia.live/media/results/2513b36f-f4be-4c65-83b6-cce410ee5cf0/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/2513b36f-f4be-4c65-83b6-cce410ee5cf0/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/859.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/2513b36f-f4be-4c65-83b6-cce410ee5cf0/0_thumb.webp",
+  "script": "Оставь видео @video1 как есть, поменяй только главного героя на героя с референса @image1, в точности возьми черты лица, лицо, прическу, головной убор и одежду. Оставь все движения и эмоции как на видео",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/859.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/859.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/859-img-0.webp",
+    "https://cdn.neuralbox.io/images/1512/9d399d84eb85537d24f7782bf35dc406.jpg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/859-0.webp",
+    "https://cdn.neuralbox.io/videos/1512/6d9b3c8ea5ba54533d3910a81c35c2ef.mov"
+  ],
+  "params": {
+    "input": {
+      "video_url": "https://cdn.neuralbox.io/videos/1512/6d9b3c8ea5ba54533d3910a81c35c2ef.mov",
+      "resolution": "720p"
+    }
+  },
+  "created_at": "2026-09-28 20:15:05.20687Z",
+  "like_count": 541
+}

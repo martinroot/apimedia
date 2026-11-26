@@ -1,0 +1,33 @@
+{
+  "id": 627,
+  "title": "Фотосессия на крыше в Париже",
+  "model": "bytedance/seedance-2-5",
+  "model_name": "bytedance/seedance-2-5",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "fashion",
+    "portrait"
+  ],
+  "video_url": "https://apimedia.live/media/results/39a1899b7851fd0321fbaadc942b332b/0.mp4",
+  "download_video": "https://apimedia.live/media/results/39a1899b7851fd0321fbaadc942b332b/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/39a1899b7851fd0321fbaadc942b332b/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/627.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/39a1899b7851fd0321fbaadc942b332b/0_thumb.webp",
+  "script": "References\n@Image1 — user-uploaded face photo. Use only for identity: exact face, skin tone and hair color/texture from this photo. No beautifying, no restyling of facial features, no elongating or stretching the head or face — keep natural proportions exactly as in the photo. Everything else (outfit, pose, location, camera, grade) comes from the fixed style below.\n\nWardrobe & setting\nAn oversized grey pinstripe double-breasted blazer worn open over a white collared shirt, unbuttoned low, no visible skirt or trousers. Sheer black tights, pointed metallic bronze heeled mules. Statement gold drop earrings. Hair pulled back into a loose, tousled updo with pieces blown across the face by wind. Location: a rooftop terrace high above Paris with a glass safety railing, an ornate stone Beaux-Arts building filling the background, city rooftops and a street with traffic below. Warm golden-hour ambient light, soft and even — no strong sun flare or backlight.\n\nCore scene\nA fast-cut editorial video, four distinct shots, each held for exactly 2 seconds with a hard cut between them, punctuated by a bright camera-flash of light that overexposes directly onto her — lighting up her face and body, not a sun-glare effect from behind. The camera stays static within each shot — but she is continuously moving within every shot, this is video, not a held photo. Shot 1: wide full-body shot from slightly further away, arms spread against the skyline, wind moving only her hair — the blazer and shirt fabric stay still, unaffected by wind — a slight weight shift between her feet, stylized slightly taller with longer legs. Shot 2: hard cut — camera positioned slightly lower; she stands with her back to the camera, then turns around over her shoulder to face it, hair moving with the motion, stylized slightly taller with longer legs. Shot 3: hard cut — the frame is divided by a horizontal line into a top half and a bottom half (stacked one above the other, not side by side), the same her appearing in the top half and again in the bottom half, framed close in both — from the top of her head down to her waist, not full body — each half independently alive with small motion (hair drifting, a slow blink, fabric shifting). Shot 4: hard cut — kneeling again on one knee, camera positioned slightly above her, she tilts her head upward into the lens, eyes settling on the camera, hair still lifting in the wind.\n\nGlobal setup / style\nPhotorealistic fashion-film aesthetic — warm, slightly desaturated film color grade, visible grain, soft even golden-hour lighting with no strong backlight or sun flare. Overexposed brightness comes specifically from a flash hitting her at each cut, not from ambient sunlight. Camera position is static within each shot; all \"cut movement\" comes from the hard cuts and flash-transition. Face and head proportions stay natural and undistorted throughout, no stretching or elongation. Wind affects only hair, never clothing fabric. Vertical 9:16 framing, matching the reference photos. No music, only ambient outdoor sound and a soft flash/shutter sound on each cut.\n\nTimeline\n0:00–0:02 — Shot 1: wide full-body static-camera shot, slightly distant, arms spreading against the skyline, wind moving only her hair (blazer/shirt fabric stays still), weight shifting, stylized taller with longer legs, soft even light.\n0:02–0:04 — Bright flash of light overexposing directly onto her, hard cut to Shot 2: camera slightly lower; she stands with her back to the camera, then turns around over her shoulder to face it, hair moving with the motion, stylized taller with longer legs.\n0:04–0:06 — Bright flash of light overexposing directly onto her, hard cut to Shot 3: frame splits along a horizontal line into a top half and bottom half, same her framed close (head to waist) in both halves, each with subtle independent motion.\n0:06–0:08 — Bright flash of light overexposing directly onto her, hard cut to Shot 4: kneeling on one knee, camera slightly above her, she tilts her head up into the lens, hair still lifting in the wind.\n\nSound\nNear silence — only <soft wind>, <distant city traffic ambience>, <a quick flash/shutter click on each cut>. No music, no dialogue, no voiceover.\n\nPhysics/continuity lock\nFace matches the uploaded @Image1 exactly in every shot, including both halves of the split screen — natural head/face proportions preserved, no stretching or elongation. Only her body/leg length is stylized taller in the full-body Shots 1 and 2, never the face. Camera does not move within a shot; all transitions are hard cuts plus the flash effect landing directly on her, not sun/backlight flare. Wind moves only her hair — clothing fabric never billows or moves from wind, in any shot. In the Shot 4 kneeling shot, only one knee touches the ground. The Shot 3 split is strictly horizontal (top/bottom stacked), framed close from head to waist, never a vertical (left/right) split and never full-body. She is never static/frozen within a shot — continuous small natural motion throughout. Wardrobe and location stay fixed to the style described above. No extra people, no logos, no watermarks, no text overlays.\n\nStyle lock\nHigh-end editorial fashion-film look, cut like a rapid photo-shoot montage — flash-punctuated hard cuts between confidently posed, continuously alive shots, with overexposure coming from the flash on her rather than ambient sun glare, wind isolated to her hair only, and natural undistorted facial proportions.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/627.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/627.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/627-img-0.webp",
+    "https://cdn.neuralbox.io/seedance/1512/8612175a31b3a1ee69777f3cd3e1e116.jpg"
+  ],
+  "params": {
+    "input": {
+      "duration": "10",
+      "resolution": "480p"
+    },
+    "aspect_ratio": "9:16"
+  },
+  "created_at": "2026-08-30 21:33:53.903378Z",
+  "like_count": 140
+}

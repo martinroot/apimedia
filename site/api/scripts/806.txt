@@ -1,0 +1,699 @@
+INPUT ROLES — TEN IMAGE REFERENCES + ONE VIDEO REFERENCE, EACH WITH A STRICT SCOPE:
+
+@image1 — LOOK 1 CHARACTER SHEET + IDENTITY MASTER.
+Use the exact same woman from this reference for the entire film. Lock her face, facial structure, skin tone, hair color, hair length, hairstyle, age and body identity across all five looks.
+
+LOOK 1 WARDROBE also comes from this reference: preserve the exact ivory/white outfit, fabrics, silhouette, proportions, shoes and accessories shown here.
+
+Take the person and outfit only. Ignore sheet layout, panel divisions, white background and reference lighting.
+
+@image1 — LOOK 1 PERFUME BOTTLE.
+Use this exact ivory/champagne perfume bottle design only: sculpted transparent glass body, pale ivory/champagne liquid, gold hardware, pearlescent ivory cap, exact proportions and finish.
+
+@image2 — LOOK 2 CHARACTER SHEET.
+Use the exact black outfit from this reference only. Same woman as the identity master.
+
+@image3 — LOOK 2 PERFUME BOTTLE.
+Use this exact black perfume bottle design only: silhouette, proportions, glossy black faceted glass, geometric black cap, gold collar, gold detailing, thickness and finish.
+
+@image4 — LOOK 3 CHARACTER SHEET.
+Use the exact light steel-blue denim outfit from this reference only. Same woman as the identity master.
+
+@image5 — LOOK 3 PERFUME BOTTLE.
+Use this exact icy light-blue perfume bottle design only: faceted transparent blue glass, cool blue liquid, crystal-like cap, silver collar, proportions and reflections.
+
+@image6 — LOOK 4 CHARACTER SHEET.
+Use the exact silver-grey outfit from this reference only: grey leopard faux fur, white collared shirt, metallic/tweed details, belt, asymmetric grey skirt and metallic grey footwear. Same woman as the identity master.
+
+@image7 — LOOK 4 PERFUME BOTTLE.
+Use this exact smoky silver-grey perfume bottle design only: glass body, pewter/chrome details, exact cap, proportions, thickness and reflections.
+
+@image8 — LOOK 5 CHARACTER SHEET.
+Use the exact raspberry-magenta/burgundy plaid outfit from this reference only: deep raspberry-wine plaid blouse, matching corset waistband, black bubble skirt, white lace petticoat, white ribbed knee socks and black patent Mary Jane shoes. Same woman as the identity master.
+
+@image9 — LOOK 5 PERFUME BOTTLE.
+Use this exact raspberry-magenta jewel perfume bottle design only: saturated faceted glass, oversized faceted cap, gold collar, proportions and transparent-glass reflections.
+
+@video — MASTER VISUAL MOTION AND TIMING REFERENCE ONLY.
+Take ONLY the visual language from this reference:
+the locked-off full-length framing on a white cyclorama;
+the subject's constant position and scale;
+the swatch fan along the bottom edge;
+the full-revolution spin transition;
+the entire image switching to pure black and white during every spin;
+the instant return to full colour when the spin ends;
+the exact visual pacing and transition timing;
+the opening beat where the figure stands with her back to camera before revealing;
+and the heavy glambot slow-motion performance energy.
+
+Take nothing else from this reference:
+not the woman,
+not her face,
+not her body,
+not her hair,
+not her clothes,
+not any object design,
+not its colour palette,
+not its background details.
+
+FROM EVERY IMAGE REFERENCE TAKE ONLY ITS ASSIGNED SUBJECT.
+Character sheets = identity and/or wardrobe only.
+Perfume references = bottle only.
+
+Never copy character-sheet layouts, panel divisions, reference backgrounds, crops or reference lighting.
+
+THE SAME WOMAN APPEARS IN ALL FIVE LOOKS.
+Identity is locked to the master character reference with zero drift, zero ageing, zero facial change and zero hairstyle change.
+
+FORMAT:
+ONE SINGLE CONTINUOUS TAKE.
+11 seconds.
+9:16 vertical.
+NO CUTS.
+
+THE SHOT — LOCKED OFF:
+Full-length wide shot on a seamless pure-white studio cyclorama.
+Lens at chest height.
+Level horizon.
+Dead-centre symmetrical composition.
+
+THE CAMERA NEVER MOVES.
+
+She remains on exactly the same floor mark and at exactly the same scale in every look.
+
+Always fully visible from the top of her head to her shoes.
+Feet remain on the white floor with a soft contact shadow.
+
+HER PERFORMANCE — HEAVY GLAMBOT SLOW MOTION:
+
+Everything plays with high-speed-camera weight.
+
+Out of each spin she DECELERATES SMOOTHLY into one pose and then becomes almost completely still.
+
+No second pose.
+No gesture.
+No repositioning.
+
+Only subtle residual movement remains during each hold:
+slow hair settling;
+slow fabric settling;
+a slow blink;
+the faintest natural drift of body weight.
+
+ONE POSE PER LOOK.
+LAND IT SLOWLY AND HOLD IT.
+
+The spin is the only fast action, but even the spin carries cinematic slow-motion inertia and physical weight.
+
+THE FIVE POSES ARE FIXED:
+
+LOOK 1 — THE SLEEVES:
+both arms opened wide to the sides at chest height so the sleeves spread and catch the light, chin lifted, weight on one leg, gaze directly into lens.
+
+LOOK 2 — THE COLLAR:
+chin lifted clear of the leather collar, one hand raised toward the collar edge at her jaw, the other arm behind her back, feet close together, shoulders squared, cool level stare into lens.
+
+LOOK 3 — THE SILHOUETTE:
+three-quarter turn away from camera, both hands at the corseted waist, one hip pushed back so the mermaid hem flares wide, shoulders squared, looking back over her shoulder into lens.
+
+LOOK 4 — TEXTURE:
+one hand gripping the fur lapel across her chest, the other on the belt at her hip, one metallic boot pushed forward, head slightly lowered, eyes looking up into lens.
+
+LOOK 5 — PLAYFUL:
+knees together, toes slightly inward, both hands clasped in front over the waistband, one shoulder shrugged, head tilted toward it, small closed-mouth smile, eyes into lens.
+
+No pose repeats.
+No two looks share the same arm, hip and head arrangement.
+She never stands with both arms hanging limp.
+
+THE TRANSITIONS — TRUE BLACK AND WHITE IS A PRIORITY:
+
+At each transition she performs ONE FULL REVOLUTION on the spot.
+
+AT THE EXACT FRAME THE SPIN BEGINS:
+THE ENTIRE IMAGE SWITCHES INSTANTLY TO PURE MONOCHROME.
+
+100% DESATURATED.
+TRUE BLACK AND WHITE.
+ZERO COLOUR ANYWHERE.
+
+Her skin, hair, clothes, perfume bottle, swatch fan, floor and every visible element become greyscale simultaneously.
+
+This is an INSTANT HARD FLIP.
+
+Not a fade.
+Not a ramp.
+Not partial desaturation.
+Not a tint.
+Not a cool grade.
+
+THE ENTIRE SPIN REMAINS PURE BLACK AND WHITE.
+
+During the spin:
+the current giant perfume bottle slides vertically upward and exits through the top;
+the next giant perfume bottle rises vertically from below;
+the swatch cards reshuffle;
+the outfit changes completely.
+
+AT THE EXACT FRAME THE FULL REVOLUTION ENDS:
+FULL COLOUR SNAPS BACK INSTANTLY.
+
+She is already wearing the complete next outfit and is decelerating into the next pose.
+
+All four transitions work identically.
+
+Never dissolve between outfits.
+Never morph between outfits.
+Never show a half-changed outfit.
+
+THE BACKGROUND — EXACTLY ONE GIANT PERFUME BOTTLE AT A TIME:
+
+Behind her stands ONE enormous luxury perfume bottle and ONLY ONE.
+
+Each look uses its assigned perfume-bottle reference.
+
+The bottle is enlarged to MONUMENTAL HUMAN SCALE.
+
+It stands directly behind her, DEAD CENTRE, perfectly upright, with its front face square to camera.
+
+It is tall enough to extend from above her head to approximately below her knees.
+
+The giant object must clearly read as a REAL PHYSICAL PERFUME BOTTLE.
+
+THE ENTIRE BOTTLE DESIGN MUST REMAIN RECOGNIZABLE:
+cap;
+neck;
+collar;
+shoulders;
+glass body;
+base;
+facets;
+liquid;
+material;
+reflections;
+silhouette.
+
+Preserve the exact proportions and design of the assigned reference.
+
+DO NOT REDESIGN THE BOTTLE.
+DO NOT MERGE BOTTLE DESIGNS.
+DO NOT CREATE A GENERIC PERFUME BOTTLE.
+
+The bottle is made from real thick luxury glass with convincing optical refraction, realistic internal reflections, visible liquid depth and polished highlights.
+
+It stands clearly BEHIND the woman.
+Never in front.
+Never touching her.
+
+THE BOTTLE FACES CAMERA SQUARE:
+
+ZERO tilt into depth.
+ZERO rotation.
+ZERO leaning.
+ZERO foreshortening.
+
+Its vertical axis remains perfectly straight and parallel with the frame.
+
+THE VERTICAL SLIDE:
+
+Each new perfume bottle RISES INTO FRAME FROM BELOW THE BOTTOM EDGE.
+
+It travels smoothly STRAIGHT UPWARD until fully positioned and centred behind her.
+
+It decelerates smoothly into place.
+
+Once landed, the bottle HOLDS COMPLETELY STILL for the entire pose.
+
+During the next monochrome spin, the current bottle continues moving UPWARD and exits through the top edge while the next assigned bottle rises from below.
+
+The frame is never without a perfume bottle.
+
+Always straight vertical motion.
+Always upward.
+
+Never downward.
+Never sideways.
+Never diagonal.
+Never rotating.
+Never tumbling.
+
+THE SWATCH FAN:
+
+A wide overlapping fan of square fashion swatch cards lies flat along the bottom strip of frame.
+
+Each card has:
+a blank white label band along the top;
+a square fabric colour field beneath;
+a fine pinked zigzag fabric edge.
+
+The cards overlap like a wide dealt hand of playing cards and stretch across the full width of frame.
+
+They occupy ONLY the bottom strip.
+
+EVERY CARD HAS A DIFFERENT SHADE.
+
+Within each look, the cards create a graded sequence from palest to deepest inside that look's colour family.
+
+The fan is present in EVERY FRAME.
+Never empty.
+
+During every monochrome transition, the cards reshuffle physically and settle flat again in the next colour family.
+
+Never a rosette.
+Never a pleated paper fan.
+Never standing upright.
+Never curled.
+
+COLOUR LOGIC:
+
+LOOK 1 = IVORY / PEARL / CHAMPAGNE
+
+LOOK 2 = BLACK / CHARCOAL
+
+LOOK 3 = LIGHT STEEL BLUE / ICY BLUE
+
+LOOK 4 = SILVER GREY / PEWTER
+
+LOOK 5 = RASPBERRY MAGENTA / BURGUNDY
+
+The woman's outfit, giant perfume bottle and swatch fan always belong to the same visual colour family.
+
+The pure-white cyclorama and her natural skin are the only neutral elements.
+
+OPENING BEAT — 0.0–0.6s:
+
+She stands with HER BACK TO CAMERA.
+
+Head slightly lowered.
+
+Only the ivory outfit and her hair are readable.
+
+The first giant ivory perfume bottle is already rising vertically into position behind her.
+
+At 0.6s she turns slowly to face front and decelerates into the first pose.
+
+LOOK 1 — 0.6–2.2s | IVORY / PEARL:
+
+Exact ivory outfit from the master character reference.
+
+She holds the sleeve pose almost motionlessly.
+
+Behind her stands the assigned ivory/champagne perfume bottle.
+
+The bottle remains EXACTLY the same physical design.
+
+Only subtle internal pearlescent reflections may shift through:
+champagne;
+warm ivory;
+pale blush;
+soft gold.
+
+DO NOT change its physical shape, glass material, cap, proportions or silhouette.
+
+The swatch fan runs through pearl, ivory, champagne, cream and pale warm-neutral shades.
+
+Every card is a different shade.
+
+2.2s — TRANSITION ONE:
+one full-revolution spin in PURE BLACK AND WHITE.
+Current bottle exits upward.
+Next assigned bottle rises from below.
+
+LOOK 2 — 2.2–4.4s | BLACK:
+
+Exact black outfit from its assigned character sheet.
+
+Collar pose.
+Held almost motionlessly.
+
+Behind her stands the assigned BLACK perfume bottle.
+
+Swatch fan:
+black;
+charcoal;
+graphite;
+smoke;
+near-black.
+
+Every card is different.
+
+4.4s — TRANSITION TWO:
+one full-revolution spin in PURE BLACK AND WHITE.
+Current bottle exits upward.
+Next assigned bottle rises from below.
+
+LOOK 3 — 4.4–6.6s | STEEL BLUE:
+
+Exact steel-blue denim outfit from its assigned character sheet.
+
+Silhouette pose.
+Held almost motionlessly.
+
+Behind her stands the assigned ICY STEEL-BLUE perfume bottle.
+
+Swatch fan:
+powder blue;
+ice blue;
+steel blue;
+cool blue-grey;
+deep denim blue.
+
+Every card is different.
+
+6.6s — TRANSITION THREE:
+one full-revolution spin in PURE BLACK AND WHITE.
+Current bottle exits upward.
+Next assigned bottle rises from below.
+
+LOOK 4 — 6.6–8.8s | SILVER GREY:
+
+Exact grey fur/suede outfit from its assigned character sheet.
+
+Texture pose.
+Held almost motionlessly.
+
+Behind her stands the assigned SMOKY SILVER-GREY perfume bottle.
+
+Swatch fan:
+pale silver;
+stone;
+warm grey;
+smoke;
+pewter;
+graphite-grey.
+
+Every card is different.
+
+8.8s — TRANSITION FOUR:
+one full-revolution spin in PURE BLACK AND WHITE.
+Current bottle exits upward.
+Next assigned bottle rises from below.
+
+LOOK 5 — 8.8–11.0s | RASPBERRY MAGENTA:
+
+Exact raspberry plaid outfit from its assigned character sheet.
+
+Playful pose.
+Held almost motionlessly.
+
+Behind her stands the assigned RASPBERRY-MAGENTA jewel perfume bottle.
+
+Swatch fan:
+cream;
+dusty raspberry;
+berry;
+wine;
+burgundy;
+deep raspberry-magenta.
+
+Every card is different.
+
+The shot ends on this held pose with the final giant perfume bottle standing centred behind her.
+
+PHYSICS — SLOW AND HEAVY:
+
+HAIR:
+On every spin her long hair lifts and swings outward with centrifugal force.
+
+It moves naturally across her shoulders and then falls and settles SLOWLY after she stops.
+
+Hair never stays glued to the head.
+Hair never moves as one solid block.
+
+CLOTHING:
+
+Every material behaves according to its actual physical weight and structure.
+
+LOOK 1:
+sheer sleeves float and lag behind her arms;
+satin ripples with soft heavy movement.
+
+LOOK 2:
+leather stays structured and heavy;
+the black skirt opens during rotation and settles naturally.
+
+LOOK 3:
+stiff denim peplum flicks outward;
+the mermaid hem fans wide and settles back.
+
+LOOK 4:
+faux-fur pile ruffles independently;
+the suede skirt swings heavily;
+belt details lag behind the body.
+
+LOOK 5:
+balloon sleeves inflate during rotation;
+bubble skirt bounces while retaining its volume;
+white lace petticoat flutters underneath.
+
+GIANT PERFUME BOTTLES:
+
+Every bottle is a massive rigid glass object.
+
+It moves with REAL PHYSICAL MASS.
+
+Smooth acceleration.
+Smooth vertical travel.
+Smooth deceleration.
+Stable stop.
+
+NO bending.
+NO flexing.
+NO wobbling.
+NO rotation.
+NO deformation.
+
+Glass maintains believable transparency, thickness, refraction and reflections throughout the movement.
+
+SWATCH CARDS:
+
+Light card stock with fabric faces.
+
+They slide over one another naturally and settle flat.
+
+ANATOMY — CRITICAL:
+
+Exactly two arms.
+Two legs.
+Two feet.
+Five correct fingers per hand.
+
+Natural knuckles and nails.
+
+Correct anatomy throughout every spin and every pose.
+
+Correct shoulders.
+Correct elbows.
+Correct wrists.
+Correct knees.
+Correct ankles.
+
+Feet sit correctly inside shoes and boots.
+
+No melting.
+No fusing.
+No extra digits.
+No extra limbs.
+No backwards joints.
+No floating feet.
+No arms passing through the body.
+
+LOOK 1 SEPARATION:
+
+The ivory outfit must NEVER disappear into the white cyclorama.
+
+Maintain:
+crisp silhouette;
+clear tonal separation;
+visible satin folds;
+visible translucent sleeve structure;
+soft grey contact shadow.
+
+CONTINUITY:
+
+Exactly ONE woman in frame at all times.
+
+Same face.
+Same facial proportions.
+Same hair.
+Same height.
+Same body.
+Same floor mark.
+Same scale.
+Same lighting.
+
+Exactly ONE giant perfume bottle visible at any moment.
+
+Five outfits.
+Five poses.
+Five perfume bottles.
+Four transitions.
+
+Correct order only.
+
+LIGHTING:
+
+Clean, even, high-key luxury studio lighting on a pure-white cyclorama.
+
+Broad soft frontal illumination.
+Gentle top fill.
+
+One soft contact shadow beneath her feet.
+
+Subtle physically correct grounding/reflection beneath the giant glass bottle.
+
+Identical lighting across all five looks.
+
+Natural matte skin.
+No coloured spill contaminating her skin.
+
+STYLE AND FINISH:
+
+High-end luxury fashion × fragrance campaign.
+
+Editorial perfume advertising.
+
+Crisp.
+Bright.
+Sophisticated.
+Expensive.
+Photorealistic.
+
+True-to-life skin tones.
+
+Accurate saturated garment colours.
+
+Real luxury product-photography quality on every giant perfume bottle.
+
+No grain.
+No filter.
+No bloom.
+No cheap CGI aesthetic.
+
+NEGATIVE:
+
+no smartphone;
+no iPhone;
+no mobile phone;
+no tablet;
+no electronic device;
+no camera plateau;
+no phone lenses;
+no Apple emblem;
+
+no generic perfume bottle;
+no wrong bottle/look pairing;
+no merged bottle designs;
+no bottle changing shape;
+no bottle cap changing;
+no duplicate bottles;
+no extra bottles;
+no small scattered bottles;
+no bottle in her hands;
+no bottle touching her body;
+no transition remaining in colour;
+no partial desaturation;
+no tint instead of true black and white;
+no gradual fade to greyscale;
+no colour surviving anywhere during spin;
+no colour returning before the spin ends;
+
+no second pose inside a look;
+no gesture during the hold;
+no repositioning;
+no walking;
+no dancing;
+no fidgeting;
+no fast movement outside the spin;
+no normal-speed movement;
+no repeated pose;
+no neutral standing between looks;
+
+no swatch card without pinked zigzag fabric edge;
+no readable writing on swatch cards;
+no codes;
+no numbers;
+no gibberish;
+no rosette fan;
+no pleated paper fan;
+no cards standing vertically;
+no empty bottom edge;
+no wrong colour family;
+
+no bottle entering from the top;
+no bottle entering sideways;
+no bottle moving downward;
+no diagonal bottle travel;
+no bottle tumbling;
+no bottle moving during the held pose;
+
+no leaning bottle;
+no rotated bottle;
+no tilted bottle;
+no extreme perspective;
+no foreshortening;
+no bending glass;
+no squashed bottle;
+no stretched bottle;
+
+no camera movement;
+no pan;
+no tilt;
+no zoom;
+no dolly;
+no handheld drift;
+
+no cuts;
+no fades;
+no dissolves;
+no wipes;
+no flash transitions;
+
+no outfit morph;
+no outfit dissolve;
+no clothes changing outside the monochrome spin;
+no half-changed outfit;
+no wrong outfit order;
+
+no stiff frozen hair;
+no hair moving as one solid block;
+no weightless fabric;
+
+no face changing;
+no different woman;
+no identity drift;
+no ageing;
+no hairstyle change;
+no woman, face, hair or outfit taken from the motion reference;
+
+no second person;
+no duplicate woman;
+no reflections of people;
+
+no coloured background;
+no gradient background;
+no location;
+no set dressing;
+
+no ivory outfit merging into the white background;
+
+no added captions;
+no subtitles;
+no watermarks;
+no floating typography;
+
+no melted hands;
+no extra fingers;
+no extra limbs;
+no deformed feet;
+
+no plastic skin;
+no waxy skin;
+no beauty filter;
+no AI-smooth face;
+
+no grain;
+no HDR;
+no artificial CG-render look;
+no style drift
+@image10 @image11 @video1

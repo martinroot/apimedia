@@ -1,0 +1,25 @@
+{
+  "id": 560,
+  "title": "A lion with eagle wings patrols its territory, wings fully spread and soft shadow…",
+  "model": "kling-2.6/text-to-video",
+  "model_name": "kling-2.6/text-to-video",
+  "media_type": "video",
+  "topics": [
+    "animals",
+    "fantasy"
+  ],
+  "video_url": "https://apimedia.live/media/results/showcase_e12ee6e7c9d4e60e/0.mp4",
+  "download_video": "https://apimedia.live/media/results/showcase_e12ee6e7c9d4e60e/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/showcase_e12ee6e7c9d4e60e/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/560.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/showcase_e12ee6e7c9d4e60e/0_thumb.webp",
+  "script": "A lion with eagle wings patrols its territory, wings fully spread and soft shadows accentuate the texture of hair and feathers.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/560.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/560.json",
+  "source_files": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "created_at": "2026-08-27 13:55:41.42195Z",
+  "like_count": 0
+}

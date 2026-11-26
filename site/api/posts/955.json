@@ -1,0 +1,33 @@
+{
+  "id": 955,
+  "title": "Тыква из жвачки",
+  "model": "bytedance/seedance-2-5",
+  "model_name": "bytedance/seedance-2-5",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "portrait",
+    "holiday"
+  ],
+  "video_url": "https://apimedia.live/media/results/af5bc778b16be6d6b36e3d45beebb50a/0.mp4",
+  "download_video": "https://apimedia.live/media/results/af5bc778b16be6d6b36e3d45beebb50a/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/af5bc778b16be6d6b36e3d45beebb50a/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/955.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/af5bc778b16be6d6b36e3d45beebb50a/0_thumb.webp",
+  "script": "Use the uploaded photo as the face reference. Keep the person's exact facial features, face shape, skin tone and natural hair color from the reference photo. Do not change her identity.\n\nUltra-realistic selfie video, filmed on a smartphone front camera, held at arm's length, slight natural handheld micro-shake, close-up from chest up, face centered. Real skin texture with visible pores, no plastic skin.\n\nSkin and contour: flawless even skin tone with a natural satin finish, soft sculpting - warm contour under the cheekbones, along the jawline and on the sides of the nose, subtle highlight on the top of the cheekbones and the bridge of the nose. Warm peachy-terracotta blush blended high on the apples of the cheeks toward the temples.\n\nFace gems: small sparkling rhinestones in different colors (purple, pink, gold, silver, light blue, orange) and tiny pearls are scattered across the skin of her face - on the cheekbones, temples, around the eyes, on the forehead and along the brow bone. They are placed in a delicate, artistic, uneven pattern and catch the light with small glints as she moves.\n\nHair: very long, voluminous, glossy hair with soft loose waves and a middle part, falling over both shoulders. The hair is densely covered from roots to ends with lots of 3D Halloween hair charms: many chunky, three-dimensional pumpkins and little ghosts with a pearlescent, iridescent shimmer, plus small black bats, silver crescent moons, pearls and crystals. The charms look like real glossy resin and pearl decorations, catching the light with a soft mother-of-pearl sheen. Small star-shaped sparkle glints flicker on the charms as she moves.\n\nEye makeup: warm copper-peach shimmery eyeshadow blended up to the crease, brown false lashes - long fluffy brown strip lashes on the upper lash line and separate spiky brown lash clusters on the lower lash line spaced apart like little spider legs. A thin lavender-purple line on the lower lash line with tiny purple rhinestones, small pearls and gems at the inner corners, brushed-up fluffy brows.\n\nLips: nude lipstick with a glossy finish, lips outlined with a lip liner noticeably darker than the lipstick - a warm brown-nude liner, softly blended into the nude center.\n\nBackground: dark plum-brown velvet curtains, dim cozy indoor light, soft warm key light on the face.\n\nAction: she starts with a playful kissy pout, then blows a bubble gum bubble, realistically puffing out her cheeks as she blows air into the gum.\n\nThe bubble is a pumpkin-shaped bubble gum balloon. Shape: a plump, rounded pumpkin, slightly wider than tall, with soft gentle lobes that are most visible as wavy bulges along the bottom and side edges, and a slightly indented top. From the top grows a thick curved gum stem that bends sideways like a little hook. On the front a jack-o'-lantern face is pressed inward into the gum like an embossed mold: two angled teardrop-shaped eyes, a small rounded nose, and a wide grinning mouth with a few blocky teeth. The face features are recessed and glossy inside, with soft raised edges around them.\n\nMaterial and color: smooth, satiny, pearlescent bubble gum in a pale peachy-pink nude color, slightly translucent, like a real stretched gum balloon. The surface has a soft mother-of-pearl sheen with bright cool blue-white reflections and highlights catching the light on the rims of the eyes, nose and mouth and across the curves of the pumpkin.\n\nThe pumpkin shape is there from the very first moment the gum leaves her lips. With each puff of her cheeks the pumpkin bubble grows bigger while keeping its shape, stem and pressed-in face, until it covers most of her face and only her wide surprised eyes are visible above the stem. The bubble pops into a burst of purple, gold and pink glitter confetti, and small black bats fly out toward the camera and across the frame. She closes her eyes at the pop, then opens her mouth in surprise and bursts into a genuine happy laugh, showing her teeth.\n\nColor grading: warm, slightly muted vintage tones, soft low contrast, gentle film grain, slight soft glow on highlights, like a filtered phone video posted on Instagram. Natural realistic motion and facial expressions.\n\nAvoid: a plain round sphere bubble, a flat face printed on the surface, bright orange color, hot pink color.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/955.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/955.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/955-img-0.webp",
+    "https://cdn.neuralbox.io/seedance/1512/1c681eb12d8153ba3a839c32dbea0faf.jpg"
+  ],
+  "params": {
+    "input": {
+      "duration": "9",
+      "resolution": "480p"
+    },
+    "aspect_ratio": "9:16"
+  },
+  "created_at": "2026-10-07 14:20:09.691448Z",
+  "like_count": 245
+}

@@ -1,0 +1,35 @@
+{
+  "id": 865,
+  "title": "Replace the two people in the video with the people from the attached photos.",
+  "model": "higgsfield-genjutsu",
+  "model_name": "higgsfield-genjutsu",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "cinema"
+  ],
+  "video_url": "https://apimedia.live/media/results/9745f990-3bf2-4c9c-9c82-8d9742fc9a1d/0.mp4",
+  "download_video": "https://apimedia.live/media/results/9745f990-3bf2-4c9c-9c82-8d9742fc9a1d/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/9745f990-3bf2-4c9c-9c82-8d9742fc9a1d/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/865.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/9745f990-3bf2-4c9c-9c82-8d9742fc9a1d/0_thumb.webp",
+  "script": "Replace the two people in the video with the people from the attached photos. Take the full appearance of each person from their reference photo: face, hairstyle, hair color, facial hair, body type and clothing. Keep everything else exactly the same as in the original video: camera angles, cuts, poses, head turns, lip movement, facial expressions, the dog, the car, night city lights in the background, lighting and color grade.\n\n@image1 replaces the driver: the man sitting behind the steering wheel. Use @image1 for him in every shot, including the wide shot of the car and all his close-ups.\n\n@image2 replaces the passenger: the woman sitting next to the driver with a small fluffy dog. Use @image2 for her in every shot, including the wide shot of the car and all her close-ups.\n\nKeep each person's appearance consistent across all shots, preserve natural skin texture, match the night lighting of each shot.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/865.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/865.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/865-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/865-img-1.webp",
+    "https://cdn.neuralbox.io/images/1512/a65f4948845401737dc28987ccd5e2b5.jpg",
+    "https://cdn.neuralbox.io/images/1512/4663ea5da24dfe1b67e9ed4e1ebc737d.jpg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/865-0.webp",
+    "https://cdn.neuralbox.io/videos/1512/26afa3c01cdc9813545a4500b723e805.mov"
+  ],
+  "params": {
+    "input": {
+      "video_url": "https://cdn.neuralbox.io/videos/1512/26afa3c01cdc9813545a4500b723e805.mov",
+      "resolution": "720p"
+    }
+  },
+  "created_at": "2026-09-28 23:10:51.376995Z",
+  "like_count": 455
+}

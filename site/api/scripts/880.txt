@@ -1,0 +1,9 @@
+Use the person from @image1 and the animal from @image2. Keep the face, hairstyle, body type and outfit of the person from @image1 exactly as in the photo. Keep the species, fur color, markings and proportions of the animal from @image2 exactly as in the photo, scaled up so it is large enough to carry an adult on its back.
+
+Scene: the animal from @image2 runs fast from left to right across open terrain in its natural habitat, overcast sky, soft diffused daylight. The person from @image1 stands upright on the animal's back like a surfer, knees slightly bent, arms spread wide for balance, hair and loose clothing flapping in the wind.
+
+Action: the animal from @image2 runs up a short wooden ramp and launches into the air. At the top of the jump both the animal from @image2 and the person from @image1 perform a full backflip at the same time, side by side, rotating in sync, the person tucking their legs, the animal curling its body. They land smoothly: the animal lands on all four paws and keeps running, and the person from @image1 lands back on its back in the same surfing stance, arms out, keeping balance.
+
+Camera: handheld smartphone footage, filmed from the side at ground level, operator runs alongside and slightly tilts up to follow the flip, natural shake and motion blur, realistic amateur feel.
+
+Style: photorealistic, natural physics, real fur and fabric movement, snow or dust kicked up by the paws, no text, no captions, no slow motion.

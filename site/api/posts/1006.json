@@ -1,0 +1,33 @@
+{
+  "id": 1006,
+  "title": "TASK Replace the performer wearing the bright green full-body motion-capture suit…",
+  "model": "higgsfield-genjutsu",
+  "model_name": "higgsfield-genjutsu",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "humor"
+  ],
+  "video_url": "https://apimedia.live/media/results/fe083bd6-f708-41d8-b205-1e5b71c40173/0.mp4",
+  "download_video": "https://apimedia.live/media/results/fe083bd6-f708-41d8-b205-1e5b71c40173/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/fe083bd6-f708-41d8-b205-1e5b71c40173/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1006.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/fe083bd6-f708-41d8-b205-1e5b71c40173/0_thumb.webp",
+  "script": "TASK\nReplace the performer wearing the bright green full-body motion-capture suit in @video1 with the character shown in @image1 throughout the entire video.\n\nPreserve the source video's duration, vertical framing, continuous handheld camera movement and original sequence of actions. Perform a targeted character replacement.\n\nREFERENCES\n@video1 = source footage and exact performance reference. Preserve the original camera trajectory, framing, perspective, timing, scene layout and interactions.\n@image1 = replacement character identity and appearance. Preserve the recognizable face or character design, hairstyle, body proportions, clothing, accessories and materials. Do not transfer the image background, lighting or pose.\n\nTARGET IDENTIFICATION\nThe replacement target is the central performer wearing a green hooded bodysuit with small tracking markers and a white chest emblem, surrounded by people near red illuminated architectural frames and a lit staircase.\nTrack this same performer through turns, gestures, partial occlusions and changes in framing.\n\nPERFORMANCE TRANSFER\nTransfer the original performance frame by frame:\nwalking and weight shifts, torso movement, head turns, arm gestures, hand positions, pointing, raised hands and interactions with surrounding people.\n\nPreserve the timing and direction of every gesture.\nRetarget the movement naturally to the replacement character's anatomy and proportions.\nTransfer the visible facial expression and mouth-motion timing to the replacement face without retaining the original performer's facial features.\n\nFULL CHARACTER REPLACEMENT\nReplace the entire original performer, including the exposed face, hood, torso, arms, hands, legs and feet wherever visible.\nRemove the source suit's tracking markers and chest emblem.\nUse the replacement character's complete appearance rather than placing a new face onto the green suit.\n\nMaintain one consistent character across front, profile and rear views. Clothing, hairstyle and distinctive features remain stable throughout.\n\nOCCLUSIONS AND CONTACT\nPreserve the original depth ordering.\nForeground people, heads, shoulders, cameras, phones and hands must continue to pass in front of the replacement at the correct moments.\nDo not paint the replacement over foreground objects.\nPreserve visible interpersonal contacts and adapt the replacement's hands and limbs naturally to those contact points.\n\nReconstruct only background areas newly revealed by differences in the replacement's silhouette.\nWhere the target appears recognizably in a reflection or phone display, update that depiction consistently.\n\nLIGHTING AND INTEGRATION\nMatch the source's strong red architectural lighting, warm ambient illumination, local shadows, motion blur, image sharpness and compression texture.\nApply the scene's red light naturally to the replacement's skin, clothing or surface materials.\nPreserve grounded foot placement and physically consistent contact shadows.\n\nSCENE AND CAMERA LOCK\nKeep all other people, their faces, clothing, movements and expressions unchanged.\nPreserve the staircase, illuminated red frames, furnishings and existing scene details.\nRetain the exact handheld camera behavior. No added zooms, stabilization, camera rolls, cuts or reframing.\n\nAUDIO\nThe supplied source has no audio track. Keep the result silent.\nDo not generate speech, music, Foley or ambient sound.\n\nCONSTRAINTS\nNo duplicate replacement characters.\nNo identity drift, flickering, extra limbs, malformed hands or changing wardrobe.\nNo remnants of the original green suit, tracking markers, emblem or original face, unless a matching feature genuinely belongs to @image1.\nNo added captions, logos, watermarks, props or scene elements.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1006.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1006.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1006-img-0.webp",
+    "https://cdn.neuralbox.io/images/1512/a2de08f7424468f4a064b85a5078c9ec.jpg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1006-0.webp",
+    "https://cdn.neuralbox.io/videos/1512/f1d926a6928b4814e424a90ffc8b886f.mp4"
+  ],
+  "params": {
+    "input": {
+      "video_url": "https://cdn.neuralbox.io/videos/1512/f1d926a6928b4814e424a90ffc8b886f.mp4",
+      "resolution": "720p"
+    }
+  },
+  "created_at": "2026-10-12 17:29:50.53979Z",
+  "like_count": 379
+}

@@ -1,0 +1,86 @@
+{
+  "base": "https://apimedia.live",
+  "generated_at": "2026-11-21T14:57:48.813296+00:00",
+  "description": "Portfolio JSON API: video, script, title and model per post.",
+  "endpoints": {
+    "index": "https://apimedia.live/portfolio/api/index.json",
+    "all": "https://apimedia.live/portfolio/api/all.json",
+    "section_template": "https://apimedia.live/portfolio/api/sections/{topic}.json",
+    "post_template": "https://apimedia.live/portfolio/api/posts/{id}.json",
+    "script_template": "https://apimedia.live/portfolio/api/scripts/{id}.txt"
+  },
+  "sections": [
+    {
+      "topic": "ads",
+      "name": "ads",
+      "count": 26,
+      "url": "https://apimedia.live/portfolio/api/sections/ads.json"
+    },
+    {
+      "topic": "animals",
+      "name": "animals",
+      "count": 52,
+      "url": "https://apimedia.live/portfolio/api/sections/animals.json"
+    },
+    {
+      "topic": "art",
+      "name": "art",
+      "count": 12,
+      "url": "https://apimedia.live/portfolio/api/sections/art.json"
+    },
+    {
+      "topic": "cinema",
+      "name": "cinema",
+      "count": 100,
+      "url": "https://apimedia.live/portfolio/api/sections/cinema.json"
+    },
+    {
+      "topic": "face",
+      "name": "face",
+      "count": 286,
+      "url": "https://apimedia.live/portfolio/api/sections/face.json"
+    },
+    {
+      "topic": "fantasy",
+      "name": "fantasy",
+      "count": 22,
+      "url": "https://apimedia.live/portfolio/api/sections/fantasy.json"
+    },
+    {
+      "topic": "fashion",
+      "name": "fashion",
+      "count": 108,
+      "url": "https://apimedia.live/portfolio/api/sections/fashion.json"
+    },
+    {
+      "topic": "food",
+      "name": "food",
+      "count": 5,
+      "url": "https://apimedia.live/portfolio/api/sections/food.json"
+    },
+    {
+      "topic": "holiday",
+      "name": "holiday",
+      "count": 40,
+      "url": "https://apimedia.live/portfolio/api/sections/holiday.json"
+    },
+    {
+      "topic": "humor",
+      "name": "humor",
+      "count": 51,
+      "url": "https://apimedia.live/portfolio/api/sections/humor.json"
+    },
+    {
+      "topic": "nature",
+      "name": "nature",
+      "count": 32,
+      "url": "https://apimedia.live/portfolio/api/sections/nature.json"
+    },
+    {
+      "topic": "portrait",
+      "name": "portrait",
+      "count": 99,
+      "url": "https://apimedia.live/portfolio/api/sections/portrait.json"
+    }
+  ]
+}

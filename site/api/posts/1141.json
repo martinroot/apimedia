@@ -1,0 +1,39 @@
+{
+  "id": 1141,
+  "title": "WAN 3.0 — STRICT IDENTITY + OUTFIT TRANSFER = the exact blonde woman in the white…",
+  "model": "wan/3-0-video",
+  "model_name": "wan/3-0-video",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "fashion",
+    "portrait"
+  ],
+  "video_url": "https://apimedia.live/media/results/946a0412-6c16-4b76-8b0d-33718e9a6431/0.mp4",
+  "download_video": "https://apimedia.live/media/results/946a0412-6c16-4b76-8b0d-33718e9a6431/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/946a0412-6c16-4b76-8b0d-33718e9a6431/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1141.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/946a0412-6c16-4b76-8b0d-33718e9a6431/0_thumb.webp",
+  "script": "WAN 3.0 — STRICT IDENTITY + OUTFIT TRANSFER\n\n@Image1 = the exact blonde woman in the white embroidered lace corset and matching mini skirt. Use this image as the ONLY source of the woman’s identity, face, hairstyle, and outfit.\n\n@Video1 = the original video. Use it as the source of the scene, location, movements, poses, gestures, camera motion, timing, and framing.\n\nMAIN OBJECTIVE: Replace the woman in @Video1 with the exact woman from @Image1. The final video must feature the blonde woman from the photograph, not the original woman from the video.\n\nFACE AND HAIR — STRICT IDENTITY LOCK: Preserve the exact face, facial proportions, eyes, eyebrows, nose, lips, skin tone, and recognizable identity of the woman in @Image1. Keep her blonde, shoulder-length layered bob, center part, and outward-curved ends exactly as shown in the photograph. Do not change her face or hairstyle. No blending with the original video character.\n\nOUTFIT — COPY EXACTLY FROM @Image1: She must wear the same ivory-white embroidered lace corset with thin straps, structured cups, visible boning, flared peplum hem, and matching fitted embroidered mini skirt. Preserve the intricate swirling lace pattern, ivory color, garment shape, fit, and delicate fabric texture. Do not use the original video’s outfit. Do not add a blazer, different top, trousers, or other clothing.\n\nMOTION AND SCENE — COPY FROM @Video1: Reproduce the original video’s actions, body movements, poses, gestures, head turns, facial expressions, gaze direction, timing, camera movement, framing, and perspective. Preserve the original location, background, lighting, and atmosphere. Change the woman’s identity, hairstyle, and clothing to match @Image1 while keeping the original scene and choreography.\n\nPHOTOREALISM: Realistic live-action footage, natural skin texture, stable facial identity in every frame, realistic blonde hair movement, physically plausible lace and fabric movement, anatomically correct hands and body, consistent lighting and shadows.\n\nNEGATIVE CONSTRAINTS: No original woman’s face, no identity blending, no face morphing, no hairstyle changes, no outfit substitution, no changes to the location or camera sequence, no flickering facial features, no distorted hands, no extra fingers, no CGI appearance.\n\nFINAL RESULT: The exact blonde woman from @Image1, wearing her white lace corset and matching mini skirt, appears in @Video1 and performs the original actions in the original location. Her face, blonde bob haircut, and outfit remain consistent throughout the entire video.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1141.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1141.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1141-img-0.webp",
+    "https://cdn.neuralbox.io/images/104646/6ca1dab7442d5b428ad654b68bf4a45f.jpg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1141-0.webp",
+    "https://cdn.neuralbox.io/videos/104646/fe7e8e5313a55c1014cc850be4665cc4.mov"
+  ],
+  "params": {
+    "input": {
+      "duration": 11,
+      "resolution": "720P",
+      "reference_video_urls": [
+        "https://cdn.neuralbox.io/videos/104646/fe7e8e5313a55c1014cc850be4665cc4.mov"
+      ]
+    },
+    "aspect_ratio": "9:16",
+    "generate_audio": true
+  },
+  "created_at": "2026-10-25 12:38:56.711593Z",
+  "like_count": 1
+}

@@ -1,0 +1,33 @@
+{
+  "id": 947,
+  "title": "Смерть в гостях",
+  "model": "bytedance/seedance-2-5",
+  "model_name": "bytedance/seedance-2-5",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "holiday",
+    "humor"
+  ],
+  "video_url": "https://apimedia.live/media/results/63fbcf0c73dc8bcd8f21c9b654ab5b31/0.mp4",
+  "download_video": "https://apimedia.live/media/results/63fbcf0c73dc8bcd8f21c9b654ab5b31/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/63fbcf0c73dc8bcd8f21c9b654ab5b31/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/947.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/63fbcf0c73dc8bcd8f21c9b654ab5b31/0_thumb.webp",
+  "script": "Playful Halloween comedy scene, warm cozy 90s teen bedroom at night. Pink walls with framed posters, two warm bedside lamps, a white door slightly open in the background, soft golden lighting.\n\nMain character: the woman from the reference image @image1 - keep her face, facial features, skin tone, hairstyle and hair color exactly as in the reference. She wears a soft pink velour tracksuit and lies relaxed on her side on a big bed with white bedding, propped on pillows. She holds a pink retro corded phone to her ear and chats happily, smiling and gesturing with her free hand. In front of her: a bowl of popcorn and a few glossy magazines.\n\nThe Grim Reaper quietly appears in the doorway - a tall skeleton in a long tattered dark grey hooded cloak, bony skull face with dark eye sockets, bony hands, holding a big old scythe. He leans the scythe against the wall, tiptoes to the bed and sits down behind her. She doesn't notice and keeps chatting. The skeleton takes a handful of popcorn from the bowl and playfully feeds it to her with his bony fingers. Without looking, she happily eats it and keeps talking.\n\nFinal moment: the Grim Reaper stands up, takes her by the feet and with a funny comedic tug slides her along the bed toward the doorway. She drops the phone, her eyes go wide in surprise, she squeals, popcorn bounces around, magazines slide off the bed. She slides off the bed and out of frame through the doorway, the phone receiver swings on its cord.\n\nStatic wide shot, camera at bed level, cinematic film look, realistic skin texture, natural movements, lighthearted spooky comedy mood, 35mm film grain.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/947.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/947.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/947-img-0.webp",
+    "https://cdn.neuralbox.io/seedance/1512/36c512ed5b6c4711f63934bc4fbff4c7.jpg"
+  ],
+  "params": {
+    "input": {
+      "duration": "10",
+      "resolution": "480p"
+    },
+    "aspect_ratio": "9:16"
+  },
+  "created_at": "2026-10-06 20:38:40.723501Z",
+  "like_count": 128
+}

@@ -1,0 +1,119 @@
+UNIVERSAL VIDEO REMAKE — COMPLETE CHARACTER REPLACEMENT
+1. CHARACTER REFERENCE ASSIGNMENT — ABSOLUTE LOCK
+Use @video1 as the source for motion, performance, timing, choreography, and overall cinematic energy.
+
+Completely replace EVERY original human character visible in @video1 with the corresponding character reference listed below.
+
+CHARACTER MAPPING — EDIT THIS SECTION ONLY:
+
+The character reference images are provided in the following order:
+
+@image1 - driver. The driver appears in every shot where he is visible, including the opening shots.
+
+0-1.5 sec: top view of the car in traffic. The driver is visible through the front windshield, sitting in the driver's seat. He must already be fully replaced with the person from @image1 and clearly visible through the glass: recognizable face, hair, skin tone and clothing from @image1. Keep the windshield clear and transparent so the driver is easy to see. Do not hide him with glare, reflections, tinted glass or darkness, and do not leave the original driver visible through the windshield.
+
+Add or remove character assignments according to the number of replacement characters required. Each reference corresponds to exactly one original character identity.
+
+The order of the assignments is absolute. Match each reference to its intended original character and maintain that mapping consistently throughout the entire video, including cuts, camera movements, temporary occlusions, close-ups, wide shots, reflections, and reappearances.
+
+Never swap identities between characters. Never merge two identities. Never create hybrid faces or transfer distinctive features between different references.
+
+Each reference image is the exclusive source of visual identity for its assigned replacement character.
+
+Transfer and preserve the reference character's recognizable identity, including:
+
+Face and facial structure
+
+Eyes, eyebrows, nose, lips, and ears
+
+Skin tone and natural skin characteristics
+
+Hair, hairstyle, and facial hair
+
+Body type and proportions
+
+Clothing, footwear, accessories, and distinctive styling
+
+Age appearance and other defining visual characteristics
+
+Preserve the reference identity even when the character turns away, moves rapidly, changes pose, enters unusual lighting, or appears in a different camera angle.
+
+Do not inherit the original character's face, hairstyle, facial hair, clothing, body identity, or distinctive appearance unless a specific feature independently exists in the assigned reference.
+
+Facial hair must come exclusively from the assigned reference. Never transfer a mustache, beard, or stubble from an original character to a clean-shaven reference character.
+
+2. COMPLETE VISUAL RECONSTRUCTION — NO ORIGINAL CHARACTER TRACES
+Recreate the video as a new, fully realized cinematic production rather than a superficial face swap or character overlay.
+
+The final video must contain no recognizable visual remnants of the original characters.
+
+Completely reconstruct each character's visible appearance, including the face, head, hair, neck, body, hands, clothing, shoes, and accessories whenever visible.
+
+Remove the original characters' distinctive visual identity from every frame, including peripheral appearances, background figures, reflections, shadows that reveal their original silhouettes, and partially occluded body parts.
+
+All visible instances of a replaced character must use the same assigned reference identity.
+
+Do not preserve original character textures beneath the replacement. Do not leave original facial fragments, hairlines, skin patches, clothing patterns, silhouettes, or blended features.
+
+The result must look like a genuine live-action performance by the replacement characters, not an AI face pasted onto the original footage.
+
+3. NEUTRAL LOCATION RECONSTRUCTION — SUBTLE REDESIGN ONLY
+Create ONE coherent, neutral, understated location for the entire video.
+
+The original @video1 is the absolute authority for every shot, camera angle, camera position, camera movement, framing, composition, edit, and moment in time. Do not invent any new visual coverage.
+
+Reconstruct the environment with a very subtle redesign: preserve the general spatial logic required by the original performance, but alter environmental details just enough to make the location feel independently created rather than an exact reproduction of the original setting.
+
+The location must be simple, believable, visually restrained, and secondary to the characters.
+
+Use a neutral, minimally designed environment with coherent architecture, understated surfaces, natural spatial depth, and only the environmental details necessary to support the action. Avoid elaborate set design, recognizable landmarks, distinctive architecture, decorative clutter, dramatic environmental features, or visually dominant backgrounds.
+
+STRICT LOCATION RULES
+Create one consistent location that remains spatially coherent across every original shot and cut.
+
+Do not create a different location for different shots.
+
+Do not introduce new rooms, new areas, new environments, or new establishing shots that are absent from the source video.
+
+Do not radically redesign the original spatial layout.
+
+Do not reproduce the original location's most distinctive identifying details literally.
+
+Reinterpret the original environment only slightly, using restrained changes to surface finishes, minor architectural details, textures, and other nonessential elements.
+
+Preserve the spatial relationships required for the original performance: walls, floors, furniture, vehicles, props, and other objects must remain positioned and proportioned appropriately for the actions performed.
+
+Retain any environmental object essential to the original choreography or physical interaction, adapting its appearance only as much as necessary.
+
+Do not add unnecessary furniture, props, signage, decorations, background characters, visual effects, or other invented elements.
+
+Do not make the environment more elaborate, luxurious, futuristic, stylized, cinematic, or visually complex than the source footage warrants.
+
+The redesign must be deliberately restrained. The result should feel like the same type of physical space, subtly reimagined, not a completely different production design.
+
+The new location must not become a visual concept of its own. It exists to support the performance, provide believable spatial continuity, and integrate the replacement characters naturally.
+
+4. REFERENCE IMAGE ISOLATION — IDENTITY ONLY
+The images @image1, @image2, and all additional character reference images are used EXCLUSIVELY to determine the appearance and identity of their assigned characters.
+
+Extract only the character-specific visual information required for the replacement, such as facial identity, hair, facial hair, skin tone, body appearance, clothing, footwear, and accessories.
+
+NEVER use character reference images as environmental, location, or production-design references.
+
+Do not copy, reproduce, borrow, or derive any of the following from the reference images:
+
+Backgrounds, rooms, studios, streets, buildings, landscapes, or interiors
+
+Walls, floors, ceilings, architecture, furniture, or set dressing
+
+Vehicles, environmental objects, props, or surrounding objects that are not part of the character's actual appearance
+
+Background lighting setups, environmental color schemes, or distinctive location-specific visual treatments
+
+Camera angles, framing, compositions, or photographic setups from the reference images
+
+Any recognizable environment or visual setting visible behind or around the reference character
+
+Do not reconstruct the reference photograph. Do not place the replacement character into the environment shown in their reference image. Do not blend the reference background with the source video's environment.
+
+The replacement character must be placed exclusively within the newly reconstructed neutral location, following the original video's camera perspective, framing, lighting logic, and spatial

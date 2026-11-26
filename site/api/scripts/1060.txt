@@ -1,0 +1,16 @@
+Videoimage3 Video is the strict reference for the entire scene, motion, timing, vehicles and camera movement. Replace ONLY the man on top of the moving car with the man from , , image3and . Keep everything else unchanged.
+
+image1defines his muscular full-body proportions, shoulders, arms and overall build.
+image2defines his exact face, haircut, eyebrows, beard, skin tone .
+image3defines his side profile, jawline, beard, head shape .
+reinforces his nighttime appearance, muscular build .
+
+All images show the same man. Use them only for identity, body . Do not copy their poses, backgrounds or clothing.
+
+Preserve the original clothing and reproduce exactly the original man’s position, gestures, body movements and timing on top of the car.
+
+Do not modify the car, motorcycle, motorcycle rider, road, traffic, lighting or camera choreography.
+
+Keep the same face, beard, body consistent in every frame and angle. Photorealistic nighttime footage, natural motion blur, realistic body physics and wind.
+
+No identity drift, face morphing, extra limbs, distorted hands, body deformation, altered vehicles or CGI look.

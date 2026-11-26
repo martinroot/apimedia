@@ -1,0 +1,33 @@
+References
+@image1 — the main character's face: their exact features, skin tone, hair color and cut. Their clothing and build come from the text below. This reference works equally for a woman or a man.
+ — the item that fills the room. Reproduce it exactly: same shape, form, colors, surface and any labels, repeated identically hundreds of times.
+@image2 — optional interior reference for the apartment. When present, match its walls, furniture, colors and layout exactly.
+
+Core scene
+A 1990s American sitcom apartment, shot from inside the living room facing the front door. The door swings open and the person from @image1 steps in carrying a large brown paper grocery bag, a baguette and leafy greens poking out of the top. They walk a few steps into the room, then catch sight of something off to the side. They pause, eyebrows lifting, lips parting slightly in a quiet, understated double-take — and the bag simply slides out of their arms and lands on the floor, oranges and vegetables spilling out and rolling across the boards while they keep staring. The camera then whips around fast in the direction of their gaze, the frame smearing into horizontal motion blur, and settles on what they see: the entire room packed floor to ceiling with the item from — stacked in towers, heaped across the furniture, covering every surface and filling the space completely. Perched among the piled items on a side table sits a sleek black cat in the middle of a huge, uncontrollable laughing fit — head thrown back, mouth wide open, whole body rocking back and forth, one paw clutching its belly, tail thrashing, howling with laughter like a person who has completely lost it. The laugh runs on and on, big and unmistakable, the smug delighted cackle of a talking cat from a 90s sitcom.
+
+Wardrobe & setting
+They wear an oversized button-down shirt worn loose and open over a plain t-shirt, blue jeans and simple sneakers — everyday 1990s American casual clothing. The apartment is a classic sitcom set: painted walls in a warm lilac-violet, a framed poster by the door, a console table with books and flowers, wooden floor, warm lamps.
+
+Camera
+One continuous take. It begins locked off and static on the closed front door, holds through the entrance and the dropped bag, then executes a single fast whip-pan sideways with heavy horizontal motion blur, decelerating into a held wide shot of the filled room, then drifts in to find the black cat howling with laughter among the piles.
+
+Look
+1990s multi-camera sitcom videotape aesthetic: flat, even, bright studio lighting with soft shadows, slightly soft video rendering, warm saturated interior colors, shallow contrast. Vertical 9:16, 7 seconds.
+
+Timeline
+0:00–0:01 — Static shot of the closed apartment door. It opens and the person from @image1 steps through carrying the grocery bag, baguette and greens sticking out.
+0:01–0:02 — They take a few steps forward into the room, the door swinging shut behind them.
+0:02–0:03 — They turn their head, spot something off-frame and pause: eyebrows lifting, lips parting in a small quiet double-take. The bag slides out of their arms and lands on the floor, groceries spilling and rolling away.
+0:03–0:04 — Fast whip-pan in the direction they are staring, the frame dissolving into horizontal streaks of motion blur.
+0:04–0:05 — The camera settles: the whole room is filled with the item from, stacked and piled from floor to ceiling across every surface.
+0:05–0:06 — The camera drifts in to a sleek black cat sitting among the piles on a side table, roaring with laughter — head thrown back, mouth wide open, body rocking, paw on its belly, tail thrashing, laughing hard and continuously right through to the final frame.
+
+Sound
+The soundtrack holds the click of the door latch, footsteps on the wooden floor, the heavy thud of the paper bag hitting the floor and fruit rolling away, then a loud, full-throated, distinctly human-sounding cat belly laugh that builds and keeps going through the final beat.
+
+Continuity
+One person and one black cat, alone in the apartment, continuous in space and time from first frame to last. Their appearance stays identical to @image1 throughout. Every copy of the item matches exactly.
+
+Style
+Deadpan 90s sitcom comedy, played straight: an ordinary person walking into their own apartment and finding it buried under an absurd quantity of one single object, with a black cat howling with laughter in the middle of it. The joke lands on the whip-pan reveal and the cat's big laugh.

@@ -1,0 +1,20 @@
+PROMPT FOR WAN 3.0 — STRICT IDENTITY AND OUTFIT REPLACEMENT
+
+Use the uploaded video as the exact motion, scene, and camera reference. Use the uploaded photo as the ONLY reference for the woman’s identity and appearance.
+
+Replace the woman in the original video with the exact same woman from the reference photo. She must remain visually identical to the photo throughout the entire video.
+
+IDENTITY LOCK — ABSOLUTE PRIORITY:
+Preserve her exact face shape, facial proportions, forehead, eyebrows, nose, lips, cheekbones, jawline, skin tone, and all distinctive facial features. Her eyes must remain naturally dark brown. Her hair must remain blonde, with the exact same light blonde shade, medium-length layered bob, volume, parting, and blowout styling as in the reference photo. Do not change her identity, age, facial structure, eye color, or hairstyle in any frame.
+
+OUTFIT LOCK — ABSOLUTE PRIORITY:
+She must wear exactly the same black sheer lace mini dress from the reference photo, with thin shoulder straps, a floral lace pattern, a fitted silhouette, transparent mesh panels, and the same scalloped lace hem. Preserve the original dress design, material, transparency, fit, and details. Keep the same black handbag with its gold chain strap whenever it is visible in the reference appearance. Do not substitute, redesign, recolor, or add clothing.
+
+VIDEO MOTION AND SCENE:
+Preserve the original video’s location, background, lighting, camera angle, framing, camera movement, body movements, gestures, poses, timing, and sequence of actions. The woman from the photo must perform exactly the same actions as the original woman in the video. Match the original body posture and movement naturally, adapting only what is necessary to fit the reference woman’s appearance and outfit.
+
+REALISM AND CONSISTENCY:
+Photorealistic live-action footage, natural skin texture, realistic anatomy, anatomically correct hands and fingers, natural body proportions, realistic fabric and lace physics, consistent lighting and shadows. Keep the face stable and recognizable in every frame, including head turns and changes in camera angle. No identity drift, no face morphing, no flickering facial features, no eye color changes, no hairstyle changes, no outfit changes, no distorted hands, no extra fingers, no artificial CGI appearance, no beauty filters, no plastic skin.
+
+FINAL REQUIREMENT:
+The final video must look as if the woman in the reference photo was the original woman filmed in the source video. The reference photo determines the woman’s identity, face, brown eyes, blonde hairstyle, and exact outfit. The source video determines the scene, actions, poses, and camera movement. Do not alter either set of defining characteristics.

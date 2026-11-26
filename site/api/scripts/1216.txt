@@ -1,0 +1,17 @@
+Replace the man in @video1 completely with the person from @image1. Take everything from @image1: face, hairstyle, hair color, skin tone, body type, clothes, shoes and accessories. Nothing from the original man's appearance stays. Keep only the original room, ceiling fan, bed, lamps, lighting, camera angle, the cash and all hand and body movements from @video1 exactly. Calm, confident expression with lips slightly pushed forward, looking into the camera. No dialogue.
+
+0-1 s: the person stands behind a dark table, chin up, hugging a huge curved stack of banded cash bricks to the chest with both arms, one small cash stack lies on the table.
+1-2 s: leans toward the camera and pushes the long stack forward, open palm close to the lens.
+2-3 s: brings the stacks right up to the camera, bills fill the lower part of the frame, face still visible above.
+3-4 s: lifts the long wavy column of cash over the shoulder, it partly covers the face, arms crossed over the chest.
+4-5 s: holds the tall column of cash vertically in front of the body, it wobbles and bends.
+5-6 s: swings the column of cash to the side, eyes on the camera.
+6-7 s: arm sweeps across the frame toward the camera and dumps the cash onto the table, the table edge is now covered with bills.
+7-8 s: straightens up and looks down at the table, both hands spread over the money.
+8-9 s: picks up one banded stack and shows it to the camera with both hands.
+9-10 s: flips and riffles the stack toward the camera, bills fan out with motion blur.
+10-11 s: keeps riffling the stack in front of the chest, looking into the camera.
+11-13 s: spreads the bills into a wide fan and raises it to the face, only the eyes and forehead are visible above the fan.
+13-15 s: moves the fan of bills closer to the camera and tilts it, eyes looking over the fan, ends with the fan filling most of the frame.
+
+Realistic, natural skin, consistent identity and outfit in every frame, stable face, no distortion of hands or fingers, smooth motion, original phone-video quality.

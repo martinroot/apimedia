@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>iOS Catalog Easy — GPU Portal</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+<style>
+  body { background:#0f1117; color:#e0e0e0; font-family:'Segoe UI',sans-serif; }
+  .tok-bar { background:#1c2128; border-bottom:1px solid #30363d; padding:9px 32px; display:flex; align-items:center; gap:10px; font-size:13px; flex-wrap:wrap; }
+  .tok-ok { font-size:12px; padding:2px 9px; border-radius:10px; background:#1a3b1e; color:#3fb950; }
+  .tok-no { font-size:12px; padding:2px 9px; border-radius:10px; background:#3b1a1a; color:#f85149; }
+  .page-hd { background:linear-gradient(135deg,#0d1117,#161b22); border-bottom:1px solid #30363d; padding:22px 32px 16px; }
+  .page-hd h1 { font-size:20px; font-weight:700; color:#e6edf3; margin:0 0 4px; }
+  .page-hd p  { font-size:13px; color:#8b949e; margin:0; }
+  .main { max-width:1080px; margin:0 auto; padding:28px 20px; }
+  .card-dark { background:#161b22; border:1px solid #30363d; border-radius:10px; margin-bottom:20px; }
+  .card-hd { padding:14px 20px; border-bottom:1px solid #30363d; display:flex; align-items:center; gap:10px; }
+  .card-hd h2 { font-size:14px; font-weight:700; margin:0; }
+  .card-bd { padding:20px; }
+  .step { display:inline-flex; align-items:center; justify-content:center; width:24px; height:24px; border-radius:50%; font-size:11px; font-weight:700; flex-shrink:0; }
+  .s1{background:#1f6feb;color:#fff;} .s2{background:#238636;color:#fff;} .s3{background:#9a3412;color:#fff;} .s4{background:#6e40c9;color:#fff;}
+  pre { background:#0d1117; border:1px solid #30363d; border-radius:6px; padding:13px 15px; font-size:12px; color:#7dd3fc; overflow-x:auto; margin:0; white-space:pre; }
+  .copy-wrap { position:relative; }
+  .cbtn { position:absolute; top:7px; right:7px; font-size:11px; padding:1px 8px; background:#21262d; border:1px solid #30363d; color:#8b949e; border-radius:4px; cursor:pointer; }
+  .cbtn:hover { background:#30363d; color:#e0e0e0; }
+  .bg { background:#1a7f37; color:#fff; font-size:11px; padding:2px 7px; border-radius:4px; font-weight:700; }
+  .bp { background:#9a3412; color:#fff; font-size:11px; padding:2px 7px; border-radius:4px; font-weight:700; }
+  .ep-row { background:#0d1117; border:1px solid #30363d; border-radius:6px; padding:9px 13px; font-size:13px; font-family:monospace; display:flex; align-items:center; gap:10px; margin-bottom:8px; }
+  .ep-url { color:#e6edf3; flex:1; }
+  .ep-ds  { font-size:12px; color:#8b949e; font-family:sans-serif; }
+  .form-control,.form-select { background:#0d1117; border-color:#30363d; color:#e0e0e0; font-size:13px; }
+  .form-control:focus,.form-select:focus { background:#0d1117; border-color:#58a6ff; color:#e0e0e0; box-shadow:none; }
+  .form-label { font-size:12px; color:#8b949e; margin-bottom:4px; }
+  .btn-go { background:#238636; border:none; color:#fff; font-size:13px; font-weight:600; }
+  .btn-go:hover { background:#2ea043; color:#fff; }
+  .hint { background:#0d1520; border-left:3px solid #58a6ff; border-radius:4px; padding:9px 13px; font-size:13px; color:#8b949e; margin-bottom:12px; }
+  .slbl { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:1px; color:#8b949e; margin-bottom:8px; }
+  /* catalog */
+  .cat-section { margin-bottom:20px; }
+  .cat-title { font-size:13px; font-weight:700; color:#58a6ff; margin-bottom:8px; display:flex; align-items:center; gap:6px; }
+  .cat-tab { font-size:10px; background:#1a3b4a; color:#56d4ff; padding:1px 6px; border-radius:3px; }
+  .item-card { background:#0d1117; border:1px solid #30363d; border-radius:6px; overflow:hidden; cursor:pointer; transition:border-color .15s; }
+  .item-card:hover,.item-card.sel { border-color:#58a6ff; }
+  .item-card.sel { background:#0d1520; }
+  .item-img { width:100%; aspect-ratio:9/16; object-fit:cover; background:#161b22; display:block; }
+  .item-name { font-size:11px; padding:4px 6px; color:#cdd9e5; font-weight:600; }
+  .item-id   { font-size:10px; padding:0 6px 4px; color:#58a6ff; font-family:monospace; word-break:break-all; }
+  .item-type { font-size:10px; padding:0 6px 5px; color:#8b949e; }
+  /* result */
+  .res-box { background:#0d1117; border:1px solid #30363d; border-radius:6px; padding:12px; font-size:11px; font-family:monospace; max-height:280px; overflow-y:auto; white-space:pre-wrap; color:#7dd3fc; }
+  .st-q{color:#e3b341;} .st-g{color:#58a6ff;} .st-d{color:#3fb950;} .st-e{color:#f85149;}
+  ::-webkit-scrollbar{width:5px} ::-webkit-scrollbar-track{background:#0d1117} ::-webkit-scrollbar-thumb{background:#30363d;border-radius:3px}
+  .nav-link { color:#8b949e; } .nav-link.active { color:#e0e0e0; border-bottom-color:#58a6ff !important; }
+  .divider { border-color:#30363d; }
+</style>
+</head>
+<body>
+
+<div class="tok-bar">
+  <span style="color:#8b949e">Токен:</span>
+  <span id="tokSt" class="tok-no">Не авторизован</span>
+  <input type="text" id="tokInp" class="form-control" style="max-width:260px;font-size:12px;" placeholder="Вставьте токен">
+  <button class="btn btn-sm btn-outline-secondary" onclick="setTok()">Применить</button>
+  <span style="color:#8b949e;margin-left:4px">или:</span>
+  <input type="text" id="lu" class="form-control" style="max-width:80px;font-size:12px;" value="admin">
+  <input type="password" id="lp" class="form-control" style="max-width:100px;font-size:12px;" value="gpu2026">
+  <button class="btn btn-sm btn-go" onclick="doLogin()">Войти</button>
+</div>
+
+<div class="page-hd">
+  <div style="max-width:1080px;margin:0 auto">
+    <h1>⚡ iOS Catalog Easy</h1>
+    <p>Категории → айтемы → ID. Фото + item_id → GPU → результат. Без промптов.</p>
+  </div>
+</div>
+
+<div class="main">
+
+<!-- КАК РАБОТАЕТ -->
+<div class="card-dark">
+  <div class="card-hd"><span class="step s1">1</span><h2>Как работает — 3 шага</h2></div>
+  <div class="card-bd">
+    <div class="row g-3">
+      <div class="col-md-4">
+        <div style="background:#0d1117;border:1px solid #30363d;border-radius:8px;padding:14px;height:100%">
+          <div style="font-size:24px;margin-bottom:6px">🔐</div>
+          <div class="slbl">Шаг 0 — один раз</div>
+          <div style="font-size:13px;font-weight:600;margin-bottom:4px">Получить токен</div>
+          <div style="font-size:12px;color:#8b949e">POST /api/login<br>→ сохранить token</div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div style="background:#0d1117;border:1px solid #30363d;border-radius:8px;padding:14px;height:100%">
+          <div style="font-size:24px;margin-bottom:6px">📤</div>
+          <div class="slbl">Шаг 1</div>
+          <div style="font-size:13px;font-weight:600;margin-bottom:4px">Отправить задачу</div>
+          <div style="font-size:12px;color:#8b949e">POST /api/easy/generate<br>multipart: image + <strong>item_id</strong><br>→ job_id</div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div style="background:#0d1117;border:1px solid #30363d;border-radius:8px;padding:14px;height:100%">
+          <div style="font-size:24px;margin-bottom:6px">📥</div>
+          <div class="slbl">Шаг 2 — поллинг</div>
+          <div style="font-size:13px;font-weight:600;margin-bottom:4px">Получить результат</div>
+          <div style="font-size:12px;color:#8b949e">GET /api/easy/result/{job_id}<br>→ status + result_url<br>каждые 5 сек</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- API -->
+<div class="card-dark">
+  <div class="card-hd"><span class="step s2">2</span><h2>API — 3 эндпоинта</h2><span style="font-size:12px;color:#8b949e;margin-left:auto">Base: <code>http://146.103.41.33:8899</code></span></div>
+  <div class="card-bd">
+
+    <div class="slbl">0. Авторизация</div>
+    <div class="ep-row mb-2"><span class="bp">POST</span><span class="ep-url">/api/login</span><span class="ep-ds">Один раз. Получить токен.</span></div>
+    <div class="copy-wrap mb-4">
+      <pre id="c0">POST /api/login
+Content-Type: application/json
+{ "username": "admin", "password": "gpu2026" }
+
+// Ответ:
+{ "token": "abc123..." }   // передавать в каждый запрос как Bearer</pre>
+      <button class="cbtn" onclick="cp('c0')">Копировать</button>
+    </div>
+
+    <div class="slbl">1. Каталог категорий и айтемов (публичный, без токена)</div>
+    <div class="ep-row mb-2"><span class="bg">GET</span><span class="ep-url">/api/easy/catalog</span><span class="ep-ds">Все категории со списком айтемов. item.id → используется в generate.</span></div>
+    <div class="copy-wrap mb-4">
+      <pre id="c1">GET http://146.103.41.33:8899/api/easy/catalog
+
+// Ответ:
+{
+  "version": 2,
+  "categories": [
+    {
+      "id": "Baby",
+      "name": "Transformations",
+      "tab": "video",
+      "items": [
+        {
+          "id": "sc-1773949701480",   // ← это item_id для generate
+          "name": "Aging",
+          "type": "video",
+          "preview_url": "http://146.103.41.33:8899/showcase/xxx_split.jpg",
+          "preview_zip": "media/xxx_split.jpg"  // путь внутри ZIP-бандла
+        },
+        ...
+      ]
+    },
+    ...
+  ]
+}</pre>
+      <button class="cbtn" onclick="cp('c1')">Копировать</button>
+    </div>
+
+    <div class="slbl">2. Отправить фото на генерацию</div>
+    <div class="ep-row mb-2"><span class="bp">POST</span><span class="ep-url">/api/easy/generate</span><span class="ep-ds">Фото + item_id → job_id. Промпты берутся автоматически из каталога.</span></div>
+    <div class="copy-wrap mb-4">
+      <pre id="c2">POST http://146.103.41.33:8899/api/easy/generate
+Authorization: Bearer {token}
+Content-Type: multipart/form-data
+
+Fields:
+  image    → фото пользователя (jpg/png, любой размер — сам кропнется до 9:16)
+  item_id  → ID эффекта из каталога: "sc-1773949701480"
+
+// Ответ (мгновенно):
+{
+  "job_id":    "easy-1743340800-a1b2c3",
+  "status":    "queued",
+  "item_id":   "sc-1773949701480",
+  "item_name": "Aging",
+  "type":      "video",
+  "_next":     "GET /api/easy/result/easy-1743340800-a1b2c3"
+}</pre>
+      <button class="cbtn" onclick="cp('c2')">Копировать</button>
+    </div>
+
+    <div class="slbl">3. Получить результат</div>
+    <div class="ep-row mb-2"><span class="bg">GET</span><span class="ep-url">/api/easy/result/{job_id}</span><span class="ep-ds">Статус + ссылки. Опрашивать каждые 5 сек.</span></div>
+    <div class="copy-wrap mb-4">
+      <pre id="c3">GET http://146.103.41.33:8899/api/easy/result/easy-1743340800-a1b2c3
+Authorization: Bearer {token}
+
+// Пока генерируется:
+{ "status": "generating", "elapsed_sec": 45,
+  "_hint": "Poll every 5s. Video generation takes ~3-10 min." }
+
+// Готово (видео):
+{
+  "status":      "done",
+  "result_video": "http://146.103.41.33:8899/showcase/result_abc.mp4",
+  "result_image": "http://146.103.41.33:8899/showcase/result_abc.jpg",
+  "split_preview":"http://146.103.41.33:8899/showcase/split_abc.jpg",
+  "generation_sec": 187,
+  "cost_usd": 0.043
+}
+
+// Ошибка:
+{ "status": "error", "error": "worker health timeout" }</pre>
+      <button class="cbtn" onclick="cp('c3')">Копировать</button>
+    </div>
+
+    <!-- Код примеры -->
+    <div class="slbl">Примеры кода</div>
+    <ul class="nav nav-tabs mb-3" style="border-color:#30363d">
+      <li class="nav-item"><button class="nav-link active" onclick="tab('curl',this)">cURL</button></li>
+      <li class="nav-item"><button class="nav-link" onclick="tab('swift',this)">Swift (iOS)</button></li>
+      <li class="nav-item"><button class="nav-link" onclick="tab('python',this)">Python</button></li>
+    </ul>
+
+    <div id="t-curl" class="copy-wrap mb-2">
+      <pre id="cc">BASE="http://146.103.41.33:8899"
+
+# 0. Логин
+TOKEN=$(curl -s -X POST $BASE/api/login \
+  -H "Content-Type: application/json" \
+  -d '{"username":"admin","password":"gpu2026"}' \
+  | python3 -c "import sys,json; print(json.load(sys.stdin)['token'])")
+
+# 1. Отправить задачу (item_id берём из /api/easy/catalog)
+JOB_ID=$(curl -s -X POST $BASE/api/easy/generate \
+  -H "Authorization: Bearer $TOKEN" \
+  -F "image=@/path/to/photo.jpg" \
+  -F "item_id=sc-1773949701480" \
+  | python3 -c "import sys,json; print(json.load(sys.stdin)['job_id'])")
+echo "Job: $JOB_ID"
+
+# 2. Поллинг — ждём done
+while true; do
+  R=$(curl -s $BASE/api/easy/result/$JOB_ID -H "Authorization: Bearer $TOKEN")
+  S=$(echo $R | python3 -c "import sys,json; print(json.load(sys.stdin)['status'])")
+  echo "Status: $S"
+  [ "$S" = "done" ] || [ "$S" = "error" ] && echo $R && break
+  sleep 5
+done</pre>
+      <button class="cbtn" onclick="cp('cc')">Копировать</button>
+    </div>
+
+    <div id="t-swift" class="copy-wrap mb-2" style="display:none">
+      <pre id="cs">class GPUPortalEasy {
+    let base = "http://146.103.41.33:8899"
+    var token = ""
+
+    // Шаг 0: логин
+    func login() async throws {
+        var req = URLRequest(url: URL(string: "\(base)/api/login")!)
+        req.httpMethod = "POST"
+        req.setValue("application/json", forHTTPHeaderField: "Content-Type")
+        req.httpBody = try JSONEncoder().encode(["username":"admin","password":"gpu2026"])
+        let (data,_) = try await URLSession.shared.data(for: req)
+        token = (try JSONDecoder().decode([String:String].self, from: data))["token"] ?? ""
+    }
+
+    // Шаг 1: отправить фото + item_id → job_id
+    func generate(image: UIImage, itemId: String) async throws -> String {
+        var req = URLRequest(url: URL(string: "\(base)/api/easy/generate")!)
+        req.httpMethod = "POST"
+        req.setValue("Bearer \(token)", forHTTPHeaderField: "Authorization")
+        let b = UUID().uuidString
+        req.setValue("multipart/form-data; boundary=\(b)", forHTTPHeaderField: "Content-Type")
+        var body = Data()
+        body += "--\(b)\r\nContent-Disposition: form-data; name=\"item_id\"\r\n\r\n\(itemId)\r\n".data(using:.utf8)!
+        let img = image.jpegData(compressionQuality: 0.9)!
+        body += "--\(b)\r\nContent-Disposition: form-data; name=\"image\"; filename=\"p.jpg\"\r\nContent-Type: image/jpeg\r\n\r\n".data(using:.utf8)!
+        body += img + "\r\n--\(b)--\r\n".data(using:.utf8)!
+        req.httpBody = body
+        let (data,_) = try await URLSession.shared.data(for: req)
+        return (try JSONDecoder().decode([String:String].self, from:data))["job_id"] ?? ""
+    }
+
+    // Шаг 2: опрашивать → вернуть URL результата
+    func waitResult(jobId: String) async throws -> String? {
+        for _ in 0..<120 {
+            try await Task.sleep(nanoseconds: 5_000_000_000)
+            var req = URLRequest(url: URL(string: "\(base)/api/easy/result/\(jobId)")!)
+            req.setValue("Bearer \(token)", forHTTPHeaderField: "Authorization")
+            let (data,_) = try await URLSession.shared.data(for: req)
+            let res = (try? JSONSerialization.jsonObject(with: data) as? [String:Any]) ?? [:]
+            if res["status"] as? String == "done" {
+                return res["result_video"] as? String ?? res["result_image"] as? String
+            }
+            if res["status"] as? String == "error" { return nil }
+        }
+        return nil
+    }
+}
+
+// Использование:
+let gpu = GPUPortalEasy()
+try await gpu.login()
+let jobId = try await gpu.generate(image: photo, itemId: "sc-1773949701480")
+let url = try await gpu.waitResult(jobId: jobId)
+// url → ссылка на видео/картинку</pre>
+      <button class="cbtn" onclick="cp('cs')">Копировать</button>
+    </div>
+
+    <div id="t-python" class="copy-wrap mb-2" style="display:none">
+      <pre id="cp2">import requests, time
+
+BASE = "http://146.103.41.33:8899"
+
+# 0. Логин
+token = requests.post(f"{BASE}/api/login",
+    json={"username":"admin","password":"gpu2026"}).json()["token"]
+h = {"Authorization": f"Bearer {token}"}
+
+# 1. Отправить задачу
+with open("photo.jpg","rb") as f:
+    r = requests.post(f"{BASE}/api/easy/generate", headers=h,
+        files={"image": f}, data={"item_id": "sc-1773949701480"})
+job_id = r.json()["job_id"]
+
+# 2. Поллинг
+for _ in range(120):
+    time.sleep(5)
+    r = requests.get(f"{BASE}/api/easy/result/{job_id}", headers=h).json()
+    print("Status:", r["status"])
+    if r["status"] == "done":
+        print("Video:", r.get("result_video"))
+        break
+    elif r["status"] == "error":
+        print("Error:", r.get("error"))
+        break</pre>
+      <button class="cbtn" onclick="cp('cp2')">Копировать</button>
+    </div>
+
+  </div>
+</div>
+
+<!-- СКАЧАТЬ КАТАЛОГ -->
+<div class="card-dark">
+  <div class="card-hd"><span class="step s3">3</span><h2>Скачать каталог — JSON + медиа</h2></div>
+  <div class="card-bd">
+    <div class="hint" style="margin-bottom:16px">
+      JSON с путями <code>media/filename</code> — вставляется в приложение как есть.
+      ZIP = JSON + все медиафайлы в папке <code>media/</code>.
+    </div>
+    <div class="row g-3 mb-3">
+      <div class="col-md-4">
+        <div style="background:#0d1117;border:1px solid #30363d;border-radius:8px;padding:16px;text-align:center">
+          <div style="font-size:28px;margin-bottom:6px">🎬</div>
+          <div style="font-size:13px;font-weight:700;margin-bottom:4px;color:#e6edf3">Video</div>
+          <div style="font-size:11px;color:#8b949e;margin-bottom:12px" id="dl-cnt-video">134 items</div>
+          <div class="d-flex gap-2 justify-content-center">
+            <a href="/api/ios/catalog/export/video/json" class="btn btn-sm btn-outline-primary" style="font-size:12px">⬇ JSON</a>
+            <a href="/api/ios/catalog/export/video/zip" class="btn btn-sm btn-outline-success" style="font-size:12px">📦 ZIP</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div style="background:#0d1117;border:1px solid #30363d;border-radius:8px;padding:16px;text-align:center">
+          <div style="font-size:28px;margin-bottom:6px">🖼️</div>
+          <div style="font-size:13px;font-weight:700;margin-bottom:4px;color:#e6edf3">Photo / Img2Img</div>
+          <div style="font-size:11px;color:#8b949e;margin-bottom:12px" id="dl-cnt-photo">27 items</div>
+          <div class="d-flex gap-2 justify-content-center">
+            <a href="/api/ios/catalog/export/photo/json" class="btn btn-sm btn-outline-primary" style="font-size:12px">⬇ JSON</a>
+            <a href="/api/ios/catalog/export/photo/zip" class="btn btn-sm btn-outline-success" style="font-size:12px">📦 ZIP</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div style="background:#0d1117;border:1px solid #30363d;border-radius:8px;padding:16px;text-align:center">
+          <div style="font-size:28px;margin-bottom:6px">👥</div>
+          <div style="font-size:13px;font-weight:700;margin-bottom:4px;color:#e6edf3">Dual / Main</div>
+          <div style="font-size:11px;color:#8b949e;margin-bottom:12px" id="dl-cnt-main">trending + new</div>
+          <div class="d-flex gap-2 justify-content-center">
+            <a href="/api/ios/catalog/export/main/json" class="btn btn-sm btn-outline-primary" style="font-size:12px">⬇ JSON</a>
+            <a href="/api/ios/catalog/export/main/zip" class="btn btn-sm btn-outline-success" style="font-size:12px">📦 ZIP</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="d-flex gap-3 align-items-center pt-2" style="border-top:1px solid #30363d">
+      <div style="font-size:13px;color:#8b949e">Все табы целиком:</div>
+      <a href="/api/ios/catalog/export/json" class="btn btn-sm btn-outline-secondary" style="font-size:12px">⬇ Полный JSON</a>
+      <a href="/api/ios/catalog/export/zip" class="btn btn-sm" style="font-size:12px;background:#1f6feb;color:#fff;border:none">📦 Всё одним ZIP (~2GB)</a>
+    </div>
+  </div>
+</div>
+
+<!-- JSON КАТАЛОГ -->
+<div class="card-dark">
+  <div class="card-hd">
+    <span class="step s4">4</span>
+    <h2>Каталог — категории и айтемы (Live)</h2>
+    <button class="btn btn-sm btn-outline-secondary ms-auto" onclick="loadCat()" style="font-size:12px">↻ Обновить</button>
+  </div>
+  <div class="card-bd">
+    <div class="hint">Публичный, без токена. Кликни на айтем — item_id скопируется в поле ниже для теста.</div>
+    <div id="cat-area">Загрузка...</div>
+  </div>
+</div>
+
+<!-- ИНТЕРАКТИВНЫЙ ТЕСТ -->
+<div class="card-dark">
+  <div class="card-hd"><span class="step s4">5</span><h2>Тест прямо здесь</h2></div>
+  <div class="card-bd">
+    <div class="hint">Нужен токен и запущенный GPU воркер на vast.ai.</div>
+    <div class="row g-3 mb-3">
+      <div class="col-md-4">
+        <label class="form-label">Фото</label>
+        <input type="file" class="form-control" id="imgF" accept="image/*">
+        <div id="imgPrev" class="mt-2"></div>
+      </div>
+      <div class="col-md-4">
+        <label class="form-label">item_id (кликни айтем в каталоге выше)</label>
+        <input type="text" class="form-control" id="itemIdInp" placeholder="sc-1773949701480">
+        <div id="itemName" style="font-size:11px;color:#58a6ff;margin-top:4px"></div>
+      </div>
+      <div class="col-md-4 d-flex align-items-end">
+        <button class="btn btn-go w-100" onclick="doGen()">▶ Отправить на GPU</button>
+      </div>
+    </div>
+    <div id="jobBlock" style="display:none">
+      <hr class="divider mb-3">
+      <div class="row g-3">
+        <div class="col-md-6">
+          <div class="slbl">Статус</div>
+          <div id="jobSt" style="font-size:14px;font-weight:600;margin-bottom:6px"></div>
+          <div id="jobId" style="font-size:11px;color:#8b949e;font-family:monospace;margin-bottom:10px"></div>
+          <div id="jobResp" class="res-box" style="display:none"></div>
+        </div>
+        <div class="col-md-6" id="resMedia"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</div>
+
+<script>
+let tok = localStorage.getItem('easy_tok')||'';
+let curJob='', pollT=null;
+updTok(); loadCat();
+
+function updTok(){
+  document.getElementById('tokInp').value=tok;
+  const el=document.getElementById('tokSt');
+  if(tok){el.textContent='Авторизован ✓';el.className='tok-ok';}
+  else{el.textContent='Не авторизован';el.className='tok-no';}
+}
+function setTok(){ tok=document.getElementById('tokInp').value.trim(); if(tok) localStorage.setItem('easy_tok',tok); updTok(); }
+async function doLogin(){
+  const r=await fetch('/api/login',{method:'POST',headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({username:document.getElementById('lu').value,password:document.getElementById('lp').value})});
+  const d=await r.json();
+  if(d.token){tok=d.token;localStorage.setItem('easy_tok',tok);updTok();}
+  else alert('Ошибка: '+JSON.stringify(d));
+}
+function hdrs(){ return tok?{'Authorization':'Bearer '+tok}:{}; }
+
+function tab(name,btn){
+  ['curl','swift','python'].forEach(t=>{ document.getElementById('t-'+t).style.display=t===name?'block':'none'; });
+  document.querySelectorAll('.nav-link').forEach(b=>{b.classList.remove('active');});
+  btn.classList.add('active');
+}
+function cp(id){ navigator.clipboard.writeText(document.getElementById(id).textContent); }
+
+async function loadCat(){
+  const r=await fetch('/api/easy/catalog');
+  const d=await r.json();
+  const area=document.getElementById('cat-area');
+  if(!d.categories||!d.categories.length){area.innerHTML='<div class="hint">Каталог пустой — запустите auto-populate в портале.</div>'; return;}
+  let html='';
+  for(const cat of d.categories){
+    html+=`<div class="cat-section">
+      <div class="cat-title">${cat.name} <span class="cat-tab">${cat.tab}</span> <span style="font-size:11px;color:#8b949e">${cat.items.length} эффектов</span></div>
+      <div class="row g-2">`;
+    for(const it of cat.items){
+      const img=it.preview_url||'';
+      html+=`<div class="col-6 col-sm-4 col-md-3 col-lg-2">
+        <div class="item-card" onclick="selectItem('${it.id}','${(it.name||'').replace(/'/g,"\\'")}')">
+          ${img?`<img src="${img}" class="item-img" loading="lazy" onerror="this.style.background='#161b22'">`:
+            `<div class="item-img" style="display:flex;align-items:center;justify-content:center;color:#30363d;font-size:24px">🎬</div>`}
+          <div class="item-name">${it.name||it.id}</div>
+          <div class="item-id">${it.id}</div>
+          <div class="item-type">${it.type==='video'?'🎬 Видео':'🖼 Фото'}</div>
+        </div>
+      </div>`;
+    }
+    html+='</div></div>';
+  }
+  area.innerHTML=html;
+}
+
+function selectItem(id,name){
+  document.querySelectorAll('.item-card').forEach(c=>c.classList.remove('sel'));
+  event.currentTarget.classList.add('sel');
+  document.getElementById('itemIdInp').value=id;
+  document.getElementById('itemName').textContent=name?'Выбрано: '+name:'';
+}
+
+document.addEventListener('DOMContentLoaded',()=>{
+  document.getElementById('imgF').addEventListener('change',function(){
+    const f=this.files[0]; if(!f) return;
+    const r=new FileReader();
+    r.onload=e=>{document.getElementById('imgPrev').innerHTML=`<img src="${e.target.result}" style="max-height:100px;border-radius:6px;border:1px solid #30363d">`};
+    r.readAsDataURL(f);
+  });
+});
+
+async function doGen(){
+  if(!tok){alert('Авторизуйтесь');return;}
+  const f=document.getElementById('imgF').files[0];
+  if(!f){alert('Выберите фото');return;}
+  const itemId=document.getElementById('itemIdInp').value.trim();
+  if(!itemId){alert('Выберите айтем из каталога');return;}
+  const fd=new FormData();
+  fd.append('image',f);
+  fd.append('item_id',itemId);
+  const r=await fetch('/api/easy/generate',{method:'POST',headers:hdrs(),body:fd});
+  const d=await r.json();
+  if(d.error){alert('Ошибка: '+d.error);return;}
+  curJob=d.job_id;
+  document.getElementById('jobBlock').style.display='block';
+  document.getElementById('jobId').textContent='job_id: '+curJob;
+  showSt(d.status);
+  if(pollT) clearInterval(pollT);
+  pollT=setInterval(pollRes,5000);
+}
+
+function showSt(s){
+  const m={queued:'⏳ В очереди',starting_worker:'🚀 Запускаем GPU',waiting_health:'⏳ Ждём воркер',generating:'⚙️ Генерируем...',done:'✅ Готово!',error:'❌ Ошибка'};
+  const c={queued:'st-q',starting_worker:'st-q',waiting_health:'st-q',generating:'st-g',done:'st-d',error:'st-e'};
+  document.getElementById('jobSt').innerHTML=`<span class="${c[s]||''}">${m[s]||s}</span>`;
+}
+
+async function pollRes(){
+  if(!curJob) return;
+  const r=await fetch('/api/easy/result/'+curJob,{headers:hdrs()});
+  const d=await r.json();
+  showSt(d.status);
+  const rb=document.getElementById('jobResp');
+  rb.style.display='block';
+  rb.textContent=JSON.stringify(d,null,2);
+  if(d.status==='done'){
+    clearInterval(pollT); pollT=null;
+    let h='<div class="slbl">Результат</div>';
+    if(d.split_preview) h+=`<a href="${d.split_preview}" target="_blank"><img src="${d.split_preview}" style="max-width:100%;border-radius:6px;border:1px solid #30363d;margin-bottom:8px"></a><br>`;
+    if(d.result_video)  h+=`<a class="btn btn-sm btn-outline-success me-2" href="${d.result_video}" target="_blank">▶ Видео</a>`;
+    if(d.result_image)  h+=`<a class="btn btn-sm btn-outline-primary" href="${d.result_image}" target="_blank">🖼 Картинка</a>`;
+    document.getElementById('resMedia').innerHTML=h;
+  } else if(d.status==='error'){
+    clearInterval(pollT); pollT=null;
+  }
+}
+</script>
+</body>
+</html>

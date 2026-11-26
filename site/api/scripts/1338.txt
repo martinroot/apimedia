@@ -1,0 +1,13 @@
+Replace both people in the video with the characters from the reference images. The man on the right becomes the character from image 1. The man on the left becomes the character from image 2.
+
+Transfer the man's appearance completely and exactly from image 1: face and facial features, skin tone, hairstyle and hair color, body type and build, height and body proportions, clothing, colors, fabrics, textures, accessories, and all small details. Do not retain any features of the original man.
+
+Transfer the woman's appearance completely and exactly from image 2: face and facial features, skin tone, hairstyle and hair color, body type and build, height and body proportions, clothing, colors, fabrics, textures, shoes, accessories, and all small details.
+
+Do not mix up the characters: image 1 must always correspond to the man, and image 2 must always correspond to the woman.
+
+Keep everything else in the original video unchanged: movements, dance, poses, gestures, facial expressions, lip movements, head turns, camera movement, framing, and timing.
+
+Change the background to a barn with haystacks, as shown in reference image 3.
+
+Each character must look identical in every frame and every shot, without flickering, shrinking, or reverting to the original people. Match the scene's daylight lighting and shadows so that both characters blend naturally into the footage. Photorealistic, high detail, sharp faces, no distortions, no extra limbs or fingers.

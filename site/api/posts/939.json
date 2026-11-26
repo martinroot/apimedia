@@ -1,0 +1,33 @@
+{
+  "id": 939,
+  "title": "Монолог из «Реальных пацанов» про выбор себя",
+  "model": "higgsfield-genjutsu",
+  "model_name": "higgsfield-genjutsu",
+  "media_type": "video",
+  "topics": [
+    "animals",
+    "humor"
+  ],
+  "video_url": "https://apimedia.live/media/results/071f55d8-f1bc-4f02-80ac-72899871de2e/0.mp4",
+  "download_video": "https://apimedia.live/media/results/071f55d8-f1bc-4f02-80ac-72899871de2e/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/071f55d8-f1bc-4f02-80ac-72899871de2e/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/939.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/071f55d8-f1bc-4f02-80ac-72899871de2e/0_thumb.webp",
+  "script": "",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/939.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/939.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/939-img-0.webp",
+    "https://cdn.neuralbox.io/images/1512/4ddacfe813fc1760e4334e2de148c090.jpg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/939-0.webp",
+    "https://cdn.neuralbox.io/videos/1512/0cf9ca8b8b08eeda3dde23d1a9d04a41.mov"
+  ],
+  "params": {
+    "input": {
+      "video_url": "https://cdn.neuralbox.io/videos/1512/0cf9ca8b8b08eeda3dde23d1a9d04a41.mov",
+      "resolution": "720p"
+    }
+  },
+  "created_at": "2026-10-06 13:06:37.338649Z",
+  "like_count": 181
+}

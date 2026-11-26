@@ -1,0 +1,15 @@
+{
+  "generated": "2026-10-14",
+  "purpose": "Full current portal restore: source/config plus every media file referenced by current JSON",
+  "files": 4166,
+  "referenced_media_files": 4281,
+  "referenced_media_bytes": 2337043656,
+  "excluded": [
+    "secrets/env",
+    "virtualenv",
+    "rollback backups",
+    "logs/JSONL",
+    "restore folder",
+    "unreferenced media"
+  ]
+}

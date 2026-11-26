@@ -1,0 +1,36 @@
+{
+  "id": 1041,
+  "title": "Handheld telephoto shot filmed from an apartment window in the building across th…",
+  "model": "bytedance/seedance-2-5",
+  "model_name": "bytedance/seedance-2-5",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "cinema",
+    "food"
+  ],
+  "video_url": "https://apimedia.live/media/results/39b2bb6b384694d85e5106802d6ce6fd/0.mp4",
+  "download_video": "https://apimedia.live/media/results/39b2bb6b384694d85e5106802d6ce6fd/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/39b2bb6b384694d85e5106802d6ce6fd/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1041.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/39b2bb6b384694d85e5106802d6ce6fd/0_thumb.webp",
+  "script": "Handheld telephoto shot filmed from an apartment window in the building across the street, voyeur style, like a neighbor secretly filming. Blue hour, early evening, cool blue sky, modern residential building facade with rows of windows, a few of them glowing warm.\n\nThe camera slowly zooms in on one warmly lit window on a middle floor until the window fills the frame. Slight handshake, small focus breathing, faint reflections on the glass, dark window frame visible around the edges.\n\nInside the room: the person from @image1 sits at a small table by the window, a desk lamp glowing warmly on the left, a sheer white curtain on the right. Warm cozy tungsten light inside, deep blue tones outside. On the table is everything shown in @image2, exactly as it appears. The person enjoys it naturally, the way each item is meant to be consumed: taking slow, satisfied bites of anything edible and sipping anything drinkable, savoring every moment, completely absorbed in it.\n\nSuddenly the person notices they are being filmed. They freeze mid-bite or mid-sip, slowly raise their eyes and look directly into the camera with a suspicious, slightly annoyed expression, frowning. A short pause, then they put down what they are holding, reach out and sharply pull the curtain closed. Final shot: the closed sheer curtain glowing warm from the lamp behind it, the curtain still swaying slightly, a soft silhouette barely visible through the fabric.\n\nRealistic, cinematic, natural iPhone telephoto look, soft film grain. Preserve the face, gender and appearance of the person from @image1 and the exact look of every item from @image2. No text, no captions, no subtitles, no logos, no watermarks, no lettering anywhere in the frame.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1041.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1041.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1041-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1041-img-1.webp",
+    "https://cdn.neuralbox.io/seedance/1512/fe7d8f5701340a39971bbe911cef5793.jpg",
+    "https://cdn.neuralbox.io/seedance/1512/310bf6f6b8635d1ef69bdbe42adfef7f.jpg"
+  ],
+  "params": {
+    "input": {
+      "duration": "10",
+      "resolution": "720p"
+    },
+    "aspect_ratio": "9:16",
+    "generate_audio": true
+  },
+  "created_at": "2026-10-14 15:03:12.933858Z",
+  "like_count": 331
+}

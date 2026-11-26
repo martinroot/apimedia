@@ -1,0 +1,22 @@
+{
+  "id": 362,
+  "title": "the moon is melting",
+  "model": "kling-2.6/text-to-video",
+  "model_name": "kling-2.6/text-to-video",
+  "media_type": "video",
+  "topics": [
+    "fantasy"
+  ],
+  "video_url": "https://apimedia.live/media/results/showcase_8b21a140bc9c5f7d/0.mp4",
+  "download_video": "https://apimedia.live/media/results/showcase_8b21a140bc9c5f7d/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/showcase_8b21a140bc9c5f7d/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/362.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/showcase_8b21a140bc9c5f7d/0_thumb.webp",
+  "script": "the moon is melting",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/362.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/362.json",
+  "source_files": [],
+  "params": {},
+  "created_at": "2026-07-09 15:55:06.279443Z",
+  "like_count": 1
+}

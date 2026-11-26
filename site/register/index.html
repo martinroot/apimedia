@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign up — API MEDIA</title>
+<link rel="stylesheet" href="/portfolio/styles.css?v=7">
+<style>
+  body{margin:0;background:#f6f7fb;color:#111827;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+  .reg-wrap{min-height:100vh;display:grid;place-items:center;padding:32px 16px}
+  .reg-card{width:100%;max-width:430px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:30px;box-shadow:0 18px 50px rgba(15,23,42,.08)}
+  .reg-logo{font-size:20px;font-weight:800;letter-spacing:-.4px;margin-bottom:22px}
+  .reg-logo span{color:var(--blue)}
+  .reg-kicker{font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:var(--blue);font-weight:700;margin-bottom:6px}
+  .reg-card h1{font-size:26px;line-height:1.15;margin:0 0 8px}
+  .reg-lead{font-size:14px;color:#6b7280;line-height:1.55;margin:0 0 22px}
+  .reg-field{display:flex;flex-direction:column;gap:6px;margin-bottom:14px}
+  .reg-field label{font-size:12px;font-weight:600;color:#4b5563}
+  .reg-field input{height:42px;padding:0 12px;border:1px solid var(--line);border-radius:10px;font-size:14px;outline:none}
+  .reg-field input:focus{border-color:var(--blue);box-shadow:0 0 0 3px rgba(37,99,235,.12)}
+  .reg-submit{width:100%;height:44px;border:0;border-radius:999px;background:linear-gradient(90deg,#2563eb,#7c3aed);color:#fff;font-size:14px;font-weight:700;cursor:pointer;margin-top:6px}
+  .reg-submit:disabled{opacity:.6;cursor:default}
+  .reg-msg{font-size:13px;line-height:1.5;margin-top:14px;display:none;padding:10px 12px;border-radius:10px}
+  .reg-msg.ok{display:block;background:#ecfdf5;color:#047857}
+  .reg-msg.err{display:block;background:#fef2f2;color:#b91c1c}
+  .reg-foot{margin-top:18px;font-size:12px;color:#9ca3af;text-align:center}
+  .reg-foot a{color:var(--blue);text-decoration:none}
+  .reg-lang{position:absolute;right:16px;top:16px}
+</style>
+</head>
+<body>
+<div class="reg-lang lang-select">
+  <button type="button" class="lang-toggle" data-lang-toggle aria-haspopup="listbox" aria-expanded="false">EN <span class="caret">▾</span></button>
+  <div class="lang-menu" role="listbox" hidden>
+    <button type="button" data-lang="en" class="active">English</button>
+    <button type="button" data-lang="ru">Русский</button>
+  </div>
+</div>
+<div class="reg-wrap">
+  <div class="reg-card">
+    <div class="reg-logo">API<span>MEDIA</span></div>
+    <div class="reg-kicker" data-i18n="kicker">Try for free</div>
+    <h1 data-i18n="title">Create your account</h1>
+    <p class="reg-lead" data-i18n="lead">Sign up to repeat this video with your own photos and generate new content.</p>
+    <form id="regForm">
+      <div class="reg-field"><label data-i18n="name">Name</label><input type="text" name="name" required maxlength="120"></div>
+      <div class="reg-field"><label data-i18n="email">Email</label><input type="email" name="email" required maxlength="200"></div>
+      <div class="reg-field"><label data-i18n="password">Password</label><input type="password" name="password" required minlength="6"></div>
+      <div class="reg-field"><label data-i18n="confirm">Confirm password</label><input type="password" name="confirm" required minlength="6"></div>
+      <button type="submit" class="reg-submit" data-i18n="submit">Create account</button>
+    </form>
+    <div class="reg-msg" id="regMsg"></div>
+    <div class="reg-foot"><a href="/portfolio/" data-i18n="back">← Back to portfolio</a></div>
+  </div>
+</div>
+<script>
+(function(){
+  'use strict';
+  var I={
+    en:{kicker:"Try for free",title:"Create your account",lead:"Sign up to repeat this video with your own photos and generate new content.",name:"Name",email:"Email",password:"Password",confirm:"Confirm password",submit:"Create account",back:"← Back to portfolio",ok:"Registration request saved. We will contact you at the email you provided.",err:"Could not save the request. Check the form and try again.",mismatch:"Passwords do not match."},
+    ru:{kicker:"Попробовать бесплатно",title:"Создайте аккаунт",lead:"Зарегистрируйтесь, чтобы повторить этот ролик со своими фото и создавать новый контент.",name:"Имя",email:"Email",password:"Пароль",confirm:"Повторите пароль",submit:"Создать аккаунт",back:"← Назад в портфолио",ok:"Заявка на регистрацию сохранена. Мы свяжемся с вами на указанный email.",err:"Не удалось сохранить заявку. Проверьте форму и попробуйте снова.",mismatch:"Пароли не совпадают."}
+  };
+  var lang='en';try{lang=(localStorage.getItem('apimedia_lang')||'en')==='ru'?'ru':'en'}catch(e){}
+  function t(k){return (I[lang]||I.en)[k]||k}
+  function apply(){
+    document.documentElement.lang=lang;
+    document.title=t('title')+' — API MEDIA';
+    document.querySelectorAll('[data-i18n]').forEach(function(el){el.textContent=t(el.getAttribute('data-i18n'))});
+    document.querySelectorAll('[data-lang]').forEach(function(b){b.classList.toggle('active',b.getAttribute('data-lang')===lang)});
+    var tg=document.querySelector('[data-lang-toggle]');if(tg)tg.innerHTML=(lang==='en'?'EN':'RU')+' <span class="caret">▾</span>';
+    var m=document.querySelector('.lang-menu');if(m)m.hidden=true;
+  }
+  document.addEventListener('click',function(e){
+    var opt=e.target.closest('[data-lang]');
+    if(opt){e.preventDefault();e.stopPropagation();lang=opt.getAttribute('data-lang');try{localStorage.setItem('apimedia_lang',lang)}catch(err){}apply();return}
+    var tg=e.target.closest('[data-lang-toggle]');
+    if(tg){e.preventDefault();e.stopPropagation();var m=document.querySelector('.lang-menu');if(m)m.hidden=!m.hidden;return}
+    if(!e.target.closest('.lang-select')){var m2=document.querySelector('.lang-menu');if(m2)m2.hidden=true}
+  },true);
+  (function(){
+    var tries=0;
+    function fire(){
+      var post=new URLSearchParams(location.search).get('post')||'';
+      if(typeof window.vibeGoal==='function'){window.vibeGoal('Goal2',{place:'register',post:post});return}
+      if(typeof window.vibeTrack==='function'){window.vibeTrack('Goal2',{place:'register',post:post},true);return}
+      if(tries++<30)setTimeout(fire,200)
+    }
+    window.addEventListener('load',fire);
+  })();
+  apply();
+  document.getElementById('regForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var f=new FormData(e.target),msg=document.getElementById('regMsg'),btn=e.target.querySelector('[type=submit]');
+    msg.className='reg-msg';
+    if(f.get('password')!==f.get('confirm')){msg.textContent=t('mismatch');msg.className='reg-msg err';return}
+    btn.disabled=true;
+    fetch('/admin/api/register',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({
+      name:f.get('name'),email:f.get('email'),password:f.get('password'),post:new URLSearchParams(location.search).get('post')||''
+    })}).then(function(r){return r.json()}).then(function(j){
+      if(j.ok){msg.textContent=t('ok');msg.className='reg-msg ok';e.target.reset()}
+      else{msg.textContent=t('err');msg.className='reg-msg err'}
+    }).catch(function(){msg.textContent=t('err');msg.className='reg-msg err'}).finally(function(){btn.disabled=false});
+  });
+})();
+</script>
+</body>
+</html>

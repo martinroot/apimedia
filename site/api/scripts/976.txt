@@ -1,0 +1,9 @@
+Use @video1 as the exact reference for everything: camera movement, handheld sway, camera pullback, framing, timing, the woman's poses, gestures, facial expressions, head turns, glances, walk and body movement, background, location, lighting and phone flash look. Repeat the video one to one.
+
+Replace only the woman: the woman must be the girl from @image1 - her face, facial features, skin tone, hairstyle, hair color and hair length exactly as in @image1. She is very tall and slim with long legs and model proportions.
+
+Replace only the outfit: she wears the outfit from @image2 - every detail, cut, fit, fabric and color exactly as in @image2. Shoes and accessories also from @image2 if visible.
+
+Makeup: smooth even tanned skin, professional glam makeup, dark brown lip liner with beige nude gloss, warm blush, sculpted contouring, long lashes, fox eye effect, neat slightly smudged brown eyeliner wings.
+
+Keep everything else unchanged: the same underground parking garage, the same red line on the floor, the same harsh phone flash, amateur iPhone video quality, natural colors. One continuous take, no cuts, no zoom, no slow motion.

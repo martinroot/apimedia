@@ -1,0 +1,17 @@
+Use @video1 as the main reference for the scene, camera movement, pacing, choreography and overall cinematic composition.
+
+Use @image1 as the identity reference for the man. Preserve his face, hairstyle, body proportions, clothing and overall appearance. He is holding a handgun.
+
+Use @image2 as the identity and appearance reference for the woman as a zombie. Preserve her recognizable face, hairstyle, clothing and zombie appearance.
+
+Use @image3 as the reference for both characters together, especially their facial identity, proportions, relationship, chemistry and the way they look as a couple.
+
+The scene begins as a tense cinematic zombie-horror sequence. The zombie woman from @image2 approaches and lunges toward the man from @image1, following the movement and staging of @video1.
+
+When she reaches him, do not show violence. Instead, the tension suddenly turns into an emotional reunion. She recognizes him, becomes calm and affectionate, and they embrace each other warmly.
+
+Recreate the final embrace using @image3 as the main relationship reference. They hold each other closely, smile naturally and look genuinely happy to be together. Their faces must remain clearly recognizable as the same man and woman from the reference images.
+
+Create a smooth cinematic transition from dark zombie horror to a warm emotional romantic ending. Natural realistic movements, believable physical interaction, realistic hands and arms, detailed facial expressions, cinematic lighting and professional live-action movie quality.
+
+Very important: preserve both identities throughout the entire video. Do not alter their faces, age, hairstyle or body proportions. No face morphing, no extra people, no duplicated characters, no extra limbs, no deformed hands. Keep the man consistent with @image1, the zombie woman consistent with @image2, and their final embrace consistent with @image3.

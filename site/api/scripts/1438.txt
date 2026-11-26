@@ -1,0 +1,20 @@
+Create a 10-second ultra-realistic cinematic fantasy birthday video using @image1 as the exact identity reference for the main female character.
+
+0-2 seconds:
+A beautiful woman with the exact face, hairstyle, hair color, and facial features from @image1 sits on a magnificent golden horse on a rocky cliff at night. She wears a luxurious sparkling champagne-colored gown with a flowing train. Medium close-up from a slightly low angle. Her face is clearly visible. She raises an ornate golden bow, pulls back a glowing golden arrow, aims toward the sky, and releases it with a natural, elegant movement.
+
+2-5 seconds:
+The camera smoothly follows the glowing arrow as it flies rapidly through the dark starry sky, leaving a long, sparkling golden trail. The arrow approaches a gigantic luminous full moon above distant mountains and explodes into brilliant golden particles.
+
+5-7 seconds:
+The camera smoothly pulls back into a spectacular wide shot, revealing the same woman from @image1 sitting on her golden horse at the edge of the cliff. Her long dress moves naturally in the wind. She holds the golden bow and looks toward the moon. A golden magical trail connects the cliff to the moon.
+
+7-10 seconds:
+Spectacular golden fireworks explode around the full moon, gradually forming the exact words “Happy Birthday” in large, elegant, glowing golden cursive lettering. The text is perfectly readable and centered against the moon. More golden fireworks illuminate the sky. The camera remains steady, showing the woman and horse in the foreground and the enormous moon with the birthday message in the background.
+
+CRITICAL REQUIREMENTS:
+Maintain the exact facial identity of @image1 throughout the video. Preserve natural facial proportions, realistic anatomy, and consistent clothing. Smooth cinematic transitions, physically realistic horse movements, natural fabric physics, luxurious golden lighting, dramatic moonlight, magical particles, photorealistic 4K quality.
+
+No additional characters, no face changes, no sudden cuts, no distorted anatomy, no random text. The words “Happy Birthday” must appear only in the final scene.
+
+Vertical 9:16 composition, cinematic fantasy atmosphere.

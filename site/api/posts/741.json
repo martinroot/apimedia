@@ -1,0 +1,34 @@
+{
+  "id": 741,
+  "title": "Танцующий кот",
+  "model": "kling-3.0/motion-control",
+  "model_name": "kling-3.0/motion-control",
+  "media_type": "video",
+  "topics": [
+    "animals"
+  ],
+  "video_url": "https://apimedia.live/media/results/showcase_8b5b6476ea9ad8af/0.mp4",
+  "download_video": "https://apimedia.live/media/results/showcase_8b5b6476ea9ad8af/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/showcase_8b5b6476ea9ad8af/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/741.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/showcase_8b5b6476ea9ad8af/0_thumb.webp",
+  "script": "",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/741.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/741.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/741-img-0.webp",
+    "https://cdn.neuralbox.io/images/126096/7564d090d0984cf71973d8111fcd86ac.jpg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/741-0.webp",
+    "https://cdn.neuralbox.io/videos/126096/6b0b59cf0252385543f3605550142f4b.mp4"
+  ],
+  "params": {
+    "input": {
+      "video_urls": [
+        "https://cdn.neuralbox.io/videos/126096/6b0b59cf0252385543f3605550142f4b.mp4"
+      ]
+    },
+    "aspect_ratio": "1:1"
+  },
+  "created_at": "2026-09-13 20:22:17.271896Z",
+  "like_count": 275
+}

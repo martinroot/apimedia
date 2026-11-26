@@ -1,0 +1,33 @@
+{
+  "id": 924,
+  "title": "Use the face from the reference photo as the main character: a teacher.",
+  "model": "bytedance/seedance-2-5",
+  "model_name": "bytedance/seedance-2-5",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "cinema",
+    "holiday"
+  ],
+  "video_url": "https://apimedia.live/media/results/85e846840349d47f2b5a05e207c51252/0.mp4",
+  "download_video": "https://apimedia.live/media/results/85e846840349d47f2b5a05e207c51252/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/85e846840349d47f2b5a05e207c51252/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/924.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/85e846840349d47f2b5a05e207c51252/0_thumb.webp",
+  "script": "Use the face from the reference photo as the main character: a teacher. Keep the facial features, skin tone, eyes and hairstyle identical to the reference throughout the video. Only the teacher has this face, the children are shown from behind, from the side or out of focus.\n\nThe teacher wears a classic formal teacher's outfit: a neat tailored suit with a jacket, a crisp white shirt and polished shoes, elegant and strict, the same outfit in every shot.\n\nAn empty classroom in soft autumn daylight. The teacher sits alone at the teacher's desk, chin resting on one hand, looking sad and lonely. On the desk in front of the teacher stands a single small flower in a glass of water. The teacher gently touches the flower and sighs quietly. Slow push-in from a medium shot to a close-up of the sad face.\n\nSuddenly the classroom door bursts open. A group of children run in laughing, each holding a big bright bouquet of autumn flowers. They surround the desk and hand over the bouquets one after another until the teacher's arms and the desk are completely covered in flowers.\n\nThe teacher's face changes from surprise to a wide, sincere, joyful smile, eyes shining with happy tears, holding the huge armful of flowers. The children hug the teacher from the sides.\n\nFinal shot: the teacher surrounded by children and flowers, smiling at the camera. The image freezes into a still frame with a soft warm glow.\n\nWarm cinematic lighting, warm color grading, shallow depth of field, gentle film grain, realistic style, smooth camera movement, no text, no captions, no distortion of face or hands.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/924.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/924.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/924-img-0.webp",
+    "https://cdn.neuralbox.io/seedance/1512/ab7e7f45946f6b6593c010b9f9f959ef.jpg"
+  ],
+  "params": {
+    "input": {
+      "duration": "7",
+      "resolution": "720p"
+    },
+    "aspect_ratio": "9:16"
+  },
+  "created_at": "2026-10-05 11:47:14.675483Z",
+  "like_count": 81
+}

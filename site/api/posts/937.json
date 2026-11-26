@@ -1,0 +1,33 @@
+{
+  "id": 937,
+  "title": "Handheld POV shot, a female hand with nude manicure holds a tall white birthday c…",
+  "model": "bytedance/seedance-2-5",
+  "model_name": "bytedance/seedance-2-5",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "cinema",
+    "holiday"
+  ],
+  "video_url": "https://apimedia.live/media/results/0cb0c70b51683ca74f36e6e3881ddbd6/0.mp4",
+  "download_video": "https://apimedia.live/media/results/0cb0c70b51683ca74f36e6e3881ddbd6/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/0cb0c70b51683ca74f36e6e3881ddbd6/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/937.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/0cb0c70b51683ca74f36e6e3881ddbd6/0_thumb.webp",
+  "script": "Handheld POV shot, a female hand with nude manicure holds a tall white birthday cake in the foreground, the cake has a textured vertical ruffle frosting, a gold acrylic \"Happy Birthday\" topper and a dozen thin wavy gold candles burning with warm flames. Background: an elegant European city street at blue hour after rain, wet glossy cobblestones, classic beige facades with glowing shop windows and vintage street lamps. A black boxy luxury SUV with headlights on drives fast toward the camera, then sharply turns sideways and stops right behind the cake, driver's side facing the camera and the cake, wet cobblestones reflecting the headlights. The driver's window is down. In the driver's seat is the woman from the reference image: keep her face, facial features, eyes and hair exactly the same as in the reference, same hair color, length and styling. She wears a fluffy brown fur coat over a black top, soft nude beige makeup with thin subtle eyeliner wings, nude lips. She leans toward the window, smiles, makes a wish and blows out all the candles in one breath, thin smoke rises from the wicks. Then a slight slow motion: she looks straight into the camera with a soft confident smile, a light breeze gently lifts strands of her hair, smoke from the candles drifts in the air. Final moment: the image smoothly fades to black and white, elegant white script text \"Happy Birthday\" appears above the cake. Cinematic, warm candlelight glow, shallow depth of field, cake in sharp focus, realistic, luxury lifestyle aesthetic, smooth natural motion, consistent identity with the reference.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/937.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/937.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/937-img-0.webp",
+    "https://cdn.neuralbox.io/seedance/1512/e320e9c6d8ec72aa538042bcfa117acf.jpg"
+  ],
+  "params": {
+    "input": {
+      "duration": "7",
+      "resolution": "480p"
+    },
+    "aspect_ratio": "9:16"
+  },
+  "created_at": "2026-10-06 11:26:08.120939Z",
+  "like_count": 161
+}

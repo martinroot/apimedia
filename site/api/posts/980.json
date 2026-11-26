@@ -1,0 +1,35 @@
+{
+  "id": 980,
+  "title": "Собака с фотографии повторяет движения с видео включая мимику: выпивает от бутылк…",
+  "model": "neuralbox/motion-control-pro",
+  "model_name": "neuralbox/motion-control-pro",
+  "media_type": "video",
+  "topics": [
+    "animals",
+    "humor"
+  ],
+  "video_url": "https://apimedia.live/media/results/931793acd1cbd36d6fdb62623a096949/0.mp4",
+  "download_video": "https://apimedia.live/media/results/931793acd1cbd36d6fdb62623a096949/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/931793acd1cbd36d6fdb62623a096949/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/980.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/931793acd1cbd36d6fdb62623a096949/0_thumb.webp",
+  "script": "Собака с фотографии повторяет движения с видео включая мимику: выпивает от бутылки, морщится, смакует, отдает бутылку за кадр, а потом кричит во весь рот. Озвучка полностью с видео синхронно движениям собаки.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/980.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/980.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/980-img-0.webp",
+    "https://cdn.neuralbox.io/images/61281/0b202e970c8306a79b44b1961542e895.jpg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/980-1.webp",
+    "https://cdn.neuralbox.io/videos/61281/dadc19f7028ba5a4410faef48d82ec8b.mov"
+  ],
+  "params": {
+    "input": {
+      "duration": "17",
+      "video_url": "https://cdn.neuralbox.io/videos/61281/dadc19f7028ba5a4410faef48d82ec8b.mov",
+      "resolution": "720p"
+    },
+    "resolution": "720p"
+  },
+  "created_at": "2026-10-09 17:20:33.242488Z",
+  "like_count": 11
+}

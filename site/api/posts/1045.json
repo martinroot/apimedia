@@ -1,0 +1,39 @@
+{
+  "id": 1045,
+  "title": "Fully replace the four young men standing in a row in with the people from the re…",
+  "model": "higgsfield-genjutsu",
+  "model_name": "higgsfield-genjutsu",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "humor"
+  ],
+  "video_url": "https://apimedia.live/media/results/a4896d32-f9e9-42ab-9d42-3adb51ea0c10/0.mp4",
+  "download_video": "https://apimedia.live/media/results/a4896d32-f9e9-42ab-9d42-3adb51ea0c10/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/a4896d32-f9e9-42ab-9d42-3adb51ea0c10/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1045.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/a4896d32-f9e9-42ab-9d42-3adb51ea0c10/0_thumb.webp",
+  "script": "Fully replace the four young men standing in a row in @video1 with the people from the references, counting from left to right. Each person must look exactly like their reference: same facial features, face shape and proportions, skin tone, eye color, hairstyle, hair color, clothing and body proportions. Nothing from the original people's appearance should remain, only their movements and positions.\n\n@image1 replaces the young man in the dark blue jacket on the far left who speaks into the microphone.\n\n@image2 replaces the young man in the white shirt next to him.\n\n@image3 replaces the shorter young man in black.\n\n@image4 replaces the tall young man in black on the far right.\n\nEach person keeps the orange scarf around the neck as in @video1. Keep their positions, poses, gestures, head turns, facial expressions, lip movements and the moment at the end when they turn and walk out of the frame.\n\nDo not change the interviewer's arm with the microphone on the left, it stays exactly as in @video1. Keep the room with the light wall and the TV screen, lighting, colors, camera angle, camera movement and editing exactly as in @video1. All people must stay consistent from frame to frame, with no flickering, warping, face mixing between people or visible seams.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1045.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1045.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1045-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1045-img-1.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1045-img-2.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1045-img-3.webp",
+    "https://cdn.neuralbox.io/images/1512/6196b54f50fea5fd2d591d9402f32e40.jpg",
+    "https://cdn.neuralbox.io/images/1512/6b37e5fcfc2f6961af950a94e34c07e7.jpg",
+    "https://cdn.neuralbox.io/images/1512/8c5bfd5da415763c70fddb5b86b16452.jpeg",
+    "https://cdn.neuralbox.io/images/1512/c82fe7379bf6130458b03252ec074733.jpg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1045-0.webp",
+    "https://cdn.neuralbox.io/videos/1512/7f82d2811d94bc704d7db750509ba12f.mov"
+  ],
+  "params": {
+    "input": {
+      "video_url": "https://cdn.neuralbox.io/videos/1512/7f82d2811d94bc704d7db750509ba12f.mov",
+      "resolution": "720p"
+    }
+  },
+  "created_at": "2026-10-15 19:39:54.709038Z",
+  "like_count": 317
+}

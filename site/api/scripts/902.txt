@@ -1,0 +1,14 @@
+Cinematic shot. @image1 is the person, @image2 is the outfit, @image3 is the car.
+Keep the face, hairstyle and body type of @image1 exactly as shown. Dress @image1 in the outfit from @image2, same colors, fabric, fit and details. Keep the model, color, wheels and license plate of the car from @image3 exactly as shown.
+
+Setting: an empty asphalt road with a dashed white center line, evening blue hour, warm street lamps and a lit building in the background.
+
+Shot 1, normal speed: the car from @image3 is parked behind @image1 on the road. @image1, wearing the outfit from @image2, walks straight toward the camera with a steady, calm, confident pace, relaxed shoulders, serious look straight into the lens. The camera slowly tracks backward, keeping @image1 centered and the car from @image3 visible behind them.
+
+Shot 2, normal speed: still walking, without stopping or turning around, @image1 casually tosses the car keys back over their shoulder. The keys fly in a clear arc through the air and land exactly on the car from @image3, hitting the hood with a small bounce.
+
+Shot 3: a second after the keys land, the car from @image3 explodes behind @image1 in a huge fireball, with orange flames, black smoke, flying debris and sparks.
+
+Shot 4, slow motion: the moment of the explosion switches to slow motion. @image1 turns into a dark silhouette against the blast, their front side falls into deep shadow, only a thin orange rim light outlines their shape. The explosion becomes the brightest and main focus of the frame: the fireball slowly grows, debris and sparks drift through the air, thick smoke rolls up into the sky. The silhouette of @image1 does not flinch or look back and keeps walking toward the camera with the same calm, confident stride, hair and clothing moving slightly from the shockwave.
+
+Style: realistic, high-end commercial look, anamorphic cinematic feel, rich contrast, film grain. Smooth stabilized camera, natural walking motion, consistent face of @image1, outfit from @image2 and car from @image3 throughout.

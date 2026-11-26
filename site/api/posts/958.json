@@ -1,0 +1,36 @@
+{
+  "id": 958,
+  "title": "Товар вместо купюры",
+  "model": "higgsfield-genjutsu",
+  "model_name": "higgsfield-genjutsu",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "portrait",
+    "ads"
+  ],
+  "video_url": "https://apimedia.live/media/results/6396ef53-a10e-459f-8883-ca69b3f1de42/0.mp4",
+  "download_video": "https://apimedia.live/media/results/6396ef53-a10e-459f-8883-ca69b3f1de42/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/6396ef53-a10e-459f-8883-ca69b3f1de42/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/958.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/6396ef53-a10e-459f-8883-ca69b3f1de42/0_thumb.webp",
+  "script": "IMPORTANT: The green 100 euro banknote must be completely removed from every frame. There is no money, no banknote, no paper, no green bill anywhere in the video. In its place, the first-person hand holds the object from the second image, reproduced exactly as it appears there: same shape, colors, materials, details, logos and proportions, scaled realistically so it fits naturally in a hand.\n\nThe hand in a grey sleeve holds the object from the second image out toward the person with the same grip and the same movement as the original, waving it slightly like bait. The object is clearly visible in the lower part of the frame in every shot and never turns back into a banknote.\n\nReplace the man with the person from the first image. Take everything from the first image: the full face, facial features, skin tone, hairstyle and hair color, and the complete outfit with its colors and shoes. Stable identity in every frame, no drift. The person performs exactly the same motion as the original: playful dance, finger guns, beckoning \"come here\" gestures, swaying, small steps toward the camera, wide happy grin.\n\nKeep the rest unchanged: night, empty asphalt parking lot, dark grass and bushes behind, distant streetlights, harsh phone flash lighting, long shadow on the asphalt, handheld POV smartphone footage with natural shake. Realistic, consistent lighting on the face, clothes and the object from the second image.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/958.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/958.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/958-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/958-img-1.webp",
+    "https://cdn.neuralbox.io/images/1512/c863e779ac5cb51584ee7a1ee48cd774.jpg",
+    "https://cdn.neuralbox.io/images/1512/564cf45aa03df88a8db66aea576fe42c.jpg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/958-0.webp",
+    "https://cdn.neuralbox.io/videos/1512/16c60229955898660e42ad77370f6a9e.mp4"
+  ],
+  "params": {
+    "input": {
+      "video_url": "https://cdn.neuralbox.io/videos/1512/16c60229955898660e42ad77370f6a9e.mp4",
+      "resolution": "720p"
+    }
+  },
+  "created_at": "2026-10-07 15:00:18.922048Z",
+  "like_count": 377
+}

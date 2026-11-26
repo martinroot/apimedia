@@ -1,0 +1,32 @@
+{
+  "id": 1366,
+  "title": "Replace the person in the video with the character from the reference image.",
+  "model": "higgsfield-genjutsu",
+  "model_name": "higgsfield-genjutsu",
+  "media_type": "video",
+  "topics": [
+    "face"
+  ],
+  "video_url": "https://apimedia.live/media/results/f4264e0d-89c7-45e0-a39a-f4c0f35974a7/0.mp4",
+  "download_video": "https://apimedia.live/media/results/f4264e0d-89c7-45e0-a39a-f4c0f35974a7/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/f4264e0d-89c7-45e0-a39a-f4c0f35974a7/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1366.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/f4264e0d-89c7-45e0-a39a-f4c0f35974a7/0_thumb.webp",
+  "script": "Replace the person in the video with the character from the reference image. The man becomes the character from image 1.\n\nTransfer the man's appearance from image 1 completely and exactly: face and facial features, skin tone, hairstyle and hair color, body type and build, height and body proportions, clothing, colors, fabrics, textures, accessories, and all small details. Do not retain any features of the original man.\n\nKeep everything else in the original video unchanged: movements, dance, poses, gestures, facial expressions, lip movements, head turns, camera movement, framing, and timing.\n\nThe character must look identical in every frame and every shot, without flickering, shrinking, or reverting to the original person. Match the scene's daylight lighting and shadows so that the character blends naturally into the footage. Photorealistic, high detail, sharp face, no distortions, no extra limbs or fingers.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1366.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1366.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1366-img-0.webp",
+    "https://cdn.neuralbox.io/images/169524/a5af3f478dd8e11bbbd89e197e682ae1.jpg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1366-0.webp",
+    "https://cdn.neuralbox.io/videos/169524/451708404fd22c2865a1b6ec6d12791f.mp4"
+  ],
+  "params": {
+    "input": {
+      "video_url": "https://cdn.neuralbox.io/videos/169524/451708404fd22c2865a1b6ec6d12791f.mp4",
+      "resolution": "480p"
+    }
+  },
+  "created_at": "2026-11-14 10:44:14.111084Z",
+  "like_count": 3
+}

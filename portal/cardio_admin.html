@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cardio · OpenRouter Admin</title>
+<style>
+:root{font:14px system-ui,-apple-system,Segoe UI,sans-serif;color:#172033;background:#f4f6fb}*{box-sizing:border-box}body{margin:0;padding:24px}main{max-width:1120px;margin:auto}.top{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:16px}.top h1{margin:0 0 4px}.top p{color:#667085;margin:0}.tabs{display:flex;gap:7px;flex-wrap:wrap;margin:0 0 16px}.tabs button{width:auto;margin:0;background:#e5eaf3;color:#344054}.tabs button.active{background:#315ddf;color:#fff}.tab{display:none}.tab.active{display:block}.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.card{background:#fff;border:1px solid #dde3ee;border-radius:12px;padding:18px;box-shadow:0 3px 12px #1720330b}h1{font-size:24px}h2{font-size:16px;margin:0 0 12px}h3{font-size:14px;margin:18px 0 7px}p{color:#667085;margin:5px 0 14px}label{display:block;font-weight:600;margin:10px 0 5px}select,input,textarea,button{font:inherit;border:1px solid #cbd5e1;border-radius:7px;padding:9px;width:100%;background:#fff}textarea{min-height:125px;resize:vertical}button{background:#315ddf;color:#fff;border:0;font-weight:700;cursor:pointer;margin-top:12px}button:disabled{opacity:.5}.row{display:flex;gap:10px}.row>*{flex:1}.muted{font-size:12px;color:#667085}.result{white-space:pre-wrap;background:#101828;color:#d1e1ff;border-radius:8px;padding:12px;min-height:180px;max-height:520px;overflow:auto}.status{margin-top:9px;font-weight:600}.ok{color:#07883f}.err{color:#c62828}table{width:100%;border-collapse:collapse;font-size:12px}th,td{text-align:left;border-bottom:1px solid #edf0f5;padding:7px 4px;vertical-align:top}td code,pre code{font-size:11px}.wide{grid-column:1/-1}.code{background:#101828;color:#d1e1ff;border-radius:8px;padding:14px;overflow:auto;white-space:pre-wrap}.pill{display:inline-block;background:#edf2ff;color:#315ddf;border-radius:20px;padding:3px 8px;margin:2px;font-size:12px}.samples{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:6px}.samples button{margin:0;padding:3px;background:#fff;color:#172033;border:1px solid #dbe2ee;font-size:11px}.samples button:hover,.samples button.selected{border-color:#315ddf;box-shadow:0 0 0 2px #315ddf33}.samples img{display:block;width:100%;height:58px;object-fit:cover;border-radius:4px}.samples span{display:block;padding:3px 0}@media(max-width:800px){.grid{grid-template-columns:1fr}.samples{grid-template-columns:repeat(4,1fr)}}
+</style></head>
+<body><main>
+<header class="top"><div><h1>Cardio AI</h1><p>Standalone OpenRouter admin · запросы не сохраняются, в логах только метаданные.</p></div><span class="pill">Cardio API</span></header>
+<nav class="tabs"><button class="active" data-tab="test">Тест API</button><button data-tab="logs">Логи</button><button data-tab="docs">Документация MD агента</button><button data-tab="examples">Examples</button><button data-tab="swift">Swift</button></nav>
+<section id="tab-test" class="tab active"><div class="grid"><section class="card"><h2>Выполнить запрос</h2><label>Модель</label><select id="model"><option value="google/gemini-2.5-flash-lite">Gemini 2.5 Flash Lite · vision · основной</option><option value="openai/gpt-6-luna">GPT-6 Luna · vision/text</option><option value="qwen/qwen3-vl-30b-a3b-instruct">Qwen3 VL 30B · vision</option><option value="openai/gpt-5-nano">GPT-5 Nano · дешёвый текст/vision</option><option value="google/gemini-3.1-flash-lite">Gemini 3.1 Flash Lite · сложные случаи</option></select><label>Промпт</label><textarea id="prompt" placeholder="Например: Определи блюдо и верни JSON..."></textarea><label>Фото (необязательно)</label><input id="photo" type="file" accept="image/jpeg,image/png,image/webp"><div class="muted">До 8 MB. Фото отправляется base64 и не сохраняется.</div><div class="muted" style="margin-top:10px">Быстрые блюда — нажми на фото:</div><div id="foodSamples" class="samples"><button type="button" onclick="pickFood(this,'https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=640&q=80')"><img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=180&q=70"><span>Пицца</span></button><button type="button" onclick="pickFood(this,'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=640&q=80')"><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=180&q=70"><span>Бургер</span></button><button type="button" onclick="pickFood(this,'https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=640&q=80')"><img src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=180&q=70"><span>Суши</span></button><button type="button" onclick="pickFood(this,'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=640&q=80')"><img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=180&q=70"><span>Салат</span></button><button type="button" onclick="pickFood(this,'https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=640&q=80')"><img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=180&q=70"><span>Паста</span></button><button type="button" onclick="pickFood(this,'https://images.unsplash.com/photo-1546964124-0cce460f38ef?auto=format&fit=crop&w=640&q=80')"><img src="https://images.unsplash.com/photo-1546964124-0cce460f38ef?auto=format&fit=crop&w=180&q=70"><span>Стейк</span></button><button type="button" onclick="pickFood(this,'https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=640&q=80')"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=180&q=70"><span>Десерт</span></button><button type="button" onclick="pickFood(this,'https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?auto=format&fit=crop&w=640&q=80')"><img src="https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?auto=format&fit=crop&w=180&q=70"><span>Завтрак</span></button></div><button id="send">Выполнить запрос</button><div id="status" class="status"></div></section><section class="card"><h2>Ответ OpenRouter</h2><pre id="result" class="result">Здесь появится ответ.</pre></section></div></section>
+<section id="tab-logs" class="tab"><section class="card"><div class="row"><div><h2>Логи запросов</h2><div class="muted">Только время, модель, статус, задержка, размер и наличие изображения.</div></div><button id="refresh" style="max-width:130px;background:#667085">Обновить</button></div><div style="overflow:auto"><table><thead><tr><th>Время</th><th>Модель</th><th>Статус</th><th>Время</th><th>Фото</th><th>Размер</th></tr></thead><tbody id="logs"></tbody></table></div></section></section>
+<section id="tab-docs" class="tab"><section class="card"><h2>Cardio API · инструкция для iOS</h2><p>Приложение не обращается к OpenRouter напрямую. Ключ хранится только на сервере Cardio.</p><h3>Endpoint</h3><pre class="code">POST /v1/ai/chat
+Content-Type: application/json
+
+GET /health</pre><h3>Тело запроса</h3><pre class="code">{"model":"google/gemini-2.5-flash-lite","messages":[{"role":"user","content":[{"type":"text","text":"..."},{"type":"image_url","image_url":{"url":"data:image/jpeg;base64,..."}}]}]}</pre><h3>Ограничения</h3><p>Разрешены модели: <span class="pill">Gemini 2.5 Flash Lite</span><span class="pill">GPT-6 Luna</span><span class="pill">Qwen3 VL</span><span class="pill">GPT-5 Nano</span><span class="pill">Gemini 3.1 Flash Lite</span>. Gemini, GPT и Qwen с vision принимают фото. Фото до 8 MB, ограничение — 30 запросов в минуту на IP. Ответ сервера — исходный JSON OpenRouter.</p><h3>Важно</h3><p>HEIC в iOS нужно заранее перекодировать в JPEG. Для фото промпт идёт перед image_url. Не логировать ключ, фото и полный текст запроса.</p></section></section>
+<section id="tab-examples" class="tab"><section class="card"><h2>Готовые примеры</h2><p>Нажми «Открыть кейс», затем прикрепи реальное фото в первой вкладке и выполни запрос.</p><div class="row"><button type="button" onclick="useCase('google/gemini-2.5-flash-lite',foodPrompt)">🍽️ Скан блюда</button><button type="button" onclick="useCase('openai/gpt-6-luna',foodPrompt)">🥗 Скан блюда · GPT</button><button type="button" onclick="useCase('qwen/qwen3-vl-30b-a3b-instruct',visionPrompt)">👁️ Описание фото</button><button type="button" onclick="useCase('openai/gpt-5-nano',textPrompt)">📝 Тезисы текста</button></div><h3>Фото еды → Gemini</h3><pre class="code">model: google/gemini-2.5-flash-lite
+prompt: Определи блюдо и видимые ингредиенты. Верни только JSON:
+dish_name, total_weight_g, kcal, protein_g, fat_g, carbs_g,
+ingredients (name, weight_g, kcal, protein_g, fat_g, carbs_g), assumptions.
+Всё, чего нельзя узнать по фото, оцени приблизительно.</pre><h3>Фото → GPT-6 Luna</h3><pre class="code">model: openai/gpt-6-luna
+prompt: Определи блюдо и видимые ингредиенты. Верни только JSON.
+Укажи оценки калорий, БЖУ, веса и assumptions.</pre><h3>Текст → GPT-6 Luna</h3><pre class="code">model: openai/gpt-6-luna
+prompt: Выдели три главных тезиса из текста. Ответь JSON
+с полем theses — массивом строк.</pre><h3>Swift response</h3><pre class="code">struct AIReply: Decodable {
+  struct Choice: Decodable {
+    struct Message: Decodable { let content: String? }
+    let message: Message
+  }
+  let choices: [Choice]
+}
+// reply.choices.first?.message.content</pre></section></section>
+<section id="tab-swift" class="tab"><section class="card"><h2>Swift integration</h2><p>Один клиент подходит для еды, анализа фото, текста и будущих AI-функций. Ключ OpenRouter в iOS не попадает.</p><h3>1. Универсальный клиент</h3><pre class="code">import Foundation
+
+enum AIClientError: Error { case invalidResponse; case httpStatus(Int, String); case emptyContent }
+
+struct AIReply: Decodable {
+    struct Choice: Decodable {
+        struct Message: Decodable { let content: String? }
+        let message: Message
+    }
+    let choices: [Choice]
+}
+
+struct AIClient {
+    let endpoint = URL(string: "https://portal.motionfy.app/cardio/v1/ai/chat")!
+
+    func send(model: String, content: [[String: Any]]) async throws -> String {
+        var r = URLRequest(url: endpoint)
+        r.httpMethod = "POST"
+        r.setValue("application/json", forHTTPHeaderField: "Content-Type")
+        r.httpBody = try JSONSerialization.data(withJSONObject: [
+            "model": model,
+            "messages": [["role": "user", "content": content]]
+        ])
+        let (data, response) = try await URLSession.shared.data(for: r)
+        guard let http = response as? HTTPURLResponse else { throw AIClientError.invalidResponse }
+        guard (200...299).contains(http.statusCode) else {
+            throw AIClientError.httpStatus(http.statusCode, String(data: data, encoding: .utf8) ?? "")
+        }
+        let reply = try JSONDecoder().decode(AIReply.self, from: data)
+        guard let text = reply.choices.first?.message.content, !text.isEmpty else { throw AIClientError.emptyContent }
+        return text
+    }
+
+    static func text(_ value: String) -> [String: Any] { ["type":"text", "text":value] }
+    static func jpeg(_ data: Data) -> [String: Any] {
+        ["type":"image_url", "image_url":["url":"data:image/jpeg;base64,\(data.base64EncodedString())"]]
+    }
+}</pre><h3>2. Фото → JSON (скан еды)</h3><pre class="code">let answer = try await AIClient().send(
+    model: "google/gemini-2.5-flash-lite",
+    content: [
+        AIClient.text("Определи блюдо и видимые ингредиенты. Верни только JSON: dish_name, total_weight_g, kcal, protein_g, fat_g, carbs_g, ingredients (name, weight_g, kcal, protein_g, fat_g, carbs_g), assumptions. Скрытые ингредиенты и точный вес оцени приблизительно."),
+        AIClient.jpeg(jpegData)
+    ]
+)</pre><h3>3. Фото → описание сцены</h3><pre class="code">let answer = try await AIClient().send(
+    model: "qwen/qwen3-vl-30b-a3b-instruct",
+    content: [
+        AIClient.text("Опиши фото. Верни JSON с полями description, objects, scene, confidence."),
+        AIClient.jpeg(jpegData)
+    ]
+)</pre><h3>4. Текст → тезисы</h3><pre class="code">let answer = try await AIClient().send(
+    model: "openai/gpt-5-nano",
+    content: [AIClient.text("Выдели три главных тезиса. Верни JSON с полем theses — массивом строк. Текст: \(userText)")]
+)</pre><h3>5. Фото → GPT для сравнения качества</h3><pre class="code">let answer = try await AIClient().send(
+    model: "openai/gpt-6-luna",
+    content: [AIClient.text("Определи блюдо, ингредиенты и примерные КБЖУ. Ответ только JSON."), AIClient.jpeg(jpegData)]
+)</pre><h3>6. Ошибки и лимиты</h3><p>Обрабатывайте HTTP 400/401/413/429/502/503/504. HEIC заранее перекодируйте в JPEG. Не отправляйте фото больше 8 MB. Для стабильного JSON просите модель вернуть конкретные поля и валидируйте ответ на клиенте.</p></section></section>
+</main><script>
+const $=id=>document.getElementById(id); const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{document.querySelectorAll('.tabs button').forEach(x=>x.classList.remove('active'));document.querySelectorAll('.tab').forEach(x=>x.classList.remove('active'));b.classList.add('active');$('tab-'+b.dataset.tab).classList.add('active');if(b.dataset.tab==='logs')loadLogs()});
+const foodPrompt='Определи блюдо и видимые ингредиенты. Верни только JSON: dish_name, total_weight_g, kcal, protein_g, fat_g, carbs_g, ingredients (name, weight_g, kcal, protein_g, fat_g, carbs_g), assumptions. Масло, скрытые ингредиенты и точный вес оцени приблизительно и укажи в assumptions.';
+const visionPrompt='Опиши, что находится на фото. Выдели главный объект, сцену, видимые детали и возможные действия. Верни JSON с полями description, objects, scene, confidence.';
+const textPrompt='Выдели три главных тезиса из текста. Ответь только JSON с полем theses — массивом строк. Текст: ';
+function useCase(model,prompt){$('model').value=model;$('prompt').value=prompt;document.querySelector('[data-tab="test"]').click();$('prompt').focus()}
+let _sampleImageData=null;
+async function pickFood(el,url){document.querySelectorAll('#foodSamples button').forEach(x=>x.classList.remove('selected'));el.classList.add('selected');$('status').textContent='Загружаем тестовое блюдо...';try{const r=await fetch(url);const blob=await r.blob();if(blob.size>8*1024*1024)throw Error('Фото больше 8 MB');_sampleImageData=await new Promise((ok,no)=>{const fr=new FileReader();fr.onload=()=>ok(fr.result);fr.onerror=no;fr.readAsDataURL(blob)});$('status').textContent='Фото блюда выбрано';$('status').className='status ok'}catch(e){$('status').textContent='Не удалось загрузить фото: '+e.message;$('status').className='status err'}}
+async function fileData(){if(_sampleImageData)return _sampleImageData;const f=$('photo').files[0];if(!f)return null;if(f.size>8*1024*1024)throw Error('Фото больше 8 MB');return new Promise((ok,no)=>{const r=new FileReader();r.onload=()=>ok(r.result);r.onerror=no;r.readAsDataURL(f)})}
+async function send(){ $('send').disabled=true;$('status').textContent='Выполняем...';$('status').className='status';try{const content=[{type:'text',text:$('prompt').value}];const image=await fileData();if(image)content.push({type:'image_url',image_url:{url:image}});const t=performance.now();const r=await fetch('v1/ai/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({model:$('model').value,messages:[{role:'user',content}]})});const d=await r.json();$('result').textContent=JSON.stringify(d,null,2);$('status').textContent=r.ok?`Готово за ${Math.round(performance.now()-t)} мс`:(d.error||`HTTP ${r.status}`);$('status').className='status '+(r.ok?'ok':'err');loadLogs()}catch(e){$('status').textContent=e.message;$('status').className='status err'}finally{$('send').disabled=false}}
+async function loadLogs(){const r=await fetch('admin/logs');const d=await r.json();$('logs').innerHTML=(d.logs||[]).map(x=>`<tr><td>${esc(x.ts)}</td><td><code>${esc(x.model)}</code></td><td>${esc(x.status)}</td><td>${esc(x.latency_ms)} ms</td><td>${x.has_image?'да':'нет'}</td><td>${esc(x.request_bytes)}</td></tr>`).join('')||'<tr><td colspan="6">Логов пока нет</td></tr>'}$('send').onclick=send;$('refresh').onclick=loadLogs;loadLogs();
+</script></body></html>

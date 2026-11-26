@@ -1,0 +1,9 @@
+Replace the person in the video with the character from the reference image. The girl becomes the character from the reference image.
+
+Transfer the character's appearance completely and accurately from the reference image: face and facial features, skin tone, hairstyle and hair color, body type and build, height and body proportions, clothing, colors, fabrics, textures, accessories, and all small details. Do not retain any features of the original person.
+
+Keep everything else in the original video unchanged: movements, poses, gestures, facial expressions, lip movements, and head turns.
+
+The character must drive and sing the song just like the original person, and speak in the same way. The mouth of the character from the reference image must open in sync with the original person's speech and singing.
+
+The character must look identical in every frame and every shot, without flickering or reverting to the original person. Match the scene's daylight lighting and shadows so that the character blends naturally into the footage. Photorealistic, high detail, sharp face, no distortions, no extra limbs or fingers.

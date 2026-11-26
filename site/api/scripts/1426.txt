@@ -1,0 +1,173 @@
+Create an ultra-photorealistic, cinematic, dark comedy video, 19 seconds long, vertical 9:16 format.
+
+**MOST IMPORTANT RULE: ABSOLUTELY STATIC CAMERA THROUGHOUT THE ENTIRE VIDEO.**
+
+The entire video must be filmed in ONE SINGLE CONTINUOUS WIDE SHOT from ONE FIXED CAMERA POSITION.
+
+NO zooming, NO panning, NO tilting, NO tracking, NO camera movement, NO cuts, NO transitions, NO changes in framing.
+
+The camera must simultaneously show:
+1. The main character sitting on a sofa with a gaming controller.
+2. The television displaying the game title screen.
+3. Enormous panoramic windows BEHIND the character, through which the nuclear explosion and approaching tsunami will be visible.
+
+All three elements must remain visible in the same frame throughout the entire video.
+
+**REFERENCE IMAGES:**
+
+@image1 - Main character. Preserve the exact person's facial identity, hairstyle, skin tone, facial features, body proportions and recognizable appearance.
+
+@image2 - Game title screen. Display this exact image on the television throughout the entire video. Preserve all original colors, characters, text, logos and composition.
+
+**SCENE COMPOSITION:**
+
+A modern luxury apartment on a high floor of a skyscraper overlooking a coastal city and ocean.
+
+The main character sits on a comfortable sofa in the left-center foreground.
+
+The television stands on the right side of the frame, facing the character. Its screen is angled so the camera can clearly see the image from @image2.
+
+The character is filmed from a three-quarter side angle, approximately 45 degrees. Their facial features must remain clearly recognizable.
+
+Directly BEHIND the character are enormous floor-to-ceiling panoramic windows occupying most of the background.
+
+Outside the windows is a realistic city skyline and ocean.
+
+The camera is positioned at a fixed distance that allows the viewer to see the character, television and entire window area simultaneously.
+
+The framing must remain IDENTICAL from beginning to end.
+
+**0–3 SECONDS - ANTICIPATION**
+
+The character sits comfortably on the sofa, holding a gaming controller with both hands.
+
+They look at the television with genuine excitement.
+
+After waiting a very long time to play this game, they are finally ready.
+
+They smile and clearly say in Russian:
+
+"Три, два, один!"
+
+Natural Russian pronunciation and synchronized lip movements.
+
+The word "один" finishes at approximately 3 seconds.
+
+The television displays the exact game title screen from @image2.
+
+The camera remains perfectly stationary.
+
+**3–5 SECONDS - NUCLEAR DETONATION**
+
+At the exact moment the character finishes saying "один", an enormous nuclear bomb detonates in the distance outside the panoramic windows.
+
+A blinding white-orange flash illuminates the entire apartment.
+
+A gigantic fireball expands above the distant city.
+
+The explosion is clearly visible BEHIND the character, through the windows.
+
+The character and television remain in the foreground.
+
+The camera DOES NOT MOVE.
+
+**5–8 SECONDS - NUCLEAR MUSHROOM CLOUD**
+
+A massive nuclear mushroom cloud rises rapidly over the city.
+
+Its enormous fiery stem and expanding mushroom-shaped upper cloud are clearly visible through the windows.
+
+The cloud grows higher than the distant buildings.
+
+An atmospheric shockwave spreads across the horizon.
+
+The sky fills with orange fire, dark smoke and debris.
+
+The character turns their head slightly toward the window, noticing the catastrophe.
+
+The camera remains completely static.
+
+**8–11 SECONDS - TSUNAMI APPEARS**
+
+Behind the character, a gigantic tsunami begins rising from the ocean.
+
+The nuclear mushroom cloud remains visible in the distance.
+
+The wave grows rapidly into an enormous wall of dark-blue water.
+
+It rises higher than the surrounding buildings.
+
+The character remains seated with the controller.
+
+The entire catastrophe unfolds in the BACKGROUND, through the panoramic windows.
+
+The camera remains fixed.
+
+**11–15 SECONDS - THE WAVE APPROACHES**
+
+The gigantic tsunami moves rapidly toward the apartment building.
+
+The wave becomes larger every second, gradually filling the entire panoramic window area.
+
+Detailed turbulent water, white foam and powerful spray are visible.
+
+The character watches the approaching catastrophe with disbelief.
+
+The television continues displaying the exact game title screen from @image2.
+
+The character, television and windows remain in the same positions.
+
+NO camera movement.
+
+**15–19 SECONDS - DISAPPOINTED ENDING**
+
+The tsunami is now extremely close, filling almost the entire background behind the character.
+
+The character realizes that the long-awaited gaming session is ruined.
+
+Instead of screaming or panicking, they look deeply disappointed.
+
+They lower their shoulders, slightly drop their head and release a long, audible, frustrated sigh:
+
+"Эх..."
+
+Their expression communicates: "I waited so long for this game, and now this happens."
+
+They remain seated, still holding the gaming controller.
+
+The television continues displaying @image2.
+
+The enormous approaching wave remains visible through the windows.
+
+End the video on this absurdly calm and disappointed reaction.
+
+**CAMERA LOCK - ABSOLUTE REQUIREMENT:**
+
+The camera must remain 100% stationary for all 19 seconds.
+
+Identical framing in every frame.
+
+No zoom.
+No dolly movement.
+No pan.
+No tilt.
+No rotation.
+No handheld shake.
+No reframing.
+No cuts.
+No close-ups.
+No transitions.
+
+The camera must behave like a professional cinema camera mounted on a completely fixed tripod.
+
+The nuclear explosion, mushroom cloud and tsunami must be visible ONLY through the panoramic windows behind the character.
+
+The disaster happens outside while the character and television remain in the foreground.
+
+**VISUAL STYLE:**
+
+Ultra-photorealistic live-action footage, cinematic disaster movie realism, natural human movements, realistic Russian lip synchronization, authentic nuclear mushroom cloud, physically believable ocean waves, dramatic explosion lighting, consistent apartment geometry.
+
+**NEGATIVE PROMPT:**
+
+Moving camera, camera zoom, cinematic camera push-in, camera pan, tracking shot, multiple angles, scene cuts, changing composition, sunset timelapse, ordinary storm, explosion inside apartment, tsunami appearing inside the room, character running away, screaming, panicking, facial distortion, identity changes, extra people, controller disappearing, television screen changing, subtitles, watermarks.

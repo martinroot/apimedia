@@ -1,0 +1,12 @@
+Replace the two men in the source video using the attached reference photos.
+
+Identity mapping:
+— The first man to appear in the video must match the man in Photo 1.
+— The second man to appear in the video must match the man in Photo 2.
+Keep this mapping consistent throughout every shot. Never swap or blend their identities.
+
+Change only each man's identity and appearance: facial features, hair, facial hair, and skin tone, matching his assigned reference photo. Preserve the original clothing, body positions, movements, gestures, expressions, gaze direction, and lip movements.
+
+Keep the original scene, background, lighting, camera movement, framing, timing, and audio unchanged. Match the replacement faces naturally to the scene's lighting, shadows, perspective, and motion blur.
+
+Maintain photorealistic, temporally consistent faces, including during head turns, profile views, and partial occlusion. No flickering, face morphing, distorted features, or changes to other people.

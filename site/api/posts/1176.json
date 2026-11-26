@@ -1,0 +1,32 @@
+{
+  "id": 1176,
+  "title": "Нежная милая в центре города",
+  "model": "veo3_lite",
+  "model_name": "veo3_lite",
+  "media_type": "video",
+  "topics": [
+    "portrait",
+    "nature"
+  ],
+  "video_url": "https://apimedia.live/media/results/flw_434ec49f8a719e2b/0.mp4",
+  "download_video": "https://apimedia.live/media/results/flw_434ec49f8a719e2b/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/flw_434ec49f8a719e2b/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1176.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/flw_434ec49f8a719e2b/0_thumb.webp",
+  "script": "Нежная милая в центре города",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1176.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1176.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1176-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1176-img-1.webp",
+    "https://cdn.neuralbox.io/images/35394/f81b5a57f2223decf833ae4c729b541a.jpg",
+    "https://cdn.neuralbox.io/images/35394/398744c84799498c12e4a8fa92ee8c13.jpg"
+  ],
+  "params": {
+    "duration": "8s",
+    "resolution": "720p",
+    "aspect_ratio": "9:16"
+  },
+  "created_at": "2026-10-28 15:57:50.113745Z",
+  "like_count": 0
+}

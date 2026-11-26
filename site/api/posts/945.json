@@ -1,0 +1,30 @@
+{
+  "id": 945,
+  "title": "Без названия",
+  "model": "higgsfield-genjutsu",
+  "model_name": "higgsfield-genjutsu",
+  "media_type": "video",
+  "topics": [],
+  "video_url": "https://apimedia.live/media/results/55009d9d-5840-4a5c-9bd6-520044fb8835/0.mp4",
+  "download_video": "https://apimedia.live/media/results/55009d9d-5840-4a5c-9bd6-520044fb8835/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/55009d9d-5840-4a5c-9bd6-520044fb8835/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/945.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/55009d9d-5840-4a5c-9bd6-520044fb8835/0_thumb.webp",
+  "script": "",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/945.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/945.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/945-img-0.webp",
+    "https://cdn.neuralbox.io/images/104646/279a304f0e0b20c2c4fce0a2178b6ddc.jpeg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/945-0.webp",
+    "https://cdn.neuralbox.io/videos/104646/2c379cb4305693144071de16e48347dd.mp4"
+  ],
+  "params": {
+    "input": {
+      "video_url": "https://cdn.neuralbox.io/videos/104646/2c379cb4305693144071de16e48347dd.mp4",
+      "resolution": "720p"
+    }
+  },
+  "created_at": "2026-10-06 17:56:22.03321Z",
+  "like_count": 183
+}

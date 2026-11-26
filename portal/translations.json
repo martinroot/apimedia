@@ -1,0 +1,3111 @@
+{
+  "_supported": [
+    "en",
+    "ja",
+    "es",
+    "fr",
+    "pt",
+    "da",
+    "sv",
+    "nb",
+    "de"
+  ],
+  "onboarding": {
+    "WELCOME GIFT": {
+      "ja": "ウェルカムギフト",
+      "es": "REGALO DE BIENVENIDA",
+      "fr": "CADEAU DE BIENVENUE",
+      "pt": "PRESENTE DE BOAS-VINDAS",
+      "da": "VELKOMSTGAVE",
+      "sv": "VÄLKOMSTGÅVA",
+      "nb": "VELKOMSTGAVE",
+      "de": "WILLKOMMENSGESCHENK"
+    },
+    "Skip the paywall and try it for free": {
+      "ja": "ペイウォールをスキップして無料でお試しください",
+      "es": "Salta el muro de pago y pruébalo gratis",
+      "fr": "Passez le paywall et essayez-le gratuitement",
+      "pt": "Pule o paywall e experimente grátis",
+      "da": "Spring betalingsmuren over og prøv det gratis",
+      "sv": "Hoppa över betalväggen och prova det gratis",
+      "nb": "Hopp over betalingsmuren og prøv det gratis",
+      "de": "Überspringe die Paywall und probiere es kostenlos aus"
+    },
+    "50+ AI Effects": {
+      "ja": "50以上のAIエフェクト",
+      "es": "Más de 50 efectos de IA",
+      "fr": "Plus de 50 effets IA",
+      "pt": "Mais de 50 efeitos de IA",
+      "da": "50+ AI-effekter",
+      "sv": "50+ AI-effekter",
+      "nb": "50+ AI-effekter",
+      "de": "50+ KI-Effekte"
+    },
+    "Viral transformations, restorations, fun effects and more": {
+      "ja": "バイラル変換、修復、楽しいエフェクトなど",
+      "es": "Transformaciones virales, restauraciones, efectos divertidos y más",
+      "fr": "Transformations virales, restaurations, effets amusants et plus",
+      "pt": "Transformações virais, restaurações, efeitos divertidos e mais",
+      "da": "Viral transformationer, restaureringer, sjove effekter og mere",
+      "sv": "Virala transformationer, restaureringar, roliga effekter och mer",
+      "nb": "Virale transformasjoner, restaureringer, morsomme effekter og mer",
+      "de": "Virale Transformationen, Restaurierungen, lustige Effekte und mehr"
+    },
+    "Share & Go Viral": {
+      "ja": "共有してバイラル化",
+      "es": "Comparte y hazte viral",
+      "fr": "Partagez et devenez viral",
+      "pt": "Compartilhe e viralize",
+      "da": "Del og bliv viral",
+      "sv": "Dela och bli viral",
+      "nb": "Del og bli viral",
+      "de": "Teilen & Viral gehen"
+    },
+    "Download or share straight to Instagram, TikTok, WhatsApp": {
+      "ja": "Instagram、TikTok、WhatsAppに直接ダウンロードまたは共有",
+      "es": "Descarga o comparte directamente a Instagram, TikTok, WhatsApp",
+      "fr": "Téléchargez ou partagez directement sur Instagram, TikTok, WhatsApp",
+      "pt": "Baixe ou compartilhe diretamente no Instagram, TikTok, WhatsApp",
+      "da": "Download eller del direkte til Instagram, TikTok, WhatsApp",
+      "sv": "Ladda ner eller dela direkt till Instagram, TikTok, WhatsApp",
+      "nb": "Last ned eller del direkte til Instagram, TikTok, WhatsApp",
+      "de": "Lade herunter oder teile direkt auf Instagram, TikTok, WhatsApp"
+    },
+    "200 TOKENS FREE": {
+      "ja": "200トークン無料",
+      "es": "200 TOKENS GRATIS",
+      "fr": "200 TOKENS GRATUITS",
+      "pt": "200 TOKENS GRÁTIS",
+      "da": "200 TOKENS GRATIS",
+      "sv": "200 TOKENS GRATIS",
+      "nb": "200 TOKENS GRATIS",
+      "de": "200 TOKENS KOSTENLOS"
+    },
+    "Welcome to Motionfy": {
+      "ja": "Motionfyへようこそ",
+      "es": "Bienvenido a Motionfy",
+      "fr": "Bienvenue sur Motionfy",
+      "pt": "Bem-vindo ao Motionfy",
+      "da": "Velkommen til Motionfy",
+      "sv": "Välkommen till Motionfy",
+      "nb": "Velkommen til Motionfy",
+      "de": "Willkommen bei Motionfy"
+    },
+    "Turn your photo into AI video": {
+      "ja": "写真をAI動画に変換",
+      "es": "Convierte tu foto en un vídeo con IA",
+      "fr": "Transformez votre photo en vidéo IA",
+      "pt": "Transforme sua foto em vídeo com IA",
+      "da": "Lav dit foto om til AI-video",
+      "sv": "Gör om ditt foto till AI-video",
+      "nb": "Gjør bildet ditt om til AI-video",
+      "de": "Verwandle dein Foto in ein KI-Video"
+    },
+    "Mmm, next step...": {
+      "ja": "うーん、次のステップ...",
+      "es": "Mmm, siguiente paso...",
+      "fr": "Mmm, étape suivante...",
+      "pt": "Mmm, próximo passo...",
+      "da": "Mmm, næste trin...",
+      "sv": "Mmm, nästa steg...",
+      "nb": "Mmm, neste trinn...",
+      "de": "Mmm, nächster Schritt..."
+    },
+    "Upload your photo and make an avatar for Facebook.": {
+      "ja": "写真をアップロードしてFacebookのアバターを作成しましょう。",
+      "es": "Sube tu foto y crea un avatar para Facebook.",
+      "fr": "Téléchargez votre photo et créez un avatar pour Facebook.",
+      "pt": "Envie sua foto e crie um avatar para o Facebook.",
+      "da": "Upload dit foto og lav en avatar til Facebook.",
+      "sv": "Ladda upp ditt foto och skapa en avatar för Facebook.",
+      "nb": "Last opp bildet ditt og lag en avatar for Facebook.",
+      "de": "Lade dein Foto hoch und erstelle einen Avatar für Facebook."
+    },
+    "Cartoonify Yourself": {
+      "ja": "自分をカートゥーン化",
+      "es": "Conviértete en caricatura",
+      "fr": "Transforme-toi en dessin animé",
+      "pt": "Transforma-te em cartoon",
+      "da": "Lav dig selv til en tegneseriefigur",
+      "sv": "Gör dig själv till en tecknad figur",
+      "nb": "Gjør deg selv til en tegneseriefigur",
+      "de": "Mach dich selbst zum Cartoon"
+    },
+    "Become an Animal": {
+      "ja": "動物になろう",
+      "es": "Conviértete en un animal",
+      "fr": "Deviens un animal",
+      "pt": "Torna-te um animal",
+      "da": "Bliv et dyr",
+      "sv": "Bli ett djur",
+      "nb": "Bli et dyr",
+      "de": "Werde ein Tier"
+    },
+    "Turn into a puppy, kitten, or something cute": {
+      "ja": "子犬や子猫、かわいいものに変身",
+      "es": "Conviértete en cachorro, gatito o algo lindo",
+      "fr": "Transforme-toi en chiot, chaton ou quelque chose de mignon",
+      "pt": "Transforma-te num cachorrinho, gatinho ou algo fofo",
+      "da": "Bliv til en hvalp, killing eller noget sødt",
+      "sv": "Förvandlas till en valp, kattunge eller något sött",
+      "nb": "Bli til en valp, kattunge eller noe søtt",
+      "de": "Werde zu einem Welpen, Kätzchen oder etwas Süßem"
+    },
+    "Turn any selfie into a playful toon": {
+      "ja": "どんな自撮りも遊び心のあるトゥーンに",
+      "es": "Convierte cualquier selfie en un toon juguetón",
+      "fr": "Transforme n'importe quel selfie en un toon ludique",
+      "pt": "Transforma qualquer selfie num toon brincalhão",
+      "da": "Gør enhver selfie til en legesyg toon",
+      "sv": "Gör vilken selfie som helst till en lekfull toon",
+      "nb": "Gjør enhver selfie til en leken toon",
+      "de": "Verwandele jedes Selfie in einen verspielten Toon"
+    },
+    "Revive Your Memories": {
+      "ja": "思い出を蘇らせる",
+      "es": "Revive tus recuerdos",
+      "fr": "Réveille tes souvenirs",
+      "pt": "Revive as tuas memórias",
+      "da": "Genopliv dine minder",
+      "sv": "Återuppliva dina minnen",
+      "nb": "Gjenoppliv minnene dine",
+      "de": "Belebe deine Erinnerungen"
+    },
+    "Bring faded photos back to life": {
+      "ja": "色あせた写真を生き返らせる",
+      "es": "Devuelve la vida a las fotos descoloridas",
+      "fr": "Redonne vie aux photos fanées",
+      "pt": "Devolve a vida às fotos desbotadas",
+      "da": "Bring falmede fotos tilbage til livet",
+      "sv": "Återuppliva bleknade foton",
+      "nb": "Bring falmede bilder tilbake til livet",
+      "de": "Bringe verblasste Fotos zurück ins Leben"
+    },
+    "Discover a hairstyle that matches your style": {
+      "ja": "あなたのスタイルに合ったヘアスタイルを発発見する",
+      "es": "Descubre un peinado que combine con tu estilo",
+      "fr": "Découvrez une coiffure qui correspond à votre style",
+      "pt": "Descubra um penteado que combine com seu estilo",
+      "da": "Opdag en frisure der matcher din stil",
+      "sv": "Upptäck en frisyr som matchar din stil",
+      "nb": "Oppdag en frisyre som matcher stilen din",
+      "de": "Entdecke eine Frisur, die zu deinem Stil passt"
+    },
+    "Find Your Look": {
+      "ja": "あなたのルックを見つける",
+      "es": "Encuentra tu Look",
+      "fr": "Trouvez Votre Look",
+      "pt": "Encontre Seu Look",
+      "da": "Find Dit Look",
+      "sv": "Hitta Ditt Look",
+      "nb": "Finn Ditt Look",
+      "de": "Finde Deinen Look"
+    },
+    "Our AI will detect your face and hair": {
+      "ja": "AIがあなたの顔と髪を検出します",
+      "es": "Nuestra IA detectará tu rostro y cabello",
+      "fr": "Notre IA détectera votre visage et vos cheveux",
+      "pt": "Nossa IA detectará seu rosto e cabelo",
+      "da": "Vores AI vil registrere dit ansigt og hår",
+      "sv": "Vår AI kommer att upptäcka ditt ansikte och hår",
+      "nb": "Vår AI vil oppdage ansiktet og håret ditt",
+      "de": "Unsere KI erkennt dein Gesicht und Haar"
+    },
+    "Explore Styles": {
+      "ja": "スタイルを探す",
+      "es": "Explorar Estilos",
+      "fr": "Explorer les Styles",
+      "pt": "Explorar Estilos",
+      "da": "Udforsk Stilarter",
+      "sv": "Utforska Stilar",
+      "nb": "Utforsk Stiler",
+      "de": "Stile Erkunden"
+    },
+    "See yourself with different hairstyles instantly": {
+      "ja": "さまざまなヘアスタイルを即座に自分で見る",
+      "es": "Véte con diferentes peinados al instante",
+      "fr": "Voyez-vous avec différentes coiffures instantanément",
+      "pt": "Veja-se com diferentes penteados instantaneamente",
+      "da": "Se dig selv med forskellige frisurer med det samme",
+      "sv": "Se dig själv med olika frisyrer direkt",
+      "nb": "Se deg selv med forskjellige frisyrer umiddelbart",
+      "de": "Sieh dich selbst mit verschiedenen Frisuren sofort"
+    },
+    "Hairstyles with AI": {
+      "ja": "AIによるヘアスタイル",
+      "es": "Peinados mit IA",
+      "fr": "Coiffures avec IA",
+      "pt": "Penteados com IA",
+      "da": "Frisurer med AI",
+      "sv": "Frisyrer med AI",
+      "nb": "Frisyrer med AI",
+      "de": "Frisuren mit KI"
+    },
+    "Choose and find the style that suits you": {
+      "ja": "自分に合ったスタイルを選んで見つける",
+      "es": "Elige y encuentra el estilo que te queda",
+      "fr": "Choisissez et trouvez le style qui vous convient",
+      "pt": "Escolha e encontre o estilo que combina com você",
+      "da": "Vælg og find stilen der passer til dig",
+      "sv": "Välj och hitta stilen som passar dig",
+      "nb": "Velg og finn stilen som passer deg",
+      "de": "Wähle und finde den Stil, der zu dir passt"
+    },
+    "Upload Your Photo": {
+      "ja": "写真をアップロード",
+      "es": "Sube tu foto",
+      "fr": "Téléchargez votre photo",
+      "pt": "Envie sua foto",
+      "da": "Upload dit foto",
+      "sv": "Ladda upp ditt foto",
+      "nb": "Last opp ditt bilde",
+      "de": "Lade dein Foto hoch"
+    },
+    "Our AI will turn your photo into a cartoon": {
+      "ja": "AIがあなたの写真を漫画に変換します",
+      "es": "Nuestra IA convertirá tu foto en un dibujo animado",
+      "fr": "Notre IA transformera votre photo en dessin animé",
+      "pt": "Nossa IA transformará sua foto em um desenho animado",
+      "da": "Vores AI vil omdanne dit foto til en tegneserie",
+      "sv": "Vår AI kommer att förvandla ditt foto till en tecknad serie",
+      "nb": "Vår AI vil gjøre bildet ditt om til en tegneserie",
+      "de": "Unsere KI verwandelt dein Foto in einen Cartoon"
+    },
+    "Choose Your Style": {
+      "ja": "スタイルを選択",
+      "es": "Elige tu estilo",
+      "fr": "Choisissez votre style",
+      "pt": "Escolha seu estilo",
+      "da": "Vælg din stil",
+      "sv": "Välj din stil",
+      "nb": "Velg din stil",
+      "de": "Wähle deinen Stil"
+    },
+    "Let AI create a unique cartoon version of you": {
+      "ja": "AIにあなただけのユニークな漫画バージョンを作成させましょう",
+      "es": "Deja que la IA cree una versión de dibujo animado única de ti",
+      "fr": "Laissez l'IA créer une version dessin animé unique de vous",
+      "pt": "Deixe a IA criar uma versão única de desenho animado de você",
+      "da": "Lad AI skabe en unik tegneserieversion af dig",
+      "sv": "Låt AI skapa en unik tecknad version af dig",
+      "nb": "La AI lage en unik tegneserieversjon av deg",
+      "de": "Lass die KI eine einzigartige Cartoon-Version von dir erstellen"
+    },
+    "Your Cartoon is Ready!": {
+      "ja": "あなたの漫画の準備ができました！",
+      "es": "¡Tu dibujo animado está listo!",
+      "fr": "Votre dessin animé est prêt !",
+      "pt": "Seu desenho animado está pronto!",
+      "da": "Din tegneserie er klar!",
+      "sv": "Din tecknade serie är klar!",
+      "nb": "Tegneserien din er klar!",
+      "de": "Dein Cartoon ist fertig!"
+    },
+    "Let AI Work its Magic": {
+      "ja": "AIに魔法をかけさせましょう",
+      "es": "Deja que la IA haga su magia",
+      "fr": "Laissez l'IA faire sa magie",
+      "pt": "Deixe a IA fazer sua mágica",
+      "da": "Lad AI udføre sin magi",
+      "sv": "Låt AI göra sin magi",
+      "nb": "La AI gjøre sin magi",
+      "de": "Lass die KI zaubern"
+    },
+    "Pick from a variety of artistic styles": {
+      "ja": "さまざまなアートスタイルから選んでください",
+      "es": "Elige entre una variedad de estilos artísticos",
+      "fr": "Choisissez parmi une variété de styles artistiques",
+      "pt": "Escolha entre uma variedade de estilos artísticos",
+      "da": "Vælg blandt en række kunstneriske stilarter",
+      "sv": "Välj bland en mängd konstnärliga stilar",
+      "nb": "Velg blant en rekke kunstneriske stiler",
+      "de": "Wähle aus einer Vielzahl künstlerischer Stile"
+    },
+    "Share and use your cartoon anywhere you like": {
+      "ja": "お好きな場所で漫画を共有して使用してください",
+      "es": "Comparte y usa tu dibujo animado donde quieras",
+      "fr": "Partagez et utilisez votre dessin animé où vous voulez",
+      "pt": "Compartilhe e use seu desenho animado onde quiser",
+      "da": "Del og brug din tegneserie hvor som helst",
+      "sv": "Dela och använd din tecknade serie var du vill",
+      "nb": "Del og bruk tegneserien din hvor du vil",
+      "de": "Teile und nutze deinen Cartoon überall"
+    },
+    "Turn your photo into a real fan moment": {
+      "ja": "写真を本物のファン体験に変えよう",
+      "es": "Convierte tu foto en un momento real de fan",
+      "fr": "Transformez votre photo en un vrai moment de fan",
+      "pt": "Transforme sua foto em um momento real de fã",
+      "da": "Gør dit foto til et ægte fan-øjeblik",
+      "sv": "Gör ditt foto till ett riktigt fanögonblick",
+      "nb": "Gjør bildet ditt til et ekte fanøyeblikk",
+      "de": "Verwandle dein Foto in einen echten Fan-Moment"
+    },
+    "You're in!": {
+      "ja": "参加しました！",
+      "es": "¡Estás dentro!",
+      "fr": "Vous êtes dedans !",
+      "pt": "Você está dentro!",
+      "da": "Du er med!",
+      "sv": "Du är med!",
+      "nb": "Du er med!",
+      "de": "Du bist dabei!"
+    },
+    "Be the Star": {
+      "ja": "スターになろう",
+      "es": "Sé la estrella",
+      "fr": "Soyez la star",
+      "pt": "Seja a estrela",
+      "da": "Vær stjernen",
+      "sv": "Var stjärnan",
+      "nb": "Vær stjernen",
+      "de": "Sei der Star"
+    },
+    "Our AI will detect your face": {
+      "ja": "AIが顔を検出します",
+      "es": "Nuestra IA detectará tu rostro",
+      "fr": "Notre IA détectera votre visage",
+      "pt": "Nossa IA detectará seu rosto",
+      "da": "Vores AI vil registrere dit ansigt",
+      "sv": "Vår AI kommer att upptäcka ditt ansikte",
+      "nb": "Vår AI vil oppdage ansiktet ditt",
+      "de": "Unsere KI erkennt dein Gesicht"
+    },
+    "Bring it to Life": {
+      "ja": "生き生きとさせよう",
+      "es": "Dale vida",
+      "fr": "Donnez-lui vie",
+      "pt": "Dê vida a ela",
+      "da": "Bring det til live",
+      "sv": "Ge det liv",
+      "nb": "Gi det liv",
+      "de": "Bring es zum Leben"
+    },
+    "Watch your photo come to life with AI": {
+      "ja": "AIで写真が生き生きと動くのを見よう",
+      "es": "Mira cómo tu foto cobra vida con IA",
+      "fr": "Regardez votre photo prendre vie avec l'IA",
+      "pt": "Veja sua foto ganhar vida com IA",
+      "da": "Se dit foto komme til live med AI",
+      "sv": "Se ditt foto komme till liv med AI",
+      "nb": "Se bildet ditt komme til live med AI",
+      "de": "Sieh zu, wie dein Foto mit KI zum Leben erwacht"
+    },
+    "Share your AI fan memories with friends": {
+      "ja": "AIファン思い出を友達と共有しよう",
+      "es": "Comparte tus recuerdos de fans con IA con tus amigos",
+      "fr": "Partagez vos souvenirs de fan IA avec vos amis",
+      "pt": "Compartilhe suas memórias de fã com IA com amigos",
+      "da": "Del dine AI-fan minder med venner",
+      "sv": "Dela dina AI-fanminnen med vänner",
+      "nb": "Del dine AI-fanminner med venner",
+      "de": "Teile deine KI-Fan-Erinnerungen mit Freunden"
+    },
+    "Squish Your Face": {
+      "ja": "顔を潰す",
+      "es": "Aplasta tu cara",
+      "fr": "Écrase ton visage",
+      "pt": "Esmaga o teu rosto",
+      "da": "Knus dit ansigt",
+      "sv": "Kläm ihop ditt ansikte",
+      "nb": "Knus ansiktet ditt",
+      "de": "Quetsche dein Gesicht"
+    },
+    "Stretch, squeeze and reshape for fun": {
+      "ja": "伸ばしたり、押しつぶしたり、形を変えて楽しもう",
+      "es": "Estira, aprieta y remodela para divertirte",
+      "fr": "Étire, presse et remodèle pour le fun",
+      "pt": "Estica, aperta e remodela para diversão",
+      "da": "Stræk, klem og omform for sjov",
+      "sv": "Sträck, kläm och omforma för skojs skull",
+      "nb": "Strekk, klem og omform for moro",
+      "de": "Dehne, quetsche und forme um zum Spaß"
+    },
+    "Trending Wish": {
+      "ja": "トレンドの願い",
+      "es": "Deseo en Tendencia",
+      "fr": "Souhait Tendance",
+      "pt": "Desejo em Alta",
+      "da": "Trending Ønske",
+      "sv": "Trendigt Önske",
+      "nb": "Trendende Ønske",
+      "de": "Trendwunsch"
+    },
+    "Dreams come true. Just upload a photo": {
+      "ja": "夢が叶う。写真をアップロードするだけ",
+      "es": "Los sueños se hacen realidad. Solo sube una foto",
+      "fr": "Les rêves deviennent réalité. Téléchargez simplement une photo",
+      "pt": "Os sonhos se tornam realidade. Basta fazer upload de uma foto",
+      "da": "Drømme går i opfyldelse. Upload bare et foto",
+      "sv": "Drömmar går i uppfyllelse. Ladda bara upp ett foto",
+      "nb": "Drømmer går i oppfyllelse. Last bare opp et bilde",
+      "de": "Träume werden wahr. Lade einfach ein Foto hoch"
+    },
+    "Meet your childhood self in one frame": {
+      "ja": "一つのフレームで子供時代の自分に会おう",
+      "es": "Conoce a tu yo de la infancia en un solo fotograma",
+      "fr": "Rencontrez votre moi enfantin en une seule image",
+      "pt": "Conheça seu eu de infância em um único quadro",
+      "da": "Mød dit barndomsjeg i én ramme",
+      "sv": "Möt ditt barndomsjag i en enda ram",
+      "nb": "Møt ditt barndomsjeg i én ramme",
+      "de": "Treffe dein kindliches Ich in einem Frame"
+    },
+    "Unforgettable Birthday": {
+      "ja": "忘れられない誕生日",
+      "es": "Cumpleaños Inolvidable",
+      "fr": "Anniversaire Inoubliable",
+      "pt": "Aniversário Inesquecível",
+      "da": "Uforglemmelig Fødselsdag",
+      "sv": "Oförglömlig Födelsedag",
+      "nb": "Uforglemmelig Bursdag",
+      "de": "Unvergesslicher Geburtstag"
+    },
+    "Dream Birthday": {
+      "ja": "夢の誕生日",
+      "es": "Cumpleaños de Ensueño",
+      "fr": "Anniversaire de Rêve",
+      "pt": "Aniversário dos Sonhos",
+      "da": "Drømme Fødselsdag",
+      "sv": "Drömfödelsedag",
+      "nb": "Drømmebursdag",
+      "de": "Traumgeburtstag"
+    },
+    "Let AI capture the moment": {
+      "ja": "AIにその瞬間を捉えさせよう",
+      "es": "Deja que la IA capture el momento",
+      "fr": "Laissez l'IA capturer le moment",
+      "pt": "Deixe a IA capturar o momento",
+      "da": "Lad AI fange øjeblikket",
+      "sv": "Låt AI fånga ögonblicket",
+      "nb": "La AI fange øyeblikket",
+      "de": "Lass die KI den Moment einfangen"
+    },
+    "Most Heartfelt Wish": {
+      "ja": "最も心のこもった願い",
+      "es": "El Deseo Más Sincero",
+      "fr": "Le Souhait le Plus Sincère",
+      "pt": "O Desejo Mais Sincero",
+      "da": "Mest Hjertelige Ønske",
+      "sv": "Mest Hjärtliga Önske",
+      "nb": "Mest Hjertelige Ønske",
+      "de": "Herzlichster Wunsch"
+    },
+    "Recreate the most popular trends": {
+      "ja": "最も人気のトレンドを再現",
+      "es": "Recrea las tendencias más populares",
+      "fr": "Recréez les tendances les plus populaires",
+      "pt": "Recrie as tendências mais populares",
+      "da": "Genskab de mest populære trends",
+      "sv": "Återskapa de mest populära trenderna",
+      "nb": "Gjenskap de mest populære trendene",
+      "de": "Die beliebtesten Trends nachstellen"
+    },
+    "Light up your special day with  a spectacular fireworks celebration": {
+      "ja": "特別な日を spectacular な花火の祝いで明るく照らそう",
+      "es": "Ilumina tu día especial con una espectacular celebración de fuegos artificiales",
+      "fr": "Illuminez votre journée spéciale avec une spectaculaire célébration de feux d'artifice",
+      "pt": "Ilumine seu dia especial com uma celebração espetacular de fogos de artifício",
+      "da": "Lys op din specielle dag med en spektakulær fyrværkerifejring",
+      "sv": "Lys upp din speciella dag med en spektakulär fyrverkerifirande",
+      "nb": "Lys opp din spesielle dag med en spektakulær fyrverkerifeiring",
+      "de": "Erleuchte deinen besonderen Tag mit einer spektakulären Feuerwerkfeier"
+    },
+    "Celebrate in Style": {
+      "ja": "スタイルで祝おう",
+      "es": "Celebra con estilo",
+      "fr": "Célébrez avec style",
+      "pt": "Celebre com estilo",
+      "da": "Fejr med stil",
+      "sv": "Fira med stil",
+      "nb": "Feir med stil",
+      "de": "Feiere mit Stil"
+    },
+    "Make Your Photos Spooky": {
+      "ja": "写真を不気味にしよう",
+      "es": "Haz que tus fotos den miedo",
+      "fr": "Rends tes photos effrayantes",
+      "pt": "Deixe suas fotos assustadoras",
+      "da": "Gør dine fotos uhyggelige",
+      "sv": "Gör dina foton kusliga",
+      "nb": "Gjør bildene dine uhyggelige",
+      "de": "Mach deine Fotos gruselig"
+    },
+    "Transform your favorite moments  into magical Halloween memories": {
+      "ja": "お気に入りの瞬間を魔法のようなハロウィーンの思い出に変えよう",
+      "es": "Transforma tus momentos favoritos en mágicos recuerdos de Halloween",
+      "fr": "Transforme tes moments préférés en souvenirs magiques d'Halloween",
+      "pt": "Transforme seus momentos favoritos em memórias mágicas de Halloween",
+      "da": "Forvandl dine yndlingsøjeblikke til magiske Halloween-minder",
+      "sv": "Förvandla dina favoritögonblick till magiska Halloween-minnen",
+      "nb": "Forvandle favorittøyeblikkene dine til magiske Halloween-minner",
+      "de": "Verwandele deine Lieblingsmomente in magische Halloween-Erinnerungen"
+    },
+    "Choose a costume and set  the perfect scene": {
+      "ja": "コスチュームを選んで完璧なシーンを設定しよう",
+      "es": "Elige un disfraz y crea la escena perfecta",
+      "fr": "Choisis un costume et crée la scène parfaite",
+      "pt": "Escolha uma fantasia e crie a cena perfeita",
+      "da": "Vælg en kostume og sæt den perfekte scene",
+      "sv": "Välj en kostym och skapa den perfekta scenen",
+      "nb": "Velg en kostyme og sett den perfekte scenen",
+      "de": "Wähle ein Kostüm und gestalte die perfekte Szene"
+    },
+    "Add Spooky Magic": {
+      "ja": "不気味な魔法を追加",
+      "es": "Añade magia espeluznante",
+      "fr": "Ajoute de la magie effrayante",
+      "pt": "Adicione magia assustadora",
+      "da": "Tilføj uhyggelig magi",
+      "sv": "Lägg till kuslig magi",
+      "nb": "Legg til uhyggelig magi",
+      "de": "Füge gruselige Magie hinzu"
+    },
+    "Create a haunting Halloween transformation": {
+      "ja": "幽霊のようなハロウィーンの変身を作成",
+      "es": "Crea una transformación de Halloween inquietante",
+      "fr": "Crée une transformation Halloween hantée",
+      "pt": "Crie uma transformação assombrada de Halloween",
+      "da": "Skab en hjemsøgt Halloween-transformation",
+      "sv": "Skapa en hemsökt Halloween-transformation",
+      "nb": "Lag en hjemsøkt Halloween-transformasjon",
+      "de": "Erstelle eine unheimliche Halloween-Verwandlung"
+    },
+    "Your Halloween Look": {
+      "ja": "あなたのハロウィーンルック",
+      "es": "Tu look de Halloween",
+      "fr": "Ton look Halloween",
+      "pt": "Seu visual de Halloween",
+      "da": "Dit Halloween-look",
+      "sv": "Ditt Halloween-utseende",
+      "nb": "Ditt Halloween-utseende",
+      "de": "Dein Halloween-Look"
+    },
+    "Spooky Creature Makeover": {
+      "ja": "不気味なクリーチャーメイクオーバー",
+      "es": "Cambio de imagen de criatura espeluznante",
+      "fr": "Relooking créature effrayante",
+      "pt": "Transformação de criatura assustadora",
+      "da": "Uhyggelig væsen makeover",
+      "sv": "Kuslig varelse makeover",
+      "nb": "Uhyggelig skapning makeover",
+      "de": "Gruseliges Kreaturen-Makeover"
+    },
+    "Transform yourself into a spooky Halloween character": {
+      "ja": "自分を不気味なハロウィーンのキャラクターに変身させよう",
+      "es": "Transformate en un personaje espeluznante de Halloween",
+      "fr": "Transforme-toi en un personnage Halloween effrayant",
+      "pt": "Transforme-se em um personagem assustador de Halloween",
+      "da": "Forvandl dig selv til en uhyggelig Halloween-karakter",
+      "sv": "Förvandla dig till en kuslig Halloween-karaktär",
+      "nb": "Forvandle deg selv til en uhyggelig Halloween-karakter",
+      "de": "Verwandele dich in einen gruseligen Halloween-Charakter"
+    },
+    "Make Birthdays Magical": {
+      "ja": "誕生日を魔法のように",
+      "es": "Haz que los cumpleaños sean mágicos",
+      "fr": "Rendez les anniversaires magiques",
+      "pt": "Torne os aniversários mágicos",
+      "da": "Gør fødselsdage magiske",
+      "sv": "Gör födelsedagar magiska",
+      "nb": "Gjør bursdager magiske",
+      "de": "Mach Geburtstage magisch"
+    },
+    "Cartoonize Your Photos": {
+      "ja": "写真をカートゥーン化",
+      "es": "Convierte tus fotos en caricaturas",
+      "fr": "Transformez vos photos en dessins animés",
+      "pt": "Transforme suas fotos em desenhos animados",
+      "da": "Lav dine fotos til tegnefilm",
+      "sv": "Gör dina foton till tecknade serier",
+      "nb": "Gjør bildene dine til tegneserier",
+      "de": "Verwandle deine Fotos in Cartoons"
+    },
+    "Turn your child’s special day  into a joyful memory": {
+      "ja": "お子様の特別な日を joyful な思い出に",
+      "es": "Convierte el día especial de tu hijo en un recuerdo alegre",
+      "fr": "Transformez le jour spécial de votre enfant en un souvenir joyeux",
+      "pt": "Transforme o dia especial do seu filho em uma memória alegre",
+      "da": "Gør dit barns specielle dag til et glædeligt minde",
+      "sv": "Gör ditt barns speciella dag till ett glädjefullt minne",
+      "nb": "Gjør barnets spesielle dag til et gledelig minne",
+      "de": "Verwandele den besonderen Tag deines Kindes in eine freudige Erinnerung"
+    },
+    "Give your favorite moments a fun cartoon makeover": {
+      "ja": "好きな瞬間を楽しいカートゥーンに変身させよう",
+      "es": "Dale a tus momentos favoritos una divertida transformación de dibujos animados",
+      "fr": "Donnez à vos moments préférés une transformation amusante en dessin animé",
+      "pt": "Dê aos seus momentos favoritos uma transformação divertida em desenho animado",
+      "da": "Giv dine yndlingsøjeblikke en sjov tegnefilm makeover",
+      "sv": "Ge dina favoritögonblick en rolig tecknad makeover",
+      "nb": "Gi favorittøyeblikkene dine en morsom tegnefilm makeover",
+      "de": "Geben Sie Ihren Lieblingsmomenten ein lustiges Cartoon-Makeover"
+    },
+    "Light up your special day with a spectacular fireworks celebration": {
+      "ja": "特別な日を spectacular な花火の祝いで明るく照らそう",
+      "es": "Ilumina tu día especial con una espectacular celebración de fuegos artificiales",
+      "fr": "Illuminez votre journée spéciale avec une spectaculaire célébration de feux d'artifice",
+      "pt": "Ilumine seu dia especial com uma celebração de fogos de artifício espetacular",
+      "da": "Lys din særlige dag op med en spektakulær fyrværkerifejring",
+      "sv": "Lys upp din speciella dag med en spektakulär fyrverkerifirande",
+      "nb": "Lys opp din spesielle dag med en spektakulær fyrverkerifeiring",
+      "de": "Erleuchte deinen besonderen Tag mit einer spektakulären Feuerwerkfeier"
+    },
+    "Turn your child’s special day into a joyful memory": {
+      "ja": "お子様の特別な日を楽しい思い出に",
+      "es": "Convierte el día especial de tu hijo en un recuerdo alegre",
+      "fr": "Transformez le jour spécial de votre enfant en un souvenir joyeux",
+      "pt": "Transforme o dia especial do seu filho em uma memória alegre",
+      "da": "Gør dit barns særlige dag til et glædeligt minde",
+      "sv": "Gör ditt barns speciella dag till ett glädjefullt minne",
+      "nb": "Gjør barnets spesielle dag til et gledelig minne",
+      "de": "Verwandle den besonderen Tag deines Kindes in eine freudige Erinnerung"
+    },
+    "Give your pet friend a fun and festive birthday makeover": {
+      "ja": "ペットのお友達に楽しくお祝いなバースデーメイクオーバーを",
+      "es": "Dale a tu amigo mascota un divertido y festivo cambio de imagen de cumpleaños",
+      "fr": "Offrez à votre ami animal un relooking d'anniversaire amusant et festif",
+      "pt": "Dê ao seu amigo pet uma transformação de aniversário divertida e festiva",
+      "da": "Giv din kæledyrsven en sjov og festlig fødselsdagsmakeover",
+      "sv": "Ge din husdjursvän en rolig och festlig födelsedagsmakeover",
+      "nb": "Gi kjæledyrvennen din en morsom og festlig bursdagsmakeover",
+      "de": "Verpasse deinem tierischen Freund ein lustiges und festliches Geburtstags-Makeover"
+    },
+    "Your Pet is the Birthday Star": {
+      "ja": "ペットがバースデースター",
+      "es": "Tu mascota es la estrella del cumpleaños",
+      "fr": "Votre animal est la star de l'anniversaire",
+      "pt": "Seu pet é a estrela do aniversário",
+      "da": "Dit kæledyr er fødselsdagsstjernen",
+      "sv": "Ditt husdjur är födelsedagsstjärnan",
+      "nb": "Kjæledyret ditt er bursdagsstjernen",
+      "de": "Dein Haustier ist der Geburtstagsstar"
+    },
+    "Animate your photo and see them smile again": {
+      "ja": "写真をアニメーション化して、再び笑顔を見ましょう",
+      "es": "Anima tu foto y haz que vuelvan a sonreír",
+      "fr": "Animez votre photo et voyez-les sourire à nouveau",
+      "pt": "Anime sua foto e veja-os sorrir novamente",
+      "da": "Animer dit foto og se dem smile igen",
+      "sv": "Animera ditt foto och se dem le igen",
+      "nb": "Animer bildet ditt og se dem smile igjen",
+      "de": "Animieren Sie Ihr Foto und sehen Sie sie wieder lächeln"
+    },
+    "Bring Them to Life": {
+      "ja": "彼らを生き返らせよう",
+      "es": "Devuélvelos a la vida",
+      "fr": "Donnez-leur vie",
+      "pt": "Traga-os à vida",
+      "da": "Bring dem til live",
+      "sv": "Ge dem liv",
+      "nb": "Bring dem til live",
+      "de": "Bring sie zum Leben"
+    },
+    "Bring your favorite memories back to life": {
+      "ja": "お気に入りの思い出を生き返らせよう",
+      "es": "Devuelve a la vida tus recuerdos favoritos",
+      "fr": "Redonnez vie à vos souvenirs préférés",
+      "pt": "Traga de volta à vida suas memórias favoritas",
+      "da": "Bring dine yndlingsminder tilbage til livet",
+      "sv": "Ge dina favoritminnen liv igen",
+      "nb": "Bring favorittminnene dine tilbake til livet",
+      "de": "Bringen Sie Ihre Lieblingserinnerungen zurück zum Leben"
+    },
+    "Turn black and white photos into vivid memories": {
+      "ja": "白黒写真を鮮やかな思い出に変えよう",
+      "es": "Convierte fotos en blanco y negro en recuerdos vívidos",
+      "fr": "Transformez les photos en noir et blanc en souvenirs vivants",
+      "pt": "Transforme fotos em preto e branco em memórias vívidas",
+      "da": "Gør sort-hvide fotos til levende minder",
+      "sv": "Förvandla svartvita foton till levande minnen",
+      "nb": "Gjør svart-hvitt bilder til levende minner",
+      "de": "Verwandeln Sie Schwarz-Weiß-Fotos in lebendige Erinnerungen"
+    },
+    "Restore Your Old Photos": {
+      "ja": "古い写真を復元",
+      "es": "Restaura tus fotos antiguas",
+      "fr": "Restaurez vos anciennes photos",
+      "pt": "Restaure suas fotos antigas",
+      "da": "Gendan dine gamle fotos",
+      "sv": "Återställ dina gamla foton",
+      "nb": "Gjenopprett dine gamle bilder",
+      "de": "Stellen Sie Ihre alten Fotos wieder her"
+    },
+    "Fix Scratches and Blur": {
+      "ja": "傷やぼかしを修正",
+      "es": "Arregla rayones y desenfoque",
+      "fr": "Corrigez les rayures et le flou",
+      "pt": "Corrija arranhões e desfoque",
+      "da": "Fix ridser og sløring",
+      "sv": "Fixa repor och oskärpa",
+      "nb": "Fiks riper og uskarphet",
+      "de": "Kratzer und Unschärfe beheben"
+    },
+    "Remove damage and sharpen  every photo in one tap": {
+      "ja": "損傷を除去し、すべての写真をワンタップでシャープに",
+      "es": "Elimina daños y enfoca cada foto en un toque",
+      "fr": "Supprimez les dommages et nettez chaque photo en un seul tap",
+      "pt": "Remova danos e foque cada foto em um toque",
+      "da": "Fjern skader og skarp hvert foto med et tryk",
+      "sv": "Ta bort skador och skärpa varje foto med ett tryck",
+      "nb": "Fjern skader og skjerp hvert bilde med ett trykk",
+      "de": "Entfernen Sie Schäden und schärfen Sie jedes Foto mit einem Tipp"
+    },
+    "Add Color to the Past": {
+      "ja": "過去に色を追加",
+      "es": "Añade color al pasado",
+      "fr": "Ajoutez de la couleur au passé",
+      "pt": "Adicione cor ao passado",
+      "da": "Tilføj farve til fortiden",
+      "sv": "Lägg till färg till det förflutna",
+      "nb": "Legg til farge til fortiden",
+      "de": "Fügen Sie Farbe zur Vergangenheit hinzu"
+    },
+    "Turn any photo into a magical holiday moment": {
+      "ja": "どんな写真も魔法のようなホリデーの瞬間に",
+      "es": "Convierte cualquier foto en un momento mágico de vacaciones",
+      "fr": "Transformez n'importe quelle photo en un moment magique de fête",
+      "pt": "Transforme qualquer foto em um momento mágico de feriado",
+      "da": "Gør ethvert foto til et magisk feriemoment",
+      "sv": "Gör vilket foto som helst till ett magiskt semesterögonblick",
+      "nb": "Gjør ethvert bilde til et magisk feriemoment",
+      "de": "Verwandeln Sie jedes Foto in einen magischen Feiertagsmoment"
+    },
+    "Bring Christmas to Life": {
+      "ja": "クリスマスを生き生きと",
+      "es": "Dale vida a la Navidad",
+      "fr": "Donnez vie à Noël",
+      "pt": "Dê vida ao Natal",
+      "da": "Bring julen til live",
+      "sv": "Ge julen liv",
+      "nb": "Gi julen liv",
+      "de": "Bringen Sie Weihnachten zum Leben"
+    },
+    "Turn your favorite photos into festive New Year portraits": {
+      "ja": "好きな写真をお祝いの新年のポートレートに変えよう",
+      "es": "Convierte tus fotos favoritas en retratos festivos de Año Nuevo",
+      "fr": "Transformez vos photos préférées en portraits festifs du Nouvel An",
+      "pt": "Transforme suas fotos favoritas em retratos festivos de Ano Novo",
+      "da": "Gør dine yndlingsfotos til festlige nytårsportrætter",
+      "sv": "Gör dina favoritfoton till festliga nyårsporträtt",
+      "nb": "Gjør favorittbildene dine til festlige nyttårsportretter",
+      "de": "Verwandeln Sie Ihre Lieblingsfotos in festliche Neujahrsporträts"
+    },
+    "Transform your favorite moments  into festive holiday memories": {
+      "ja": "好きな瞬間をお祝いのホリデーメモリーに変えよう",
+      "es": "Transforma tus momentos favoritos en recuerdos festivos de vacaciones",
+      "fr": "Transformez vos moments préférés en souvenirs festifs de fête",
+      "pt": "Transforme seus momentos favoritos em memórias festivas de feriado",
+      "da": "Forvandl dine yndlingsøjeblikke til festlige ferieminder",
+      "sv": "Förvandla dina favoritögonblick till festliga semesterminnen",
+      "nb": "Forvandle favorittøyeblikkene dine til festlige ferieminner",
+      "de": "Verwandeln Sie Ihre Lieblingsmomente in festliche Feiertagserinnerungen"
+    },
+    "Cartoon Christmas Art": {
+      "ja": "クリスマスのカートゥーンアート",
+      "es": "Arte navideño de dibujos animados",
+      "fr": "Art de Noël en dessin animé",
+      "pt": "Arte de Natal em desenho animado",
+      "da": "Tegnefilm julekunst",
+      "sv": "Tecknad julkonst",
+      "nb": "Tegnefilm julekunst",
+      "de": "Cartoon Weihnachtskunst"
+    },
+    "Welcome 2027 in Style": {
+      "ja": "2027年をスタイリッシュに迎えよう",
+      "es": "Da la bienvenida a 2027 con estilo",
+      "fr": "Accueillez 2027 avec style",
+      "pt": "Receba 2027 com estilo",
+      "da": "Velkommen 2027 med stil",
+      "sv": "Välkommen 2027 med stil",
+      "nb": "Velkommen 2027 med stil",
+      "de": "Begrüßen Sie 2027 stilvoll"
+    },
+    "Christmas Family Photo": {
+      "ja": "クリスマスファミリーフォト",
+      "es": "Foto familiar de Navidad",
+      "fr": "Photo de famille de Noël",
+      "pt": "Foto de família de Natal",
+      "da": "Julefamiliefoto",
+      "sv": "Julfamiljefoto",
+      "nb": "Julefamiliebilde",
+      "de": "Weihnachtsfamilienfoto"
+    }
+  },
+  "catalog_sections": {
+    "Trending": {
+      "ja": "トレンド",
+      "es": "Tendencias",
+      "fr": "Tendances",
+      "pt": "Tendências",
+      "da": "Tendenser",
+      "sv": "Trender",
+      "nb": "Trender",
+      "de": "Trends"
+    },
+    "New": {
+      "ja": "新着",
+      "es": "Nuevo",
+      "fr": "Nouveau",
+      "pt": "Novo",
+      "da": "Ny",
+      "sv": "Ny",
+      "nb": "Ny",
+      "de": "Neu"
+    },
+    "Restoration": {
+      "ja": "修復",
+      "es": "Restauración",
+      "fr": "Restauration",
+      "pt": "Restauração",
+      "da": "Restaurering",
+      "sv": "Restaurering",
+      "nb": "Restaurering",
+      "de": "Restaurierung"
+    },
+    "Pets": {
+      "ja": "ペット",
+      "es": "Mascotas",
+      "fr": "Animaux",
+      "pt": "Animais de estimação",
+      "da": "Kæledyr",
+      "sv": "Husdjur",
+      "nb": "Kjæledyr",
+      "de": "Haustiere"
+    },
+    "Family": {
+      "ja": "家族",
+      "es": "Familia",
+      "fr": "Famille",
+      "pt": "Família",
+      "da": "Familie",
+      "sv": "Familj",
+      "nb": "Familie",
+      "de": "Familie"
+    },
+    "Children": {
+      "ja": "子ども",
+      "es": "Niños",
+      "fr": "Enfants",
+      "pt": "Crianças",
+      "da": "Børn",
+      "sv": "Barn",
+      "nb": "Barn",
+      "de": "Kinder"
+    },
+    "Art": {
+      "ja": "アート",
+      "es": "Arte",
+      "fr": "Art",
+      "pt": "Arte",
+      "da": "Kunst",
+      "sv": "Konst",
+      "nb": "Kunst",
+      "de": "Kunst"
+    },
+    "Transformations": {
+      "ja": "変身",
+      "es": "Transformaciones",
+      "fr": "Transformations",
+      "pt": "Transformações",
+      "da": "Transformationer",
+      "sv": "Transformationer",
+      "nb": "Transformasjoner",
+      "de": "Transformationen"
+    },
+    "Try on": {
+      "ja": "試着",
+      "es": "Prueba virtual",
+      "fr": "Essayage virtuel",
+      "pt": "Experimentar",
+      "da": "Prøv på",
+      "sv": "Prova på",
+      "nb": "Prøv på",
+      "de": "Anprobieren"
+    },
+    "Motion & Action": {
+      "ja": "モーション＆アクション",
+      "es": "Movimiento y acción",
+      "fr": "Mouvement et action",
+      "pt": "Movimento e ação",
+      "da": "Bevægelse og action",
+      "sv": "Rörelse och action",
+      "nb": "Bevegelse og action",
+      "de": "Bewegung & Action"
+    },
+    "Live photo": {
+      "ja": "ライブ写真",
+      "es": "Foto en vivo",
+      "fr": "Photo en direct",
+      "pt": "Foto ao vivo",
+      "da": "Live foto",
+      "sv": "Live-foto",
+      "nb": "Live-bilde",
+      "de": "Live-Foto"
+    },
+    "Anime Mood": {
+      "ja": "アニメムード",
+      "es": "Ambiente anime",
+      "fr": "Ambiance anime",
+      "pt": "Clima anime",
+      "da": "Anime-stemning",
+      "sv": "Animestämning",
+      "nb": "Anime-stemning",
+      "de": "Anime-Stimmung"
+    },
+    "Photo Session": {
+      "ja": "フォトセッション",
+      "es": "Sesión de fotos",
+      "fr": "Séance photo",
+      "pt": "Sessão de fotos",
+      "da": "Fotosession",
+      "sv": "Fotosession",
+      "nb": "Fotoøkt",
+      "de": "Fotosession"
+    },
+    "Hairstyle": {
+      "ja": "ヘアスタイル",
+      "es": "Peinado",
+      "fr": "Coiffure",
+      "pt": "Penteado",
+      "da": "Frisure",
+      "sv": "Frisyr",
+      "nb": "Frisyre",
+      "de": "Frisur"
+    },
+    "Profile Aura": {
+      "ja": "プロフィールオーラ",
+      "es": "Aura de perfil",
+      "fr": "Aura de profil",
+      "pt": "Aura de perfil",
+      "da": "Profil-aura",
+      "sv": "Profilaura",
+      "nb": "Profilaura",
+      "de": "Profilaura"
+    },
+    "Cringe": {
+      "ja": "クリンジ",
+      "es": "Cringe",
+      "fr": "Cringe",
+      "pt": "Cringe",
+      "da": "Cringe",
+      "sv": "Cringe",
+      "nb": "Cringe",
+      "de": "Cringe"
+    },
+    "Reels / Trends": {
+      "ja": "リール／トレンド",
+      "es": "Reels / Tendencias",
+      "fr": "Reels / Tendances",
+      "pt": "Reels / Tendências",
+      "da": "Reels / Trends",
+      "sv": "Reels / Trender",
+      "nb": "Reels / Trender",
+      "de": "Reels / Trends"
+    },
+    "Art Modes": {
+      "ja": "アートモード",
+      "es": "Modos artísticos",
+      "fr": "Modes artistiques",
+      "pt": "Modos artísticos",
+      "da": "Kunsttilstande",
+      "sv": "Konstlägen",
+      "nb": "Kunstmodi",
+      "de": "Kunstmodi"
+    },
+    "Fantasy": {
+      "ja": "ファンタジー",
+      "es": "Fantasía",
+      "fr": "Fantaisie",
+      "pt": "Fantasia",
+      "da": "Fantasy",
+      "sv": "Fantasi",
+      "nb": "Fantasy",
+      "de": "Fantasy"
+    },
+    "Style": {
+      "ja": "スタイル",
+      "es": "Estilo",
+      "fr": "Style",
+      "pt": "Estilo",
+      "da": "Stil",
+      "sv": "Stil",
+      "nb": "Stil",
+      "de": "Stil"
+    },
+    "Before & After": {
+      "ja": "ビフォー＆アフター",
+      "es": "Antes y después",
+      "fr": "Avant et après",
+      "pt": "Antes e depois",
+      "da": "Før og efter",
+      "sv": "Före och efter",
+      "nb": "Før og etter",
+      "de": "Vorher & Nachher"
+    },
+    "Uniform": {
+      "ja": "ユニフォーム",
+      "es": "Uniforme",
+      "fr": "Uniforme",
+      "pt": "Uniforme",
+      "da": "Uniform",
+      "sv": "Uniform",
+      "nb": "Uniform",
+      "de": "Uniform"
+    },
+    "Cute & Fun": {
+      "ja": "キュート＆ファン",
+      "es": "Lindo y divertido",
+      "fr": "Mignon et amusant",
+      "pt": "Fofo e divertido",
+      "da": "Sødt og sjovt",
+      "sv": "Gulligt och roligt",
+      "nb": "Søtt og morsomt",
+      "de": "Niedlich & Spaßig"
+    },
+    "Events": {
+      "ja": "イベント",
+      "es": "Eventos",
+      "fr": "Événements",
+      "pt": "Eventos",
+      "da": "Begivenheder",
+      "sv": "Evenemang",
+      "nb": "Arrangementer",
+      "de": "Events"
+    }
+  },
+  "templates": {
+    "1991": {
+      "ja": "1991",
+      "es": "1991",
+      "fr": "1991",
+      "pt": "1991",
+      "da": "1991",
+      "sv": "1991",
+      "nb": "1991",
+      "de": "1991"
+    },
+    "Aging": {
+      "ja": "エイジング",
+      "es": "Envejecimiento",
+      "fr": "Vieillissement",
+      "pt": "Envelhecimento",
+      "da": "Aldring",
+      "sv": "Åldrande",
+      "nb": "Aldring",
+      "de": "Altern"
+    },
+    "Air Kiss": {
+      "ja": "エアキス",
+      "es": "Beso al aire",
+      "fr": "Baiser aérien",
+      "pt": "Beijo no ar",
+      "da": "Luftkys",
+      "sv": "Luftkyss",
+      "nb": "Luftkyss",
+      "de": "Luftkuss"
+    },
+    "Angel Rise": {
+      "ja": "エンジェルライズ",
+      "es": "Ascenso de ángel",
+      "fr": "Élévation d'ange",
+      "pt": "Ascensão de anjo",
+      "da": "Engelopstigning",
+      "sv": "Ängeluppgång",
+      "nb": "Engeloppgang",
+      "de": "Engelsaufstieg"
+    },
+    "Animalfy": {
+      "ja": "アニマルファイ",
+      "es": "Animalfy",
+      "fr": "Animalfy",
+      "pt": "Animalfy",
+      "da": "Animalfy",
+      "sv": "Animalfy",
+      "nb": "Animalfy",
+      "de": "Animalfy"
+    },
+    "Anime": {
+      "ja": "アニメ",
+      "es": "Anime",
+      "fr": "Anime",
+      "pt": "Anime",
+      "da": "Anime",
+      "sv": "Anime",
+      "nb": "Anime",
+      "de": "Anime"
+    },
+    "Anime 90s": {
+      "ja": "Anime 90s",
+      "es": "Anime 90s",
+      "fr": "Anime 90s",
+      "pt": "Anime 90s",
+      "da": "Anime 90s",
+      "sv": "Anime 90s",
+      "nb": "Anime 90s",
+      "de": "Anime 90s"
+    },
+    "Anime Avatar": {
+      "ja": "アニメ アバター",
+      "es": "Avatar de Anime",
+      "fr": "Avatar Anime",
+      "pt": "Avatar de Anime",
+      "da": "Anime-avatar",
+      "sv": "Anime-avatar",
+      "nb": "Anime-avatar",
+      "de": "Anime-Avatar"
+    },
+    "Anime Style": {
+      "ja": "アニメスタイル",
+      "es": "Estilo anime",
+      "fr": "Style anime",
+      "pt": "Estilo anime",
+      "da": "Anime-stil",
+      "sv": "Anime-stil",
+      "nb": "Anime-stil",
+      "de": "Anime-Stil"
+    },
+    "Animefy": {
+      "ja": "アニメファイ",
+      "es": "Animefy",
+      "fr": "Animefy",
+      "pt": "Animefy",
+      "da": "Animefy",
+      "sv": "Animefy",
+      "nb": "Animefy",
+      "de": "Animefy"
+    },
+    "Attack": {
+      "ja": "アタック",
+      "es": "Ataque",
+      "fr": "Attaque",
+      "pt": "Ataque",
+      "da": "Angreb",
+      "sv": "Attack",
+      "nb": "Angrep",
+      "de": "Angriff"
+    },
+    "Attraction": {
+      "ja": "アトラクション",
+      "es": "Atracción",
+      "fr": "Attraction",
+      "pt": "Atração",
+      "da": "Attraktion",
+      "sv": "Attraktion",
+      "nb": "Attraksjon",
+      "de": "Attraktion"
+    },
+    "Auto": {
+      "ja": "オート",
+      "es": "Coche",
+      "fr": "Voiture",
+      "pt": "Carro",
+      "da": "Bil",
+      "sv": "Bil",
+      "nb": "Bil",
+      "de": "Auto"
+    },
+    "Baby": {
+      "ja": "ベビー",
+      "es": "Bebé",
+      "fr": "Bébé",
+      "pt": "Bebê",
+      "da": "Baby",
+      "sv": "Bebis",
+      "nb": "Baby",
+      "de": "Baby"
+    },
+    "Baby Face": {
+      "ja": "ベビーフェイス",
+      "es": "Cara de bebé",
+      "fr": "Visage de bébé",
+      "pt": "Rosto de bebê",
+      "da": "Babyansigt",
+      "sv": "Babyansikte",
+      "nb": "Babyansikt",
+      "de": "Babygesicht"
+    },
+    "Background": {
+      "ja": "バックグラウンド",
+      "es": "Fondo",
+      "fr": "Arrière-plan",
+      "pt": "Fundo",
+      "da": "Baggrund",
+      "sv": "Bakgrund",
+      "nb": "Bakgrunn",
+      "de": "Hintergrund"
+    },
+    "Balerina": {
+      "ja": "バレリーナ",
+      "es": "Bailarina",
+      "fr": "Ballerine",
+      "pt": "Bailarina",
+      "da": "Ballerina",
+      "sv": "Ballerina",
+      "nb": "Ballerina",
+      "de": "Ballerina"
+    },
+    "Barbershop": {
+      "ja": "バーバーショップ",
+      "es": "Barbería",
+      "fr": "Salon de coiffure",
+      "pt": "Barbearia",
+      "da": "Barbersalon",
+      "sv": "Barberarsalong",
+      "nb": "Barbersalong",
+      "de": "Friseursalon"
+    },
+    "Beach": {
+      "ja": "ビーチ",
+      "es": "Playa",
+      "fr": "Plage",
+      "pt": "Praia",
+      "da": "Strand",
+      "sv": "Strand",
+      "nb": "Strand",
+      "de": "Strand"
+    },
+    "Big Pet": {
+      "ja": "ビッグペット",
+      "es": "Mascota grande",
+      "fr": "Grand animal",
+      "pt": "Pet grande",
+      "da": "Stor kæledyr",
+      "sv": "Stor husdjur",
+      "nb": "Stort kjæledyr",
+      "de": "Großes Haustier"
+    },
+    "Black and white portrait": {
+      "ja": "白黒ポートレート",
+      "es": "Retrato en blanco y negro",
+      "fr": "Portrait en noir et blanc",
+      "pt": "Retrato em preto e branco",
+      "da": "Sort-hvidt portræt",
+      "sv": "Svartvitt porträtt",
+      "nb": "Svart-hvitt portrett",
+      "de": "Schwarz-Weiß-Porträt"
+    },
+    "Blizzard Impact": {
+      "ja": "ブリザードインパクト",
+      "es": "Impacto de ventisca",
+      "fr": "Impact blizzard",
+      "pt": "Impacto de nevasca",
+      "da": "Blizzard-påvirkning",
+      "sv": "Blizzardpåverkan",
+      "nb": "Blizzard-påvirkning",
+      "de": "Blizzard-Einschlag"
+    },
+    "Blockbuster": {
+      "ja": "ブロックバスター",
+      "es": "Blockbuster",
+      "fr": "Blockbuster",
+      "pt": "Blockbuster",
+      "da": "Blockbuster",
+      "sv": "Blockbuster",
+      "nb": "Blockbuster",
+      "de": "Blockbuster"
+    },
+    "Boss Girl": {
+      "ja": "ボスガール",
+      "es": "Jefa chica",
+      "fr": "Fille boss",
+      "pt": "Garota chefe",
+      "da": "Boss-pige",
+      "sv": "Boss-flicka",
+      "nb": "Boss-jente",
+      "de": "Boss-Mädchen"
+    },
+    "Boxing": {
+      "ja": "ボクシング",
+      "es": "Boxeo",
+      "fr": "Boxe",
+      "pt": "Boxe",
+      "da": "Boksning",
+      "sv": "Boxning",
+      "nb": "Boksing",
+      "de": "Boxen"
+    },
+    "Braid": {
+      "ja": "ブレイド",
+      "es": "Trenza",
+      "fr": "Tresse",
+      "pt": "Trança",
+      "da": "Fletning",
+      "sv": "Fläta",
+      "nb": "Flette",
+      "de": "Zopf"
+    },
+    "Bread": {
+      "ja": "ブレッド",
+      "es": "Pan",
+      "fr": "Pain",
+      "pt": "Pão",
+      "da": "Brød",
+      "sv": "Bröd",
+      "nb": "Brød",
+      "de": "Brot"
+    },
+    "Business": {
+      "ja": "ビジネス",
+      "es": "Negocios",
+      "fr": "Affaires",
+      "pt": "Negócios",
+      "da": "Forretning",
+      "sv": "Affärer",
+      "nb": "Forretning",
+      "de": "Geschäft"
+    },
+    "Carrotfy": {
+      "ja": "キャロットファイ",
+      "es": "Carrotfy",
+      "fr": "Carrotfy",
+      "pt": "Carrotfy",
+      "da": "Carrotfy",
+      "sv": "Carrotfy",
+      "nb": "Carrotfy",
+      "de": "Carrotfy"
+    },
+    "Cartoon": {
+      "ja": "カートゥーン",
+      "es": "Dibujos animados",
+      "fr": "Dessin animé",
+      "pt": "Desenho animado",
+      "da": "Tegneserie",
+      "sv": "Tecknad",
+      "nb": "Tegneserie",
+      "de": "Zeichentrick"
+    },
+    "Cartoon Dance": {
+      "ja": "カートゥーンダンス",
+      "es": "Baile de dibujos animados",
+      "fr": "Danse cartoon",
+      "pt": "Dança cartoon",
+      "da": "Tegneseriedans",
+      "sv": "Tecknad dans",
+      "nb": "Tegneseriedans",
+      "de": "Cartoon-Tanz"
+    },
+    "Cash": {
+      "ja": "キャッシュ",
+      "es": "Efectivo",
+      "fr": "Argent",
+      "pt": "Dinheiro",
+      "da": "Kontanter",
+      "sv": "Kontanter",
+      "nb": "Kontanter",
+      "de": "Bargeld"
+    },
+    "Catify": {
+      "ja": "キャッティファイ",
+      "es": "Catify",
+      "fr": "Catify",
+      "pt": "Catify",
+      "da": "Catify",
+      "sv": "Catify",
+      "nb": "Catify",
+      "de": "Catify"
+    },
+    "Chained Kiss": {
+      "ja": "チェインドキス",
+      "es": "Beso encadenado",
+      "fr": "Baiser enchaîné",
+      "pt": "Beijo acorrentado",
+      "da": "Kædet kys",
+      "sv": "Kedjad kyss",
+      "nb": "Kjedet kyss",
+      "de": "Geküsster Kuss"
+    },
+    "Champion": {
+      "ja": "チャンピオン",
+      "es": "Campeón",
+      "fr": "Champion",
+      "pt": "Campeão",
+      "da": "Mester",
+      "sv": "Mästare",
+      "nb": "Mester",
+      "de": "Sieger"
+    },
+    "Charm": {
+      "ja": "チャーム",
+      "es": "Encanto",
+      "fr": "Charme",
+      "pt": "Charme",
+      "da": "Charme",
+      "sv": "Charm",
+      "nb": "Charme",
+      "de": "Charme"
+    },
+    "Club": {
+      "ja": "クラブ",
+      "es": "Club",
+      "fr": "Club",
+      "pt": "Clube",
+      "da": "Klub",
+      "sv": "Klubb",
+      "nb": "Klubb",
+      "de": "Club"
+    },
+    "Cosmic Globe": {
+      "ja": "コズミックグローブ",
+      "es": "Globo cósmico",
+      "fr": "Globe cosmique",
+      "pt": "Globo cósmico",
+      "da": "Kosmisk globus",
+      "sv": "Kosmisk glob",
+      "nb": "Kosmisk globus",
+      "de": "Kosmische Kugel"
+    },
+    "Curls": {
+      "ja": "カール",
+      "es": "Rizos",
+      "fr": "Boucles",
+      "pt": "Cachos",
+      "da": "Krøller",
+      "sv": "Lockar",
+      "nb": "Krøller",
+      "de": "Locken"
+    },
+    "Cyberpunk": {
+      "ja": "サイバーパンク",
+      "es": "Cyberpunk",
+      "fr": "Cyberpunk",
+      "pt": "Cyberpunk",
+      "da": "Cyberpunk",
+      "sv": "Cyberpunk",
+      "nb": "Cyberpunk",
+      "de": "Cyberpunk"
+    },
+    "Dancing": {
+      "ja": "ダンシング",
+      "es": "Bailando",
+      "fr": "Danse",
+      "pt": "Dançando",
+      "da": "Dans",
+      "sv": "Dans",
+      "nb": "Dans",
+      "de": "Tanzen"
+    },
+    "Dinosaur": {
+      "ja": "ダイナソー",
+      "es": "Dinosaurio",
+      "fr": "Dinosaure",
+      "pt": "Dinossauro",
+      "da": "Dinosaur",
+      "sv": "Dinosaurie",
+      "nb": "Dinosaur",
+      "de": "Dinosaurier"
+    },
+    "Divinityfy": {
+      "ja": "ディビニティファイ",
+      "es": "Divinityfy",
+      "fr": "Divinityfy",
+      "pt": "Divinityfy",
+      "da": "Divinityfy",
+      "sv": "Divinityfy",
+      "nb": "Divinityfy",
+      "de": "Divinityfy"
+    },
+    "Doctor": {
+      "ja": "ドクター",
+      "es": "Médico",
+      "fr": "Docteur",
+      "pt": "Doutor",
+      "da": "Læge",
+      "sv": "Doktor",
+      "nb": "Lege",
+      "de": "Arzt"
+    },
+    "Doll": {
+      "ja": "ドール",
+      "es": "Muñeca",
+      "fr": "Poupée",
+      "pt": "Boneca",
+      "da": "Dukke",
+      "sv": "Docka",
+      "nb": "Dukke",
+      "de": "Puppe"
+    },
+    "Doubles": {
+      "ja": "ダブルス",
+      "es": "Dobles",
+      "fr": "Doubles",
+      "pt": "Duplas",
+      "da": "Double",
+      "sv": "Dubbel",
+      "nb": "Dobler",
+      "de": "Doppelgänger"
+    },
+    "Eclipse": {
+      "ja": "エクリプス",
+      "es": "Eclipse",
+      "fr": "Éclipse",
+      "pt": "Eclipse",
+      "da": "Formørkelse",
+      "sv": "Förmörkelse",
+      "nb": "Formørkelse",
+      "de": "Finsternis"
+    },
+    "Embrace": {
+      "ja": "エンブレイス",
+      "es": "Abrazo",
+      "fr": "Étreinte",
+      "pt": "Abraço",
+      "da": "Omfavnelse",
+      "sv": "Omfamning",
+      "nb": "Omfavnelse",
+      "de": "Umarmung"
+    },
+    "Epic Portreit": {
+      "ja": "エピックポートレート",
+      "es": "Retrato épico",
+      "fr": "Portrait épique",
+      "pt": "Retrato épico",
+      "da": "Episk portræt",
+      "sv": "Episkt porträtt",
+      "nb": "Episk portrett",
+      "de": "Episches Porträt"
+    },
+    "Escape": {
+      "ja": "エスケープ",
+      "es": "Huida",
+      "fr": "Évasion",
+      "pt": "Fuga",
+      "da": "Flugt",
+      "sv": "Flykt",
+      "nb": "Flukt",
+      "de": "Flucht"
+    },
+    "Face to Face": {
+      "ja": "フェイス・トゥ・フェイス",
+      "es": "Cara a cara",
+      "fr": "Face à face",
+      "pt": "Cara a cara",
+      "da": "Ansigt til ansigt",
+      "sv": "Ansikte mot ansikte",
+      "nb": "Ansikt til ansikt",
+      "de": "Von Angesicht zu Angesicht"
+    },
+    "Familyfy": {
+      "ja": "ファミリーファイ",
+      "es": "Familyfy",
+      "fr": "Familyfy",
+      "pt": "Familyfy",
+      "da": "Familyfy",
+      "sv": "Familyfy",
+      "nb": "Familyfy",
+      "de": "Familyfy"
+    },
+    "Fire": {
+      "ja": "ファイア",
+      "es": "Fuego",
+      "fr": "Feu",
+      "pt": "Fogo",
+      "da": "Ild",
+      "sv": "Eld",
+      "nb": "Ild",
+      "de": "Feuer"
+    },
+    "Fire Girl": {
+      "ja": "ファイアガール",
+      "es": "Chica de fuego",
+      "fr": "Fille de feu",
+      "pt": "Garota de fogo",
+      "da": "Ildpige",
+      "sv": "Eldflicka",
+      "nb": "Ildjente",
+      "de": "Feuer-Mädchen"
+    },
+    "Firefighter": {
+      "ja": "ファイアファイター",
+      "es": "Bombero",
+      "fr": "Pompier",
+      "pt": "Bombeiro",
+      "da": "Brandmand",
+      "sv": "Brandman",
+      "nb": "Brannmann",
+      "de": "Feuerwehrmann"
+    },
+    "Freedom": {
+      "ja": "フリーダム",
+      "es": "Libertad",
+      "fr": "Liberté",
+      "pt": "Liberdade",
+      "da": "Frihed",
+      "sv": "Frihet",
+      "nb": "Frihet",
+      "de": "Freiheit"
+    },
+    "GTA VI": {
+      "ja": "GTA VI",
+      "es": "GTA VI",
+      "fr": "GTA VI",
+      "pt": "GTA VI",
+      "da": "GTA VI",
+      "sv": "GTA VI",
+      "nb": "GTA VI",
+      "de": "GTA VI"
+    },
+    "Ghibli": {
+      "ja": "ジブリ",
+      "es": "Ghibli",
+      "fr": "Ghibli",
+      "pt": "Ghibli",
+      "da": "Ghibli",
+      "sv": "Ghibli",
+      "nb": "Ghibli",
+      "de": "Ghibli"
+    },
+    "Giantfy": {
+      "ja": "ジャイアントファイ",
+      "es": "Giantfy",
+      "fr": "Giantfy",
+      "pt": "Giantfy",
+      "da": "Giantfy",
+      "sv": "Giantfy",
+      "nb": "Giantfy",
+      "de": "Giantfy"
+    },
+    "Graffity": {
+      "ja": "グラフィティ",
+      "es": "Grafiti",
+      "fr": "Graffiti",
+      "pt": "Grafite",
+      "da": "Graffiti",
+      "sv": "Graffiti",
+      "nb": "Graffiti",
+      "de": "Graffiti"
+    },
+    "Happy B-Day": {
+      "ja": "ハッピー B-Day",
+      "es": "Feliz B-Day",
+      "fr": "Joyeux B-Day",
+      "pt": "Feliz B-Day",
+      "da": "God B-Day",
+      "sv": "Grattis B-Day",
+      "nb": "Gratulerer B-Day",
+      "de": "Alles Gute zum Geburtstag"
+    },
+    "Happy Birthday": {
+      "ja": "ハッピーバースデー",
+      "es": "Feliz Cumpleaños",
+      "fr": "Joyeux Anniversaire",
+      "pt": "Feliz Aniversário",
+      "da": "Tillykke med fødselsdagen",
+      "sv": "Grattis på födelsedagen",
+      "nb": "Gratulerer med dagen",
+      "de": "Alles Gute zum Geburtstag"
+    },
+    "High Tail": {
+      "ja": "ハイテール",
+      "es": "Cola Alta",
+      "fr": "Queue Haute",
+      "pt": "Cauda Alta",
+      "da": "Høj Hale",
+      "sv": "Hög Svans",
+      "nb": "Høy Hale",
+      "de": "Hoher Schwanz"
+    },
+    "History": {
+      "ja": "ヒストリー",
+      "es": "Historia",
+      "fr": "Histoire",
+      "pt": "História",
+      "da": "Historie",
+      "sv": "Historia",
+      "nb": "Historie",
+      "de": "Geschichte"
+    },
+    "Holiday": {
+      "ja": "ホリデー",
+      "es": "Vacaciones",
+      "fr": "Vacances",
+      "pt": "Férias",
+      "da": "Ferie",
+      "sv": "Semester",
+      "nb": "Ferie",
+      "de": "Urlaub"
+    },
+    "Hug Yourself": {
+      "ja": "自分を抱きしめて",
+      "es": "Abrázate",
+      "fr": "Serre-toi dans tes bras",
+      "pt": "Abrace-se",
+      "da": "Kram dig selv",
+      "sv": "Kram dig själv",
+      "nb": "Klem deg selv",
+      "de": "Umarme dich selbst"
+    },
+    "Ice Drip": {
+      "ja": "アイスドリップ",
+      "es": "Goteo de Hielo",
+      "fr": "Goutte de Glace",
+      "pt": "Gotejamento de Gelo",
+      "da": "Is Dryp",
+      "sv": "Is Dropp",
+      "nb": "Is Drypp",
+      "de": "Eis-Tropfen"
+    },
+    "In Black": {
+      "ja": "イン ブラック",
+      "es": "En Negro",
+      "fr": "En Noir",
+      "pt": "Em Preto",
+      "da": "I Sort",
+      "sv": "I Svart",
+      "nb": "I Svart",
+      "de": "In Schwarz"
+    },
+    "Kare": {
+      "ja": "Kare",
+      "es": "Kare",
+      "fr": "Kare",
+      "pt": "Kare",
+      "da": "Kare",
+      "sv": "Kare",
+      "nb": "Kare",
+      "de": "Kare"
+    },
+    "Kid": {
+      "ja": "キッド",
+      "es": "Niño",
+      "fr": "Enfant",
+      "pt": "Criança",
+      "da": "Barn",
+      "sv": "Barn",
+      "nb": "Barn",
+      "de": "Kind"
+    },
+    "Laughter": {
+      "ja": "笑い",
+      "es": "Risa",
+      "fr": "Rire",
+      "pt": "Riso",
+      "da": "Latter",
+      "sv": "Skratt",
+      "nb": "Latter",
+      "de": "Lachen"
+    },
+    "Lego": {
+      "ja": "Lego",
+      "es": "Lego",
+      "fr": "Lego",
+      "pt": "Lego",
+      "da": "Lego",
+      "sv": "Lego",
+      "nb": "Lego",
+      "de": "Lego"
+    },
+    "Lie": {
+      "ja": "嘘",
+      "es": "Mentira",
+      "fr": "Mensonge",
+      "pt": "Mentira",
+      "da": "Løgn",
+      "sv": "Lögn",
+      "nb": "Løgn",
+      "de": "Lüge"
+    },
+    "Long hair": {
+      "ja": "ロングヘア",
+      "es": "Pelo Largo",
+      "fr": "Longs Cheveux",
+      "pt": "Cabelo Longo",
+      "da": "Langt Hår",
+      "sv": "Långt Hår",
+      "nb": "Langt Hår",
+      "de": "Langes Haar"
+    },
+    "Love": {
+      "ja": "愛",
+      "es": "Amor",
+      "fr": "Amour",
+      "pt": "Amor",
+      "da": "Kærlighed",
+      "sv": "Kärlek",
+      "nb": "Kjærlighet",
+      "de": "Liebe"
+    },
+    "Luxury": {
+      "ja": "ラグジュアリー",
+      "es": "Lujo",
+      "fr": "Luxe",
+      "pt": "Luxo",
+      "da": "Luksus",
+      "sv": "Lyx",
+      "nb": "Luksus",
+      "de": "Luxus"
+    },
+    "Make-up": {
+      "ja": "メイクアップ",
+      "es": "Maquillaje",
+      "fr": "Maquillage",
+      "pt": "Maquiagem",
+      "da": "Makeup",
+      "sv": "Smink",
+      "nb": "Sminke",
+      "de": "Schminke"
+    },
+    "Marry Me": {
+      "ja": "結婚して",
+      "es": "Cásate Conmigo",
+      "fr": "Épouse-moi",
+      "pt": "Case-se Comigo",
+      "da": "Gift dig med mig",
+      "sv": "Gift dig med mig",
+      "nb": "Gift deg med meg",
+      "de": "Heirate mich"
+    },
+    "Matrix Jump": {
+      "ja": "Matrix Jump",
+      "es": "Matrix Jump",
+      "fr": "Matrix Jump",
+      "pt": "Matrix Jump",
+      "da": "Matrix Jump",
+      "sv": "Matrix Jump",
+      "nb": "Matrix Jump",
+      "de": "Matrix Jump"
+    },
+    "Memory": {
+      "ja": "メモリー",
+      "es": "Memoria",
+      "fr": "Mémoire",
+      "pt": "Memória",
+      "da": "Hukommelse",
+      "sv": "Minne",
+      "nb": "Minne",
+      "de": "Erinnerung"
+    },
+    "Merry Christmas": {
+      "ja": "メリークリスマス",
+      "es": "Feliz Navidad",
+      "fr": "Joyeux Noël",
+      "pt": "Feliz Natal",
+      "da": "Glædelig Jul",
+      "sv": "God Jul",
+      "nb": "God Jul",
+      "de": "Frohe Weihnachten"
+    },
+    "Moment": {
+      "ja": "モーメント",
+      "es": "Momento",
+      "fr": "Moment",
+      "pt": "Momento",
+      "da": "Øjeblik",
+      "sv": "Ögonblick",
+      "nb": "Øyeblikk",
+      "de": "Moment"
+    },
+    "Moon Timelapse": {
+      "ja": "ムーン タイムラプス",
+      "es": "Timelapse de la Luna",
+      "fr": "Timelapse de la Lune",
+      "pt": "Timelapse da Lua",
+      "da": "Måne Timelapse",
+      "sv": "Måne Timelapse",
+      "nb": "Måne Timelapse",
+      "de": "Mond Timelapse"
+    },
+    "Morning": {
+      "ja": "モーニング",
+      "es": "Mañana",
+      "fr": "Matin",
+      "pt": "Manhã",
+      "da": "Morgen",
+      "sv": "Morgon",
+      "nb": "Morgen",
+      "de": "Morgen"
+    },
+    "Muppet": {
+      "ja": "Muppet",
+      "es": "Muppet",
+      "fr": "Muppet",
+      "pt": "Muppet",
+      "da": "Muppet",
+      "sv": "Muppet",
+      "nb": "Muppet",
+      "de": "Muppet"
+    },
+    "Muscle Man": {
+      "ja": "マッスルマン",
+      "es": "Hombre Musculoso",
+      "fr": "Homme Musclé",
+      "pt": "Homem Musculoso",
+      "da": "Muskuløs Mand",
+      "sv": "Muskulös Man",
+      "nb": "Muskuløs Mann",
+      "de": "Muskelmann"
+    },
+    "Nature": {
+      "ja": "ネイチャー",
+      "es": "Naturaleza",
+      "fr": "Nature",
+      "pt": "Natureza",
+      "da": "Natur",
+      "sv": "Natur",
+      "nb": "Natur",
+      "de": "Natur"
+    },
+    "Network": {
+      "ja": "ネットワーク",
+      "es": "Red",
+      "fr": "Réseau",
+      "pt": "Rede",
+      "da": "Netværk",
+      "sv": "Nätverk",
+      "nb": "Nettverk",
+      "de": "Netzwerk"
+    },
+    "News": {
+      "ja": "ニュース",
+      "es": "Noticias",
+      "fr": "Actualités",
+      "pt": "Notícias",
+      "da": "Nyheder",
+      "sv": "Nyheter",
+      "nb": "Nyheter",
+      "de": "Nachrichten"
+    },
+    "Nod": {
+      "ja": "頷き",
+      "es": "Asentimiento",
+      "fr": "Hochement",
+      "pt": "Aceno",
+      "da": "Nikke",
+      "sv": "Nicka",
+      "nb": "Nikke",
+      "de": "Nicken"
+    },
+    "Origami Rain": {
+      "ja": "折り紙レイン",
+      "es": "Lluvia de Origami",
+      "fr": "Pluie d'Origami",
+      "pt": "Chuva de Origami",
+      "da": "Origami Regn",
+      "sv": "Origami Regn",
+      "nb": "Origami Regn",
+      "de": "Origami Regen"
+    },
+    "Oscar": {
+      "ja": "Oscar",
+      "es": "Oscar",
+      "fr": "Oscar",
+      "pt": "Oscar",
+      "da": "Oscar",
+      "sv": "Oscar",
+      "nb": "Oscar",
+      "de": "Oscar"
+    },
+    "Paradise": {
+      "ja": "パラダイス",
+      "es": "Paraíso",
+      "fr": "Paradis",
+      "pt": "Paraíso",
+      "da": "Paradis",
+      "sv": "Paradiset",
+      "nb": "Paradis",
+      "de": "Paradies"
+    },
+    "Parallel World": {
+      "ja": "パラレルワールド",
+      "es": "Mundo Paralelo",
+      "fr": "Monde Parallèle",
+      "pt": "Mundo Paralelo",
+      "da": "Parallel Verden",
+      "sv": "Parallell Värld",
+      "nb": "Parallell Verden",
+      "de": "Parallele Welt"
+    },
+    "Pet's Birthday": {
+      "ja": "ペットのバースデー",
+      "es": "Cumpleaños de la Mascota",
+      "fr": "Anniversaire de l'Animal",
+      "pt": "Aniversário do Pet",
+      "da": "Kæledyrs Fødselsdag",
+      "sv": "Husdjurets Födelsedag",
+      "nb": "Kjæledyrs Bursdag",
+      "de": "Haustier Geburtstag"
+    },
+    "Phoenix": {
+      "ja": "フェニックス",
+      "es": "Fénix",
+      "fr": "Phénix",
+      "pt": "Fênix",
+      "da": "Føniks",
+      "sv": "Feniks",
+      "nb": "Føniks",
+      "de": "Phönix"
+    },
+    "Picture": {
+      "ja": "ピクチャー",
+      "es": "Imagen",
+      "fr": "Image",
+      "pt": "Imagem",
+      "da": "Billede",
+      "sv": "Bild",
+      "nb": "Bilde",
+      "de": "Bild"
+    },
+    "Pilot": {
+      "ja": "パイロット",
+      "es": "Piloto",
+      "fr": "Pilote",
+      "pt": "Piloto",
+      "da": "Pilot",
+      "sv": "Pilot",
+      "nb": "Pilot",
+      "de": "Pilot"
+    },
+    "Polaroid": {
+      "ja": "Polaroid",
+      "es": "Polaroid",
+      "fr": "Polaroid",
+      "pt": "Polaroid",
+      "da": "Polaroid",
+      "sv": "Polaroid",
+      "nb": "Polaroid",
+      "de": "Polaroid"
+    },
+    "Pop Art": {
+      "ja": "Pop Art",
+      "es": "Pop Art",
+      "fr": "Pop Art",
+      "pt": "Pop Art",
+      "da": "Pop Art",
+      "sv": "Pop Art",
+      "nb": "Pop Art",
+      "de": "Pop Art"
+    },
+    "Portrait": {
+      "ja": "ポートレート",
+      "es": "Retrato",
+      "fr": "Portrait",
+      "pt": "Retrato",
+      "da": "Portræt",
+      "sv": "Porträtt",
+      "nb": "Portrett",
+      "de": "Porträt"
+    },
+    "President": {
+      "ja": "プレジデント",
+      "es": "Presidente",
+      "fr": "Président",
+      "pt": "Presidente",
+      "da": "Præsident",
+      "sv": "President",
+      "nb": "President",
+      "de": "Präsident"
+    },
+    "Profile": {
+      "ja": "プロフィール",
+      "es": "Perfil",
+      "fr": "Profil",
+      "pt": "Perfil",
+      "da": "Profil",
+      "sv": "Profil",
+      "nb": "Profil",
+      "de": "Profil"
+    },
+    "Punk Orbit": {
+      "ja": "パンクオービット",
+      "es": "Órbita Punk",
+      "fr": "Orbite Punk",
+      "pt": "Órbita Punk",
+      "da": "Punk Orbit",
+      "sv": "Punk Orbit",
+      "nb": "Punk Orbit",
+      "de": "Punk Orbit"
+    },
+    "Rain": {
+      "ja": "レイン",
+      "es": "Lluvia",
+      "fr": "Pluie",
+      "pt": "Chuva",
+      "da": "Regn",
+      "sv": "Regn",
+      "nb": "Regn",
+      "de": "Regen"
+    },
+    "Red Carpet": {
+      "ja": "レッドカーペット",
+      "es": "Alfombra Roja",
+      "fr": "Tapis Rouge",
+      "pt": "Tapete Vermelho",
+      "da": "Rød Løber",
+      "sv": "Röd Matta",
+      "nb": "Rød Løper",
+      "de": "Roter Teppich"
+    },
+    "Reduce": {
+      "ja": "リデュース",
+      "es": "Reducir",
+      "fr": "Réduire",
+      "pt": "Reduzir",
+      "da": "Reducer",
+      "sv": "Minska",
+      "nb": "Reduser",
+      "de": "Reduzieren"
+    },
+    "Renovation": {
+      "ja": "リノベーション",
+      "es": "Renovación",
+      "fr": "Rénovation",
+      "pt": "Renovação",
+      "da": "Renovering",
+      "sv": "Renovering",
+      "nb": "Renovering",
+      "de": "Renovierung"
+    },
+    "Rock Star": {
+      "ja": "ロックスター",
+      "es": "Estrella del Rock",
+      "fr": "Star du Rock",
+      "pt": "Estrela do Rock",
+      "da": "Rockstjerne",
+      "sv": "Rockstjärna",
+      "nb": "Rockestjerne",
+      "de": "Rockstar"
+    },
+    "Rufers": {
+      "ja": "Rufers",
+      "es": "Rufers",
+      "fr": "Rufers",
+      "pt": "Rufers",
+      "da": "Rufers",
+      "sv": "Rufers",
+      "nb": "Rufers",
+      "de": "Rufers"
+    },
+    "Selfie with Messi": {
+      "ja": "メッシとセルフィー",
+      "es": "Selfie con Messi",
+      "fr": "Selfie avec Messi",
+      "pt": "Selfie com Messi",
+      "da": "Selfie med Messi",
+      "sv": "Selfie med Messi",
+      "nb": "Selfie med Messi",
+      "de": "Selfie mit Messi"
+    },
+    "Shadow Life": {
+      "ja": "シャドウライフ",
+      "es": "Vida en las Sombras",
+      "fr": "Vie d'Ombre",
+      "pt": "Vida nas Sombras",
+      "da": "Skygge Liv",
+      "sv": "Skuggliv",
+      "nb": "Skygge Liv",
+      "de": "Schattenleben"
+    },
+    "Sight": {
+      "ja": "サイト",
+      "es": "Vista",
+      "fr": "Vue",
+      "pt": "Visão",
+      "da": "Syn",
+      "sv": "Syn",
+      "nb": "Syn",
+      "de": "Sicht"
+    },
+    "Sitting": {
+      "ja": "シッティング",
+      "es": "Sentado",
+      "fr": "Assis",
+      "pt": "Sentado",
+      "da": "Siddende",
+      "sv": "Sittande",
+      "nb": "Sittende",
+      "de": "Sitzend"
+    },
+    "Skyscraper": {
+      "ja": "スカイスクレイパー",
+      "es": "Rascacielos",
+      "fr": "Gratte-ciel",
+      "pt": "Arranha-céu",
+      "da": "Skyskraber",
+      "sv": "Skyskrapa",
+      "nb": "Skyskraper",
+      "de": "Wolkenkratzer"
+    },
+    "Slow Motion": {
+      "ja": "スローモーション",
+      "es": "Cámara Lenta",
+      "fr": "Ralenti",
+      "pt": "Câmera Lenta",
+      "da": "Slowmotion",
+      "sv": "Ultrarapid",
+      "nb": "Sakte film",
+      "de": "Zeitlupe"
+    },
+    "Smile": {
+      "ja": "スマイル",
+      "es": "Sonrisa",
+      "fr": "Sourire",
+      "pt": "Sorriso",
+      "da": "Smil",
+      "sv": "Leende",
+      "nb": "Smil",
+      "de": "Lächeln"
+    },
+    "Social Network": {
+      "ja": "ソーシャルネットワーク",
+      "es": "Red Social",
+      "fr": "Réseau Social",
+      "pt": "Rede Social",
+      "da": "Socialt Netværk",
+      "sv": "Socialt Nätverk",
+      "nb": "Sosialt Nettverk",
+      "de": "Soziales Netzwerk"
+    },
+    "Squish": {
+      "ja": "スクイッシュ",
+      "es": "Aplastar",
+      "fr": "Écraser",
+      "pt": "Esmagar",
+      "da": "Klemme",
+      "sv": "Klämma",
+      "nb": "Klemme",
+      "de": "Quetschen"
+    },
+    "Stamp": {
+      "ja": "スタンプ",
+      "es": "Sello",
+      "fr": "Tampon",
+      "pt": "Carimbo",
+      "da": "Stempel",
+      "sv": "Stämpel",
+      "nb": "Stempel",
+      "de": "Stempel"
+    },
+    "Standing": {
+      "ja": "スタンディング",
+      "es": "De pie",
+      "fr": "Debout",
+      "pt": "Em pé",
+      "da": "Stående",
+      "sv": "Stående",
+      "nb": "Stående",
+      "de": "Stehend"
+    },
+    "Stars 1950": {
+      "ja": "スターズ1950",
+      "es": "Estrellas 1950",
+      "fr": "Vedettes 1950",
+      "pt": "Estrelas 1950",
+      "da": "Stjerner 1950",
+      "sv": "Stjärnor 1950",
+      "nb": "Stjerner 1950",
+      "de": "Filmstars 1950"
+    },
+    "Substitute": {
+      "ja": "サブスティテュート",
+      "es": "Sustituto",
+      "fr": "Substitut",
+      "pt": "Substituto",
+      "da": "Substitut",
+      "sv": "Substitut",
+      "nb": "Substitutt",
+      "de": "Ersatz"
+    },
+    "Super Сar": {
+      "ja": "Super Car",
+      "es": "Super Car",
+      "fr": "Super Car",
+      "pt": "Super Car",
+      "da": "Super Car",
+      "sv": "Super Car",
+      "nb": "Super Car",
+      "de": "Super Car"
+    },
+    "Superheroes": {
+      "ja": "スーパーヒーロー",
+      "es": "Superhéroes",
+      "fr": "Super-héros",
+      "pt": "Super-heróis",
+      "da": "Superhelte",
+      "sv": "Superhjältar",
+      "nb": "Superhelter",
+      "de": "Superhelden"
+    },
+    "Surfing": {
+      "ja": "サーフィン",
+      "es": "Surf",
+      "fr": "Surf",
+      "pt": "Surfe",
+      "da": "Surfing",
+      "sv": "Surfing",
+      "nb": "Surfing",
+      "de": "Surfen"
+    },
+    "Swing": {
+      "ja": "スイング",
+      "es": "Columpio",
+      "fr": "Balançoire",
+      "pt": "Balanço",
+      "da": "Gynge",
+      "sv": "Gunga",
+      "nb": "Gynge",
+      "de": "Schaukel"
+    },
+    "Tale": {
+      "ja": "テイル",
+      "es": "Cuento",
+      "fr": "Conte",
+      "pt": "Conto",
+      "da": "Fortælling",
+      "sv": "Saga",
+      "nb": "Fortelling",
+      "de": "Märchen"
+    },
+    "Tattoo": {
+      "ja": "タトゥー",
+      "es": "Tatuaje",
+      "fr": "Tatouage",
+      "pt": "Tatuagem",
+      "da": "Tatovering",
+      "sv": "Tatuerings",
+      "nb": "Tatovering",
+      "de": "Tätowierung"
+    },
+    "Tattoo Prank": {
+      "ja": "タトゥードッキリ",
+      "es": "Broma de Tatuaje",
+      "fr": "Blague de Tatouage",
+      "pt": "Pegadinha de Tatuagem",
+      "da": "Tatoveringsspøg",
+      "sv": "Tatueringsskämt",
+      "nb": "Tatoveringsspøk",
+      "de": "Tattoo-Streich"
+    },
+    "Teacher": {
+      "ja": "ティーチャー",
+      "es": "Profesor",
+      "fr": "Professeur",
+      "pt": "Professor",
+      "da": "Lærer",
+      "sv": "Lärare",
+      "nb": "Lærer",
+      "de": "Lehrer"
+    },
+    "Tennis": {
+      "ja": "テニス",
+      "es": "Tenis",
+      "fr": "Tennis",
+      "pt": "Tênis",
+      "da": "Tennis",
+      "sv": "Tennis",
+      "nb": "Tennis",
+      "de": "Tennis"
+    },
+    "The Fallen Angel": {
+      "ja": "堕天使",
+      "es": "El Ángel Caído",
+      "fr": "L'Ange Déchu",
+      "pt": "O Anjo Caído",
+      "da": "Den Faldne Engel",
+      "sv": "Den Fallna Ängeln",
+      "nb": "Den Falne Engelen",
+      "de": "Der Gefallene Engel"
+    },
+    "The Ice Queen": {
+      "ja": "氷の女王",
+      "es": "La Reina de Hielo",
+      "fr": "La Reine des Glaces",
+      "pt": "A Rainha do Gelo",
+      "da": "Isdronningen",
+      "sv": "Isdrottningen",
+      "nb": "Isdronningen",
+      "de": "Die Eiskönigin"
+    },
+    "The Sea Wolf": {
+      "ja": "海の狼",
+      "es": "El Lobo de Mar",
+      "fr": "Le Loup de Mer",
+      "pt": "O Lobo do Mar",
+      "da": "Søulven",
+      "sv": "Sjövargen",
+      "nb": "Sjøulven",
+      "de": "Der Seewolf"
+    },
+    "The miner": {
+      "ja": "鉱夫",
+      "es": "El Minero",
+      "fr": "Le Mineur",
+      "pt": "O Mineiro",
+      "da": "Minearbejderen",
+      "sv": "Gruvarbetaren",
+      "nb": "Gruvearbeideren",
+      "de": "Der Bergmann"
+    },
+    "The podium": {
+      "ja": "表彰台",
+      "es": "El Podio",
+      "fr": "Le Podium",
+      "pt": "O Pódio",
+      "da": "Podiet",
+      "sv": "Prispallen",
+      "nb": "Seierspallen",
+      "de": "Das Podium"
+    },
+    "Timeless": {
+      "ja": "タイムレス",
+      "es": "Atemporal",
+      "fr": "Intemporel",
+      "pt": "Atemporal",
+      "da": "Tidløs",
+      "sv": "Tidlös",
+      "nb": "Tidløs",
+      "de": "Zeitlos"
+    },
+    "Together": {
+      "ja": "トゥギャザー",
+      "es": "Juntos",
+      "fr": "Ensemble",
+      "pt": "Juntos",
+      "da": "Sammen",
+      "sv": "Tillsammans",
+      "nb": "Sammen",
+      "de": "Zusammen"
+    },
+    "Tornado Wedding": {
+      "ja": "トルネードウェディング",
+      "es": "Boda Tornado",
+      "fr": "Mariage Tornade",
+      "pt": "Casamento Tornado",
+      "da": "Tornadobryllup",
+      "sv": "Tornadobröllop",
+      "nb": "Tornadobryllup",
+      "de": "Tornado-Hochzeit"
+    },
+    "Tourist": {
+      "ja": "ツーリスト",
+      "es": "Turista",
+      "fr": "Touriste",
+      "pt": "Turista",
+      "da": "Turist",
+      "sv": "Turist",
+      "nb": "Turist",
+      "de": "Tourist"
+    },
+    "Try On Boho Chic": {
+      "ja": "ボーホーシック試着",
+      "es": "Probar Boho Chic",
+      "fr": "Essayage Boho Chic",
+      "pt": "Experimentar Boho Chic",
+      "da": "Prøv Boho Chic",
+      "sv": "Prova Boho Chic",
+      "nb": "Prøv Boho Chic",
+      "de": "Anprobieren Boho Chic"
+    },
+    "Try On Boho Western": {
+      "ja": "ボーホーウエスタン試着",
+      "es": "Probar Boho Western",
+      "fr": "Essayage Boho Western",
+      "pt": "Experimentar Boho Western",
+      "da": "Prøv Boho Western",
+      "sv": "Prova Boho Western",
+      "nb": "Prøv Boho Western",
+      "de": "Anprobieren Boho Western"
+    },
+    "Try On Classic Preppy": {
+      "ja": "クラシックプレッピー試着",
+      "es": "Probar Classic Preppy",
+      "fr": "Essayage Classic Preppy",
+      "pt": "Experimentar Classic Preppy",
+      "da": "Prøv Classic Preppy",
+      "sv": "Prova Classic Preppy",
+      "nb": "Prøv Classic Preppy",
+      "de": "Anprobieren Classic Preppy"
+    },
+    "Try On Classic Preppy 2": {
+      "ja": "クラシックプレッピー試着 2",
+      "es": "Probar Classic Preppy 2",
+      "fr": "Essayage Classic Preppy 2",
+      "pt": "Experimentar Classic Preppy 2",
+      "da": "Prøv Classic Preppy 2",
+      "sv": "Prova Classic Preppy 2",
+      "nb": "Prøv Classic Preppy 2",
+      "de": "Anprobieren Classic Preppy 2"
+    },
+    "Try On Classic Preppy 3": {
+      "ja": "クラシックプレッピー試着 3",
+      "es": "Probar Classic Preppy 3",
+      "fr": "Essayage Classic Preppy 3",
+      "pt": "Experimentar Classic Preppy 3",
+      "da": "Prøv Classic Preppy 3",
+      "sv": "Prova Classic Preppy 3",
+      "nb": "Prøv Classic Preppy 3",
+      "de": "Anprobieren Classic Preppy 3"
+    },
+    "Try On Classic Preppy 4": {
+      "ja": "クラシックプレッピー試着 4",
+      "es": "Probar Classic Preppy 4",
+      "fr": "Essayage Classic Preppy 4",
+      "pt": "Experimentar Classic Preppy 4",
+      "da": "Prøv Classic Preppy 4",
+      "sv": "Prova Classic Preppy 4",
+      "nb": "Prøv Classic Preppy 4",
+      "de": "Anprobieren Classic Preppy 4"
+    },
+    "Try On Classic Preppy 5": {
+      "ja": "クラシックプレッピー試着 5",
+      "es": "Probar Classic Preppy 5",
+      "fr": "Essayage Classic Preppy 5",
+      "pt": "Experimentar Classic Preppy 5",
+      "da": "Prøv Classic Preppy 5",
+      "sv": "Prova Classic Preppy 5",
+      "nb": "Prøv Classic Preppy 5",
+      "de": "Anprobieren Classic Preppy 5"
+    },
+    "Try On Classic Preppy 6": {
+      "ja": "クラシックプレッピー試着 6",
+      "es": "Probar Classic Preppy 6",
+      "fr": "Essayage Classic Preppy 6",
+      "pt": "Experimentar Classic Preppy 6",
+      "da": "Prøv Classic Preppy 6",
+      "sv": "Prova Classic Preppy 6",
+      "nb": "Prøv Classic Preppy 6",
+      "de": "Anprobieren Classic Preppy 6"
+    },
+    "Try On Classic Preppy 7": {
+      "ja": "クラシックプレッピー試着 7",
+      "es": "Probar Classic Preppy 7",
+      "fr": "Essayage Classic Preppy 7",
+      "pt": "Experimentar Classic Preppy 7",
+      "da": "Prøv Classic Preppy 7",
+      "sv": "Prova Classic Preppy 7",
+      "nb": "Prøv Classic Preppy 7",
+      "de": "Anprobieren Classic Preppy 7"
+    },
+    "Try On Classic Preppy 8": {
+      "ja": "クラシックプレッピー試着 8",
+      "es": "Probar Classic Preppy 8",
+      "fr": "Essayage Classic Preppy 8",
+      "pt": "Experimentar Classic Preppy 8",
+      "da": "Prøv Classic Preppy 8",
+      "sv": "Prova Classic Preppy 8",
+      "nb": "Prøv Classic Preppy 8",
+      "de": "Anprobieren Classic Preppy 8"
+    },
+    "Try On Cocktail Chic": {
+      "ja": "カクテルシック試着",
+      "es": "Probar Cocktail Chic",
+      "fr": "Essayage Cocktail Chic",
+      "pt": "Experimentar Cocktail Chic",
+      "da": "Prøv Cocktail Chic",
+      "sv": "Prova Cocktail Chic",
+      "nb": "Prøv Cocktail Chic",
+      "de": "Anprobieren Cocktail Chic"
+    },
+    "Try On Gothic Lolita": {
+      "ja": "ゴシックロリータ試着",
+      "es": "Probar Gothic Lolita",
+      "fr": "Essayage Gothic Lolita",
+      "pt": "Experimentar Gothic Lolita",
+      "da": "Prøv Gothic Lolita",
+      "sv": "Prova Gothic Lolita",
+      "nb": "Prøv Gothic Lolita",
+      "de": "Anprobieren Gothic Lolita"
+    },
+    "Try On Gothic Lolita 2": {
+      "ja": "ゴシックロリータ試着 2",
+      "es": "Probar Gothic Lolita 2",
+      "fr": "Essayage Gothic Lolita 2",
+      "pt": "Experimentar Gothic Lolita 2",
+      "da": "Prøv Gothic Lolita 2",
+      "sv": "Prova Gothic Lolita 2",
+      "nb": "Prøv Gothic Lolita 2",
+      "de": "Anprobieren Gothic Lolita 2"
+    },
+    "Try On Office Chic": {
+      "ja": "オフィスシック試着",
+      "es": "Probar Office Chic",
+      "fr": "Essayage Office Chic",
+      "pt": "Experimentar Office Chic",
+      "da": "Prøv Office Chic",
+      "sv": "Prova Office Chic",
+      "nb": "Prøv Office Chic",
+      "de": "Anprobieren Office Chic"
+    },
+    "Try On Office Chic 2": {
+      "ja": "オフィスシック試着 2",
+      "es": "Probar Office Chic 2",
+      "fr": "Essayage Office Chic 2",
+      "pt": "Experimentar Office Chic 2",
+      "da": "Prøv Office Chic 2",
+      "sv": "Prova Office Chic 2",
+      "nb": "Prøv Office Chic 2",
+      "de": "Anprobieren Office Chic 2"
+    },
+    "Try On Office Elegant": {
+      "ja": "オフィスエレガント試着",
+      "es": "Probar Office Elegant",
+      "fr": "Essayage Office Elegant",
+      "pt": "Experimentar Office Elegant",
+      "da": "Prøv Office Elegant",
+      "sv": "Prova Office Elegant",
+      "nb": "Prøv Office Elegant",
+      "de": "Anprobieren Office Elegant"
+    },
+    "Try On Office Elegant 2": {
+      "ja": "オフィスエレガント試着 2",
+      "es": "Probar Office Elegant 2",
+      "fr": "Essayage Office Elegant 2",
+      "pt": "Experimentar Office Elegant 2",
+      "da": "Prøv Office Elegant 2",
+      "sv": "Prova Office Elegant 2",
+      "nb": "Prøv Office Elegant 2",
+      "de": "Anprobieren Office Elegant 2"
+    },
+    "Try On Office Elegant 3": {
+      "ja": "オフィスエレガント試着 3",
+      "es": "Probar Office Elegant 3",
+      "fr": "Essayage Office Elegant 3",
+      "pt": "Experimentar Office Elegant 3",
+      "da": "Prøv Office Elegant 3",
+      "sv": "Prova Office Elegant 3",
+      "nb": "Prøv Office Elegant 3",
+      "de": "Anprobieren Office Elegant 3"
+    },
+    "Try On Office Elegant 4": {
+      "ja": "オフィスエレガント試着 4",
+      "es": "Probar Office Elegant 4",
+      "fr": "Essayage Office Elegant 4",
+      "pt": "Experimentar Office Elegant 4",
+      "da": "Prøv Office Elegant 4",
+      "sv": "Prova Office Elegant 4",
+      "nb": "Prøv Office Elegant 4",
+      "de": "Anprobieren Office Elegant 4"
+    },
+    "Try On Office Elegant 5": {
+      "ja": "オフィスエレガント試着 5",
+      "es": "Probar Office Elegant 5",
+      "fr": "Essayage Office Elegant 5",
+      "pt": "Experimentar Office Elegant 5",
+      "da": "Prøv Office Elegant 5",
+      "sv": "Prova Office Elegant 5",
+      "nb": "Prøv Office Elegant 5",
+      "de": "Anprobieren Office Elegant 5"
+    },
+    "Try On Party Chic": {
+      "ja": "パーティーシック試着",
+      "es": "Probar Party Chic",
+      "fr": "Essayage Party Chic",
+      "pt": "Experimentar Party Chic",
+      "da": "Prøv Party Chic",
+      "sv": "Prova Party Chic",
+      "nb": "Prøv Party Chic",
+      "de": "Anprobieren Party Chic"
+    },
+    "Try On Party Chic 2": {
+      "ja": "パーティーシック試着 2",
+      "es": "Probar Party Chic 2",
+      "fr": "Essayage Party Chic 2",
+      "pt": "Experimentar Party Chic 2",
+      "da": "Prøv Party Chic 2",
+      "sv": "Prova Party Chic 2",
+      "nb": "Prøv Party Chic 2",
+      "de": "Anprobieren Party Chic 2"
+    },
+    "Try On Party Chic 3": {
+      "ja": "パーティーシック試着 3",
+      "es": "Probar Party Chic 3",
+      "fr": "Essayage Party Chic 3",
+      "pt": "Experimentar Party Chic 3",
+      "da": "Prøv Party Chic 3",
+      "sv": "Prova Party Chic 3",
+      "nb": "Prøv Party Chic 3",
+      "de": "Anprobieren Party Chic 3"
+    },
+    "Try On Party Chic 4": {
+      "ja": "パーティーシック試着 4",
+      "es": "Probar Party Chic 4",
+      "fr": "Essayage Party Chic 4",
+      "pt": "Experimentar Party Chic 4",
+      "da": "Prøv Party Chic 4",
+      "sv": "Prova Party Chic 4",
+      "nb": "Prøv Party Chic 4",
+      "de": "Anprobieren Party Chic 4"
+    },
+    "Try On Party Chic 5": {
+      "ja": "パーティーシック試着 5",
+      "es": "Probar Party Chic 5",
+      "fr": "Essayage Party Chic 5",
+      "pt": "Experimentar Party Chic 5",
+      "da": "Prøv Party Chic 5",
+      "sv": "Prova Party Chic 5",
+      "nb": "Prøv Party Chic 5",
+      "de": "Anprobieren Party Chic 5"
+    },
+    "Try On Party Chic 6": {
+      "ja": "パーティーシック試着 6",
+      "es": "Probar Party Chic 6",
+      "fr": "Essayage Party Chic 6",
+      "pt": "Experimentar Party Chic 6",
+      "da": "Prøv Party Chic 6",
+      "sv": "Prova Party Chic 6",
+      "nb": "Prøv Party Chic 6",
+      "de": "Anprobieren Party Chic 6"
+    },
+    "Try On Party Chic 7": {
+      "ja": "パーティーシック試着 7",
+      "es": "Probar Party Chic 7",
+      "fr": "Essayage Party Chic 7",
+      "pt": "Experimentar Party Chic 7",
+      "da": "Prøv Party Chic 7",
+      "sv": "Prova Party Chic 7",
+      "nb": "Prøv Party Chic 7",
+      "de": "Anprobieren Party Chic 7"
+    },
+    "Try On Party Chic 8": {
+      "ja": "パーティーシック試着 8",
+      "es": "Probar Party Chic 8",
+      "fr": "Essayage Party Chic 8",
+      "pt": "Experimentar Party Chic 8",
+      "da": "Prøv Party Chic 8",
+      "sv": "Prova Party Chic 8",
+      "nb": "Prøv Party Chic 8",
+      "de": "Anprobieren Party Chic 8"
+    },
+    "Try On Preppy Chic": {
+      "ja": "プレッピーシック試着",
+      "es": "Probar Preppy Chic",
+      "fr": "Essayage Preppy Chic",
+      "pt": "Experimentar Preppy Chic",
+      "da": "Prøv Preppy Chic",
+      "sv": "Prova Preppy Chic",
+      "nb": "Prøv Preppy Chic",
+      "de": "Anprobieren Preppy Chic"
+    },
+    "Try On Rock Edge": {
+      "ja": "ロックエッジ試着",
+      "es": "Probar Rock Edge",
+      "fr": "Essayage Rock Edge",
+      "pt": "Experimentar Rock Edge",
+      "da": "Prøv Rock Edge",
+      "sv": "Prova Rock Edge",
+      "nb": "Prøv Rock Edge",
+      "de": "Anprobieren Rock Edge"
+    },
+    "Try On Rock Edge 2": {
+      "ja": "ロックエッジ試着 2",
+      "es": "Probar Rock Edge 2",
+      "fr": "Essayage Rock Edge 2",
+      "pt": "Experimentar Rock Edge 2",
+      "da": "Prøv Rock Edge 2",
+      "sv": "Prova Rock Edge 2",
+      "nb": "Prøv Rock Edge 2",
+      "de": "Anprobieren Rock Edge 2"
+    },
+    "Try On Street Casual": {
+      "ja": "ストリートカジュアル試着",
+      "es": "Probar Street Casual",
+      "fr": "Essayage Street Casual",
+      "pt": "Experimentar Street Casual",
+      "da": "Prøv Street Casual",
+      "sv": "Prova Street Casual",
+      "nb": "Prøv Street Casual",
+      "de": "Anprobieren Street Casual"
+    },
+    "Try On Street Casual 2": {
+      "ja": "ストリートカジュアル試着 2",
+      "es": "Probar Street Casual 2",
+      "fr": "Essayage Street Casual 2",
+      "pt": "Experimentar Street Casual 2",
+      "da": "Prøv Street Casual 2",
+      "sv": "Prova Street Casual 2",
+      "nb": "Prøv Street Casual 2",
+      "de": "Anprobieren Street Casual 2"
+    },
+    "Try On Street Chic": {
+      "ja": "ストリートシック試着",
+      "es": "Probar Street Chic",
+      "fr": "Essayage Street Chic",
+      "pt": "Experimentar Street Chic",
+      "da": "Prøv Street Chic",
+      "sv": "Prova Street Chic",
+      "nb": "Prøv Street Chic",
+      "de": "Anprobieren Street Chic"
+    },
+    "Try On Summer Chic": {
+      "ja": "サマーシック試着",
+      "es": "Probar Summer Chic",
+      "fr": "Essayage Summer Chic",
+      "pt": "Experimentar Summer Chic",
+      "da": "Prøv Summer Chic",
+      "sv": "Prova Summer Chic",
+      "nb": "Prøv Summer Chic",
+      "de": "Anprobieren Summer Chic"
+    },
+    "Try On Summer Chic 2": {
+      "ja": "サマーシック試着 2",
+      "es": "Probar Summer Chic 2",
+      "fr": "Essayage Summer Chic 2",
+      "pt": "Experimentar Summer Chic 2",
+      "da": "Prøv Summer Chic 2",
+      "sv": "Prova Summer Chic 2",
+      "nb": "Prøv Summer Chic 2",
+      "de": "Anprobieren Summer Chic 2"
+    },
+    "Try On Summer Floral": {
+      "ja": "サマーフローラル試着",
+      "es": "Probar Summer Floral",
+      "fr": "Essayage Summer Floral",
+      "pt": "Experimentar Summer Floral",
+      "da": "Prøv Summer Floral",
+      "sv": "Prova Summer Floral",
+      "nb": "Prøv Summer Floral",
+      "de": "Anprobieren Summer Floral"
+    },
+    "Try On Velvet Goth": {
+      "ja": "ベルベットゴス試着",
+      "es": "Probar Velvet Goth",
+      "fr": "Essayage Velvet Goth",
+      "pt": "Experimentar Velvet Goth",
+      "da": "Prøv Velvet Goth",
+      "sv": "Prova Velvet Goth",
+      "nb": "Prøv Velvet Goth",
+      "de": "Anprobieren Velvet Goth"
+    },
+    "Try On Vintage Polka": {
+      "ja": "ヴィンテージポルカ試着",
+      "es": "Probar Vintage Polka",
+      "fr": "Essayage Vintage Polka",
+      "pt": "Experimentar Vintage Polka",
+      "da": "Prøv Vintage Polka",
+      "sv": "Prova Vintage Polka",
+      "nb": "Prøv Vintage Polka",
+      "de": "Anprobieren Vintage Polka"
+    },
+    "Try On Y2K Coquette": {
+      "ja": "試着 Y2K Coquette",
+      "es": "Pruébate Y2K Coquette",
+      "fr": "Essayage Y2K Coquette",
+      "pt": "Experimente Y2K Coquette",
+      "da": "Prøv Y2K Coquette",
+      "sv": "Prova Y2K Coquette",
+      "nb": "Prøv Y2K Coquette",
+      "de": "Anprobieren Y2K Coquette"
+    },
+    "Underwater world": {
+      "ja": "水中世界",
+      "es": "Mundo submarino",
+      "fr": "Monde sous-marin",
+      "pt": "Mundo subaquático",
+      "da": "Undervandsverden",
+      "sv": "Undervattensvärld",
+      "nb": "Undervannsverden",
+      "de": "Unterwasserwelt"
+    },
+    "Untitled Effect": {
+      "ja": "無題のエフェクト",
+      "es": "Efecto sin título",
+      "fr": "Effet sans titre",
+      "pt": "Efeito sem título",
+      "da": "Unavngivet effekt",
+      "sv": "Namnlös effekt",
+      "nb": "Uten navn effekt",
+      "de": "Unbenannter Effekt"
+    },
+    "Urban": {
+      "ja": "アーバン",
+      "es": "Urbano",
+      "fr": "Urbain",
+      "pt": "Urbano",
+      "da": "Urban",
+      "sv": "Urban",
+      "nb": "Urban",
+      "de": "Urban"
+    },
+    "Vacation": {
+      "ja": "バケーション",
+      "es": "Vacaciones",
+      "fr": "Vacances",
+      "pt": "Férias",
+      "da": "Ferie",
+      "sv": "Semester",
+      "nb": "Ferie",
+      "de": "Urlaub"
+    },
+    "Viking": {
+      "ja": "バイキング",
+      "es": "Vikingo",
+      "fr": "Viking",
+      "pt": "Viking",
+      "da": "Viking",
+      "sv": "Viking",
+      "nb": "Viking",
+      "de": "Wiking"
+    },
+    "Warrior": {
+      "ja": "ウォリアー",
+      "es": "Guerrero",
+      "fr": "Guerrier",
+      "pt": "Guerreiro",
+      "da": "Kriger",
+      "sv": "Krigare",
+      "nb": "Kriger",
+      "de": "Krieger"
+    },
+    "Wedding": {
+      "ja": "ウェディング",
+      "es": "Boda",
+      "fr": "Mariage",
+      "pt": "Casamento",
+      "da": "Bryllup",
+      "sv": "Bröllop",
+      "nb": "Bryllup",
+      "de": "Hochzeit"
+    },
+    "Zombie": {
+      "ja": "ゾンビ",
+      "es": "Zombi",
+      "fr": "Zombie",
+      "pt": "Zumbi",
+      "da": "Zombie",
+      "sv": "Zombie",
+      "nb": "Zombie",
+      "de": "Zombie"
+    }
+  },
+  "banners": {
+    "Revive Your Photos": {
+      "ja": "写真を蘇らせる",
+      "es": "Revive tus fotos",
+      "fr": "Redonnez vie à vos photos",
+      "pt": "Reviva suas fotos",
+      "da": "Genopliv dine fotos",
+      "sv": "Återuppliva dina foton",
+      "nb": "Gjenoppliv bildene dine",
+      "de": "Belebe deine Fotos wieder"
+    },
+    "Turn old memories into new ones.": {
+      "ja": "古い思い出を新しいものに変えよう。",
+      "es": "Convierte viejos recuerdos en nuevos.",
+      "fr": "Transformez les vieux souvenirs en nouveaux.",
+      "pt": "Transforme velhas memórias em novas.",
+      "da": "Gør gamle minder til nye.",
+      "sv": "Gör gamla minnen till nya.",
+      "nb": "Gjør gamle minner til nye.",
+      "de": "Verwandeln Sie alte Erinnerungen in neue."
+    },
+    "Canvas Magic": {
+      "ja": "キャンバスの魔法",
+      "es": "Magia del lienzo",
+      "fr": "Magie de la toile",
+      "pt": "Magia da tela",
+      "da": "Lærredsmagi",
+      "sv": "Canvas magi",
+      "nb": "Lerretsmagi",
+      "de": "Leinwand-Magie"
+    },
+    "Transform photos into rich paintings.": {
+      "ja": "写真を豊かな絵画に変換します。",
+      "es": "Transforma fotos en ricas pinturas.",
+      "fr": "Transformez les photos en riches peintures.",
+      "pt": "Transforme fotos em pinturas ricas.",
+      "da": "Omdan fotos til rige malerier.",
+      "sv": "Förvandla foton till rika målningar.",
+      "nb": "Transformer bilder til rike malerier.",
+      "de": "Verwandeln Sie Fotos in reiche Gemälde."
+    },
+    "Tennis Mode": {
+      "ja": "テニスモード",
+      "es": "Modo tenis",
+      "fr": "Mode tennis",
+      "pt": "Modo tênis",
+      "da": "Tennis-tilstand",
+      "sv": "Tennisläge",
+      "nb": "Tennis-modus",
+      "de": "Tennis-Modus"
+    },
+    "Gear up and start swinging.": {
+      "ja": "準備してスイングを始めよう。",
+      "es": "Prepárate y empieza a balancearte.",
+      "fr": "Équipez-vous et commencez à balancer.",
+      "pt": "Prepare-se e comece a balançar.",
+      "da": "Gør dig klar og begynd at svinge.",
+      "sv": "Gör dig redo och börja svänga.",
+      "nb": "Gjør deg klar og begynn å svinge.",
+      "de": "Mach dich bereit und fang an zu schwingen."
+    },
+    "Cartoon You": {
+      "ja": "あなたをカートゥーンに",
+      "es": "Tú en caricatura",
+      "fr": "Dessin animé toi",
+      "pt": "Desenho animado você",
+      "da": "Tegneserie dig",
+      "sv": "Tecknad du",
+      "nb": "Tegneserie deg",
+      "de": "Cartoon Du"
+    },
+    "Turn your photos into fun animated characters.": {
+      "ja": "写真を楽しいアニメキャラクターに変えよう。",
+      "es": "Convierte tus fotos en divertidos personajes animados.",
+      "fr": "Transformez vos photos en personnages animés amusants.",
+      "pt": "Transforme suas fotos em personagens animados divertidos.",
+      "da": "Gør dine fotos til sjove animerede karakterer.",
+      "sv": "Gör dina foton till roliga animerade karaktärer.",
+      "nb": "Gjør bildene dine til morsomme animerte karakterer.",
+      "de": "Verwandeln Sie Ihre Fotos in lustige animierte Charaktere."
+    },
+    "Abs Boost": {
+      "ja": "腹筋ブースト",
+      "es": "Impulso de abdominales",
+      "fr": "Boost d'abdos",
+      "pt": "Impulso de abdômen",
+      "da": "Mave boost",
+      "sv": "Magboost",
+      "nb": "Mage boost",
+      "de": "Bauchmuskel-Boost"
+    },
+    "Get heroic abs and muscles in a flash.": {
+      "ja": "瞬時に英雄的な腹筋と筋肉を手に入れよう。",
+      "es": "Obtén abdominales y músculos heroicos en un instante.",
+      "fr": "Obtenez des abdos et des muscles héroïques en un clin d'œil.",
+      "pt": "Obtenha abdômen e músculos heroicos em um piscar de olhos.",
+      "da": "Få heroiske mave og muskler på et øjeblik.",
+      "sv": "Få heroiska magmuskler och muskler på ett ögonblick.",
+      "nb": "Få heroiske mager og muskler på et blunk.",
+      "de": "Hol dir heldenhafte Bauchmuskeln und Muskeln im Handumdrehen."
+    },
+    "Pet Chase": {
+      "ja": "ペットチェイス",
+      "es": "Persecución de mascotas",
+      "fr": "Poursuite d'animaux",
+      "pt": "Perseguição de animais de estimação",
+      "da": "Kæledyr jagt",
+      "sv": "Husdjursjakt",
+      "nb": "Kjæledyrjakt",
+      "de": "Haustier-Jagd"
+    },
+    "Your pet is always right behind you.": {
+      "ja": "ペットはいつもすぐ後ろにいる。",
+      "es": "Tu mascota siempre está justo detrás de ti.",
+      "fr": "Votre animal est toujours juste derrière vous.",
+      "pt": "Seu animal de estimação está sempre logo atrás de você.",
+      "da": "Dit kæledyr er altid lige bag dig.",
+      "sv": "Ditt husdjur är alltid precis bakom dig.",
+      "nb": "Kjæledyret ditt er alltid rett bak deg.",
+      "de": "Dein Haustier ist immer direkt hinter dir."
+    },
+    "Giant Cat Chase": {
+      "ja": "巨大猫チェイス",
+      "es": "Persecución de gato gigante",
+      "fr": "Poursuite de chat géant",
+      "pt": "Perseguição de gato gigante",
+      "da": "Kæmpe kat jagt",
+      "sv": "Jätte katt jakt",
+      "nb": "Kjempekatt jakt",
+      "de": "Riesen-Katzen-Jagd"
+    },
+    "This escalated quickly.": {
+      "ja": "これはすぐにエスカレートした。",
+      "es": "Esto escaló rápidamente.",
+      "fr": "Ça a rapidement escaladé.",
+      "pt": "Isso escalou rapidamente.",
+      "da": "Dette eskalerede hurtigt.",
+      "sv": "Detta eskalerade snabbt.",
+      "nb": "Dette eskalerte raskt.",
+      "de": "Das eskalierte schnell."
+    }
+  }
+}

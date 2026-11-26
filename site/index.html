@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>API MEDIA — AI video catalog</title>
+<link rel="stylesheet" href="/portfolio/styles.css?v=7">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="/">API<span>MEDIA</span></a>
+    <nav class="header-nav" aria-label="Main menu">
+      <a class="header-nav-link" href="#models" data-nav="models" data-i18n="navModels">Models</a>
+      <a class="header-nav-link" href="/portfolio/pricing/" data-nav="pricing" data-i18n="navPricing">Pricing</a>
+      <a class="header-nav-link" href="/portfolio/contacts/" data-contacts data-i18n="navContacts">Contacts</a>
+      <a class="start nav-cta" href="/portfolio/" data-nav="try" data-i18n="navTry">Try for free</a>
+      <a class="signin nav-login" href="/admin/" data-i18n="navLogin">Log in</a>
+      <div class="lang-select">
+        <button type="button" class="lang-toggle" data-lang-toggle aria-haspopup="listbox" aria-expanded="false">EN <span class="caret">▾</span></button>
+        <div class="lang-menu" role="listbox" hidden>
+          <button type="button" data-lang="en" class="active">English</button>
+          <button type="button" data-lang="ru">Русский</button>
+        </div>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <a href="/portfolio/" id="allLink" class="hidden-reset-link" aria-label="All works"></a>
+  <section class="contacts" id="contacts" hidden></section>
+  <section class="contacts" id="pricing" hidden></section>
+  <div class="catalog" id="catalog"></div>
+  <div class="models" id="models"></div>
+  <div class="filterbar"><div class="filters topics" id="topics"></div></div>
+  <div class="caption" id="caption" data-i18n="allWorks">All works</div>
+  <div class="grid" id="grid"></div>
+  <div class="empty" id="empty" data-i18n="empty" hidden>Nothing found</div>
+</main>
+
+<div class="modal" id="modal" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-card" role="dialog" aria-modal="true">
+    <button class="modal-close" data-close aria-label="Close">×</button>
+    <div class="media-pane" id="mediaPane"></div>
+    <div class="detail-pane" id="detailPane"></div>
+  </div>
+</div>
+
+<script src="/portfolio/app.js?v=7"></script>
+</body>
+</html>

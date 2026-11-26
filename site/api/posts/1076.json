@@ -1,0 +1,38 @@
+{
+  "id": 1076,
+  "title": "CHARACTER REPLACEMENT — STRICT IDENTITY TRANSFER Use the uploaded image as the ON…",
+  "model": "wan/3-0-video",
+  "model_name": "wan/3-0-video",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "portrait"
+  ],
+  "video_url": "https://apimedia.live/media/results/cabfc104-30d4-4eec-8a4b-f2c9359aceeb/0.mp4",
+  "download_video": "https://apimedia.live/media/results/cabfc104-30d4-4eec-8a4b-f2c9359aceeb/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/cabfc104-30d4-4eec-8a4b-f2c9359aceeb/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1076.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/cabfc104-30d4-4eec-8a4b-f2c9359aceeb/0_thumb.webp",
+  "script": "CHARACTER REPLACEMENT — STRICT IDENTITY TRANSFER\n\nUse the uploaded image as the ONLY source of the female character’s identity. Use the uploaded reference video as the source of the original video scene.\n\nReplace the original woman in the video with the exact woman from the uploaded image. The woman from the image must become the main character in the video. Do not recreate the original woman’s face. Do not generate a different woman.\n\nIDENTITY LOCK: Preserve the exact facial identity of the woman in the uploaded image, including her face shape, eyes, eyebrows, nose, lips, skin tone, and facial proportions. Preserve her blonde shoulder-length layered bob haircut, center part, hair color, and hairstyle. Her identity must remain consistent in every frame, including head turns and changes in camera angle.\n\nVIDEO TRANSFER: Reproduce the original reference video’s actions, body movements, gestures, poses, facial expressions, gaze direction, timing, camera movement, framing, and perspective as closely as possible.\n\nPRESERVE FROM THE VIDEO: Original location, background, architecture, plants, lighting, clothing, accessories, and scene composition. Change ONLY the woman’s identity and appearance to match the uploaded image. Do not transfer the outfit from the uploaded image unless it matches the original video.\n\nREALISTIC RESULT: Photorealistic live-action footage, natural skin texture, realistic hair movement, anatomically correct hands and body, consistent lighting, stable facial identity throughout the entire clip.\n\nSTRICT NEGATIVE CONSTRAINTS: No original woman’s face, no face blending, no identity drift, no face morphing, no hairstyle changes, no scene changes, no new actions, no CGI appearance, no flickering facial features, no distorted anatomy.\n\nFINAL GOAL: The exact woman from the uploaded photograph appears in the original reference video, performing the same actions in the same location, wearing the original video’s outfit, with her identity preserved from the first frame to the last.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1076.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1076.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1076-img-0.webp",
+    "https://cdn.neuralbox.io/images/104646/4d1b7f9768f71880ae14224be4b08c52.jpg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1076-0.webp",
+    "https://cdn.neuralbox.io/videos/104646/251d75ac772448aa514f7506bde5c55f.mp4"
+  ],
+  "params": {
+    "input": {
+      "duration": 9,
+      "resolution": "720P",
+      "reference_video_urls": [
+        "https://cdn.neuralbox.io/videos/104646/251d75ac772448aa514f7506bde5c55f.mp4"
+      ]
+    },
+    "aspect_ratio": "9:16",
+    "generate_audio": true
+  },
+  "created_at": "2026-10-18 18:53:31.339133Z",
+  "like_count": 112
+}

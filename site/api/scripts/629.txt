@@ -1,0 +1,32 @@
+References:
+@Image1 — exact face, hairstyle, skin tone and body proportions throughout. Identity locked, no beautifying, no restyling of facial features. Realistic adult head-to-body ratio, natural human proportions in every shot, especially when standing at full height. Outfit: a softly elvish-inspired dress — flowing light fabric in a muted pastel tone, subtle natural detailing (delicate embroidery, leaf-like or vine motifs at the neckline or sleeves), loose flowing sleeves, no armor or heavy ornamentation, barefoot or in simple soft sandals.
+
+Core scene
+At gentle dawn in an open flower-dotted meadow, the character from @Image1 kneels among a small flock of sheep and goats grazing calmly around her. She looks down at wildflowers near her hands, then slowly lifts her gaze directly into the camera, calm and serene. She rises gracefully to her feet and walks away into the distance, the sheep and goats moving with her, until she becomes a small figure fading into the soft dawn haze. No dialogue anywhere — the entire scene plays through her expression, breath and quiet movement only.
+
+Global setup / style
+Photorealistic, soft cinematic quality, gentle dawn light — pale pink, lavender and warm cream tones low on the horizon, soft diffused sunlight with no harsh shadows. Muted pastel color grade throughout — soft grass green, pale wildflower colors (white, pale yellow, dusty pink), nothing oversaturated or vivid. Shallow depth of field, fine natural film grain, calm and unhurried camera movement — mostly static or very slow drifting shots, no fast cuts, no dynamic camera moves. Light morning mist may soften the far background. 9:16, no music, ambient near-silence with only natural sound.
+
+Timeline
+0:00–0:03 — Wide-to-medium static shot, she kneels in the grass among the sheep and goats, looking down at wildflowers near her hands, gently touching a petal, calm and unhurried, animals grazing naturally around her.
+
+0:03–0:05 — She slowly lifts her head and gaze, turning to look directly into the camera — a calm, quiet, direct look, no sudden movement.
+
+0:05–0:08 — She rises to her feet in one slow, graceful motion, the dress settling naturally around her, sheep and goats shifting position slightly as she stands, unbothered by her movement.
+
+0:08–0:12 — Wide receding shot: she turns and begins walking away across the meadow, the flock moving loosely alongside and behind her, the camera holding still or drifting very slightly as she grows smaller, dawn haze softening her silhouette in the distance.
+
+Sound
+Natural location audio only:
+<soft morning breeze through grass and flowers>
+<distant, occasional sheep and goat bleats>
+<faint birdsong>
+<quiet fabric movement as she stands and walks>
+<soft footsteps in grass>
+No music, no dialogue, no voiceover.
+
+Physics/continuity lock
+Sheep and goats are anatomically correct throughout — correct number of legs, natural grazing and walking movement, no unnatural stillness or sliding. Her hands are anatomically correct when visible — five fingers per hand, no distortion. Head-to-body proportions stay realistic and human in every frame, particularly once she stands at full height — head never oversized relative to her body. Her appearance from @Image1 remains identical throughout: same face, hairstyle, skin tone, and the same elvish dress from start to finish. No duplicated character, no other people, no teleportation, no impossible perspective changes.
+
+Style lock
+Soft, pastel, unhurried dawn fantasy realism — nothing dramatic, no sudden camera moves, no vivid saturation. The mood is quiet stillness moving gently into quiet departure, carried by natural light, soft color and calm animal movement rather than any spectacle.

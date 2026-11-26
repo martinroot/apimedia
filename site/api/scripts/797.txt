@@ -1,0 +1,44 @@
+=====================================
+AGE NUMBER = 28      ← поменяй только это число
+=====================================
+
+REFERENCES
+@image1 — identity and hair lock. Take from this image: facial features, skin tone, and the hair exactly as it appears — hair colour, length, texture, parting and hairstyle. Do not restyle, do not recolour, do not lengthen or shorten the hair, do not add extensions, bangs, braids or updos that are not in @image1. Do not copy pose, framing, clothing or background from it.
+
+CORE SCENE
+A young woman celebrates her birthday alone in a bright bedroom, sitting cross-legged in the middle of a made bed. She fires a handheld confetti popper straight up, confetti rains over the whole room, she laughs, then falls back and hides completely under the duvet. Static locked-off phone camera, vertical framing, one continuous take, no cuts.
+
+SET AND DECOR
+Calm modern bedroom, warm beige textile wall panel behind the bed, light wooden headboard, two white pillows, thick quilted sand-beige duvet.
+On the wall directly above the headboard, centred in frame: two giant rose-gold foil number balloons spelling AGE NUMBER (28). They are large — together roughly the width of the pillow area, the single most eye-catching element of the opening frame, perfectly readable from the first frame, at the exact optical centre-top of the shot.
+Pale pink latex balloons float near the ceiling along the top edge of frame with long rose-gold curling ribbons hanging down past the wall. Columns of pink heart-shaped foil balloons at the far left and far right edges of frame.
+
+CHARACTER
+Slim young woman. Hair colour, hairstyle, length and texture exactly as in @image1 — reproduce it, do not invent a new one. Soft natural make-up, wearing a soft pink silky pyjama set with a loose pink robe with wide sleeves. Bare feet tucked under her. She holds a small confetti popper (red and gold cardboard tube) with both hands, pointed slightly upward away from her face.
+
+CAMERA
+Locked-off phone camera on a tripod, chest height, ~2.5 m from the bed, vertical 9:16, medium-wide framing: the whole bed, the headboard and the number balloons in frame with air above them. No pan, no tilt, no zoom, no handheld shake, no camera move of any kind for the entire shot. Everything that changes in frame is caused by the subject or the confetti.
+
+LIGHT
+Soft diffused daylight from a window to the left, gentle falloff to the right, no harsh shadows, natural indoor white balance, slightly warm. Clean natural smartphone look, no film grain, no lens flare, no colour-grading effects.
+
+TIMELINE
+0.0–1.2s — She sits still in the centre of the bed, both hands around the popper, looking straight into the lens with a calm closed-lip smile, one slow blink, tiny breath movement in the shoulders. The number balloons sit motionless behind her head, fully legible.
+1.2–1.5s — She twists the popper. Sharp burst: a dense cloud of multicoloured paper confetti shoots upward and forward, a few pieces fly past the lens and out of frame. Her shoulders flinch back slightly from the recoil, eyes squeeze shut for a split second.
+1.5–3.8s — Confetti rains down through the whole frame. She tips her head back, opens her eyes, looks up at the falling confetti and laughs with her mouth open, hands stay down holding the spent popper. Her hair sways naturally with the head movement, confetti lands on her hair, shoulders and the duvet.
+3.8–5.4s — Confetti keeps drifting down more sparsely. She keeps looking up and slowly turns her face left and right following the pieces, still smiling, a few pieces caught in her hair, one hand loosely holding the empty popper on her lap. The duvet is now visibly speckled with confetti.
+5.4–6.6s — She lets herself fall backwards onto the pillows, still smiling, and slides down the bed while pulling the quilted duvet up over her body with her free hand.
+6.6–7.4s — She disappears entirely under the duvet: only a soft rounded mound and one hand with the popper briefly visible at the edge of the quilt, then that too slips under.
+7.4–8.0s — Final image: the made bed with no person visible, duvet smoothed into a low mound, confetti scattered across the duvet and pillows, the last few pieces of confetti still fluttering down. The number balloons and pink balloons unchanged, ribbons swaying very slightly. Shot ends static.
+
+SOUND
+<sharp confetti popper bang>, <paper confetti fluttering and landing>, <soft delighted laugh>, <quick breath in>, <duvet and fabric rustle>, <quiet room tone>. No speech, no dialogue, no subtitles, no on-screen text of any kind.
+
+ANATOMY LOCK
+Exactly five fingers on each hand, both hands normal size and clearly separated on the popper. Head sized approximately 1/7–1/8 of total body height, never oversized or doll-like relative to shoulders and torso. Natural realistic waist — do not cinch or narrow it. Two arms, two legs, correct joint bending when she falls back. Natural teeth and natural eye shape while laughing. Face identity stays identical to @image1 in every frame, including during the flinch and when looking upward. Hair colour, length and hairstyle stay identical to @image1 in every single frame — they never change during the pop, the laugh or the fall backwards.
+
+PHYSICS AND CONTINUITY LOCK
+Hair moves only as a physical reaction to head movement and falling back — strands sway, fall over the shoulder and settle; it never changes colour, length, density or styling between frames. The two number balloons keep the exact same digits, shape, size and wall position for the entire 8 seconds — they never drift, rotate, deform, multiply or change into other digits. Balloon count and layout stay constant. Confetti obeys gravity: one upward burst at 1.2s, then it only falls and flutters — no confetti rises again, no endless emitter, no confetti appearing from outside the frame after 3.8s. Confetti that lands stays landed and accumulates. The popper is one single object from start to finish, it is not reloaded and does not fire twice. The duvet deforms like heavy quilted fabric, it does not stretch or clip through the body. Lighting, white balance and room layout stay identical throughout.
+
+STYLE LOCK
+Realistic amateur smartphone home video, natural colours, muted pink and beige palette, soft daylight. No cinematic effects, no slow motion, no speed ramps, no cuts, no transitions, no glow, no sparkles, no lens effects, no graphics or captions. One continuous static shot only.

@@ -1,0 +1,116 @@
+{
+  "category": "photo_session",
+  "source": "showcase.json",
+  "count": 9,
+  "items": [
+    {
+      "id": "dual-1775147687856",
+      "name": "Urban",
+      "type": "dual",
+      "categories": [
+        "dual",
+        "photo_session",
+        "style"
+      ],
+      "prompt": "One image, only ONE person, no collage, no split screen. The person's appearance must be taken exclusively from Photo 1: face, facial features, identity, skin tone, age, hair, hair color, hairstyle, expression, and overall appearance. Use the face and appearance from Photo 1 exactly and as accurately as possible.\n\nFrom Photo 2, use only the body, clothing, pose, background, and surroundings. The clothing must be taken entirely from Photo 2. Use exactly the same clothing worn by the person in Photo 2. Do not modify, replace, stylize, reinterpret, or generate new clothing.\n\nDo not use the face, facial features, hair, hair color, age, expression, appearance, identity, or any other person-specific characteristics from Photo 2. No visual traits of the person in Photo 2 should be transferred. All appearance and identity characteristics must come exclusively from Photo 1.\n\nKeep the body, clothing, pose, background, surroundings, composition, camera angle, lighting, shadows, and environmental details from Photo 2 unchanged. Seamlessly integrate the face from Photo 1 onto the body from Photo 2 with natural anatomy, realistic proportions, perfect skin-tone matching, and invisible transitions. Hyper-detailed, photorealistic, ultra-realistic professional photography quality. Only one person in the frame.\n",
+      "negative_prompt": "",
+      "video_prompt": ""
+    },
+    {
+      "id": "i2i-1777627183691",
+      "name": "Sitting",
+      "type": "img2img",
+      "categories": [
+        "other",
+        "photo_session"
+      ],
+      "prompt": "Black and white fashion photo in studio style, the model poses in a low squat on one knee, the body is turned to the left, the body is slightly twisted, the back is straight, the posture is confident and elongated, the gaze is directed at the camera. The hair is fully consistent with the uploaded reference image. The facial features are detailed, realistic, and fully consistent with the uploaded reference image (the shape of the eyes, lips, cheekbones, and facial proportions).\nThe model is wearing a dark, semi-transparent mesh dress with long sleeves and solid elements, a minimalist base layer underneath, mesh tights on her legs, and rough, platform-based boots.\nNo accessories of any kind — no glasses, sunglasses, jewelry, hats, caps, beanies, gloves, bags, belts, or any other added items. Hair must remain fully visible and uncovered. Only the described outfit, nothing else.\nThe background is gray, studio-style, with a soft gradient and no distracting details. The lighting is soft and directional, emphasizing the textures of the fabric and the contours of the model's body, with high contrast and expressive shadows.\nThe style is high fashion, minimalist, and editorial for a glossy magazine.",
+      "negative_prompt": "",
+      "video_prompt": ""
+    },
+    {
+      "id": "i2i-1777628539247",
+      "name": "Standing",
+      "type": "img2img",
+      "categories": [
+        "other",
+        "photo_session"
+      ],
+      "prompt": "Studio fashion photography in a modern glossy style, a minimalist composition with an emphasis on color and silhouette. The model stands on one leg, with the other leg bent at the knee and raised back, with the foot pointing upwards. The supporting leg is straight, creating a stable vertical. The body is slightly turned to the side (approximately to the left), with a slight curve in the waist, which adds dynamism and elegance to the pose. The back is straight, and the posture is elongated. The shoulders are relaxed but carefully spread out.\nThe head is slightly tilted to the side, the gaze is directed at the camera, and the expression is soft and confident. The facial features fully match the uploaded reference (the shape of the eyes, lips, cheekbones, facial proportions, and facial structure), and the hair also follows the reference.\nThe clothing style is elegant and playful high fashion with bright accents: rich red elements (tights, shoes, and accessories) that contrast with a dark (black) top, such as a fitted jacket or blazer with decorative details, and small accents like bows or textures.\nThe color palette is limited and expressive: deep black + bright red as the main accent.\nThe background is a smooth studio background, dark gray or almost black with a soft gradient. The lighting is soft, directional, with a slight glossy effect on skin and fabrics, emphasizing volume and textures.\nThe overall style is an editorial shoot for a fashion magazine, with a modern aesthetic, clean frame, high detail, and emphasis on silhouette, color, and contrast. IMPORTANT anatomy: legs and feet must be anatomically correct and natural, knees and feet point in the natural forward direction, do NOT bend, twist or invert the leg unnaturally.",
+      "negative_prompt": "",
+      "video_prompt": ""
+    },
+    {
+      "id": "i2i-1777629750676",
+      "name": "Doubles",
+      "type": "img2img",
+      "categories": [
+        "other",
+        "photo_session"
+      ],
+      "prompt": "Black and white studio photography in a minimalist style, high contrast, soft directional side light creating expressive shadows on a light plain background.\n\n Composition: the man is sitting on a chair in a confident, calm pose - the body is straight, the legs are slightly apart, one hand is on the thigh, the other is relaxed on top. The girl is on the side of the man, not between his legs, sitting on the floor and leaning on him from the side, her body is located along the outside of his leg. Her head is resting on his lap from the side, the pose is relaxed and natural, with a sense of intimacy and support.\n\n Framing: closer view (medium close-up / waist-up or slightly lower), focus on faces, hands, and interactions, minimal background visible, and a slight zoom effect.\n\n Clothing: dark, monochrome, modern minimalism, with no unnecessary details.\n\n Mood: reserved intimacy, calmness, trust, and a touch of drama. Focus on body lines, shape, and contrast of light and shadow.\n\n Camera: frontal view, slightly lower shooting point, high detail, sharp focus, and soft depth of field.\n\n Additional features: use facial features from the uploaded photo, maintain realism, natural proportions, and anatomy.",
+      "negative_prompt": "",
+      "video_prompt": ""
+    },
+    {
+      "id": "i2i-1777630608014",
+      "name": "Lie",
+      "type": "img2img",
+      "categories": [
+        "other",
+        "photo_session"
+      ],
+      "prompt": "studio photo shoot, minimalist background, black and white photography, monochrome, soft diffused light, high contrast, emphasis on light and shadow, fashion/editorial photography, film grain, cinematic style. \n Camera: zoom x2 (medium-close-up / close-up), tighter frame, emphasis on upper body and pose, shallow depth of field. \n Pose: the model lies on the floor on her side, legs extended, body raised, one hand reaching for a wooden chair, the other relaxed, the pose smooth and elegant. \nComposition: offset composition, plenty of free space, clean background. \n Clothing: tight-fitting minimalist dress or bodysuit, dark, no prints. \n Props: simple wooden chair. \n Mood: calm confidence, fashion magazine aesthetics, emphasis on form and lines. \n Face: Use the facial features from the uploaded image (reference image for the face) and maintain a natural appearance.",
+      "negative_prompt": "",
+      "video_prompt": ""
+    },
+    {
+      "id": "i2i-1777631149576",
+      "name": "Freedom",
+      "type": "img2img",
+      "categories": [
+        "other",
+        "photo_session"
+      ],
+      "prompt": "Black and white atmospheric photography in a cinematic style, high contrast, deep shadows, and expressive texture. Minimalism, emphasis on composition, light, and mood. A deserted straight road leading into the horizon, surrounded by a dry landscape and low vegetation. Above the road, a dramatic sky with dense, heavy clouds, creating a sense of an impending storm.\n\n The composition is vertical, with the model positioned in the foreground, slightly off-center. The pose is calm and confident: the body is slightly turned to the side, and the head is turned towards the camera. The shoulders are relaxed, the back is straight, and one or both hands are in the pockets of a long coat. There is a slight movement of the hair due to the wind.\n\n The clothing is a long, dark coat, with a simple, minimalist look and no unnecessary details. The accessories are also simple, such as dark glasses.\n\n It is important to use the facial features from the uploaded reference photo (reference image) and maintain the structure, proportions, and individual features of the face.\n\nMood: loneliness, freedom, inner strength, light melancholy without drama. Visual metaphor of the path and independence.\n\n Technical parameters: 50mm or 85mm lens, aperture f/2.8–f/4, shallow depth of field, focus on the face, high detail, sharpness in textures (coats, hair, clouds), soft background blur.",
+      "negative_prompt": "",
+      "video_prompt": ""
+    },
+    {
+      "id": "i2i-1777632019021",
+      "name": "Charm",
+      "type": "img2img",
+      "categories": [
+        "other",
+        "photo_session"
+      ],
+      "prompt": "A black-and-white studio photo in a minimalist style. Soft directional light with pronounced shadows, high contrast, and a clean, monochromatic background with no details. The atmosphere is a trendy editorial shoot that is slightly dramatic and understated.\n\nThe model is sitting on a simple modern chair, with a relaxed and asymmetrical pose: the body is slightly tilted forward, the legs are spread wide, and one leg is extended while the other is bent. The hands are loosely placed between the legs or resting on the knees. The pose is confident but not tense, with a slight sense of casualness.\n\n The clothing is a formal classic suit, consisting of a jacket and trousers, possibly with a deep neckline or emphasis on the décolleté, and pointed-toe heels. The overall silhouette is elongated and graphic.\n\n The camera is positioned at eye level or slightly below, and a slight tilt of the head adds dynamism. The composition features a lot of empty space, emphasizing the body shape and lines.\n\nFace: use facial features from the uploaded image (reference image), and preserve them as accurately as possible.\n\n Style: fashion editorial, high contrast, black and white photography, studio lighting, minimalist, cinematic mood.",
+      "negative_prompt": "",
+      "video_prompt": ""
+    },
+    {
+      "id": "i2i-1783337063542",
+      "name": "Rufers",
+      "type": "img2img",
+      "categories": [
+        "other",
+        "photo_session"
+      ],
+      "prompt": "STRICTLY preserve appearance 1:1 — face, features, proportions, skin tone, hair for both people. Format 9:16. Telephoto 800mm, very far away, telephoto compression, overcast daylight, documentary realism, no beauty filter, film grain.\n\nCamera angle: shot from a slightly lower and rear-diagonal perspective, revealing the height they have climbed — the metal spire and support structure they scaled visible beneath and behind the platform, suggesting the ascent. The couple stands on a small platform at the base of the thin metal spire, centered in the frame, right at the very edge of the platform as if balancing on the brink; the spire extends from the lower third up to the top edge. A red beacon light is visible beneath the platform.\n\nThe man on the left and the woman on the right are both dressed in black, loose-fitting (not tight or form-fitting) sportswear: black tank tops/t-shirts and wide, loose black pants. Neither is wearing a balaclava on their head — their faces and hair are fully visible. Instead, each is holding a black balaclava in their free hand. They are holding hands tightly, bodies angled slightly forward and gripping with visible tension, as if standing right on the edge with nothing below — conveying precariousness and the thrill/fear of the height. A large black flag with white text reading WHEN LOVE IS STRONGER THAN POWER, THE WORLD CHOOSES PEACE waves and billows in the wind beside them, attached near the platform.\n\nA helicopter hovers closer behind their backs, positioned near the couple, with a camera operator visible leaning out of the open helicopter door, filming the scene.\n\nBackground: grey-blue overcast sky covering the top 30% of the frame, a tall skyscraper with glass windows visible in the blurred distance, blurred New York City skyline with water below. The couple should appear small within the frame, conveying a strong sense of height and isolation — but keep them large enough, and framed closely enough, that their faces remain clearly visible and recognizable despite the extreme height and distance.\n\nVisible pores, real skin texture. No plastic skin. Style: Raw. Steps: 40.",
+      "negative_prompt": "",
+      "video_prompt": ""
+    },
+    {
+      "id": "i2i-1783369927667",
+      "name": "Familyfy",
+      "type": "img2img",
+      "categories": [
+        "other",
+        "photo_session"
+      ],
+      "prompt": "Black and white profile portrait of a family in a strict single-row cascade formation.\nStep 1 — count first: before generating, carefully count the exact number of people in the uploaded reference photo and identify who is present (man, woman, children). The generated image must contain exactly that number of people — the same count, verified before generation. Do not add extra people, do not remove or merge anyone, do not duplicate anyone. One person in the reference = one person in the result.\nStep 2 — only after counting, arrange the people from left to right in this order: if a man (father) is present — the man first, the woman (mother) second, followed by the children in decreasing age. If there is no man in the reference photo — the woman first, followed by the children in decreasing age. Only include the people actually present in the reference photo.\nRemove all headwear and accessories from the uploaded reference photos: no hats, caps, hoods, headbands, glasses, sunglasses, earrings, necklaces, piercings, or any other accessories — all heads bare, showing natural hair only.\nComposition:\nAll heads strictly in profile, one directly behind another, always facing left — no exceptions. Strict cascade formation: each head partially overlapping the one in front of it, forming a continuous line of profiles receding in depth, front to back, oldest to youngest. Heads aligned along the same horizontal row — no vertical offset. Framing shows each person at most down to the shoulders — no torso, arms, or hands visible. Faces positioned in the center of the canvas, surrounded by black space on all sides.\nBackground — seamless black:\nPure solid black background covering the entire canvas edge to edge. All four edges and all corners of the image must be 100% pure black, so that when the image is placed on any black surface or screen, its boundaries are completely invisible — the picture must merge seamlessly with a black background around it, with no visible edge, seam, or transition. No gray, no gradient, no texture, no lighter patches anywhere, especially near the edges.\nNo frame:\nFull-bleed image, no padding. No frame, no border, no outline, no vignette, no margin anywhere on any side. Nothing that would reveal where the image ends.\nLighting and style:\nBlack and white (monochrome) photography. Backlight/side light softly outlining the contour of nose, forehead, and lips of each face. High contrast: bright highlights on skin against deep shadows. All lit areas stay well inside the frame — light on faces fades fully into black before reaching any edge of the canvas. Professional studio retouching, soft shadow transitions.\nImportant:\nFacial features of each person preserved exactly as in the reference photo — do not alter nose, lips, eyes, face outline, or hairstyle. Only lighting, background, processing style, frame composition, and removal of headwear/accessories may be changed. Crop must not go below the shoulders. Strictly left-facing profiles, strictly single-file cascade, edges of the image indistinguishable from surrounding black. The number of people in the result must exactly equal the number of people counted in the reference photo.",
+      "negative_prompt": "",
+      "video_prompt": ""
+    }
+  ]
+}

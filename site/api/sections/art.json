@@ -1,0 +1,428 @@
+{
+  "topic": "art",
+  "name": "art",
+  "count": 12,
+  "url": "https://apimedia.live/portfolio/api/sections/art.json",
+  "items": [
+    {
+      "id": 1365,
+      "title": "Create a 28-second emotional cinematic short film, vertical 9:16, about a person…",
+      "model": "kling-4.0/video",
+      "model_name": "kling-4.0/video",
+      "media_type": "video",
+      "topics": [
+        "face",
+        "art",
+        "cinema"
+      ],
+      "video_url": "https://apimedia.live/media/results/ua_e6e5337d78e452383e6a966f/0.mp4",
+      "download_video": "https://apimedia.live/media/results/ua_e6e5337d78e452383e6a966f/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/ua_e6e5337d78e452383e6a966f/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/1365.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/ua_e6e5337d78e452383e6a966f/0_thumb.webp",
+      "script": "Create a 28-second emotional cinematic short film, vertical 9:16, about a person entering their favorite video game and meeting the characters they have played with for 13 years.\n\nThe story begins in photorealistic live action and transitions into a recognizable stylized 3D open-world video game universe.\n\nREFERENCE IMAGES\n\n@Image1 — MAIN CHARACTER IDENTITY ONLY. Recreate the person using their exact facial features, hairstyle, hair color, skin tone, body proportions and clothing. Never display the original photograph as an image, poster, television content or video frame.\n\n@Image2 — GAME WORLD REFERENCE. Recreate the environment, streets, buildings, palm trees, colors, lighting and 3D graphics style.\n\n@Image3 — GAME CHARACTERS REFERENCE. Preserve the recognizable appearances, hairstyles, faces and clothing of the characters.\n\n00:00–00:04 | THE REAL WORLD\n\nA peaceful evening in a cozy apartment.\n\nThe person from @Image1 sits on a couch holding a game controller, playing an open-world video game.\n\nCamera positioned BEHIND the player, looking over their shoulder toward a large television DIRECTLY IN FRONT OF THEM.\n\nThe television is on the opposite wall, facing the couch.\n\nThe screen displays the game environment from @Image2.\n\nThe television suddenly begins glowing with a mysterious blue light. The player leans forward in surprise.\n\n00:04–00:08 | ENTERING THE GAME\n\nThe person is gently lifted from the couch by an invisible force and pulled forward toward the television.\n\nThe controller falls onto the couch.\n\nThe camera follows the person through the glowing television screen in one continuous cinematic movement.\n\nTheir photorealistic body gradually transforms into a stylized 3D video game avatar.\n\nPreserve their exact recognizable face, hairstyle and clothing.\n\nThe transformation is smooth, magical and visually impressive.\n\n00:08–00:12 | THE GAME WORLD\n\nThe character lands on their feet on a sunny street in the 3D game world from @Image2.\n\nEverything is now rendered in authentic-looking 3D video game graphics.\n\nThe character slowly looks around, confused at first.\n\nThey recognize the palm trees, familiar streets and buildings.\n\nTheir expression changes to amazement.\n\nA car engine approaches from behind.\n\n00:12–00:16 | THE ENCOUNTER\n\nA car approaches and stops next to the main character.\n\nInside are three familiar game characters from @Image3.\n\nThe driver lowers the window, looks at the main character with curiosity and asks in Russian:\n\n“Эй, ты кто такая?”\n\nThe main character looks at the passengers in disbelief.\n\n00:16–00:19 | THE RECOGNITION\n\nOne of the passengers suddenly recognizes the main character.\n\nHe smiles warmly, turns toward his friends and says in Russian:\n\n“Она 13 лет за нас играла. Садись, подвезём!”\n\nHis voice is friendly, sincere and slightly nostalgic.\n\nThe main character freezes, overwhelmed by emotion.\n\n00:19–00:23 | THE FIRST HUG\n\nClose-up of the main character’s face.\n\nTheir eyes fill with tears of happiness.\n\nA small, trembling smile appears.\n\nOne of the game characters opens the car door and steps outside.\n\nThe main character walks toward him and embraces him tightly, like a person reuniting with a dear old friend after many years.\n\nThe game character initially looks genuinely surprised by the unexpected hug.\n\n00:23–00:28 | THE EMOTIONAL ENDING\n\nWhile being hugged, the game character looks over the main character’s shoulder toward his two friends.\n\nThe friends exchange surprised glances.\n\nA brief, meaningful silence.\n\nThen they all smile warmly.\n\nThe first character gently hugs the main character back.\n\nThe other two characters step out of the car and join them.\n\nAll four characters embrace in one heartfelt group hug.\n\nThe main character smiles through happy tears.\n\nThe camera slowly pulls away, showing the four friends embracing on a beautiful sunlit street.\n\nWarm golden sunlight, peaceful atmosphere, soft nostalgic piano music.\n\nHold the final group hug for a moment before the video ends.\n\nCRITICAL INSTRUCTIONS\n\n* First 8 seconds: realistic live-action footage.\n* After entering the TV: entirely stylized 3D video game graphics matching @Image2 and @Image3.\n* @Image1 must ONLY be used as a character identity reference, never inserted as an actual photograph.\n* The TV must be directly IN FRONT of the seated player, never behind them.\n* Preserve the main character’s exact face, hair and clothing throughout.\n* Preserve the game characters’ appearances from @Image3.\n* Natural Russian dialogue, accurate lip synchronization.\n* The driver speaks first; a different passenger delivers the second line.\n* The main character begins crying only AFTER hearing the second line.\n* The hug happens AFTER the invitation.\n* The first game character reacts with surprise BEFORE smiling and returning the hug.\n* The other two characters exchange glances BEFORE joining the group hug.\n* Natural facial expressions, subtle tears, believable body movements.\n* Slow, emotional pacing during the final 10 seconds.\n* No unnecessary dialogue.\n* No subtitles, captions, text overlays or watermarks.\n* Warm, nostalgic and deeply heartfelt atmosphere.\n* Vertical 9:16, total duration 28 seconds.",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/1365.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/1365.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/1365-img-0.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/1365-img-1.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/1365-img-2.webp",
+        "https://cdn.neuralbox.io/images/1512/12a2acd5881210ad0df97280021bd38a.jpg",
+        "https://cdn.neuralbox.io/images/1512/2e3d0bf2f2bd9c896e64ec5a7323451a.jpeg",
+        "https://cdn.neuralbox.io/images/1512/aaa838c4fa3dfc18d75587ec9b5bf3fd.jpeg"
+      ],
+      "params": {
+        "input": {
+          "duration": 30
+        },
+        "duration": 30,
+        "klingMode": "std",
+        "aspect_ratio": "9:16"
+      },
+      "created_at": "2026-11-14 10:22:37.291243Z",
+      "like_count": 407
+    },
+    {
+      "id": 1369,
+      "title": "Create a cinematic video with a seamless transformation from real life into a 3D…",
+      "model": "kling-4.0/video",
+      "model_name": "kling-4.0/video",
+      "media_type": "video",
+      "topics": [
+        "face",
+        "art",
+        "cinema"
+      ],
+      "video_url": "https://apimedia.live/media/results/ua_242aa9770fe2fedd75848236/0.mp4",
+      "download_video": "https://apimedia.live/media/results/ua_242aa9770fe2fedd75848236/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/ua_242aa9770fe2fedd75848236/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/1369.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/ua_242aa9770fe2fedd75848236/0_thumb.webp",
+      "script": "Create a cinematic video with a seamless transformation from real life into a 3D video game world.\n\nREFERENCE IMAGES:\n@Image1 — Identity reference ONLY. Use the person’s exact face, hairstyle, skin tone, body proportions and clothing. NEVER display the original reference photo anywhere in the video.\n\n@Image2 — 3D video game environment reference. Recreate its graphics, streets, buildings, lighting and atmosphere.\n\n@Image3 — Game character reference. Preserve the exact appearance and clothing of the characters inside the car.\n\n0:00–0:03 — PLAYING AT HOME\n\nA realistic living room at night. The person from @Image1 sits on a couch, holding a game controller and actively playing a video game.\n\nIMPORTANT CAMERA POSITION: Film from behind the person’s shoulder, showing their back, hands holding the controller and the large television DIRECTLY IN FRONT OF THEM.\n\nThe person faces the television throughout the entire scene. The TV is positioned against the wall opposite the couch, NEVER behind the person.\n\nThe television displays the 3D game environment from @Image2.\n\nSuddenly, the TV begins glowing intensely.\n\n0:03–0:06 — SUCKED INTO THE GAME\n\nA powerful invisible force pulls the person forward off the couch, directly toward the television in front of them.\n\nThe controller falls from their hands.\n\nTheir body flies horizontally toward the glowing screen. The camera follows continuously from behind as they pass THROUGH the television.\n\nDuring the transition, their realistic appearance gradually transforms into a 3D video game character, preserving their exact recognizable face, hair and outfit.\n\n0:06–0:09 — INSIDE THE GAME\n\nThe character falls onto an asphalt road in the game environment from @Image2.\n\nEverything now uses authentic 3D video game graphics: characters, buildings, vehicles, textures and lighting.\n\nThe character stands up, confused, and looks around.\n\nA car suddenly approaches and brakes beside them.\n\n0:09–0:11 — FIRST DIALOGUE\n\nThe car window rolls down. The driver from @Image3 looks at the main character and asks in Russian:\n\n“Ты кто такая?”\n\nThe main character looks surprised.\n\n0:11–0:15 — FINAL PUNCHLINE\n\nAnother passenger from @Image3 immediately recognizes the character and says in Russian:\n\n“Она 13 лет за нас играла! Садись, подвезём!”\n\nThe passengers smile. The car door opens. The main character looks shocked, then smiles.\n\nEnd immediately after the door opens.\n\nSTRICT REQUIREMENTS:\n\n* @Image1 is ONLY a character identity reference, never a visible photograph.\n* Never insert reference images as static frames, posters, backgrounds or objects.\n* The television must ALWAYS be directly IN FRONT of the seated character.\n* Camera starts behind the character, facing the television.\n* Maintain correct room geometry and spatial continuity.\n* The character physically flies FORWARD into the television.\n* One seamless transformation from photorealistic live action to stylized 3D game graphics.\n* All scenes after 0:06 must match @Image2 and @Image3.\n* Preserve the main character’s identity and clothing throughout.\n* Natural Russian dialogue with accurate lip synchronization.\n* Only the speaking character moves their lips.\n* Fast comedic pacing, dynamic camera movement.\n* No subtitles, no captions, no watermarks.",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/1369.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/1369.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/1369-img-0.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/1369-img-1.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/1369-img-2.webp",
+        "https://cdn.neuralbox.io/images/1512/12a2acd5881210ad0df97280021bd38a.jpg",
+        "https://cdn.neuralbox.io/images/1512/2e3d0bf2f2bd9c896e64ec5a7323451a.jpeg",
+        "https://cdn.neuralbox.io/images/1512/aaa838c4fa3dfc18d75587ec9b5bf3fd.jpeg"
+      ],
+      "params": {
+        "input": {
+          "duration": 15
+        },
+        "duration": 15,
+        "klingMode": "std",
+        "aspect_ratio": "9:16"
+      },
+      "created_at": "2026-11-14 13:05:50.253408Z",
+      "like_count": 286
+    },
+    {
+      "id": 794,
+      "title": "🐚 Setting: A cozy indoor room with warm, ambient lighting, featuring posters on t…",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "art",
+        "cinema",
+        "fashion"
+      ],
+      "video_url": "https://apimedia.live/media/results/4f932706775213082c525b5c275f2217/0.mp4",
+      "download_video": "https://apimedia.live/media/results/4f932706775213082c525b5c275f2217/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/4f932706775213082c525b5c275f2217/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/794.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/4f932706775213082c525b5c275f2217/0_thumb.webp",
+      "script": "🐚\n\nSetting: A cozy indoor room with warm, ambient lighting, featuring posters on the wall, a hanging lamp, and modern furniture.\n\nSubject: A young woman with long dark hair, wearing a gray hooded jacket, performing a rhythmic, choreographed hand and body motion dance in front of the camera.\n\nKey Visual Effects:\n\nAnimated Framing & Transitions: As she moves her hands to form frames and geometric shapes (triangles, rectangles) in front of her face and upper body, colorful animated overlays appear inside the framed spaces.\n\nAnime & Superhero Styles:\n\nThe initial overlays display an anime-style digital avatar matching her expressions.\n\nMidway through, the overlay switches to a Spider-Gwen / Spider-Verse comic style, complete with a hooded mask and neon cityscape backgrounds.\n\nThe animation dynamically shifts and transforms along with her hand movements, smoothly blending back into real life by the end of the clip. @image1 @video1",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/794.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/794.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/794-img-0.webp",
+        "https://cdn.neuralbox.io/seedance/104646/7aac1ef4b4d3a05ae512cd111f061366.jpg",
+        "https://cdn.neuralbox.io/gallery/refthumbs/794-0.webp",
+        "https://cdn.neuralbox.io/videos/104646/c2c0b7a7a0c622476d09c082fdd9835b.mov"
+      ],
+      "params": {
+        "input": {
+          "duration": "20",
+          "resolution": "480p",
+          "reference_video_urls": [
+            "https://cdn.neuralbox.io/videos/104646/c2c0b7a7a0c622476d09c082fdd9835b.mov"
+          ]
+        },
+        "aspect_ratio": "9:16"
+      },
+      "created_at": "2026-09-21 11:28:59.879334Z",
+      "like_count": 207
+    },
+    {
+      "id": 995,
+      "title": "Создай мультяшное ИИ-видео с младшими Хагги Вагги и Киси Миси.",
+      "model": "veo3_lite",
+      "model_name": "veo3_lite",
+      "media_type": "video",
+      "topics": [
+        "art",
+        "humor"
+      ],
+      "video_url": "https://apimedia.live/media/results/flw_ae96b7a258407a70/0.mp4",
+      "download_video": "https://apimedia.live/media/results/flw_ae96b7a258407a70/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/flw_ae96b7a258407a70/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/995.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/flw_ae96b7a258407a70/0_thumb.webp",
+      "script": "Создай мультяшное ИИ-видео с младшими Хагги Вагги и Киси Миси.\n\nВремя — 21:30 вечера. В комнате темно, младшие Хагги Вагги и Киси Миси лежат в кровати и играют в телефоны, стараясь не шуметь.\n\nВдруг в комнату заходит старший Хагги Вагги, чтобы проверить, спят ли они. Заметив его, малыши быстро прячут телефоны и притворяются спящими. Старший Хагги Вагги проверяет их, убеждается, что они спят, и выходит из комнаты.\n\nКак только он уходит, малыши снова достают телефоны и продолжают играть.\n\nЧерез некоторое время старший Хагги Вагги опять заходит в комнату. Малыши снова быстро прячут телефоны и притворяются спящими. Он ничего не замечает и уходит.\n\nКаждый раз, когда старший Хагги Вагги возвращается, время на экране меняется на один час вперёд: сначала 21:30, затем 22:30, потом 23:30, 00:30 и так далее.\n\nКаждый раз малыши обманывают старшего Хагги Вагги и продолжают играть в телефоны, как только он выходит из комнаты.\n\nСтиль видео: яркая мультяшная 3D-анимация, милые персонажи, тёмная ночная комната, мягкий свет от телефонов, смешные выражения лиц и реалистичные движения для мультфильма. Сохраняй одинаковый внешний вид персонажей во всех сценах.",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/995.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/995.json",
+      "source_files": [],
+      "params": {
+        "duration": "8s",
+        "resolution": "1080p",
+        "aspect_ratio": "9:16"
+      },
+      "created_at": "2026-10-11 13:56:28.511065Z",
+      "like_count": 102
+    },
+    {
+      "id": 738,
+      "title": "«Минималистичный 3D-фон.",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "art"
+      ],
+      "video_url": "https://apimedia.live/media/results/5504a94f60ba38c66311ecce67c3091b/0.mp4",
+      "download_video": "https://apimedia.live/media/results/5504a94f60ba38c66311ecce67c3091b/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/5504a94f60ba38c66311ecce67c3091b/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/738.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/5504a94f60ba38c66311ecce67c3091b/0_thumb.webp",
+      "script": "«Минималистичный 3D-фон. Темно-серый градиент. В центре медленно пульсирует красный треугольник с восклицательным знаком. По периметру летают едва заметные силуэты дронов (БПЛА), которые при приближении к центру рассыпаются на пиксели. Чисто, технологично, строго.»",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/738.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/738.json",
+      "source_files": [],
+      "params": {
+        "input": {
+          "duration": "5",
+          "resolution": "720p"
+        },
+        "aspect_ratio": "16:9"
+      },
+      "created_at": "2026-09-12 11:18:51.681162Z",
+      "like_count": 10
+    },
+    {
+      "id": 1058,
+      "title": "Создай короткий мультфильм длительностью 13 секунд на основе фотографии собаки Ба…",
+      "model": "grok-imagine/text-to-video",
+      "model_name": "grok-imagine/text-to-video",
+      "media_type": "video",
+      "topics": [
+        "face",
+        "animals",
+        "art"
+      ],
+      "video_url": "https://apimedia.live/media/results/43f0e2b2d90a0e4850636506aeb556e0/0.mp4",
+      "download_video": "https://apimedia.live/media/results/43f0e2b2d90a0e4850636506aeb556e0/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/43f0e2b2d90a0e4850636506aeb556e0/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/1058.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/43f0e2b2d90a0e4850636506aeb556e0/0_thumb.webp",
+      "script": "Создай короткий мультфильм длительностью 13 секунд на основе фотографии собаки Барри.\n\nБарри — весёлый чёрный пёс с карими глазами, белым пятнышком на груди и ошейником с зелёными элементами. Он лежит на зелёной траве рядом со своей ярко-зелёной игрушкой-кольцом.\n\nВ начале видео Барри замечает несколько красивых разноцветных бабочек, которые порхают перед его носом. Он заинтересованно наклоняет голову, затем поднимается на все четыре лапы и радостно начинает бежать за бабочками по солнечному саду. Его хвост весело виляет, уши слегка развеваются при беге, а бабочки грациозно летают впереди него.\n\nСохрани внешность Барри, его чёрную шерсть, карие глаза и белое пятнышко на груди. Движения собаки должны быть естественными и плавными, анатомия реалистичной. Яркий зелёный газон, тёплый солнечный свет, уютный сад, добрая и радостная атмосфера, кинематографическая камера плавно следует за Барри. Высокое качество, стиль семейного мультфильма, длительность 13 секунд, формат 16:9. Без текста на экране.",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/1058.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/1058.json",
+      "source_files": [],
+      "params": {
+        "input": {
+          "duration": "12",
+          "resolution": "480p"
+        },
+        "aspect_ratio": "16:9",
+        "model_fields": {
+          "grok_mode": "normal"
+        }
+      },
+      "created_at": "2026-10-17 13:32:42.859248Z",
+      "like_count": 2
+    },
+    {
+      "id": 1430,
+      "title": "Replace the person in the video with the character from the reference image.",
+      "model": "higgsfield-genjutsu",
+      "model_name": "higgsfield-genjutsu",
+      "media_type": "video",
+      "topics": [
+        "face",
+        "art"
+      ],
+      "video_url": "https://apimedia.live/media/results/1f7aeae6-5052-4048-afc2-01155dfb114f/0.mp4",
+      "download_video": "https://apimedia.live/media/results/1f7aeae6-5052-4048-afc2-01155dfb114f/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/1f7aeae6-5052-4048-afc2-01155dfb114f/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/1430.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/1f7aeae6-5052-4048-afc2-01155dfb114f/0_thumb.webp",
+      "script": "Replace the person in the video with the character from the reference image. The girl becomes the character from the reference image.\n\nTransfer the character's appearance completely and accurately from the reference image: face and facial features, skin tone, hairstyle and hair color, body type and build, height and body proportions, clothing, colors, fabrics, textures, accessories, and all small details. Do not retain any features of the original person.\n\nKeep everything else in the original video unchanged: movements, poses, gestures, facial expressions, lip movements, and head turns.\n\nThe character must drive and sing the song just like the original person, and speak in the same way. The mouth of the character from the reference image must open in sync with the original person's speech and singing.\n\nThe character must look identical in every frame and every shot, without flickering or reverting to the original person. Match the scene's daylight lighting and shadows so that the character blends naturally into the footage. Photorealistic, high detail, sharp face, no distortions, no extra limbs or fingers.",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/1430.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/1430.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/1430-img-0.webp",
+        "https://cdn.neuralbox.io/images/169524/cedcc32c2beeb1042c90857329d93217.jpg",
+        "https://cdn.neuralbox.io/gallery/refthumbs/1430-0.webp",
+        "https://cdn.neuralbox.io/videos/169524/bb32bbf117b59092352751c34cf24cfc.mp4"
+      ],
+      "params": {
+        "input": {
+          "video_url": "https://cdn.neuralbox.io/videos/169524/bb32bbf117b59092352751c34cf24cfc.mp4",
+          "resolution": "480p"
+        }
+      },
+      "created_at": "2026-11-19 16:03:48.616234Z",
+      "like_count": 0
+    },
+    {
+      "id": 1358,
+      "title": "Premium cinematic 3D CGI animated feature-film scene.",
+      "model": "wan/3-0-video-prime",
+      "model_name": "wan/3-0-video-prime",
+      "media_type": "video",
+      "topics": [
+        "face",
+        "art",
+        "fantasy"
+      ],
+      "video_url": "https://apimedia.live/media/results/01a1cb10-4afb-79a0-9d69-ca7dd401c1b0/0.mp4",
+      "download_video": "https://apimedia.live/media/results/01a1cb10-4afb-79a0-9d69-ca7dd401c1b0/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/01a1cb10-4afb-79a0-9d69-ca7dd401c1b0/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/1358.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/01a1cb10-4afb-79a0-9d69-ca7dd401c1b0/0_thumb.webp",
+      "script": "Premium cinematic 3D CGI animated feature-film scene. A magnificent heavenly administrative office above the clouds. Two elegant young female angels sit behind a beautiful ivory desk with golden ornaments. They wear refined white outfits with delicate gold embroidery and elegant glasses. Preserve their exact facial features, hairstyles, outfits and wings from the reference image.\n\nAngel 1 carefully studies an elegant document, then confidently stamps it with an ornate golden approval stamp.\n\nANGEL 1 speaks in Russian, clearly and naturally:\n«Так, чудо согласовано.»\n\nAngel 2 looks at another document, smiles slightly and stamps it.\n\nANGEL 2 speaks in Russian:\n«Ещё одно согласовано.»\n\nAccurate Russian lip synchronization. Natural hand movements. Subtle paper rustling and a soft metallic stamp sound. Gentle camera movement, warm golden sunlight, majestic white marble columns, soft curtains moving slightly in the breeze.\n\nNo music. No subtitles. No additional dialogue. Vertical 9:16. Duration 8 seconds.",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/1358.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/1358.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/1358-img-0.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/1358-img-1.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/1358-img-2.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/1358-img-3.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/1358-img-4.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/1358-img-5.webp",
+        "https://cdn.neuralbox.io/images/41139/5b6aa864fec493f88ca0de009ff66a18.jpg",
+        "https://cdn.neuralbox.io/images/41139/4c9b7bc1b0123ee244a9df7cab0f80f3.jpg",
+        "https://cdn.neuralbox.io/images/41139/a85920f15d9087122a90645e33501571.jpg",
+        "https://cdn.neuralbox.io/images/41139/dd1f262a4e8a393e765693cd7be4e74f.jpg",
+        "https://cdn.neuralbox.io/images/41139/1964d1b24ae6f911bf83192a86458306.jpg",
+        "https://cdn.neuralbox.io/images/41139/588183885ebae661649df75347fb3e45.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": 8,
+          "resolution": "720P"
+        },
+        "aspect_ratio": "adaptive",
+        "generate_audio": true
+      },
+      "created_at": "2026-11-13 14:13:15.657394Z",
+      "like_count": 0
+    },
+    {
+      "id": 1344,
+      "title": "Вертикальное видео 9:16, 8 секунд.",
+      "model": "bytedance/seedance-2-5",
+      "model_name": "bytedance/seedance-2-5",
+      "media_type": "video",
+      "topics": [
+        "face",
+        "art",
+        "cinema"
+      ],
+      "video_url": "https://apimedia.live/media/results/20b1cceeb0879db6e1085c995b5cf2f8/0.mp4",
+      "download_video": "https://apimedia.live/media/results/20b1cceeb0879db6e1085c995b5cf2f8/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/20b1cceeb0879db6e1085c995b5cf2f8/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/1344.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/20b1cceeb0879db6e1085c995b5cf2f8/0_thumb.webp",
+      "script": "Вертикальное видео 9:16, 8 секунд. Начать точно с загруженного кадра, сохранить лица и 3D-стиль.\n\n0–2 секунды: брюнетка уже находится в прыжке. Делает один замах ракеткой в правой руке, но промахивается по зелёному мячу. Мяч пролетает мимо ракетки и падает позади неё. Она естественно приземляется на обе ноги, слегка сгибая колени.\n\n2–4 секунды: её кудрявый партнёр в синей футболке поворачивается к ней и раздражённо говорит:\n«Ну я же сказал, куда бить!»\n\n4–6 секунд: она смотрит на него и тихо отвечает:\n«Я первый раз…»\n\n6–8 секунд: он сухо отвечает:\n«Это заметно».\nОна опускает взгляд.\n\nКамера плавно приближается к главной паре, сохраняя обоих в кадре. Во время диалога видны их лица. Естественная русская речь, точная синхронизация губ. Говорит только тот, чья реплика звучит.\n\nПарень в синем левша, остальные правши. Ракетки не перекладывать. Один зелёный мяч, один замах, одно приземление. Сохранить одежду, анатомию, сетку и логотип OLA. Без дополнительных прыжков, субтитров и музыки. @image1",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/1344.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/1344.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/1344-img-0.webp",
+        "https://cdn.neuralbox.io/seedance/246407/1e99977c7dbbdf7e04df150e1293d088.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": "8",
+          "resolution": "480p"
+        },
+        "aspect_ratio": "9:16",
+        "generate_audio": true
+      },
+      "created_at": "2026-11-12 21:18:03.220494Z",
+      "like_count": 0
+    },
+    {
+      "id": 1226,
+      "title": "Вертикальный мультсериал 9:16, ровно 20 секунд.",
+      "model": "wan/3-0-video",
+      "model_name": "wan/3-0-video",
+      "media_type": "video",
+      "topics": [
+        "face",
+        "art"
+      ],
+      "video_url": "https://apimedia.live/media/results/01a1a185-3101-7fd5-bd2a-07f419c165de/0.mp4",
+      "download_video": "https://apimedia.live/media/results/01a1a185-3101-7fd5-bd2a-07f419c165de/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/01a1a185-3101-7fd5-bd2a-07f419c165de/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/1226.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/01a1a185-3101-7fd5-bd2a-07f419c165de/0_thumb.webp",
+      "script": "Вертикальный мультсериал 9:16, ровно 20 секунд. Продолжение сцены у гаражей. Используй загруженный гаражный фон как неизменный задник. Референсы Дениски и Валика — только образцы внешности; не копируй листы персонажей целиком в кадр. В каждом кадре каждый персонаж существует ровно в одном экземпляре.\n\nПродолжи загруженный кадр как вертикальную 2D-мультсцену длительностью ровно 10 секунд. Сохрани рисунок гаража, расположение серой Лады и чёрного BMW, а также внешность и одежду персонажей.  \n\nВ сцене всё время ровно два человека: один Дениска в чёрной кепке и чёрном спортивном костюме с белыми полосами и один Валик в чёрной шапке-бини и чёрной куртке с широкой красной полосой. Это два разных персонажа. Не создавай второго Валика, копий, отражений или других людей. Мустафо в этой сцене не появляется.  \n\n0–3 секунды: Дениска и Валик подходят к серой Ладе. Камера плавно приближается.\n3–6 секунд: Дениска уверенно показывает на машину и говорит: «Смотри, брат! Живая легенда!»\n6–10 секунд: Валик скептически осматривает Ладу, приседает у порога и спрашивает: «Она хоть живая?» Дениска неловко улыбается.  \n\nПлавное непрерывное движение, без смены ракурса на другую локацию. Каждую реплику произносит только указанный герой. Без текста, субтитров, логотипов и новых персонажей.",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/1226.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/1226.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/1226-img-0.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/1226-img-1.webp",
+        "https://cdn.neuralbox.io/gallery/refthumbs/1226-img-2.webp",
+        "https://cdn.neuralbox.io/images/225238/eded71c4b43ef3cfd54c18ad4b48b34e.jpg",
+        "https://cdn.neuralbox.io/images/225238/9c6369496db0c61141cc36f8adc87274.jpg",
+        "https://cdn.neuralbox.io/images/225238/dae001fc069ad064efa7f72927727cb1.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": 10,
+          "resolution": "480P"
+        },
+        "aspect_ratio": "9:16",
+        "generate_audio": true
+      },
+      "created_at": "2026-11-03 13:11:13.008106Z",
+      "like_count": 0
+    },
+    {
+      "id": 1071,
+      "title": "Create a 60-second vertical 3D animated cartoon in a high-quality Disney-Pixar-in…",
+      "model": "kling-4.0/video",
+      "model_name": "kling-4.0/video",
+      "media_type": "video",
+      "topics": [
+        "art",
+        "fantasy",
+        "humor"
+      ],
+      "video_url": "https://apimedia.live/media/results/ua_5daa7d87ee5d58b403960b00/0.mp4",
+      "download_video": "https://apimedia.live/media/results/ua_5daa7d87ee5d58b403960b00/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/ua_5daa7d87ee5d58b403960b00/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/1071.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/ua_5daa7d87ee5d58b403960b00/0_thumb.webp",
+      "script": "Create a 60-second vertical 3D animated cartoon in a high-quality Disney-Pixar-inspired family animation style. Two adorable twin girls, Mia and Lia, live in a colorful magical bedroom.\n\nMia has pink hair, big blue eyes, a pink bow, a beautiful pink dress, and white shoes. Lia has blue hair, big blue eyes, a blue bow, a beautiful blue dress, and white shoes. Keep their faces, hairstyles, clothes, and body proportions consistent throughout the entire video.\n\n**Scene 1:** The twins stand in front of a large magical mirror. Mia smiles and says in Russian: «Сегодня я буду самой послушной девочкой!» Lia laughs and replies: «А я буду самой озорной!» Suddenly, the mirror glows with pink and blue magical sparkles.\n\n**Scene 2:** Mia jumps and magically floats toward the ceiling. Lia looks surprised. When Lia laughs, Mia suddenly grows adorable bunny ears. The girls look at each other and burst into laughter. Colorful magical particles float around them.\n\n**Scene 3:** The twins hold hands and say a magical spell together. Two tiny miniature copies of the girls emerge from the mirror. The miniature twins stick out their tongues, jump on the bed, and dance hilariously. The original girls stare in amazement.\n\n**Scene 4:** Mia says in Russian: «Всё, больше никакой магии!» Lia smiles mischievously and snaps her fingers. A flash of blue light appears, and both girls magically transform into two fluffy kittens, one pink and one blue. The kittens look directly into the camera and meow together. End with a magical sparkle effect.\n\n**Visual style:** Beautiful cinematic 3D animation, adorable characters, expressive facial animations, soft lighting, vibrant pastel colors, smooth camera movements, magical atmosphere, detailed textures, funny reactions, polished professional cartoon quality.\n\n**Technical requirements:** Vertical 9:16 aspect ratio, 1080x1920 resolution, Russian children's voice acting, synchronized lip movements, cheerful magical background music, cute sound effects, consistent character design, smooth transitions, engaging first 2 seconds, surprising ending, suitable for TikTok, YouTube Shorts, and Instagram Reels.\n\n**Negative prompt:** blurry image, distorted faces, extra fingers, deformed bodies, inconsistent character appearance, changing clothes, flickering, poor animation, scary elements, low quality, unreadable text, unnatural movements.",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/1071.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/1071.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/1071-img-0.webp",
+        "https://cdn.neuralbox.io/images/161663/261867e3cf073e2bb461d5d278c4053d.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": 8
+        },
+        "duration": 8,
+        "klingMode": "std",
+        "aspect_ratio": "16:9"
+      },
+      "created_at": "2026-10-18 08:31:05.261211Z",
+      "like_count": 0
+    },
+    {
+      "id": 1057,
+      "title": "Оживи фотографию собаки Барри в коротком мультфильме длительностью 9 секунд.",
+      "model": "grok-imagine/image-to-video",
+      "model_name": "grok-imagine/image-to-video",
+      "media_type": "video",
+      "topics": [
+        "animals",
+        "art",
+        "fantasy"
+      ],
+      "video_url": "https://apimedia.live/media/results/9c72088015aa44cf22cedee685c4beb3/0.mp4",
+      "download_video": "https://apimedia.live/media/results/9c72088015aa44cf22cedee685c4beb3/0.mp4",
+      "cdn_url": "https://cdn.neuralbox.io/results/9c72088015aa44cf22cedee685c4beb3/0.mp4",
+      "preview": "https://cdn.neuralbox.io/gallery/previews/1057.mp4",
+      "thumb": "https://cdn.neuralbox.io/results/9c72088015aa44cf22cedee685c4beb3/0_thumb.webp",
+      "script": "Оживи фотографию собаки Барри в коротком мультфильме длительностью 9 секунд. Барри — весёлый чёрный пёс с белым пятнышком на груди, карими глазами и ярко-зелёной игрушкой-кольцом. Он радостно виляет хвостом, наклоняет голову, затем берёт кольцо лапами. Кольцо мягко светится волшебным зелёным светом. Барри смотрит на него с удивлением и радостью. Сохрани внешность собаки и окраску, как на исходной фотографии. Естественные движения, добрая сказочная атмосфера, плавная камера, качественная 3D-анимация, 16:9, 6 секунд.",
+      "script_url": "https://apimedia.live/portfolio/api/scripts/1057.txt",
+      "json_url": "https://apimedia.live/portfolio/api/posts/1057.json",
+      "source_files": [
+        "https://cdn.neuralbox.io/gallery/refthumbs/1057-img-0.webp",
+        "https://cdn.neuralbox.io/images/180976/3be11fceb9c05cabf8bb58fa06fc16ce.jpg"
+      ],
+      "params": {
+        "input": {
+          "duration": "10",
+          "resolution": "480p"
+        },
+        "aspect_ratio": "16:9",
+        "model_fields": {
+          "grok_mode": "normal"
+        }
+      },
+      "created_at": "2026-10-17 13:04:38.264379Z",
+      "like_count": 0
+    }
+  ]
+}

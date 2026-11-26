@@ -1,0 +1,32 @@
+{
+  "id": 1150,
+  "title": "Изобрази мою собаку вместо той собаки которая на видео",
+  "model": "higgsfield-genjutsu",
+  "model_name": "higgsfield-genjutsu",
+  "media_type": "video",
+  "topics": [
+    "animals"
+  ],
+  "video_url": "https://apimedia.live/media/results/3a049a70-156c-4b3b-9595-a28730565f29/0.mp4",
+  "download_video": "https://apimedia.live/media/results/3a049a70-156c-4b3b-9595-a28730565f29/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/3a049a70-156c-4b3b-9595-a28730565f29/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1150.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/3a049a70-156c-4b3b-9595-a28730565f29/0_thumb.webp",
+  "script": "Изобрази мою собаку вместо той собаки которая на видео",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1150.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1150.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1150-img-0.webp",
+    "https://cdn.neuralbox.io/images/177779/69e968648c4721db4fb36d9a033e8b6d.jpg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1150-0.webp",
+    "https://cdn.neuralbox.io/videos/177779/d4ed75c0a02d09cd40aa072300ddd92a.mp4"
+  ],
+  "params": {
+    "input": {
+      "video_url": "https://cdn.neuralbox.io/videos/177779/d4ed75c0a02d09cd40aa072300ddd92a.mp4",
+      "resolution": "480p"
+    }
+  },
+  "created_at": "2026-10-25 19:52:37.228894Z",
+  "like_count": 1
+}

@@ -1,0 +1,36 @@
+{
+  "id": 990,
+  "title": "Replace the girl in the video with the characters from the reference images.",
+  "model": "higgsfield-genjutsu",
+  "model_name": "higgsfield-genjutsu",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "fashion",
+    "portrait"
+  ],
+  "video_url": "https://apimedia.live/media/results/2589f788-4596-4be2-b002-70dc6da7f113/0.mp4",
+  "download_video": "https://apimedia.live/media/results/2589f788-4596-4be2-b002-70dc6da7f113/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/2589f788-4596-4be2-b002-70dc6da7f113/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/990.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/2589f788-4596-4be2-b002-70dc6da7f113/0_thumb.webp",
+  "script": "Replace the girl in the video with the characters from the reference images. From the start of the video until 5.5 seconds she is the character from image1. From 5.5 seconds until the end she is the character from image2.\n\nThe transition happens exactly at 5.5 seconds, as an instant hard cut while the camera is turned sideways during the mirror selfie, exactly like in the original video. Before 5.5 seconds the girl is always image1, after 5.5 seconds she is always image2. No morphing, no blending between the two looks, no early or late change.\n\nTransfer each look completely and exactly from its reference image: face and facial features, skin tone, makeup, hairstyle, hair color and hair length, body type and build, body proportions, clothing, colors, fabrics, textures, nails, jewelry, earrings, rings and all small details. Do not keep anything from the original girl: no original hair, outfit, jewelry or makeup unless it is present in the reference images. Do not mix up the looks: image1 is only before 5.5 seconds, image2 is only after 5.5 seconds.\n\nKeep everything else from the original video unchanged: the mirror selfie, the phone and its pearl case in her hand, all movements, poses, hand gestures, head tilts, facial expressions, lip movement, the camera rotation, framing, the room with the chandelier, the vanity mirror lights, the bed and the dark furniture, timing.\n\nEach look must stay identical in every frame of its part, without flickering or drifting back to the original girl. Match the warm indoor lighting, soft shadows and the glow of the chandelier and mirror lights, so the character blends naturally into the footage. Photorealistic, high detail, sharp face, no distortions, no extra limbs or fingers.\n@image1 @image2",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/990.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/990.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/990-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/990-img-1.webp",
+    "https://cdn.neuralbox.io/images/1512/c26d4f822c39b20e63032d412bd28a78.jpg",
+    "https://cdn.neuralbox.io/images/1512/d0c86c98af76f5e37bc59966e1514c2f.jpg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/990-0.webp",
+    "https://cdn.neuralbox.io/videos/1512/b9368ef6118a0739dac523a3e549a236.mp4"
+  ],
+  "params": {
+    "input": {
+      "video_url": "https://cdn.neuralbox.io/videos/1512/b9368ef6118a0739dac523a3e549a236.mp4",
+      "resolution": "720p"
+    }
+  },
+  "created_at": "2026-10-10 21:27:55.301177Z",
+  "like_count": 254
+}

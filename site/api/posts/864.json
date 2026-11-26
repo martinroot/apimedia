@@ -1,0 +1,35 @@
+{
+  "id": 864,
+  "title": "Свой клип",
+  "model": "higgsfield-genjutsu",
+  "model_name": "higgsfield-genjutsu",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "cinema"
+  ],
+  "video_url": "https://apimedia.live/media/results/52502e81-2783-454a-a031-5b3e56f0dc07/0.mp4",
+  "download_video": "https://apimedia.live/media/results/52502e81-2783-454a-a031-5b3e56f0dc07/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/52502e81-2783-454a-a031-5b3e56f0dc07/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/864.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/52502e81-2783-454a-a031-5b3e56f0dc07/0_thumb.webp",
+  "script": "Replace the people in the video with the people from the attached photos. Keep everything else exactly the same as in the original video: camera movement, fisheye lens, angles, cuts, poses, gestures, lip movement, clothing, locations, lighting, color grade and the retro TV frame.\n\n@image1 replaces the main character who appears first: the guy sitting on the steps at the foot of the tall tower block, wearing a white bucket hat, white tank top and chain, rapping into the camera. Use @image1 for him in every shot where he appears, including the group shots where he stands in the center of the crew.\n\nThe other photos replace the remaining people in the video in any order: the close-ups inside the round teal spotlight, the person on the balcony, the crew members, the person leaning out of the car window and the three dancers.\n\nKeep each face consistent across all shots, preserve natural skin texture and expressions, match the lighting and fisheye distortion of each shot.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/864.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/864.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/864-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/864-img-1.webp",
+    "https://cdn.neuralbox.io/images/1512/5f91352c4d4268418b94920d73abd144.jpg",
+    "https://cdn.neuralbox.io/images/1512/5dba44531cf24e7e2df073e123be36fd.jpg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/864-0.webp",
+    "https://cdn.neuralbox.io/videos/1512/58e2e1d79c50d95b8e975865a4ed0e33.mp4"
+  ],
+  "params": {
+    "input": {
+      "video_url": "https://cdn.neuralbox.io/videos/1512/58e2e1d79c50d95b8e975865a4ed0e33.mp4",
+      "resolution": "720p"
+    }
+  },
+  "created_at": "2026-09-28 22:40:42.931362Z",
+  "like_count": 514
+}

@@ -1,0 +1,3047 @@
+{
+  "tabs": {
+    "main": {
+      "sections": [
+        {
+          "id": "trending",
+          "name": "Trending",
+          "icon": "flame.fill",
+          "pinned": true,
+          "items": [
+            {
+              "id": "sc-1786373804508",
+              "tags": [],
+              "sort_order": 2
+            },
+            {
+              "id": "i2i-1774716426590",
+              "tags": [],
+              "sort_order": 4
+            },
+            {
+              "id": "sc-1790857949563",
+              "tags": [],
+              "sort_order": 6
+            },
+            {
+              "id": "dual-1790856541557",
+              "tags": [],
+              "sort_order": 8
+            },
+            {
+              "id": "i2i-1789474383310",
+              "tags": [],
+              "sort_order": 10
+            },
+            {
+              "id": "sc-1774355340304",
+              "tags": [],
+              "sort_order": 12
+            },
+            {
+              "id": "dual-1790851602704",
+              "tags": [],
+              "sort_order": 14
+            },
+            {
+              "id": "sc-1786565176504",
+              "tags": [],
+              "sort_order": 18,
+              "hidden": true
+            },
+            {
+              "id": "i2i-1776858996897",
+              "tags": [],
+              "sort_order": 20
+            },
+            {
+              "id": "sc-1773949326298",
+              "tags": [
+                "trending"
+              ],
+              "sort_order": 22
+            },
+            {
+              "id": "sc-1774018636758",
+              "tags": [],
+              "sort_order": 24
+            },
+            {
+              "id": "sc-1789553483829",
+              "tags": [],
+              "sort_order": 26
+            },
+            {
+              "id": "i2i-1776886376885",
+              "tags": [],
+              "sort_order": 28
+            },
+            {
+              "id": "dual-1774970856538",
+              "tags": [],
+              "sort_order": 30
+            },
+            {
+              "id": "i2i-1783369927667",
+              "tags": [],
+              "sort_order": 32
+            },
+            {
+              "id": "sc-1777977187078",
+              "tags": [],
+              "sort_order": 34
+            },
+            {
+              "id": "sc-1775722822959",
+              "tags": [],
+              "sort_order": 36
+            },
+            {
+              "id": "sc-1774012915307",
+              "tags": [
+                "trending"
+              ],
+              "sort_order": 38
+            },
+            {
+              "id": "sc-1777290045878",
+              "tags": [],
+              "sort_order": 40
+            }
+          ]
+        },
+        {
+          "id": "happy_birthday",
+          "name": "Happy Birthday",
+          "icon": "folder",
+          "pinned": false,
+          "items": [
+            {
+              "id": "sc-1786363445689",
+              "tags": [],
+              "sort_order": 2
+            },
+            {
+              "id": "sc-1786367887327",
+              "tags": [],
+              "sort_order": 4
+            },
+            {
+              "id": "sc-1786363811090",
+              "tags": [],
+              "sort_order": 6
+            },
+            {
+              "id": "sc-1786373804508",
+              "tags": [],
+              "sort_order": 8
+            },
+            {
+              "id": "i2i-1774522432034",
+              "tags": [],
+              "sort_order": 10
+            },
+            {
+              "id": "i2i-1774522855821",
+              "tags": [],
+              "sort_order": 12
+            },
+            {
+              "id": "sc-1786374326251",
+              "tags": [],
+              "sort_order": 14
+            },
+            {
+              "id": "sc-1786364644387",
+              "tags": [],
+              "sort_order": 16
+            },
+            {
+              "id": "sc-1786364294358",
+              "tags": [],
+              "sort_order": 18
+            },
+            {
+              "id": "sc-1776434506124",
+              "tags": [],
+              "sort_order": 20
+            },
+            {
+              "id": "sc-1777977187078",
+              "tags": [],
+              "sort_order": 22
+            }
+          ]
+        },
+        {
+          "id": "halloween_background",
+          "name": "Halloween Background",
+          "icon": "folder",
+          "pinned": false,
+          "items": [
+            {
+              "id": "dual-1790856541557",
+              "tags": [],
+              "sort_order": 0
+            },
+            {
+              "id": "dual-1790856122142",
+              "tags": [],
+              "sort_order": 1
+            },
+            {
+              "id": "dual-1790855317572",
+              "tags": [],
+              "sort_order": 2
+            },
+            {
+              "id": "dual-1790854843539",
+              "tags": [],
+              "sort_order": 3
+            },
+            {
+              "id": "dual-1790864691966",
+              "tags": [],
+              "sort_order": 4
+            },
+            {
+              "id": "dual-1790865988306",
+              "tags": [],
+              "sort_order": 6
+            },
+            {
+              "id": "dual-1790866275778",
+              "tags": [],
+              "sort_order": 7
+            },
+            {
+              "id": "dual-1790867030449",
+              "tags": [],
+              "sort_order": 7
+            }
+          ]
+        },
+        {
+          "id": "halloween_costumes",
+          "name": "Halloween Costumes",
+          "icon": "folder",
+          "pinned": false,
+          "items": [
+            {
+              "id": "dual-1790851487039",
+              "tags": [],
+              "sort_order": 2
+            },
+            {
+              "id": "dual-1790852529489",
+              "tags": [],
+              "sort_order": 4
+            },
+            {
+              "id": "dual-1790851537211",
+              "tags": [],
+              "sort_order": 6
+            },
+            {
+              "id": "dual-1790851602704",
+              "tags": [],
+              "sort_order": 8
+            },
+            {
+              "id": "dual-1790851992994",
+              "tags": [],
+              "sort_order": 10
+            },
+            {
+              "id": "dual-1790852373330",
+              "tags": [],
+              "sort_order": 12
+            },
+            {
+              "id": "dual-1790853253321",
+              "tags": [],
+              "sort_order": 14
+            }
+          ]
+        },
+        {
+          "id": "restoration",
+          "name": "Restoration",
+          "icon": "bi-folder",
+          "pinned": false,
+          "items": [
+            {
+              "id": "sc-1774355340304",
+              "tags": [],
+              "sort_order": 2
+            },
+            {
+              "id": "sc-1774356492095",
+              "tags": [],
+              "sort_order": 4
+            },
+            {
+              "id": "sc-1774355925404",
+              "tags": [],
+              "sort_order": 6
+            },
+            {
+              "id": "sc-1774356816702",
+              "tags": [],
+              "sort_order": 8
+            },
+            {
+              "id": "sc-1788523094171",
+              "tags": [],
+              "sort_order": 10
+            },
+            {
+              "id": "sc-1788524230184",
+              "tags": [],
+              "sort_order": 12
+            },
+            {
+              "id": "sc-1774357227875",
+              "tags": [],
+              "sort_order": 14
+            },
+            {
+              "id": "sc-1777466183-12dd89",
+              "tags": [],
+              "sort_order": 16
+            },
+            {
+              "id": "sc-1775470805375",
+              "tags": [],
+              "sort_order": 18
+            }
+          ]
+        },
+        {
+          "id": "cartoon",
+          "name": "Cartoon",
+          "icon": "folder",
+          "pinned": false,
+          "items": [
+            {
+              "id": "sc-1789550641987",
+              "tags": [],
+              "sort_order": 2
+            },
+            {
+              "id": "i2i-1777451933836",
+              "tags": [],
+              "sort_order": 4
+            },
+            {
+              "id": "i2i-1783335261662",
+              "tags": [],
+              "sort_order": 6,
+              "hidden": true
+            },
+            {
+              "id": "i2i-1783422629747",
+              "tags": [],
+              "sort_order": 8,
+              "hidden": true
+            },
+            {
+              "id": "sc-1774007431109",
+              "tags": [],
+              "sort_order": 10
+            },
+            {
+              "id": "i2i-1777548249169",
+              "tags": [],
+              "sort_order": 12
+            },
+            {
+              "id": "sc-1774018636758",
+              "tags": [],
+              "sort_order": 14
+            },
+            {
+              "id": "i2i-1774716426590",
+              "tags": [],
+              "sort_order": 16
+            },
+            {
+              "id": "sc-1789553483829",
+              "tags": [],
+              "sort_order": 18
+            }
+          ]
+        },
+        {
+          "id": "ai_dance",
+          "name": "AI Dance",
+          "icon": "folder",
+          "pinned": false,
+          "items": [
+            {
+              "id": "sc-1791214810-river",
+              "tags": [],
+              "sort_order": 0
+            },
+            {
+              "id": "sc-1791214810-hiphop",
+              "tags": [],
+              "sort_order": 1
+            },
+            {
+              "id": "sc-1791214810-jazz",
+              "tags": [],
+              "sort_order": 2
+            },
+            {
+              "id": "sc-1791214810-audio-latin",
+              "tags": [],
+              "sort_order": 3
+            },
+            {
+              "id": "sc-1774614875791",
+              "tags": [],
+              "sort_order": 4
+            }
+          ]
+        },
+        {
+          "id": "events",
+          "name": "Events",
+          "icon": "folder",
+          "pinned": false,
+          "items": [
+            {
+              "id": "sc-1774603757360",
+              "tags": [],
+              "sort_order": 2
+            },
+            {
+              "id": "sc-1790857949563",
+              "tags": [],
+              "sort_order": 4
+            },
+            {
+              "id": "sc-1774017888284",
+              "tags": [],
+              "sort_order": 6
+            },
+            {
+              "id": "sc-1773948299656",
+              "tags": [],
+              "sort_order": 8
+            },
+            {
+              "id": "sc-1773950383660",
+              "tags": [],
+              "sort_order": 10
+            },
+            {
+              "id": "sc-1774022097366",
+              "tags": [],
+              "sort_order": 12,
+              "hidden": true
+            },
+            {
+              "id": "dual-1774967099774",
+              "tags": [],
+              "sort_order": 6
+            }
+          ]
+        },
+        {
+          "id": "hairstyle",
+          "name": "Hairstyle",
+          "icon": "folder",
+          "pinned": false,
+          "items": [
+            {
+              "id": "i2i-1776954488387",
+              "tags": [],
+              "sort_order": 2
+            },
+            {
+              "id": "i2i-1776861435534",
+              "tags": [],
+              "sort_order": 4
+            },
+            {
+              "id": "i2i-1789474383310",
+              "tags": [],
+              "sort_order": 6
+            },
+            {
+              "id": "i2i-1776954135582",
+              "tags": [],
+              "sort_order": 8
+            },
+            {
+              "id": "i2i-1776858996897",
+              "tags": [],
+              "sort_order": 10
+            },
+            {
+              "id": "i2i-1789474884712",
+              "tags": [],
+              "sort_order": 12
+            },
+            {
+              "id": "i2i-1789475424635",
+              "tags": [],
+              "sort_order": 14
+            },
+            {
+              "id": "i2i-1776954631928",
+              "tags": [],
+              "sort_order": 16
+            },
+            {
+              "id": "i2i-1788430398784",
+              "tags": [],
+              "sort_order": 18
+            }
+          ]
+        },
+        {
+          "id": "nba_fan_cam",
+          "name": "NBA Fan Cam",
+          "icon": "folder",
+          "pinned": false,
+          "items": [
+            {
+              "id": "sc-1786565176504",
+              "tags": [],
+              "sort_order": 0,
+              "hidden": true
+            },
+            {
+              "id": "sc-1786617659504",
+              "tags": [],
+              "sort_order": 1,
+              "hidden": true
+            },
+            {
+              "id": "sc-1786619975733",
+              "tags": [],
+              "sort_order": 2,
+              "hidden": true
+            },
+            {
+              "id": "sc-1786620671018",
+              "tags": [],
+              "sort_order": 3,
+              "hidden": true
+            },
+            {
+              "id": "sc-1786622338692",
+              "tags": [],
+              "sort_order": 4,
+              "hidden": true
+            }
+          ]
+        },
+        {
+          "id": "news_prank",
+          "name": "News Prank",
+          "icon": "folder",
+          "pinned": false,
+          "items": [
+            {
+              "id": "sc-1786625737366",
+              "tags": [],
+              "sort_order": 0
+            }
+          ]
+        },
+        {
+          "id": "ai_travel_vlog",
+          "name": "AI Travel Vlog",
+          "icon": "folder",
+          "pinned": false,
+          "items": [
+            {
+              "id": "sc-1787053060081",
+              "tags": [],
+              "sort_order": 0
+            }
+          ]
+        },
+        {
+          "id": "new",
+          "name": "New",
+          "icon": "sparkles",
+          "pinned": true,
+          "items": [
+            {
+              "id": "dual-1777545869197",
+              "tags": [],
+              "sort_order": 2
+            },
+            {
+              "id": "sc-1777290045878",
+              "tags": [],
+              "sort_order": 6
+            },
+            {
+              "id": "dual-1775070798480",
+              "tags": [],
+              "sort_order": 10
+            },
+            {
+              "id": "sc-1777979828561",
+              "tags": [],
+              "sort_order": 12
+            },
+            {
+              "id": "i2i-1776856464756",
+              "tags": [],
+              "sort_order": 14
+            },
+            {
+              "id": "dual-1775135813559",
+              "tags": [],
+              "sort_order": 16
+            },
+            {
+              "id": "sc-1774014592893",
+              "tags": [],
+              "sort_order": 18
+            },
+            {
+              "id": "sc-1774120213660",
+              "tags": [
+                "trending"
+              ],
+              "sort_order": 20
+            },
+            {
+              "id": "dual-1775147687856",
+              "tags": [],
+              "sort_order": 22
+            },
+            {
+              "id": "dual-1774885331916",
+              "tags": [],
+              "sort_order": 24
+            }
+          ]
+        },
+        {
+          "id": "pets",
+          "name": "Pets",
+          "icon": "folder",
+          "pinned": false,
+          "items": [
+            {
+              "id": "sc-1777977187078",
+              "tags": [],
+              "sort_order": 2
+            },
+            {
+              "id": "sc-1775722822959",
+              "tags": [],
+              "sort_order": 4
+            },
+            {
+              "id": "sc-1775645526587",
+              "tags": [],
+              "sort_order": 6
+            },
+            {
+              "id": "sc-1775644509072",
+              "tags": [],
+              "sort_order": 8
+            },
+            {
+              "id": "sc-1775642959567",
+              "tags": [],
+              "sort_order": 10
+            },
+            {
+              "id": "sc-1775486062707",
+              "tags": [],
+              "sort_order": 12
+            },
+            {
+              "id": "sc-1775829938610",
+              "tags": [],
+              "sort_order": 14
+            },
+            {
+              "id": "sc-1775651192588",
+              "tags": [],
+              "sort_order": 16
+            },
+            {
+              "id": "sc-1775644058171",
+              "tags": [],
+              "sort_order": 18
+            },
+            {
+              "id": "sc-1775649840402",
+              "tags": [],
+              "sort_order": 20
+            }
+          ]
+        },
+        {
+          "id": "family",
+          "name": "Family",
+          "icon": "bi-stars",
+          "pinned": false,
+          "items": [
+            {
+              "id": "dual-1777545869197",
+              "tags": [],
+              "sort_order": 4
+            },
+            {
+              "id": "dual-1774875828936",
+              "tags": [],
+              "sort_order": 6
+            },
+            {
+              "id": "dual-1774967099774",
+              "tags": [],
+              "sort_order": 10
+            },
+            {
+              "id": "dual-1774877746712",
+              "tags": [],
+              "sort_order": 12
+            },
+            {
+              "id": "dual-1777295766106",
+              "tags": [],
+              "sort_order": 14
+            }
+          ]
+        },
+        {
+          "id": "children",
+          "name": "Children",
+          "icon": "bi-folder",
+          "pinned": false,
+          "items": [
+            {
+              "id": "i2i-1776336191745",
+              "tags": [],
+              "sort_order": 8
+            },
+            {
+              "id": "i2i-1774715880159",
+              "tags": [],
+              "sort_order": 12
+            },
+            {
+              "id": "i2i-1775047314282",
+              "tags": [],
+              "sort_order": 14
+            },
+            {
+              "id": "i2i-1775739619966",
+              "tags": [],
+              "sort_order": 16
+            }
+          ]
+        },
+        {
+          "id": "art",
+          "name": "Art",
+          "icon": "bi-phone",
+          "pinned": false,
+          "items": [
+            {
+              "id": "dual-1775131725782",
+              "tags": [],
+              "sort_order": 2
+            },
+            {
+              "id": "dual-1777982702242",
+              "tags": [],
+              "sort_order": 4
+            },
+            {
+              "id": "dual-1774953030905",
+              "tags": [],
+              "sort_order": 6
+            },
+            {
+              "id": "dual-1775135813559",
+              "tags": [],
+              "sort_order": 10
+            },
+            {
+              "id": "dual-1775137956295",
+              "tags": [],
+              "sort_order": 12
+            },
+            {
+              "id": "dual-1775140581022",
+              "tags": [],
+              "sort_order": 14
+            }
+          ]
+        },
+        {
+          "id": "Baby",
+          "name": "Transformations",
+          "icon": "bi-folder",
+          "pinned": false,
+          "items": [
+            {
+              "id": "sc-1777290045878",
+              "tags": [],
+              "sort_order": 2
+            },
+            {
+              "id": "sc-1773949326298",
+              "tags": [],
+              "sort_order": 4
+            },
+            {
+              "id": "sc-1773949701480",
+              "tags": [],
+              "sort_order": 6
+            },
+            {
+              "id": "sc-1773947379193",
+              "tags": [],
+              "sort_order": 8
+            },
+            {
+              "id": "sc-1774054187077",
+              "tags": [],
+              "sort_order": 10
+            },
+            {
+              "id": "sc-1774614875791",
+              "tags": [],
+              "sort_order": 12
+            }
+          ]
+        },
+        {
+          "id": "try_on",
+          "name": "Try on",
+          "icon": "folder",
+          "pinned": false,
+          "items": [
+            {
+              "id": "dual-1775491561147",
+              "tags": [],
+              "sort_order": 2,
+              "hidden": true
+            },
+            {
+              "id": "dual-1775492404663",
+              "tags": [],
+              "sort_order": 4,
+              "hidden": true
+            },
+            {
+              "id": "dual-1775492511184",
+              "tags": [],
+              "sort_order": 6,
+              "hidden": true
+            },
+            {
+              "id": "dual-1775492628953",
+              "tags": [],
+              "sort_order": 8,
+              "hidden": true
+            },
+            {
+              "id": "dual-1775492678764",
+              "tags": [],
+              "sort_order": 10,
+              "hidden": true
+            },
+            {
+              "id": "dual-1775492731424",
+              "tags": [],
+              "sort_order": 12,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782997408984",
+              "tags": [],
+              "sort_order": 14,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782997421102",
+              "tags": [],
+              "sort_order": 16,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782997460331",
+              "tags": [],
+              "sort_order": 18,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782997472466",
+              "tags": [],
+              "sort_order": 20,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782997484596",
+              "tags": [],
+              "sort_order": 22,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782997515895",
+              "tags": [],
+              "sort_order": 24,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782997540106",
+              "tags": [],
+              "sort_order": 26,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782997564311",
+              "tags": [],
+              "sort_order": 28,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782997717506",
+              "tags": [],
+              "sort_order": 30,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782997729597",
+              "tags": [],
+              "sort_order": 32,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782997744705",
+              "tags": [],
+              "sort_order": 34,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782997781084",
+              "tags": [],
+              "sort_order": 36,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782997793194",
+              "tags": [],
+              "sort_order": 38,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782997805302",
+              "tags": [],
+              "sort_order": 40,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782997817488",
+              "tags": [],
+              "sort_order": 42,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782997829604",
+              "tags": [],
+              "sort_order": 44,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782997850899",
+              "tags": [],
+              "sort_order": 46,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782997863100",
+              "tags": [],
+              "sort_order": 48,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782997875222",
+              "tags": [],
+              "sort_order": 50,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782997890317",
+              "tags": [],
+              "sort_order": 52,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782997902405",
+              "tags": [],
+              "sort_order": 54,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782997914508",
+              "tags": [],
+              "sort_order": 56,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782997926666",
+              "tags": [],
+              "sort_order": 58,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782997950994",
+              "tags": [],
+              "sort_order": 60,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782997990354",
+              "tags": [],
+              "sort_order": 62,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782998002495",
+              "tags": [],
+              "sort_order": 64,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782998017678",
+              "tags": [],
+              "sort_order": 66,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782998032826",
+              "tags": [],
+              "sort_order": 68,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782998056992",
+              "tags": [],
+              "sort_order": 70,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782998069104",
+              "tags": [],
+              "sort_order": 72,
+              "hidden": true
+            }
+          ]
+        },
+        {
+          "id": "motion_&_action",
+          "name": "Motion & Action",
+          "icon": "bi-folder",
+          "pinned": false,
+          "items": [
+            {
+              "id": "sc-1774012915307",
+              "tags": [],
+              "sort_order": 2
+            },
+            {
+              "id": "sc-1774608379331",
+              "tags": [],
+              "sort_order": 4
+            },
+            {
+              "id": "sc-1777288307047",
+              "tags": [],
+              "sort_order": 6
+            },
+            {
+              "id": "sc-1777449487401",
+              "tags": [],
+              "sort_order": 8
+            },
+            {
+              "id": "sc-1777978163097",
+              "tags": [],
+              "sort_order": 10
+            },
+            {
+              "id": "sc-1777979828561",
+              "tags": [],
+              "sort_order": 12
+            },
+            {
+              "id": "sc-1773948553215",
+              "tags": [],
+              "sort_order": 14
+            },
+            {
+              "id": "sc-1774607983345",
+              "tags": [],
+              "sort_order": 16
+            },
+            {
+              "id": "sc-1774021788165",
+              "tags": [],
+              "sort_order": 18
+            },
+            {
+              "id": "sc-1774006630872",
+              "tags": [],
+              "sort_order": 20
+            },
+            {
+              "id": "sc-1777549962810",
+              "tags": [],
+              "sort_order": 22
+            }
+          ]
+        },
+        {
+          "id": "live_photo",
+          "name": "Live photo",
+          "icon": "bi-folder",
+          "pinned": false,
+          "items": [
+            {
+              "id": "i2i-1776952230946",
+              "tags": [],
+              "sort_order": 2
+            },
+            {
+              "id": "i2i-1776951220233",
+              "tags": [],
+              "sort_order": 4
+            },
+            {
+              "id": "i2i-1776953241853",
+              "tags": [],
+              "sort_order": 6
+            },
+            {
+              "id": "i2i-1774451307079",
+              "tags": [],
+              "sort_order": 8
+            },
+            {
+              "id": "i2i-1775739186161",
+              "tags": [],
+              "sort_order": 10
+            }
+          ]
+        },
+        {
+          "id": "anime_mood",
+          "name": "Anime Mood",
+          "icon": "folder",
+          "pinned": false,
+          "items": [
+            {
+              "id": "i2i-1776886376885",
+              "tags": [],
+              "sort_order": 2
+            },
+            {
+              "id": "i2i-1777294937311",
+              "tags": [],
+              "sort_order": 4
+            },
+            {
+              "id": "sc-1777293295-b9df94",
+              "tags": [],
+              "sort_order": 6
+            },
+            {
+              "id": "i2i-1776941737926",
+              "tags": [],
+              "sort_order": 8
+            },
+            {
+              "id": "i2i-1774450294606",
+              "tags": [],
+              "sort_order": 10
+            }
+          ]
+        },
+        {
+          "id": "photo_session",
+          "name": "Photo Session",
+          "icon": "folder",
+          "pinned": false,
+          "items": [
+            {
+              "id": "i2i-1777627183691",
+              "tags": [],
+              "sort_order": 2
+            },
+            {
+              "id": "i2i-1783369927667",
+              "tags": [],
+              "sort_order": 4
+            },
+            {
+              "id": "i2i-1777631149576",
+              "tags": [],
+              "sort_order": 6
+            },
+            {
+              "id": "dual-1774970856538",
+              "tags": [],
+              "sort_order": 8
+            },
+            {
+              "id": "i2i-1777629750676",
+              "tags": [],
+              "sort_order": 10
+            },
+            {
+              "id": "i2i-1777630608014",
+              "tags": [],
+              "sort_order": 12
+            },
+            {
+              "id": "i2i-1777632019021",
+              "tags": [],
+              "sort_order": 14
+            },
+            {
+              "id": "i2i-1777628539247",
+              "tags": [],
+              "sort_order": 16
+            },
+            {
+              "id": "i2i-1783337063542",
+              "tags": [],
+              "sort_order": 18
+            }
+          ]
+        },
+        {
+          "id": "profile_aura",
+          "name": "Profile Aura",
+          "icon": "folder",
+          "pinned": false,
+          "items": [
+            {
+              "id": "i2i-1777451933836",
+              "tags": [],
+              "sort_order": 2
+            },
+            {
+              "id": "i2i-1776947231221",
+              "tags": [],
+              "sort_order": 4
+            },
+            {
+              "id": "i2i-1776938679584",
+              "tags": [],
+              "sort_order": 6
+            },
+            {
+              "id": "i2i-1776934816676",
+              "tags": [],
+              "sort_order": 8
+            },
+            {
+              "id": "i2i-1776936059375",
+              "tags": [],
+              "sort_order": 10
+            }
+          ]
+        },
+        {
+          "id": "cringe",
+          "name": "Cringe",
+          "icon": "bi-palette",
+          "pinned": false,
+          "items": [
+            {
+              "id": "sc-1774025480187",
+              "tags": [],
+              "sort_order": 2
+            },
+            {
+              "id": "sc-1774035285289",
+              "tags": [],
+              "sort_order": 4
+            },
+            {
+              "id": "sc-1774054248280",
+              "tags": [],
+              "sort_order": 6
+            }
+          ]
+        },
+        {
+          "id": "reels_trends",
+          "name": "Reels / Trends",
+          "icon": "bi-camera-video",
+          "pinned": false,
+          "items": [
+            {
+              "id": "sc-1774021972964",
+              "tags": [],
+              "sort_order": 2
+            },
+            {
+              "id": "sc-1773946748637",
+              "tags": [],
+              "sort_order": 4
+            },
+            {
+              "id": "sc-1774027431602",
+              "tags": [],
+              "sort_order": 8
+            },
+            {
+              "id": "sc-1774041744081",
+              "tags": [],
+              "sort_order": 10
+            },
+            {
+              "id": "sc-1774049190300",
+              "tags": [],
+              "sort_order": 12
+            },
+            {
+              "id": "sc-1774091566485",
+              "tags": [],
+              "sort_order": 14
+            },
+            {
+              "id": "sc-1774102993183",
+              "tags": [],
+              "sort_order": 16
+            }
+          ]
+        },
+        {
+          "id": "art_modes",
+          "name": "Art Modes",
+          "icon": "bi-folder",
+          "pinned": false,
+          "items": [
+            {
+              "id": "i2i-1775039591907",
+              "tags": [],
+              "sort_order": 4
+            },
+            {
+              "id": "i2i-1775042841437",
+              "tags": [],
+              "sort_order": 6
+            },
+            {
+              "id": "i2i-1776856464756",
+              "tags": [],
+              "sort_order": 8
+            },
+            {
+              "id": "i2i-1774452694942",
+              "tags": [],
+              "sort_order": 10
+            },
+            {
+              "id": "i2i-1774453589406",
+              "tags": [],
+              "sort_order": 12
+            },
+            {
+              "id": "i2i-1775045167582",
+              "tags": [],
+              "sort_order": 14
+            },
+            {
+              "id": "i2i-1775045836385",
+              "tags": [],
+              "sort_order": 16
+            },
+            {
+              "id": "i2i-1775046554844",
+              "tags": [],
+              "sort_order": 18
+            },
+            {
+              "id": "i2i-1775481391824",
+              "tags": [],
+              "sort_order": 20
+            },
+            {
+              "id": "i2i-1774464144849",
+              "tags": [],
+              "sort_order": 22
+            }
+          ]
+        },
+        {
+          "id": "Fantasy",
+          "name": "Fantasy",
+          "icon": "bi-folder",
+          "pinned": false,
+          "items": [
+            {
+              "id": "i2i-1783335884007",
+              "tags": [],
+              "sort_order": 2
+            },
+            {
+              "id": "i2i-1777287142640",
+              "tags": [],
+              "sort_order": 4
+            },
+            {
+              "id": "i2i-1774535472838",
+              "tags": [],
+              "sort_order": 6
+            },
+            {
+              "id": "i2i-1777312519933",
+              "tags": [],
+              "sort_order": 8
+            },
+            {
+              "id": "i2i-1774454873009",
+              "tags": [],
+              "sort_order": 10
+            },
+            {
+              "id": "i2i-1774541528117",
+              "tags": [],
+              "sort_order": 12
+            },
+            {
+              "id": "i2i-1775040608284",
+              "tags": [],
+              "sort_order": 14
+            },
+            {
+              "id": "i2i-1774528234680",
+              "tags": [],
+              "sort_order": 16
+            },
+            {
+              "id": "i2i-1774529203880",
+              "tags": [],
+              "sort_order": 18
+            }
+          ]
+        },
+        {
+          "id": "style",
+          "name": "Style",
+          "icon": "bi-stars",
+          "pinned": false,
+          "items": [
+            {
+              "id": "dual-1774885331916",
+              "tags": [],
+              "sort_order": 2
+            },
+            {
+              "id": "dual-1775055063184",
+              "tags": [],
+              "sort_order": 4
+            },
+            {
+              "id": "dual-1775056262678",
+              "tags": [],
+              "sort_order": 6
+            },
+            {
+              "id": "dual-1774881079111",
+              "tags": [],
+              "sort_order": 8
+            },
+            {
+              "id": "dual-1775056689937",
+              "tags": [],
+              "sort_order": 10
+            }
+          ]
+        },
+        {
+          "id": "before_after",
+          "name": "Before & After",
+          "icon": "bi-globe",
+          "pinned": false,
+          "items": [
+            {
+              "id": "dual-1775061060118",
+              "tags": [],
+              "sort_order": 4
+            },
+            {
+              "id": "dual-1775070798480",
+              "tags": [],
+              "sort_order": 6
+            }
+          ]
+        },
+        {
+          "id": "uniform",
+          "name": "Uniform",
+          "icon": "folder",
+          "pinned": false,
+          "items": [
+            {
+              "id": "sc-1775830970791",
+              "tags": [],
+              "sort_order": 2
+            },
+            {
+              "id": "sc-1776249841539",
+              "tags": [],
+              "sort_order": 4
+            },
+            {
+              "id": "sc-1776264332086",
+              "tags": [],
+              "sort_order": 8
+            },
+            {
+              "id": "sc-1776264782228",
+              "tags": [],
+              "sort_order": 10
+            },
+            {
+              "id": "sc-1776262853854",
+              "tags": [],
+              "sort_order": 12
+            }
+          ]
+        },
+        {
+          "id": "cute_&_fun",
+          "name": "Cute & Fun",
+          "icon": "folder",
+          "pinned": false,
+          "items": [
+            {
+              "id": "sc-1777475567902",
+              "tags": [],
+              "sort_order": 4
+            },
+            {
+              "id": "sc-1777380282330",
+              "tags": [],
+              "sort_order": 6
+            },
+            {
+              "id": "sc-1775484214489",
+              "tags": [],
+              "sort_order": 10
+            },
+            {
+              "id": "sc-1774015727420",
+              "tags": [],
+              "sort_order": 12
+            },
+            {
+              "id": "sc-1774120213660",
+              "tags": [],
+              "sort_order": 14
+            },
+            {
+              "id": "sc-1774016489786",
+              "tags": [],
+              "sort_order": 18
+            },
+            {
+              "id": "sc-1774018818393",
+              "tags": [],
+              "sort_order": 20
+            },
+            {
+              "id": "sc-1775494236464",
+              "tags": [],
+              "sort_order": 24
+            }
+          ]
+        }
+      ]
+    },
+    "video": {
+      "sections": [
+        {
+          "id": "happy_birthday",
+          "name": "Happy Birthday",
+          "icon": "folder",
+          "pinned": false,
+          "items": [
+            {
+              "id": "sc-1786373804508",
+              "tags": [],
+              "sort_order": 2
+            },
+            {
+              "id": "sc-1786364294358",
+              "tags": [],
+              "sort_order": 4
+            },
+            {
+              "id": "sc-1786364644387",
+              "tags": [],
+              "sort_order": 6
+            },
+            {
+              "id": "sc-1786367887327",
+              "tags": [],
+              "sort_order": 8
+            },
+            {
+              "id": "sc-1786374326251",
+              "tags": [],
+              "sort_order": 10
+            },
+            {
+              "id": "sc-1786363445689",
+              "tags": [],
+              "sort_order": 12
+            },
+            {
+              "id": "sc-1786363811090",
+              "tags": [],
+              "sort_order": 14
+            },
+            {
+              "id": "sc-1776434506124",
+              "tags": [],
+              "sort_order": 16
+            },
+            {
+              "id": "i2i-1774522855821",
+              "tags": [],
+              "sort_order": 8
+            },
+            {
+              "id": "i2i-1774522432034",
+              "tags": [],
+              "sort_order": 9
+            }
+          ]
+        },
+        {
+          "id": "cartoon",
+          "name": "Cartoon",
+          "icon": "folder",
+          "pinned": false,
+          "items": [
+            {
+              "id": "sc-1789550641987",
+              "tags": [],
+              "sort_order": 2
+            },
+            {
+              "id": "sc-1789553483829",
+              "tags": [],
+              "sort_order": 4
+            },
+            {
+              "id": "sc-1774007431109",
+              "tags": [],
+              "sort_order": 6
+            },
+            {
+              "id": "sc-1774018636758",
+              "tags": [],
+              "sort_order": 8
+            },
+            {
+              "id": "sc-1777475567902",
+              "tags": [],
+              "sort_order": 10
+            },
+            {
+              "id": "sc-1774014592893",
+              "tags": [],
+              "sort_order": 12
+            }
+          ]
+        },
+        {
+          "id": "restoration",
+          "name": "Restoration",
+          "icon": "bi-folder",
+          "pinned": false,
+          "items": [
+            {
+              "id": "sc-1774355340304",
+              "tags": [],
+              "sort_order": 2
+            },
+            {
+              "id": "sc-1774356492095",
+              "tags": [],
+              "sort_order": 4
+            },
+            {
+              "id": "sc-1774355925404",
+              "tags": [],
+              "sort_order": 6
+            },
+            {
+              "id": "sc-1774356816702",
+              "tags": [],
+              "sort_order": 8
+            },
+            {
+              "id": "sc-1788523094171",
+              "tags": [],
+              "sort_order": 10
+            },
+            {
+              "id": "sc-1788524230184",
+              "tags": [],
+              "sort_order": 12
+            },
+            {
+              "id": "sc-1777466183-12dd89",
+              "tags": [],
+              "sort_order": 14
+            },
+            {
+              "id": "sc-1775470805375",
+              "tags": [],
+              "sort_order": 16
+            },
+            {
+              "id": "sc-1774357227875",
+              "tags": [],
+              "sort_order": 18
+            }
+          ]
+        },
+        {
+          "id": "events",
+          "name": "Events",
+          "icon": "bi-folder",
+          "pinned": false,
+          "items": [
+            {
+              "id": "sc-1790857949563",
+              "tags": [],
+              "sort_order": 2
+            },
+            {
+              "id": "sc-1774603757360",
+              "tags": [],
+              "sort_order": 4
+            },
+            {
+              "id": "sc-1774017888284",
+              "tags": [],
+              "sort_order": 6
+            },
+            {
+              "id": "sc-1774022097366",
+              "tags": [],
+              "sort_order": 8,
+              "hidden": true
+            },
+            {
+              "id": "sc-1773950383660",
+              "tags": [],
+              "sort_order": 10
+            },
+            {
+              "id": "sc-1773948299656",
+              "tags": [],
+              "sort_order": 12
+            }
+          ]
+        },
+        {
+          "id": "nba_fan_cam",
+          "name": "NBA Fan Cam",
+          "icon": "folder",
+          "pinned": false,
+          "items": [
+            {
+              "id": "sc-1786565176504",
+              "tags": [],
+              "sort_order": 0,
+              "hidden": true
+            },
+            {
+              "id": "sc-1786617659504",
+              "tags": [],
+              "sort_order": 1,
+              "hidden": true
+            },
+            {
+              "id": "sc-1786619975733",
+              "tags": [],
+              "sort_order": 2,
+              "hidden": true
+            },
+            {
+              "id": "sc-1786620671018",
+              "tags": [],
+              "sort_order": 3,
+              "hidden": true
+            },
+            {
+              "id": "sc-1786622338692",
+              "tags": [],
+              "sort_order": 4,
+              "hidden": true
+            }
+          ]
+        },
+        {
+          "id": "pets",
+          "name": "Pets",
+          "icon": "folder",
+          "pinned": false,
+          "items": [
+            {
+              "id": "sc-1775642959567",
+              "tags": [],
+              "sort_order": 2
+            },
+            {
+              "id": "sc-1775644509072",
+              "tags": [],
+              "sort_order": 4
+            },
+            {
+              "id": "sc-1777977187078",
+              "tags": [],
+              "sort_order": 6
+            },
+            {
+              "id": "sc-1775645526587",
+              "tags": [],
+              "sort_order": 8
+            },
+            {
+              "id": "sc-1775722822959",
+              "tags": [],
+              "sort_order": 10
+            },
+            {
+              "id": "sc-1775829938610",
+              "tags": [],
+              "sort_order": 12
+            },
+            {
+              "id": "sc-1775651192588",
+              "tags": [],
+              "sort_order": 14
+            },
+            {
+              "id": "sc-1775644058171",
+              "tags": [],
+              "sort_order": 16
+            },
+            {
+              "id": "sc-1775649840402",
+              "tags": [],
+              "sort_order": 18
+            }
+          ]
+        },
+        {
+          "id": "Baby",
+          "name": "Transformations",
+          "icon": "bi-folder",
+          "pinned": false,
+          "items": [
+            {
+              "id": "sc-1773949326298",
+              "tags": [],
+              "sort_order": 2
+            },
+            {
+              "id": "sc-1777290045878",
+              "tags": [],
+              "sort_order": 4
+            },
+            {
+              "id": "sc-1773949701480",
+              "tags": [],
+              "sort_order": 6
+            },
+            {
+              "id": "sc-1773947379193",
+              "tags": [],
+              "sort_order": 8
+            },
+            {
+              "id": "sc-1774003114242",
+              "tags": [],
+              "sort_order": 10
+            },
+            {
+              "id": "sc-1774054187077",
+              "tags": [],
+              "sort_order": 12
+            },
+            {
+              "id": "sc-1774614875791",
+              "tags": [],
+              "sort_order": 14
+            }
+          ]
+        },
+        {
+          "id": "motion_&_action",
+          "name": "Motion & Action",
+          "icon": "bi-folder",
+          "pinned": false,
+          "items": [
+            {
+              "id": "sc-1774012915307",
+              "tags": [],
+              "sort_order": 2
+            },
+            {
+              "id": "sc-1777978163097",
+              "tags": [],
+              "sort_order": 4
+            },
+            {
+              "id": "sc-1777449487401",
+              "tags": [],
+              "sort_order": 6
+            },
+            {
+              "id": "sc-1777288307047",
+              "tags": [],
+              "sort_order": 8
+            },
+            {
+              "id": "sc-1777979828561",
+              "tags": [],
+              "sort_order": 10
+            },
+            {
+              "id": "sc-1774006630872",
+              "tags": [],
+              "sort_order": 12
+            },
+            {
+              "id": "sc-1774021788165",
+              "tags": [],
+              "sort_order": 14
+            },
+            {
+              "id": "sc-1774608379331",
+              "tags": [],
+              "sort_order": 16
+            },
+            {
+              "id": "sc-1773948553215",
+              "tags": [],
+              "sort_order": 18
+            },
+            {
+              "id": "sc-1774607983345",
+              "tags": [],
+              "sort_order": 20
+            },
+            {
+              "id": "sc-1777549962810",
+              "tags": [],
+              "sort_order": 22
+            }
+          ]
+        },
+        {
+          "id": "news_prank",
+          "name": "News Prank",
+          "icon": "folder",
+          "pinned": false,
+          "items": [
+            {
+              "id": "sc-1786625737366",
+              "tags": [],
+              "sort_order": 0
+            }
+          ]
+        },
+        {
+          "id": "ai_travel_vlog",
+          "name": "AI Travel Vlog",
+          "icon": "folder",
+          "pinned": false,
+          "items": [
+            {
+              "id": "sc-1787053060081",
+              "tags": [],
+              "sort_order": 0
+            }
+          ]
+        },
+        {
+          "id": "cute_&_fun",
+          "name": "Cute & Fun",
+          "icon": "bi-folder",
+          "pinned": false,
+          "items": [
+            {
+              "id": "sc-1777037542-f52f28",
+              "tags": [],
+              "sort_order": 2
+            },
+            {
+              "id": "sc-1777380282330",
+              "tags": [],
+              "sort_order": 4
+            },
+            {
+              "id": "sc-1775486062707",
+              "tags": [],
+              "sort_order": 6
+            },
+            {
+              "id": "sc-1774015727420",
+              "tags": [],
+              "sort_order": 12
+            },
+            {
+              "id": "sc-1775484214489",
+              "tags": [],
+              "sort_order": 14
+            },
+            {
+              "id": "sc-1774018818393",
+              "tags": [],
+              "sort_order": 18
+            },
+            {
+              "id": "sc-1774016489786",
+              "tags": [],
+              "sort_order": 20
+            },
+            {
+              "id": "sc-1774120213660",
+              "tags": [],
+              "sort_order": 22
+            },
+            {
+              "id": "sc-1775494236464",
+              "tags": [],
+              "sort_order": 24
+            }
+          ]
+        },
+        {
+          "id": "uniform",
+          "name": "Uniform",
+          "icon": "folder",
+          "pinned": false,
+          "items": [
+            {
+              "id": "sc-1775830970791",
+              "tags": [],
+              "sort_order": 2
+            },
+            {
+              "id": "sc-1776249841539",
+              "tags": [],
+              "sort_order": 4
+            },
+            {
+              "id": "sc-1776264332086",
+              "tags": [],
+              "sort_order": 8
+            },
+            {
+              "id": "sc-1776262853854",
+              "tags": [],
+              "sort_order": 10
+            },
+            {
+              "id": "sc-1776264782228",
+              "tags": [],
+              "sort_order": 12
+            }
+          ]
+        },
+        {
+          "id": "reels_trends",
+          "name": "Reels / Trends",
+          "icon": "bi-camera-video",
+          "pinned": false,
+          "items": [
+            {
+              "id": "sc-1783523746990",
+              "tags": [],
+              "sort_order": 2
+            },
+            {
+              "id": "sc-1774091566485",
+              "tags": [],
+              "sort_order": 4
+            },
+            {
+              "id": "sc-1773946748637",
+              "tags": [],
+              "sort_order": 6
+            },
+            {
+              "id": "sc-1774102993183",
+              "tags": [],
+              "sort_order": 10
+            },
+            {
+              "id": "sc-1774041744081",
+              "tags": [],
+              "sort_order": 12
+            },
+            {
+              "id": "sc-1774021972964",
+              "tags": [],
+              "sort_order": 14
+            },
+            {
+              "id": "sc-1774027431602",
+              "tags": [],
+              "sort_order": 16
+            },
+            {
+              "id": "sc-1774049190300",
+              "tags": [],
+              "sort_order": 18
+            }
+          ]
+        }
+      ]
+    },
+    "img2img": {
+      "sections": [
+        {
+          "id": "cartoon",
+          "name": "Cartoon",
+          "icon": "folder",
+          "pinned": false,
+          "items": [
+            {
+              "id": "i2i-1774716426590",
+              "tags": [],
+              "sort_order": 2
+            },
+            {
+              "id": "i2i-1783335261662",
+              "tags": [],
+              "sort_order": 4,
+              "hidden": true
+            },
+            {
+              "id": "i2i-1783422629747",
+              "tags": [],
+              "sort_order": 6,
+              "hidden": true
+            },
+            {
+              "id": "i2i-1777451933836",
+              "tags": [],
+              "sort_order": 8
+            },
+            {
+              "id": "i2i-1777548249169",
+              "tags": [],
+              "sort_order": 4
+            }
+          ]
+        },
+        {
+          "id": "hairstyle",
+          "name": "Hairstyle",
+          "icon": "folder",
+          "pinned": false,
+          "items": [
+            {
+              "id": "i2i-1776858996897",
+              "tags": [],
+              "sort_order": 2
+            },
+            {
+              "id": "i2i-1789475424635",
+              "tags": [],
+              "sort_order": 4
+            },
+            {
+              "id": "i2i-1776861435534",
+              "tags": [],
+              "sort_order": 6
+            },
+            {
+              "id": "i2i-1789474383310",
+              "tags": [],
+              "sort_order": 8
+            },
+            {
+              "id": "i2i-1776954488387",
+              "tags": [],
+              "sort_order": 10
+            },
+            {
+              "id": "i2i-1776954631928",
+              "tags": [],
+              "sort_order": 12
+            },
+            {
+              "id": "i2i-1776954135582",
+              "tags": [],
+              "sort_order": 14
+            },
+            {
+              "id": "i2i-1789474884712",
+              "tags": [],
+              "sort_order": 16
+            },
+            {
+              "id": "i2i-1788430398784",
+              "tags": [],
+              "sort_order": 18
+            }
+          ]
+        },
+        {
+          "id": "anime_mood",
+          "name": "Anime Mood",
+          "icon": "folder",
+          "pinned": false,
+          "items": [
+            {
+              "id": "i2i-1776886376885",
+              "tags": [],
+              "sort_order": 2
+            },
+            {
+              "id": "i2i-1776941737926",
+              "tags": [],
+              "sort_order": 4
+            },
+            {
+              "id": "i2i-1777294937311",
+              "tags": [],
+              "sort_order": 6
+            },
+            {
+              "id": "sc-1777293295-b9df94",
+              "tags": [],
+              "sort_order": 8
+            },
+            {
+              "id": "i2i-1777548249169",
+              "tags": [],
+              "sort_order": 10
+            }
+          ]
+        },
+        {
+          "id": "events",
+          "name": "Events",
+          "icon": "bi-folder",
+          "pinned": false,
+          "items": [
+            {
+              "id": "i2i-1774623087910",
+              "tags": [],
+              "sort_order": 2
+            },
+            {
+              "id": "i2i-1774522432034",
+              "tags": [],
+              "sort_order": 4
+            },
+            {
+              "id": "i2i-1774522855821",
+              "tags": [],
+              "sort_order": 6
+            },
+            {
+              "id": "i2i-1775037887433",
+              "tags": [],
+              "sort_order": 8
+            },
+            {
+              "id": "i2i-1775037506746",
+              "tags": [],
+              "sort_order": 10
+            },
+            {
+              "id": "i2i-1774462635764",
+              "tags": [],
+              "sort_order": 12
+            }
+          ]
+        },
+        {
+          "id": "photo_session",
+          "name": "Photo Session",
+          "icon": "folder",
+          "pinned": false,
+          "items": [
+            {
+              "id": "i2i-1777627183691",
+              "tags": [],
+              "sort_order": 2
+            },
+            {
+              "id": "i2i-1783337063542",
+              "tags": [],
+              "sort_order": 4
+            },
+            {
+              "id": "i2i-1783369927667",
+              "tags": [],
+              "sort_order": 6
+            },
+            {
+              "id": "i2i-1777628539247",
+              "tags": [],
+              "sort_order": 8
+            },
+            {
+              "id": "i2i-1777629750676",
+              "tags": [],
+              "sort_order": 10
+            },
+            {
+              "id": "i2i-1777630608014",
+              "tags": [],
+              "sort_order": 12
+            },
+            {
+              "id": "i2i-1777631149576",
+              "tags": [],
+              "sort_order": 14
+            },
+            {
+              "id": "i2i-1777632019021",
+              "tags": [],
+              "sort_order": 16
+            }
+          ]
+        },
+        {
+          "id": "profile_aura",
+          "name": "Profile Aura",
+          "icon": "folder",
+          "pinned": false,
+          "items": [
+            {
+              "id": "i2i-1776947231221",
+              "tags": [],
+              "sort_order": 2
+            },
+            {
+              "id": "i2i-1777451933836",
+              "tags": [],
+              "sort_order": 4
+            },
+            {
+              "id": "i2i-1776938679584",
+              "tags": [],
+              "sort_order": 6
+            },
+            {
+              "id": "i2i-1776934816676",
+              "tags": [],
+              "sort_order": 8
+            },
+            {
+              "id": "i2i-1776936059375",
+              "tags": [],
+              "sort_order": 10
+            }
+          ]
+        },
+        {
+          "id": "live_photo",
+          "name": "Live photo",
+          "icon": "bi-folder",
+          "pinned": false,
+          "items": [
+            {
+              "id": "i2i-1774451307079",
+              "tags": [],
+              "sort_order": 2
+            },
+            {
+              "id": "i2i-1776951220233",
+              "tags": [],
+              "sort_order": 4
+            },
+            {
+              "id": "i2i-1776953241853",
+              "tags": [],
+              "sort_order": 6
+            },
+            {
+              "id": "i2i-1776952230946",
+              "tags": [],
+              "sort_order": 8
+            },
+            {
+              "id": "i2i-1775739186161",
+              "tags": [],
+              "sort_order": 10
+            }
+          ]
+        },
+        {
+          "id": "Fantasy",
+          "name": "Fantasy",
+          "icon": "bi-folder",
+          "pinned": false,
+          "items": [
+            {
+              "id": "i2i-1783335884007",
+              "tags": [],
+              "sort_order": 2
+            },
+            {
+              "id": "i2i-1777287142640",
+              "tags": [],
+              "sort_order": 4
+            },
+            {
+              "id": "i2i-1777312519933",
+              "tags": [],
+              "sort_order": 6
+            },
+            {
+              "id": "i2i-1774535472838",
+              "tags": [],
+              "sort_order": 8
+            },
+            {
+              "id": "i2i-1774454873009",
+              "tags": [],
+              "sort_order": 10
+            },
+            {
+              "id": "i2i-1774541528117",
+              "tags": [],
+              "sort_order": 12
+            },
+            {
+              "id": "i2i-1775040608284",
+              "tags": [],
+              "sort_order": 14
+            },
+            {
+              "id": "i2i-1774528234680",
+              "tags": [],
+              "sort_order": 16
+            },
+            {
+              "id": "i2i-1774529203880",
+              "tags": [],
+              "sort_order": 18
+            }
+          ]
+        },
+        {
+          "id": "children",
+          "name": "Children",
+          "icon": "bi-folder",
+          "pinned": false,
+          "items": [
+            {
+              "id": "i2i-1776336191745",
+              "tags": [],
+              "sort_order": 8
+            },
+            {
+              "id": "i2i-1774450294606",
+              "tags": [],
+              "sort_order": 10
+            },
+            {
+              "id": "i2i-1774715880159",
+              "tags": [],
+              "sort_order": 12
+            },
+            {
+              "id": "i2i-1775739619966",
+              "tags": [],
+              "sort_order": 14
+            },
+            {
+              "id": "i2i-1775047314282",
+              "tags": [],
+              "sort_order": 16
+            }
+          ]
+        },
+        {
+          "id": "art_modes",
+          "name": "Art Modes",
+          "icon": "bi-folder",
+          "pinned": false,
+          "items": [
+            {
+              "id": "i2i-1775039591907",
+              "tags": [],
+              "sort_order": 2
+            },
+            {
+              "id": "i2i-1775042841437",
+              "tags": [],
+              "sort_order": 4
+            },
+            {
+              "id": "i2i-1783335884007",
+              "tags": [],
+              "sort_order": 6
+            },
+            {
+              "id": "i2i-1776856464756",
+              "tags": [],
+              "sort_order": 8
+            },
+            {
+              "id": "i2i-1775045167582",
+              "tags": [],
+              "sort_order": 10
+            },
+            {
+              "id": "i2i-1775046554844",
+              "tags": [],
+              "sort_order": 12
+            },
+            {
+              "id": "i2i-1775481391824",
+              "tags": [],
+              "sort_order": 14
+            },
+            {
+              "id": "i2i-1774453589406",
+              "tags": [],
+              "sort_order": 16
+            },
+            {
+              "id": "i2i-1775045836385",
+              "tags": [],
+              "sort_order": 18
+            },
+            {
+              "id": "i2i-1774452694942",
+              "tags": [],
+              "sort_order": 20
+            },
+            {
+              "id": "i2i-1774464144849",
+              "tags": [],
+              "sort_order": 22
+            }
+          ]
+        }
+      ]
+    },
+    "dual": {
+      "sections": [
+        {
+          "id": "halloween_costumes",
+          "name": "Halloween Costumes",
+          "icon": "folder",
+          "pinned": false,
+          "items": [
+            {
+              "id": "dual-1790851487039",
+              "tags": [],
+              "sort_order": 2
+            },
+            {
+              "id": "dual-1790852529489",
+              "tags": [],
+              "sort_order": 4
+            },
+            {
+              "id": "dual-1790851602704",
+              "tags": [],
+              "sort_order": 6
+            },
+            {
+              "id": "dual-1790851992994",
+              "tags": [],
+              "sort_order": 8
+            },
+            {
+              "id": "dual-1790851537211",
+              "tags": [],
+              "sort_order": 10
+            },
+            {
+              "id": "dual-1790852373330",
+              "tags": [],
+              "sort_order": 12
+            },
+            {
+              "id": "dual-1790853253321",
+              "tags": [],
+              "sort_order": 14
+            }
+          ]
+        },
+        {
+          "id": "halloween_background",
+          "name": "Halloween Background",
+          "icon": "folder",
+          "pinned": false,
+          "items": [
+            {
+              "id": "dual-1790856541557",
+              "tags": [],
+              "sort_order": 2
+            },
+            {
+              "id": "dual-1790856122142",
+              "tags": [],
+              "sort_order": 4
+            },
+            {
+              "id": "dual-1790854843539",
+              "tags": [],
+              "sort_order": 6
+            },
+            {
+              "id": "dual-1790855317572",
+              "tags": [],
+              "sort_order": 8
+            },
+            {
+              "id": "dual-1790864691966",
+              "tags": [],
+              "sort_order": 4
+            },
+            {
+              "id": "dual-1790865988306",
+              "tags": [],
+              "sort_order": 5
+            },
+            {
+              "id": "dual-1790866275778",
+              "tags": [],
+              "sort_order": 6
+            },
+            {
+              "id": "dual-1790867030449",
+              "tags": [],
+              "sort_order": 7
+            }
+          ]
+        },
+        {
+          "id": "family",
+          "name": "Family",
+          "icon": "bi-stars",
+          "pinned": false,
+          "items": [
+            {
+              "id": "dual-1774875828936",
+              "tags": [],
+              "sort_order": 2
+            },
+            {
+              "id": "dual-1777545869197",
+              "tags": [],
+              "sort_order": 4
+            },
+            {
+              "id": "dual-1774967099774",
+              "tags": [],
+              "sort_order": 8
+            },
+            {
+              "id": "dual-1777295766106",
+              "tags": [],
+              "sort_order": 10
+            },
+            {
+              "id": "dual-1774877746712",
+              "tags": [],
+              "sort_order": 14
+            }
+          ]
+        },
+        {
+          "id": "art",
+          "name": "Art",
+          "icon": "bi-phone",
+          "pinned": false,
+          "items": [
+            {
+              "id": "dual-1775131725782",
+              "tags": [],
+              "sort_order": 2
+            },
+            {
+              "id": "dual-1775135813559",
+              "tags": [],
+              "sort_order": 4
+            },
+            {
+              "id": "dual-1777982702242",
+              "tags": [],
+              "sort_order": 6
+            },
+            {
+              "id": "dual-1774953030905",
+              "tags": [],
+              "sort_order": 8
+            },
+            {
+              "id": "dual-1775137956295",
+              "tags": [],
+              "sort_order": 10
+            },
+            {
+              "id": "dual-1775140581022",
+              "tags": [],
+              "sort_order": 12
+            }
+          ]
+        },
+        {
+          "id": "style",
+          "name": "Style",
+          "icon": "bi-stars",
+          "pinned": false,
+          "items": [
+            {
+              "id": "dual-1775055063184",
+              "tags": [],
+              "sort_order": 2
+            },
+            {
+              "id": "dual-1775056262678",
+              "tags": [],
+              "sort_order": 4
+            },
+            {
+              "id": "dual-1774885331916",
+              "tags": [],
+              "sort_order": 6
+            },
+            {
+              "id": "dual-1774881079111",
+              "tags": [],
+              "sort_order": 8
+            },
+            {
+              "id": "dual-1775147687856",
+              "tags": [],
+              "sort_order": 10
+            },
+            {
+              "id": "dual-1775056689937",
+              "tags": [],
+              "sort_order": 12
+            }
+          ]
+        },
+        {
+          "id": "try_on",
+          "name": "Try on",
+          "icon": "folder",
+          "pinned": false,
+          "items": [
+            {
+              "id": "dual-1775491561147",
+              "tags": [],
+              "sort_order": 2,
+              "hidden": true
+            },
+            {
+              "id": "dual-1775492404663",
+              "tags": [],
+              "sort_order": 4,
+              "hidden": true
+            },
+            {
+              "id": "dual-1775492511184",
+              "tags": [],
+              "sort_order": 6,
+              "hidden": true
+            },
+            {
+              "id": "dual-1775492628953",
+              "tags": [],
+              "sort_order": 8,
+              "hidden": true
+            },
+            {
+              "id": "dual-1775492678764",
+              "tags": [],
+              "sort_order": 10,
+              "hidden": true
+            },
+            {
+              "id": "dual-1775492731424",
+              "tags": [],
+              "sort_order": 12,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782997408984",
+              "tags": [],
+              "sort_order": 14,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782997421102",
+              "tags": [],
+              "sort_order": 16,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782997460331",
+              "tags": [],
+              "sort_order": 18,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782997472466",
+              "tags": [],
+              "sort_order": 20,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782997484596",
+              "tags": [],
+              "sort_order": 22,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782997515895",
+              "tags": [],
+              "sort_order": 24,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782997540106",
+              "tags": [],
+              "sort_order": 26,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782997564311",
+              "tags": [],
+              "sort_order": 30,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782997717506",
+              "tags": [],
+              "sort_order": 34,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782997729597",
+              "tags": [],
+              "sort_order": 36,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782997744705",
+              "tags": [],
+              "sort_order": 38,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782997781084",
+              "tags": [],
+              "sort_order": 40,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782997793194",
+              "tags": [],
+              "sort_order": 42,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782997805302",
+              "tags": [],
+              "sort_order": 44,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782997817488",
+              "tags": [],
+              "sort_order": 46,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782997829604",
+              "tags": [],
+              "sort_order": 48,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782997850899",
+              "tags": [],
+              "sort_order": 50,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782997863100",
+              "tags": [],
+              "sort_order": 52,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782997875222",
+              "tags": [],
+              "sort_order": 54,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782997890317",
+              "tags": [],
+              "sort_order": 56,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782997902405",
+              "tags": [],
+              "sort_order": 58,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782997914508",
+              "tags": [],
+              "sort_order": 60,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782997926666",
+              "tags": [],
+              "sort_order": 62,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782997950994",
+              "tags": [],
+              "sort_order": 66,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782997990354",
+              "tags": [],
+              "sort_order": 68,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782998002495",
+              "tags": [],
+              "sort_order": 70,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782998017678",
+              "tags": [],
+              "sort_order": 72,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782998032826",
+              "tags": [],
+              "sort_order": 74,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782998056992",
+              "tags": [],
+              "sort_order": 78,
+              "hidden": true
+            },
+            {
+              "id": "dual-1782998069104",
+              "tags": [],
+              "sort_order": 80,
+              "hidden": true
+            }
+          ]
+        },
+        {
+          "id": "before_after",
+          "name": "Before & After",
+          "icon": "bi-globe",
+          "pinned": false,
+          "items": [
+            {
+              "id": "dual-1775070798480",
+              "tags": [],
+              "sort_order": 2
+            },
+            {
+              "id": "dual-1775061060118",
+              "tags": [],
+              "sort_order": 6
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "main_gif_banners": [
+    {
+      "id": "sc-1775470805375",
+      "name": "Revive Your Photos",
+      "description": "Revive Your Photos",
+      "subtitle": "Turn old memories into new ones.",
+      "gif": "/showcase/giffs/sc-1775470805375.gif"
+    },
+    {
+      "id": "sc-1774016489786",
+      "name": "Canvas Magic",
+      "description": "Canvas Magic",
+      "subtitle": "Transform photos into rich paintings.",
+      "gif": "/showcase/giffs/sc-1774016489786.gif"
+    },
+    {
+      "id": "sc-1774607983345",
+      "name": "Tennis Mode",
+      "description": "Tennis Mode",
+      "subtitle": "Gear up and start swinging.",
+      "gif": "/showcase/giffs/sc-1774607983345.gif"
+    },
+    {
+      "id": "sc-1774007431109",
+      "name": "Cartoon You",
+      "description": "Cartoon You",
+      "subtitle": "Turn your photos into fun animated characters.",
+      "gif": "/showcase/giffs/sc-1774007431109.gif"
+    },
+    {
+      "id": "sc-1773949326298",
+      "name": "Abs Boost",
+      "description": "Abs Boost",
+      "subtitle": "Get heroic abs and muscles in a flash.",
+      "gif": "/showcase/giffs/sc-1773949326298.gif"
+    },
+    {
+      "id": "sc-1775650708290",
+      "name": "Pet Chase",
+      "description": "Pet Chase",
+      "subtitle": "Your pet is always right behind you.",
+      "gif": "/showcase/giffs/sc-1775650708290.gif"
+    },
+    {
+      "id": "sc-1777037542-f52f28",
+      "name": "Giant Cat Chase",
+      "description": "Giant Cat Chase",
+      "subtitle": "This escalated quickly.",
+      "gif": "/showcase/giffs/sc-1777037542-f52f28.gif"
+    }
+  ]
+}

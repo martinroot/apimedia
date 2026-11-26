@@ -1,0 +1,40 @@
+{
+  "id": 1022,
+  "title": "Cinematic POV birthday video, shot on iPhone, handheld, golden hour sunset with o…",
+  "model": "bytedance/seedance-2-5",
+  "model_name": "bytedance/seedance-2-5",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "cinema",
+    "holiday"
+  ],
+  "video_url": "https://apimedia.live/media/results/ace166f5923c8c27d85ce45326dc29ec/0.mp4",
+  "download_video": "https://apimedia.live/media/results/ace166f5923c8c27d85ce45326dc29ec/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/ace166f5923c8c27d85ce45326dc29ec/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1022.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/ace166f5923c8c27d85ce45326dc29ec/0_thumb.webp",
+  "script": "Cinematic POV birthday video, shot on iPhone, handheld, golden hour sunset with orange sky and dark clouds, empty asphalt lot with power lines.\n\nCharacters and objects:\n- Woman: face exactly from @image1, wearing the outfit exactly from @image2. Festive glamorous look: voluminous styled hair with soft waves, full evening makeup with defined eyes, glowing skin and lipstick.\n- Car: exactly the car from @image3, same color and model.\n- Cake: exactly the cake from @image4, with a gold crown topper and one tall thin gold sparkler candle burning on top.\n\nShot 1: First-person view, two hands hold the cake on a gold board in the foreground, sharp focus on the cake. In the background at sunset the car from @image3 drifts in a circle, thick white tire smoke rising behind it.\nShot 2: The car drives toward the camera and stops sideways right behind the cake, driver's window open. The woman from @image1 sits behind the wheel, smiles confidently at the camera.\nShot 3: She leans out of the window, takes the gold crown off the cake and puts it on her head, adjusting it with both hands, playful proud expression.\nShot 4: She calmly lifts a black crossbow and aims it straight at the cake through the open window.\nShot 5: She fires. Extreme slow motion: the bolt hits the cake, the cake explodes into large pieces of sponge and frosting flying toward the camera, crumbs fill the frame, the candle flies up still burning.\nShot 6: The image smoothly fades to black and white while the cake pieces are still falling in slow motion. Elegant white handwritten text \"Happy birthday Queen\" draws itself line by line in the center of the frame.\n\nStyle: realistic, luxury lifestyle, warm cinematic color grading, shallow depth of field, natural motion blur, dramatic and fun mood. Keep the face, outfit, car and cake consistent with the references in every shot.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1022.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1022.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1022-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1022-img-1.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1022-img-2.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1022-img-3.webp",
+    "https://cdn.neuralbox.io/seedance/1512/336c73dadcfaa98cf6c0da5572b274e2.jpg",
+    "https://cdn.neuralbox.io/seedance/1512/4d69d77ec5ce36ede65779666084bf9b.jpg",
+    "https://cdn.neuralbox.io/seedance/1512/f1206f5d9f8c2ddb13b779ccc32f869b.jpg",
+    "https://cdn.neuralbox.io/seedance/1512/be6c0fb70628cae2dee05025bbc2774a.jpg"
+  ],
+  "params": {
+    "input": {
+      "duration": "10",
+      "resolution": "720p"
+    },
+    "aspect_ratio": "9:16",
+    "generate_audio": true
+  },
+  "created_at": "2026-10-12 21:08:15.571875Z",
+  "like_count": 261
+}

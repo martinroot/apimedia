@@ -1,0 +1,45 @@
+{
+  "id": 1042,
+  "title": "Top-down overhead shot looking straight down at a young woman lying on her back o…",
+  "model": "bytedance/seedance-2-5",
+  "model_name": "bytedance/seedance-2-5",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "fashion"
+  ],
+  "video_url": "https://apimedia.live/media/results/3d71baaf6e88ed5d78e6d51caca84832/0.mp4",
+  "download_video": "https://apimedia.live/media/results/3d71baaf6e88ed5d78e6d51caca84832/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/3d71baaf6e88ed5d78e6d51caca84832/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/1042.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/3d71baaf6e88ed5d78e6d51caca84832/0_thumb.webp",
+  "script": "Top-down overhead shot looking straight down at a young woman lying on her back on a light grey polished concrete floor. The camera is mounted directly above a ceiling fan. Only part of the fan is visible in the foreground: the edge of the round grey fan hub at the top of the frame and two large grey fan blades extending diagonally down from it, slightly out of focus. Around her on the floor: scattered open fashion magazines, black over-ear headphones, a small ceramic dish, a pair of glasses, white wired earphones. A black metal grid rack with small items is visible in the top left corner. The camera is completely static, locked off, no camera movement.\n\nThe woman's face, facial features, skin tone, body type and hair color are taken strictly from @image1. Keep her identity identical in every shot. Her hair is long, styled in soft loose waves, spread out naturally on the floor around her head. Makeup is natural nude: even skin, soft neutral eyeshadow, light mascara, nude lips.\n\nOpening: the fan is still. She wears the outfit from @image2, one hand on her hip, and points a small black remote control straight up at the ceiling fan, looking into the camera. She presses the button and the fan immediately starts rotating.\n\nFan motion: the fan rotates smoothly and continuously in one direction at a constant, steady, slow speed. The rotation is perfectly uniform - no speeding up, no slowing down, no stopping, no jerking, no stuttering, no reversing. The hub stays fixed in place, only the blades rotate around it. The fan keeps rotating at the same speed until the very end.\n\nOutfit changes: every single time a fan blade sweeps over the frame and covers her, she appears in a new outfit when the blade passes. One blade pass equals exactly one outfit change, with an even rhythm. The order of outfits after @image2 is: @image3, then @image5, then @image6, then @image7, then @image4. Reproduce each outfit exactly as in its reference - same cut, color, fabric, fit and details. Oversized streetwear silhouette, wide baggy pants. The outfit never changes between blade passes, only at the moment a blade covers her.\n\nIn every outfit she has a new pose with relaxed, confident fashion-model gestures: touching her hair, hand near her face, arms crossed on her chest, one hand on her hip, looking up into the camera. The room and props stay exactly the same, only the outfit and pose change. Natural soft daylight, realistic skin texture, high detail, editorial fashion video style, smooth continuous motion.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/1042.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/1042.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/1042-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1042-img-1.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1042-img-2.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1042-img-3.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1042-img-4.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1042-img-5.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/1042-img-6.webp",
+    "https://cdn.neuralbox.io/seedance/1512/69ab6873a08caffe122bfcb59e1694dc.jpg",
+    "https://cdn.neuralbox.io/seedance/1512/fe1fc5c9f194a988043d51c8c30f5aa9.jpg",
+    "https://cdn.neuralbox.io/seedance/1512/2d4eac174fbee40cd64c5059a2e6482a.jpg",
+    "https://cdn.neuralbox.io/seedance/1512/5858c5e00a108504a1aa36cee134039d.jpg",
+    "https://cdn.neuralbox.io/seedance/1512/ecffacd217a342cd308ddb00522ef9aa.jpg",
+    "https://cdn.neuralbox.io/seedance/1512/c8424d9aef3aa1c27a2a18f9f243d738.jpg",
+    "https://cdn.neuralbox.io/seedance/1512/3b9565495025e919bf78c24737751f6f.jpg"
+  ],
+  "params": {
+    "input": {
+      "duration": "16",
+      "resolution": "720p"
+    },
+    "aspect_ratio": "9:16",
+    "generate_audio": true
+  },
+  "created_at": "2026-10-14 15:29:32.371796Z",
+  "like_count": 162
+}

@@ -1,0 +1,40 @@
+{
+  "id": 948,
+  "title": "Гольф-кар",
+  "model": "higgsfield-genjutsu",
+  "model_name": "higgsfield-genjutsu",
+  "media_type": "video",
+  "topics": [
+    "face",
+    "cinema",
+    "humor"
+  ],
+  "video_url": "https://apimedia.live/media/results/d5c053df-a85f-43f3-99fe-8c5e7e717748/0.mp4",
+  "download_video": "https://apimedia.live/media/results/d5c053df-a85f-43f3-99fe-8c5e7e717748/0.mp4",
+  "cdn_url": "https://cdn.neuralbox.io/results/d5c053df-a85f-43f3-99fe-8c5e7e717748/0.mp4",
+  "preview": "https://cdn.neuralbox.io/gallery/previews/948.mp4",
+  "thumb": "https://cdn.neuralbox.io/results/d5c053df-a85f-43f3-99fe-8c5e7e717748/0_thumb.webp",
+  "script": "The character from image 1 performs all movements of the driver from the reference video, the character from image 2 performs all movements of the front seat passenger, the character from image 3 performs all movements of the rear passenger on the left side of the frame (the bearded man in the olive jacket), the character from image 4 performs all movements of the rear passenger on the right side of the frame (the man in the grey hoodie). Each character fully keeps their appearance from their image: face, hairstyle, body proportions, outfit and accessories. Each character stays in their own seat and position, never swap characters. Follow the original motion, poses, gestures, camera movement and editing.\n\nShot by shot:\n0:00-0:02 - the camera faces the people in the golf cart from the front. The character from image 1 sits in the driver's seat on the left side of the frame, hand on the steering wheel, smiling. The character from image 2 sits in the front passenger seat on the right side of the frame, holding a plastic cup, then leaves the frame. The character from image 3 sits in the back on the left, the character from image 4 sits in the back on the right.\n0:02-0:03 - the front passenger seat is empty. The character from image 1 turns back to the characters from image 3 and image 4, talks and gestures. The characters from image 3 and image 4 react from the back seat.\n0:03-0:05.5 - the character from image 1 leaves the driver's seat, only his arm is briefly visible at the edge. Both front seats are empty. The characters from image 3 and image 4 sit in the back, the character from image 4 holds the backrest of the front seat with his hands.\n0:05.5-0:07 - the camera falls, blurry shots of the cart interior. No characters in the frame.\n0:07-end - low angle from the floor under the steering wheel. The character from image 1 is on the left looking into the camera, the character from image 4 is on the right talking and gesturing, the character from image 3 leans in from behind between them.\n\nSame golf cart, road, background and daylight as in the video, realistic and smooth.",
+  "script_url": "https://apimedia.live/portfolio/api/scripts/948.txt",
+  "json_url": "https://apimedia.live/portfolio/api/posts/948.json",
+  "source_files": [
+    "https://cdn.neuralbox.io/gallery/refthumbs/948-img-0.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/948-img-1.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/948-img-2.webp",
+    "https://cdn.neuralbox.io/gallery/refthumbs/948-img-3.webp",
+    "https://cdn.neuralbox.io/images/1512/1e101e97a025ecf56a065edc7438ada1.png",
+    "https://cdn.neuralbox.io/images/1512/3713eb06fd1b4df85ad0907102dfd4e6.jpg",
+    "https://cdn.neuralbox.io/images/1512/6531171ad1fece4d0cd942f7822627d9.jpg",
+    "https://cdn.neuralbox.io/images/1512/7c4a02d89ddb29531d69e2b878c02774.jpg",
+    "https://cdn.neuralbox.io/gallery/refthumbs/948-0.webp",
+    "https://cdn.neuralbox.io/videos/1512/75b91d484f15cc222033d422cc1c0fc0.mp4"
+  ],
+  "params": {
+    "input": {
+      "video_url": "https://cdn.neuralbox.io/videos/1512/75b91d484f15cc222033d422cc1c0fc0.mp4",
+      "resolution": "720p"
+    }
+  },
+  "created_at": "2026-10-06 20:47:24.173562Z",
+  "like_count": 435
+}
